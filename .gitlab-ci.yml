@@ -1,0 +1,294 @@
+image: ubuntu:20.04
+
+stages:
+  - build
+  - deploy
+
+variables:
+  NODE_VERSION: "12.22.12"
+
+.cache_key: &cache_key
+  key: ${CI_PROJECT_NAME}-${CI_COMMIT_REF_SLUG}-${CI_JOB_NAME}
+
+.common_before_script: &common_before_script
+  - echo "Setting up environment..."
+  - apt-get update -y
+  - apt-get install -y tar openssh-client curl rsync
+  - echo "Setting up Node.js..."
+  - sh setup_node.sh
+  - apt-get install -y nodejs
+  - node -v
+  - npm -v
+  - echo "Cleaning up any existing Git locks..."
+  - if [ -d .git ]; then find .git -type f -name '*.lock' -exec rm -f {} +; fi
+  - echo "Removing shallow.lock if it exists..."
+  - if [ -f .git/shallow.lock ]; then rm -f .git/shallow.lock; fi
+  - echo "Listing contents of the current directory to verify mysql_example.json is present..."
+  - ls -la
+  - echo "Setting up MySQL config..."
+  - if [ -f mysql_example.json ]; then cp mysql_example.json mysql.json; else echo "mysql_example.json not found"; fi
+  - echo "$MYSQL" > mysql.json
+
+.install_script: &install_script
+  - echo "Installing dependencies..."
+  - npm -v
+  - node -v
+  - npm i > /dev/null 2>&1
+
+.tar_script: &tar_script
+  - echo "Creating tar archive..."
+  - tar -cvzf deployment.tar.gz client_packages packages node_modules
+  - ls -la
+  - ls -la deployment.tar.gz
+
+.deploy_script: &deploy_script
+  - apt-get update -y
+  - apt-get install -y openssh-client
+  - echo "Preparing and uploading files..."
+  - mkdir -p ~/.ssh
+  - echo "$SSH_PRIVATE_KEY" | tr -d '\r' > ~/.ssh/id_rsa
+  - chmod 600 ~/.ssh/id_rsa
+  - echo "$SERVER_HOST $SERVER_HOST" >> /etc/hosts
+  - echo -e "Host *\n\tStrictHostKeyChecking no\n\n" > ~/.ssh/config
+  - chmod 600 ~/.ssh/config
+  - ls -la ~/.ssh
+  - scp -i ~/.ssh/id_rsa -o StrictHostKeyChecking=no ${CI_PROJECT_DIR}/${LANGUAGE_BUILD_DIR}/deployment.tar.gz $SERVER_USER@$SERVER_HOST:/tmp/
+  - echo "Creating remote deployment script..."
+  - |
+    cat << 'EOS' > deploy.sh
+    #!/bin/bash
+    mkdir -p /tmp/deployment
+    tar -xvzf /tmp/deployment.tar.gz -C /tmp/deployment
+
+    rm -rf /opt/ragemp/client_packages/cef/
+    rm /opt/ragemp/client_packages/index.js
+    rm /opt/ragemp/client_packages/index.js.map
+    rm -rf /opt/ragemp/packages/server/node_modules/
+    rm /opt/ragemp/packages/server/index.js
+    rm /opt/ragemp/packages/server/index.js.map
+
+    cp -R /tmp/deployment/client_packages/cef /opt/ragemp/client_packages/
+    cp /tmp/deployment/client_packages/index.js /opt/ragemp/client_packages/
+    cp /tmp/deployment/client_packages/index.js.map /opt/ragemp/client_packages/
+    cp /tmp/deployment/packages/server/index.js /opt/ragemp/packages/server/
+    cp /tmp/deployment/packages/server/index.js.map /opt/ragemp/packages/server/
+    cp -R /tmp/deployment/node_modules /opt/ragemp/packages/server/
+
+    rm -rf /tmp/deployment
+    rm /tmp/deployment.tar.gz
+    sudo systemctl restart onyx
+    EOS
+  - chmod +x deploy.sh
+  - scp -i ~/.ssh/id_rsa -o StrictHostKeyChecking=no deploy.sh $SERVER_USER@$SERVER_HOST:/tmp/deploy.sh
+  - ssh -i ~/.ssh/id_rsa -o StrictHostKeyChecking=no $SERVER_USER@$SERVER_HOST "bash /tmp/deploy.sh && rm /tmp/deploy.sh"
+
+build_de:
+  stage: build
+  before_script:
+    - *common_before_script
+    - mkdir -p build_de
+    - rsync -av --progress --exclude build_de . build_de/
+    - cd build_de
+  script:
+    - *install_script
+    - npm run build:lang:de
+    - *tar_script
+  cache:
+    <<: *cache_key
+    paths:
+      - build_de/node_modules/
+  artifacts:
+    paths:
+      - build_de/deployment.tar.gz
+  rules:
+    - when: manual
+
+build_pl:
+  stage: build
+  before_script:
+    - *common_before_script
+    - mkdir -p build_pl
+    - rsync -av --progress --exclude build_pl . build_pl/
+    - cd build_pl
+  script:
+    - *install_script
+    - npm run build:lang:pl
+    - *tar_script
+  cache:
+    <<: *cache_key
+    paths:
+      - build_pl/node_modules/
+  artifacts:
+    paths:
+      - build_pl/deployment.tar.gz
+  rules:
+    - when: manual
+
+build_en:
+  stage: build
+  before_script:
+    - *common_before_script
+    - mkdir -p build_en
+    - rsync -av --progress --exclude build_en . build_en/
+    - cd build_en
+  script:
+    - *install_script
+    - npm run build:lang:en
+    - *tar_script
+  cache:
+    <<: *cache_key
+    paths:
+      - build_en/node_modules/
+  artifacts:
+    paths:
+      - build_en/deployment.tar.gz
+  rules:
+    - when: manual
+
+build_es:
+  stage: build
+  before_script:
+    - *common_before_script
+    - mkdir -p build_es
+    - rsync -av --progress --exclude build_es . build_es/
+    - cd build_es
+  script:
+    - *install_script
+    - npm run build:lang:es
+    - *tar_script
+  cache:
+    <<: *cache_key
+    paths:
+      - build_es/node_modules/
+  artifacts:
+    paths:
+      - build_es/deployment.tar.gz
+  rules:
+    - when: manual
+
+build_kr:
+  stage: build
+  before_script:
+    - *common_before_script
+    - mkdir -p build_kr
+    - rsync -av --progress --exclude build_kr . build_kr/
+    - cd build_kr
+  script:
+    - *install_script
+    - npm run build:lang:kr
+    - *tar_script
+  cache:
+    <<: *cache_key
+    paths:
+      - build_kr/node_modules/
+  artifacts:
+    paths:
+      - build_kr/deployment.tar.gz
+  rules:
+    - when: manual
+
+deploy_de:
+  stage: deploy
+  variables:
+    SERVER_HOST: $SERVER_HOST_DE
+    LANGUAGE_BUILD_DIR: build_de
+  script: *deploy_script
+  dependencies:
+    - build_de
+  needs:
+    - build_de
+  artifacts:
+    paths:
+      - build_de/deployment.tar.gz
+  rules:
+    - when: manual
+
+deploy_pl:
+  stage: deploy
+  variables:
+    SERVER_HOST: $SERVER_HOST_PL
+    LANGUAGE_BUILD_DIR: build_pl
+  script: *deploy_script
+  dependencies:
+    - build_pl
+  needs:
+    - build_pl
+  artifacts:
+    paths:
+      - build_pl/deployment.tar.gz
+  rules:
+    - when: manual
+
+deploy_en:
+  stage: deploy
+  variables:
+    SERVER_HOST: $SERVER_HOST_EN
+    LANGUAGE_BUILD_DIR: build_en
+  script: *deploy_script
+  dependencies:
+    - build_en
+  needs:
+    - build_en
+  artifacts:
+    paths:
+      - build_en/deployment.tar.gz
+  rules:
+    - when: manual
+
+deploy_es:
+  stage: deploy
+  variables:
+    SERVER_HOST: $SERVER_HOST_ES
+    LANGUAGE_BUILD_DIR: build_es
+  script: *deploy_script
+  dependencies:
+    - build_es
+  needs:
+    - build_es
+  artifacts:
+    paths:
+      - build_es/deployment.tar.gz
+  rules:
+    - when: manual
+
+deploy_kr:
+  stage: deploy
+  variables:
+    SERVER_HOST: $SERVER_HOST_KR
+    LANGUAGE_BUILD_DIR: build_kr
+  script: *deploy_script
+  dependencies:
+    - build_kr
+  needs:
+    - build_kr
+  artifacts:
+    paths:
+      - build_kr/deployment.tar.gz
+  rules:
+    - when: manual
+
+trigger_all_builds:
+  stage: build
+  script:
+    - echo "Triggering all build jobs..."
+  needs:
+    - build_de
+    - build_pl
+    - build_en
+    - build_es
+    - build_kr
+  rules:
+    - when: manual
+
+trigger_all_deploys:
+  stage: deploy
+  script:
+    - echo "Triggering all deploy jobs..."
+  needs:
+    - deploy_de
+    - deploy_pl
+    - deploy_en
+    - deploy_es
+    - deploy_kr
+  rules:
+    - when: manual

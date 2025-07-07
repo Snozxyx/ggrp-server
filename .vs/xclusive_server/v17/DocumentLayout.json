@@ -1,0 +1,126 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\ASTRO\\xclusive_server24.07.2024\\xclusive_server\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\ASTRO\\xclusive_server24.07.2024\\xclusive_server\\src\\client\\modules\\discord.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\client\\modules\\discord.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\ASTRO\\xclusive_server24.07.2024\\xclusive_server\\client_packages\\cef\\cef.cd7380e5.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:client_packages\\cef\\cef.cd7380e5.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\ASTRO\\xclusive_server24.07.2024\\xclusive_server\\.cache\\60\\80b69b0caddee2a31af8c0d33d4156.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:.cache\\60\\80b69b0caddee2a31af8c0d33d4156.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\ASTRO\\xclusive_server24.07.2024\\xclusive_server\\.cache\\c0\\7f8f0f5d9468a7bfd8720ab6be0583.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:.cache\\c0\\7f8f0f5d9468a7bfd8720ab6be0583.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\ASTRO\\xclusive_server24.07.2024\\xclusive_server\\.cache\\0c\\5777409d30b75c75ccf8b250179853.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:.cache\\0c\\5777409d30b75c75ccf8b250179853.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\ASTRO\\xclusive_server24.07.2024\\xclusive_server\\packages\\server\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:packages\\server\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "discord.ts",
+              "DocumentMoniker": "C:\\ASTRO\\xclusive_server24.07.2024\\xclusive_server\\src\\client\\modules\\discord.ts",
+              "RelativeDocumentMoniker": "src\\client\\modules\\discord.ts",
+              "ToolTip": "C:\\ASTRO\\xclusive_server24.07.2024\\xclusive_server\\src\\client\\modules\\discord.ts",
+              "RelativeToolTip": "src\\client\\modules\\discord.ts",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABgAAABWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2024-08-12T22:28:02.343Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "cef.cd7380e5.js",
+              "DocumentMoniker": "C:\\ASTRO\\xclusive_server24.07.2024\\xclusive_server\\client_packages\\cef\\cef.cd7380e5.js",
+              "RelativeDocumentMoniker": "client_packages\\cef\\cef.cd7380e5.js",
+              "ToolTip": "C:\\ASTRO\\xclusive_server24.07.2024\\xclusive_server\\client_packages\\cef\\cef.cd7380e5.js",
+              "RelativeToolTip": "client_packages\\cef\\cef.cd7380e5.js",
+              "ViewState": "AQIAADcLAAAAAAAAAAAAADcLAABTPwAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2024-08-12T22:27:55.744Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "80b69b0caddee2a31af8c0d33d4156.json",
+              "DocumentMoniker": "C:\\ASTRO\\xclusive_server24.07.2024\\xclusive_server\\.cache\\60\\80b69b0caddee2a31af8c0d33d4156.json",
+              "RelativeDocumentMoniker": ".cache\\60\\80b69b0caddee2a31af8c0d33d4156.json",
+              "ToolTip": "C:\\ASTRO\\xclusive_server24.07.2024\\xclusive_server\\.cache\\60\\80b69b0caddee2a31af8c0d33d4156.json",
+              "RelativeToolTip": ".cache\\60\\80b69b0caddee2a31af8c0d33d4156.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAChzgcA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-08-12T22:27:50.04Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "7f8f0f5d9468a7bfd8720ab6be0583.json",
+              "DocumentMoniker": "C:\\ASTRO\\xclusive_server24.07.2024\\xclusive_server\\.cache\\c0\\7f8f0f5d9468a7bfd8720ab6be0583.json",
+              "RelativeDocumentMoniker": ".cache\\c0\\7f8f0f5d9468a7bfd8720ab6be0583.json",
+              "ToolTip": "C:\\ASTRO\\xclusive_server24.07.2024\\xclusive_server\\.cache\\c0\\7f8f0f5d9468a7bfd8720ab6be0583.json",
+              "RelativeToolTip": ".cache\\c0\\7f8f0f5d9468a7bfd8720ab6be0583.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAChAQAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-08-12T22:27:47.743Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "5777409d30b75c75ccf8b250179853.json",
+              "DocumentMoniker": "C:\\ASTRO\\xclusive_server24.07.2024\\xclusive_server\\.cache\\0c\\5777409d30b75c75ccf8b250179853.json",
+              "RelativeDocumentMoniker": ".cache\\0c\\5777409d30b75c75ccf8b250179853.json",
+              "ToolTip": "C:\\ASTRO\\xclusive_server24.07.2024\\xclusive_server\\.cache\\0c\\5777409d30b75c75ccf8b250179853.json",
+              "RelativeToolTip": ".cache\\0c\\5777409d30b75c75ccf8b250179853.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAACRgwAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-08-12T22:27:37.898Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "index.js",
+              "DocumentMoniker": "C:\\ASTRO\\xclusive_server24.07.2024\\xclusive_server\\packages\\server\\index.js",
+              "RelativeDocumentMoniker": "packages\\server\\index.js",
+              "ToolTip": "C:\\ASTRO\\xclusive_server24.07.2024\\xclusive_server\\packages\\server\\index.js",
+              "RelativeToolTip": "packages\\server\\index.js",
+              "ViewState": "AQIAAPUAAAAAAAAAAAAQwBkBAAAEAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2024-08-12T22:26:42.403Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

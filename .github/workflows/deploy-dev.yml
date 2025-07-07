@@ -1,0 +1,71 @@
+name: Deploy Onyx DEV
+
+on:
+  workflow_dispatch:
+  repository_dispatch:
+    types: [deploy-dev]
+
+jobs:
+  build-and-deploy:
+    runs-on: self-hosted
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v2
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v1
+        with:
+          node-version: "12.22.12"
+
+      - name: Setup Mysql Config
+        run: |
+          cp mysql_example.json mysql.json
+          echo '${{ secrets.MYSQL }}' > mysql.json
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Build
+        run: npm run build:lang:de
+
+      - name: Create Tar Archive of Directories
+        run: tar -cvzf deployment.tar.gz client_packages packages node_modules
+
+      - name: Prepare and Upload Files
+        uses: appleboy/scp-action@master
+        with:
+          host: ${{ secrets.SERVER_HOST_DEV }}
+          username: ${{ secrets.SERVER_USER }}
+          key: ${{ secrets.SSH_PRIVATE_KEY }}
+          port: ${{ secrets.SERVER_PORT }}
+          source: "deployment.tar.gz"
+          target: "/tmp/"
+
+      - name: Cleanup and Replace Files on Server
+        uses: appleboy/ssh-action@master
+        with:
+          host: ${{ secrets.SERVER_HOST_DEV }}
+          username: ${{ secrets.SERVER_USER }}
+          key: ${{ secrets.SSH_PRIVATE_KEY }}
+          port: ${{ secrets.SERVER_PORT }}
+          script: |
+            mkdir -p /tmp/deployment
+            tar -xvzf /tmp/deployment.tar.gz -C /tmp/deployment
+
+            rm -rf /opt/ragemp/client_packages/cef/
+            rm /opt/ragemp/client_packages/index.js
+            rm /opt/ragemp/client_packages/index.js.map
+            rm -rf /opt/ragemp/packages/server/node_modules/
+            rm /opt/ragemp/packages/server/index.js
+            rm /opt/ragemp/packages/server/index.js.map
+
+            cp -R /tmp/deployment/client_packages/cef /opt/ragemp/client_packages/
+            cp /tmp/deployment/client_packages/index.js /opt/ragemp/client_packages/
+            cp /tmp/deployment/client_packages/index.js.map /opt/ragemp/client_packages/
+            cp /tmp/deployment/packages/server/index.js /opt/ragemp/packages/server/
+            cp /tmp/deployment/packages/server/index.js.map /opt/ragemp/packages/server/
+            cp -R /tmp/deployment/node_modules /opt/ragemp/packages/server/
+
+            rm -rf /tmp/deployment
+            rm /tmp/deployment.tar.gz

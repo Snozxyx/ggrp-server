@@ -1,0 +1,38 @@
+name: Deploy All
+
+on:
+  workflow_dispatch:
+
+jobs:
+  deploy_all:
+    runs-on: self-hosted
+    steps:
+      - name: Trigger deploy-de
+        uses: peter-evans/repository-dispatch@v2
+        with:
+          token: ${{ secrets.PAT }}
+          event-type: deploy-de
+
+      - name: Trigger deploy-en
+        uses: peter-evans/repository-dispatch@v2
+        with:
+          token: ${{ secrets.PAT }}
+          event-type: deploy-en
+
+      - name: Trigger deploy-pl
+        uses: peter-evans/repository-dispatch@v2
+        with:
+          token: ${{ secrets.PAT }}
+          event-type: deploy-pl
+
+      - name: Trigger deploy-es
+        uses: peter-evans/repository-dispatch@v2
+        with:
+          token: ${{ secrets.PAT }}
+          event-type: deploy-es
+
+      - name: Trigger deploy-kr
+        uses: peter-evans/repository-dispatch@v2
+        with:
+          token: ${{ secrets.PAT }}
+          event-type: deploy-kr

@@ -1,0 +1,86 @@
+/BugTrap-x64.dll
+/conf.json
+/ragemp-server*
+/bin/
+/database/
+/.devcontainer/database/
+/dotnet/
+/nosql/
+/client_packages/game_resources/dlcpack
+
+node_modules
+coverage
+dist
+storybook-static
+compiled
+
+.pnp
+.pnp.js
+
+.DS_Store
+*.log
+.vscode
+.idea
+.history
+
+.next/
+out/
+build
+
+npm-debug.log*
+.pnpm-debug.log*
+
+.turbo
+
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# testing
+/coverage
+
+# database
+/libs/drizzle/migrations
+
+# next.js
+/.next/
+/out/
+next-env.d.ts
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# local env files
+# do not commit any .env files to git, except for the .env.example file. https://create.t3.gg/en/usage/env-variables#using-environment-variables
+.env
+.env*.local
+
+# vercel
+.vercel
+
+# docker
+.docker
+
+# typescript
+*.tsbuildinfo
+
+# configs
+mysql.json
+
+client_packages
+node_modules
+packages
+.cache
