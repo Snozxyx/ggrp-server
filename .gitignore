@@ -6,7 +6,8 @@
 /.devcontainer/database/
 /dotnet/
 /nosql/
-/client_packages/game_resources/dlcpack
+/client_packages/cef
+/client_packages/game_resources
 
 node_modules
 coverage
@@ -80,7 +81,6 @@ yarn-error.log*
 # configs
 mysql.json
 
-client_packages
 node_modules
 packages
 .cache
