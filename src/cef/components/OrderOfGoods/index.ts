@@ -1,1 +1,0 @@
-export { OrderOfGoods } from "./OrderOfGoods";

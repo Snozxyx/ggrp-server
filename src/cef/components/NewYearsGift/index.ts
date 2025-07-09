@@ -1,1 +1,0 @@
-export { NewYearsGift } from "./NewYearsGift";

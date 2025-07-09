@@ -1,1 +1,0 @@
-export {CandyShop} from "./CandyShop";

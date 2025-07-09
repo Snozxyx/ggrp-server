@@ -1,1 +1,0 @@
-export {Wanted} from "./Wanted"

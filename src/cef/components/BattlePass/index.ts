@@ -1,1 +1,0 @@
-export { BattlePass } from "./BattlePass"

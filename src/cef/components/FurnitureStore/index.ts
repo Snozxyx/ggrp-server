@@ -1,1 +1,0 @@
-export {FurnitureStore} from "./FurnitureStore"

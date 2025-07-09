@@ -1,1 +1,0 @@
-export { CattleWorker } from "./CattleWorker";

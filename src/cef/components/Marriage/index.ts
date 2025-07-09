@@ -1,1 +1,0 @@
-export { Marriage } from "./Marriage"

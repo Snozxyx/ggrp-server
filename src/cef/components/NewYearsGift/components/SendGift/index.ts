@@ -1,1 +1,0 @@
-export { SendGift } from "./SendGift"

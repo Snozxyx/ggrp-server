@@ -1,2 +1,0 @@
-export { Insulator } from "./Insulator";
-

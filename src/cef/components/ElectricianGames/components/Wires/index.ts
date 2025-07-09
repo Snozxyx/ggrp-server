@@ -1,2 +1,0 @@
-export { Wires } from "./Wires";
-

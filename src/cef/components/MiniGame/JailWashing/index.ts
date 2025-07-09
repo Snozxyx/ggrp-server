@@ -1,2 +1,0 @@
-export { JailWashing } from "./JailWashing";
-

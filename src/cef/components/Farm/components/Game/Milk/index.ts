@@ -1,1 +1,0 @@
-export { Milk } from "./Milk";

@@ -1,2 +1,0 @@
-export { Electrician } from "./Electrician";
-

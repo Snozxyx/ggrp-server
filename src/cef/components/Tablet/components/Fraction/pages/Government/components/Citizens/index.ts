@@ -1,1 +1,0 @@
-export {Citizens} from "./Citizens"

@@ -1,1 +1,0 @@
-export {GetGift} from "./GetGift"
