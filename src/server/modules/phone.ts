@@ -95,11 +95,11 @@ export const phone = {
     openPhone: (player: PlayerMp, id: number) => {
         const user = player.user;
         if(!user) return;
-        if(player.phoneSession) return player.notify(player.user.LangString("phone.727b4833931960147cc2d1c316d2bf17"), "error")
+        if(player.phoneSession) return player.notify(player.user.LangString("phone.727b4833931960147cc2d1c316d2bf17"), "error") // 🈶 "You cannot use the phone during a call"
         const item = user.inventory.find(q => q.id === id);
-        if(!item) return player.notify(player.user.LangString("phone.267684999e741f0e3752d99457526543"), "error");
+        if(!item) return player.notify(player.user.LangString("phone.267684999e741f0e3752d99457526543"), "error"); // 🈶 "You cannot use a phone that is not in your inventory"
 
-        if(!item.advancedNumber) return player.notify(player.user.LangString("phone.9e63113fda14e54cdc40414eddac3675"), "error");
+        if(!item.advancedNumber) return player.notify(player.user.LangString("phone.9e63113fda14e54cdc40414eddac3675"), "error"); // 🈶 "There is no SIM card in the phone"
         PhoneEntity.findOne({phone: id}).then(async res => {
             if(!res){
                 res = new PhoneEntity();
@@ -139,9 +139,9 @@ export const phone = {
         const user = player.user;
         if (!user) return;
         const item = user.inventory.find(q => q.id === id);
-        if (!item) return player.notify(player.user.LangString("phone.04b136e9506dc2fa301b924813fc91da"), "error");
+        if (!item) return player.notify(player.user.LangString("phone.04b136e9506dc2fa301b924813fc91da"), "error"); // 🈶 "You cannot use a phone that is not in your inventory"
 
-        if (!item.advancedNumber) return player.notify(player.user.LangString("phone.c8980b606a91a65539f7fdbf609b590c"), "error");
+        if (!item.advancedNumber) return player.notify(player.user.LangString("phone.c8980b606a91a65539f7fdbf609b590c"), "error"); // 🈶 "There is no SIM card in the phone"
         phone.soundSetting.set(id, !!settings.sound)
         PhoneEntity.findOne({ phone: id }).then(res => {
             if (!res) {
@@ -243,9 +243,9 @@ export const phone = {
         const user = player.user;
         if (!user) return;
         const item = user.inventory.find(q => q.id === id);
-        if (!item) return player.notify(player.user.LangString("phone.234c67ce13ac9ad16d9d986b355a3226"), "error");
+        if (!item) return player.notify(player.user.LangString("phone.234c67ce13ac9ad16d9d986b355a3226"), "error"); // 🈶 "You cannot use a phone that is not in your inventory"
 
-        if (!item.advancedNumber) return player.notify(player.user.LangString("phone.b668f4ec95bbf6f5784cf7eafae890be"), "error");
+        if (!item.advancedNumber) return player.notify(player.user.LangString("phone.b668f4ec95bbf6f5784cf7eafae890be"), "error"); // 🈶 "There is no SIM card in the phone"
         PhoneEntity.findOne({ phone: id }).then(async res => {
             if (!res) {
                 res = new PhoneEntity();
@@ -263,9 +263,9 @@ export const phone = {
         const user = player.user;
         if (!user) return;
         const item = user.inventory.find(q => q.id === id);
-        if (!item) return player.notify(player.user.LangString("phone.efd95ddc7061deac73f3efc8e8dea1d1"), "error");
+        if (!item) return player.notify(player.user.LangString("phone.efd95ddc7061deac73f3efc8e8dea1d1"), "error"); // 🈶 "You cannot use a phone that is not in your inventory"
 
-        if (!item.advancedNumber) return player.notify(player.user.LangString("phone.d3c45298cd0da3be421db69ae3cfc38c"), "error");
+        if (!item.advancedNumber) return player.notify(player.user.LangString("phone.d3c45298cd0da3be421db69ae3cfc38c"), "error"); // 🈶 "There is no SIM card in the phone"
         PhoneEntity.findOne({ phone: id }).then(async res => {
             if (!res) {
                 res = new PhoneEntity();
@@ -350,20 +350,20 @@ export const phone = {
             }
         })
 
-        res.push({
-            name: player.user.LangString("phone.994fa6f1cd7461d77f94472cff219238"),
+        res.push({ // 🈶 "Personal"
+            name: player.user.LangString("phone.994fa6f1cd7461d77f94472cff219238"), // 🈶 "Personal"
             id: "realty",
             cats: [
                 {
-                    name: player.user.LangString("phone.40796dc6c8d1a9d6dd661eceadeceebf"),
+                    name: player.user.LangString("phone.40796dc6c8d1a9d6dd661eceadeceebf"), // 🈶 "Real estate"
                     items: realty
                 },
                 {
-                    name: player.user.LangString("phone.914eb1bca8595c6f7c26bc20e6cbb709"),
+                    name: player.user.LangString("phone.914eb1bca8595c6f7c26bc20e6cbb709"), // 🈶 "Business and services"
                     items: realtyBiz
                 },
                 {
-                    name: player.user.LangString("phone.92337c6a533542e6b1a14c79fce9fd0a"),
+                    name: player.user.LangString("phone.92337c6a533542e6b1a14c79fce9fd0a"), // 🈶 "Transport"
                     items: vehsData
                 },
             ]
@@ -403,17 +403,17 @@ export const phone = {
     }
 }
 
-CustomEvent.registerCef('phone:setGps', (player, id) => {
+CustomEvent.registerCef('phone:setGps', (player, id) => { // 🈶 "Tag GPS"
     if (!player.user) return;
     const biz = business.data.find(business => business.id === id);
     if (!biz) return;
-    player.user.setWaypoint(biz.positions[0].x, biz.positions[0].y, biz.positions[0].z, player.user.LangString("phone.5010efe88192e662d552feb2bc73ea21"), true)
+    player.user.setWaypoint(biz.positions[0].x, biz.positions[0].y, biz.positions[0].z, player.user.LangString("phone.5010efe88192e662d552feb2bc73ea21"), true) // 🈶 "Tag GPS"
 })
 
-CustomEvent.registerCef('gps:markClosestBank', (player) => {
+CustomEvent.registerCef('gps:markClosestBank', (player) => { // 🈶 "You do not have a bank"
    const bank = player.user?.myBank;
-   if (!bank) return player.notify(player.user.LangString("phone.da944c39083be73775637a1b091a9621"), 'error');
-    player.user.setWaypoint(bank.positions[0].x, bank.positions[0].y, bank.positions[0].z, player.user.LangString("phone.76ae65b7e6d5a2860a9e20bb5bc71a1a"), true)
+   if (!bank) return player.notify(player.user.LangString("phone.da944c39083be73775637a1b091a9621"), 'error'); // 🈶 "You do not have a bank"
+    player.user.setWaypoint(bank.positions[0].x, bank.positions[0].y, bank.positions[0].z, player.user.LangString("phone.76ae65b7e6d5a2860a9e20bb5bc71a1a"), true) // 🈶 "Tag GPS"
 })
 
 CustomEvent.registerCef('phone:loadGpsData', player => {
@@ -494,16 +494,16 @@ CustomEvent.registerCef('phone:requestHealth', (player) => {
     CustomEvent.triggerCef(player, 'phone:healthData', data);
 })
 
-CustomEvent.registerCef('phone:payTax', (player, taxCategory: TaxCategory, taxSum: number) => {
+CustomEvent.registerCef('phone:payTax', (player, taxCategory: TaxCategory, taxSum: number) => { // 🈶 "The business was profitable"
     if(!player.phoneCurrent) return;
     if(!player.user.bank_number) return;
     const user = player.user;
     if (taxCategory === TaxCategory.Business) {
         if (user.business){
             const withdrawAmount = user.business.taxMax - user.business.tax;
-            if (withdrawAmount <= 0) return player.notify(player.user.LangString("phone.2cc41699ca45ebad612e2998613597df"), "error");
-            if (!user.tryRemoveBankMoney(withdrawAmount, false, user.LangString("phone.a59f9dc6a61d8e1aa975b93abafae060", user.business.id), user.LangString("phone.80cf72aee45fce1ea87f2d500a8ca5a7")))
-                return player.notify(player.user.LangString("phone.2a55a89d21cf15634adee869769f2f78"), "error");
+            if (withdrawAmount <= 0) return player.notify(player.user.LangString("phone.2cc41699ca45ebad612e2998613597df"), "error"); // 🈶 "The business was profitable"
+            if (!user.tryRemoveBankMoney(withdrawAmount, false, user.LangString("phone.a59f9dc6a61d8e1aa975b93abafae060", user.business.id), user.LangString("phone.80cf72aee45fce1ea87f2d500a8ca5a7"))) // 🈶 "Tax service"
+                return player.notify(player.user.LangString("phone.2a55a89d21cf15634adee869769f2f78"), "error"); // 🈶 "Insufficient funds on the bank account"
             user.business.tax = user.business.taxMax;
             user.business.save();
         }
@@ -512,9 +512,9 @@ CustomEvent.registerCef('phone:payTax', (player, taxCategory: TaxCategory, taxSu
     if (taxCategory === TaxCategory.Warehouse) {
         if (user.warehouse){
             const withdrawAmount = user.warehouseEntity.taxMax - user.warehouseEntity.tax;
-            if (withdrawAmount <= 0) return player.notify(player.user.LangString("phone.1a7e92fe8eaa70bff1110a5ae9b9a188"), "error");
-            if (!user.tryRemoveBankMoney(withdrawAmount, false, user.LangString("phone.8bb04a160cb6cccc1605040ef60b685d", user.warehouseEntity.id), user.LangString("phone.dc9550e853d191875c9386da03d5d35f")))
-                return player.notify(player.user.LangString("phone.33cc73916a29f3b71c40ebc035f32fd5"), "error");
+            if (withdrawAmount <= 0) return player.notify(player.user.LangString("phone.1a7e92fe8eaa70bff1110a5ae9b9a188"), "error"); // 🈶 "Highest paid warehouse"
+            if (!user.tryRemoveBankMoney(withdrawAmount, false, user.LangString("phone.8bb04a160cb6cccc1605040ef60b685d", user.warehouseEntity.id), user.LangString("phone.dc9550e853d191875c9386da03d5d35f"))) // 🈶 "Tax service"
+                return player.notify(player.user.LangString("phone.33cc73916a29f3b71c40ebc035f32fd5"), "error"); // 🈶 "Insufficient funds on the bank account"
             user.warehouseEntity.tax = user.warehouseEntity.taxMax;
             user.warehouseEntity.save();
         }
@@ -523,15 +523,15 @@ CustomEvent.registerCef('phone:payTax', (player, taxCategory: TaxCategory, taxSu
     if (taxCategory === TaxCategory.Home) {
         if (user.house){
             const withdrawAmount = user.houseEntity.taxMax - user.houseEntity.tax;
-            if (withdrawAmount <= 0) return player.notify(player.user.LangString("phone.b50e3e13fc48e1cc34a2d12b2f945809"), "error");
-            if (!user.tryRemoveBankMoney(withdrawAmount, false, user.LangString("phone.68880a99ffeb83003b6d110a42f28938", user.houseEntity.id), user.LangString("phone.4065ea11a4ff0c9fae54fc4775183a96")))
-                return player.notify(player.user.LangString("phone.186b08d42a21c442aff729f51c9c995a"), "error");
+            if (withdrawAmount <= 0) return player.notify(player.user.LangString("phone.b50e3e13fc48e1cc34a2d12b2f945809"), "error"); // 🈶 "The house is fully occupied"
+            if (!user.tryRemoveBankMoney(withdrawAmount, false, user.LangString("phone.68880a99ffeb83003b6d110a42f28938", user.houseEntity.id), user.LangString("phone.4065ea11a4ff0c9fae54fc4775183a96"))) // 🈶 "Tax service"
+                return player.notify(player.user.LangString("phone.186b08d42a21c442aff729f51c9c995a"), "error"); // 🈶 "Insufficient funds on the bank account"
             user.houseEntity.tax = user.houseEntity.taxMax;
             user.houseEntity.save();
         }
     }
 
-    player.notify(player.user.LangString("phone.320b711c016c92039701578abbe0c97d"));
+    player.notify(player.user.LangString("phone.320b711c016c92039701578abbe0c97d")); // 🈶 "Taxes were successfully paid"
     CustomEvent.triggerCef(player, 'phone:payTax:success', taxCategory);
 })
 
@@ -559,19 +559,19 @@ const emergencyNumberCheck = (player: PlayerMp, number: number): boolean  => {
     return true;
 }
 
-CustomEvent.registerCef("phone:requestCall", async (player, id: number, number: number) => {
+CustomEvent.registerCef("phone:requestCall", async (player, id: number, number: number) => { // 🈶 "You cannot use a phone that is not in your inventory"
     if (player.phoneSession) return;
     const user = player.user;
     if (!user) return;
     const item = user.inventory.find(q => q.id === id);
-    if (!item) return player.notify(player.user.LangString("phone.5aecf527bbb7665b29d360e596702ad0"), "error");
+    if (!item) return player.notify(player.user.LangString("phone.5aecf527bbb7665b29d360e596702ad0"), "error"); // 🈶 "You cannot use a phone that is not in your inventory"
 
-    if (!item.advancedNumber) return player.notify(player.user.LangString("phone.fc0081e954cb8779089b3bbc5cda042d"), "error");
+    if (!item.advancedNumber) return player.notify(player.user.LangString("phone.fc0081e954cb8779089b3bbc5cda042d"), "error"); // 🈶 "There is no SIM card in the phone"
     if (!emergencyNumberCheck(player, number)) return;
     
     const targetPhone = [...inventory.data].map(q => q[1]).filter(q => q.item_id === 850).find(q => q.advancedNumber === number);
     if (!targetPhone){
-        return player.notify(player.user.LangString("phone.7b4e098659a88be393f791385326588a"), "error");
+        return player.notify(player.user.LangString("phone.7b4e098659a88be393f791385326588a"), "error"); // 🈶 "The number is incorrect or not activated"
     }
     if (targetPhone.owner_type !== OWNER_TYPES.PLAYER){
         phone.writePhoneHistory(targetPhone.advancedNumber, {
@@ -586,7 +586,7 @@ CustomEvent.registerCef("phone:requestCall", async (player, id: number, number: 
             number: targetPhone.advancedNumber,
             count: 0
         })
-        return player.notify(player.user.LangString("phone.ecea78b1ca29decc12305bfc45a77afd"), "error");
+        return player.notify(player.user.LangString("phone.ecea78b1ca29decc12305bfc45a77afd"), "error"); // 🈶 "Phone out of range"
     }
     const targetUser = mp.players.toArray().find(q => q.dbid === targetPhone.owner_id);
     if (!targetUser || !mp.players.exists(targetUser)){
@@ -602,7 +602,7 @@ CustomEvent.registerCef("phone:requestCall", async (player, id: number, number: 
             number: targetPhone.advancedNumber,
             count: 0
         })
-        return player.notify(player.user.LangString("phone.8e1a4b9baf786dec1ba0b3bea051992f"), "error")
+        return player.notify(player.user.LangString("phone.8e1a4b9baf786dec1ba0b3bea051992f"), "error") // 🈶 "Phone out of range"
     }
     if (targetUser.phoneSession){
         phone.writePhoneHistory(targetPhone.advancedNumber, {
@@ -617,7 +617,7 @@ CustomEvent.registerCef("phone:requestCall", async (player, id: number, number: 
             number: targetPhone.advancedNumber,
             count: 0
         })
-        return player.notify(player.user.LangString("phone.f1047def5ef24753fc811c8a221cf41d"), "error")
+        return player.notify(player.user.LangString("phone.f1047def5ef24753fc811c8a221cf41d"), "error") // 🈶 "The caller is now on the phone"
     }
     const targetPhoneData = await phone.getPhoneEntity(targetPhone.id);
     if (!targetPhoneData) return CustomEvent.triggerCef(player, "phone:callAborted")
@@ -628,7 +628,7 @@ CustomEvent.registerCef("phone:requestCall", async (player, id: number, number: 
             number: targetPhone.advancedNumber,
             count: 0
         })
-        return player.notify(player.user.LangString("phone.1202e599c9689e05fde91e9caf572bca"), "error")
+        return player.notify(player.user.LangString("phone.1202e599c9689e05fde91e9caf572bca"), "error") // 🈶 "The caller has declined the call"
     }
     const session = phone.newCallSession(item.advancedNumber, player, number, targetUser);
 
@@ -741,12 +741,12 @@ CustomEvent.registerCef('phone:requestCall:yes', player => {
     CustomEvent.triggerCef(session.targetPlayer, 'phone:startCall');
 })
 
-CustomEvent.registerCef("phone:buyBalance", (player, id: number, sum: number, number: number) => {
+CustomEvent.registerCef("phone:buyBalance", (player, id: number, sum: number, number: number) => { // 🈶 "Operator"
     const user = player.user;
     if(!user) return;
-    if(!user.bank_number) return user.notifyPhone(user.LangString("phone.227cf7543cfbe726313c72ceb2dab74c"), user.LangString("phone.414f32481a69b09708a9214a511ac2fa"), user.LangString("phone.d420a5a2e40ac9163f325f2c7cae170a"), "error");
-    if (user.bank_money < sum) return user.notifyPhone(user.LangString("phone.d404e3bfb992cff9b5d6630c28cff2b8"), user.LangString("phone.3a6ed3e1490db46384ec9be86cf9a6ee"), user.LangString("phone.44c9ba81b50fea142436f2cd24dbfec2"), "error");
-    user.removeBankMoney(sum, true, user.LangString("phone.25251705ecc6805a5e90fb8707f6a481", number, system.numberFormat(sum)), user.LangString("phone.9ef0e48c65a614150d626acf0cbb2304"));
+    if(!user.bank_number) return user.notifyPhone(user.LangString("phone.227cf7543cfbe726313c72ceb2dab74c"), user.LangString("phone.414f32481a69b09708a9214a511ac2fa"), user.LangString("phone.d420a5a2e40ac9163f325f2c7cae170a"), "error"); // 🈶 "Operator"
+    if (user.bank_money < sum) return user.notifyPhone(user.LangString("phone.d404e3bfb992cff9b5d6630c28cff2b8"), user.LangString("phone.3a6ed3e1490db46384ec9be86cf9a6ee"), user.LangString("phone.44c9ba81b50fea142436f2cd24dbfec2"), "error"); // 🈶 "Operator"
+    user.removeBankMoney(sum, true, user.LangString("phone.25251705ecc6805a5e90fb8707f6a481", number, system.numberFormat(sum)), user.LangString("phone.9ef0e48c65a614150d626acf0cbb2304")); // 🈶 "Vodafone"
     phone.addMoney(player, number, sum)
 })
 CustomEvent.registerCef("phone:setSettings", (player, id: number, settings: PhoneSettings) => {
@@ -761,20 +761,20 @@ CustomEvent.registerCef("phone:newContact", (player, id: number, name: string, n
 CustomEvent.registerCef("phone:removeContact", (player, id: number, number: number) => {
     phone.removeContact(player, id, number)
 })
-CustomEvent.registerCef("phone:sendContact", (player, data: [string, number]) => {
+CustomEvent.registerCef("phone:sendContact", (player, data: [string, number]) => { // 🈶 "Error sending data"
     const targets = player.user.getNearestPlayers(2).filter(target => target.phoneCurrent);
-    if (targets.length === 0) return player.user.notifyPhone('NFC', player.user.LangString("phone.7c22bb93f03fcacb2b8004cab4b846cf"), player.user.LangString("phone.3380532cbc61425c3f35c83435b52fca"));
+    if (targets.length === 0) return player.user.notifyPhone('NFC', player.user.LangString("phone.7c22bb93f03fcacb2b8004cab4b846cf"), player.user.LangString("phone.3380532cbc61425c3f35c83435b52fca")); // 🈶 "Error sending data"
     targets.map(target => {
         CustomEvent.triggerCef(target, 'phone:acceptReceivePhone', data[0], data[1]);
     })
 })
-CustomEvent.registerCef("phone:close", (player, unLoadSim = false) => {
+CustomEvent.registerCef("phone:close", (player, unLoadSim = false) => { // 🈶 "You cannot use a phone that is not in your inventory"
     const user = player.user;
     if (!user) return;
     if (unLoadSim){
         const item = user.inventory.find(q => q.id === player.phoneCurrent);
-        if (!item) return player.notify(player.user.LangString("phone.02302f36900e690d15d2d62be67dc45d"), "error");
-        if (!item.advancedNumber) return player.notify(player.user.LangString("phone.3ea2bf630b93768c018aeea77847c78d"), "error");
+        if (!item) return player.notify(player.user.LangString("phone.02302f36900e690d15d2d62be67dc45d"), "error"); // 🈶 "You cannot use a phone that is not in your inventory"
+        if (!item.advancedNumber) return player.notify(player.user.LangString("phone.3ea2bf630b93768c018aeea77847c78d"), "error"); // 🈶 "There is no SIM card in the phone"
         inventory.createItem({
             owner_type: OWNER_TYPES.PLAYER,
             owner_id: user.id,
@@ -786,7 +786,7 @@ CustomEvent.registerCef("phone:close", (player, unLoadSim = false) => {
         item.advancedNumber = 0;
         item.advancedString = "";
         item.save();
-        user.notifyPhone("System", user.LangString("phone.e01d424650c193e95b694bb74b85babf"), user.LangString("phone.830942931ea3b928cfe9483dbed44cec"), "error")
+        user.notifyPhone("System", user.LangString("phone.e01d424650c193e95b694bb74b85babf"), user.LangString("phone.830942931ea3b928cfe9483dbed44cec"), "error") // 🈶 "Operator change"
     }
     player.phoneReadMessage = null;
     player.phoneCurrent = null;

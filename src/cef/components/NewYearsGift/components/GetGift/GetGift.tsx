@@ -70,7 +70,7 @@ export class GetGift extends Component<{}, {
             }}>
                 <img src={svg["button"]} alt=""/>
                 
-                <span>{this.state.items.length === 1 ? LangString("components.NewYearsGift.components.GetGift.GetGift.9171ee0eff82ec6191221b714afdf840") : LangString("components.NewYearsGift.components.GetGift.GetGift.b63c9d7d1fdf9fc55deccc31a87e51f9") }</span>
+                <span>{this.state.items.length === 1 ? LangString("components.NewYearsGift.components.GetGift.GetGift.9171ee0eff82ec6191221b714afdf840") : LangString("components.NewYearsGift.components.GetGift.GetGift.b63c9d7d1fdf9fc55deccc31a87e51f9") }</span> // 🈶 "Receive"
             </div>
         </div>
     }

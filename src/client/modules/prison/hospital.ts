@@ -40,12 +40,12 @@ CustomEvent.registerServer("prison:hospital:start", () => {
 });
 
 
-const interval = setInterval(() => {
+const interval = setInterval(() => { // 🈶 "You have successfully completed your treatment"
     if (hospitalTime === null) return;
 
     if (hospitalTime - 1 <= 0) {
         hospitalTime = null;
-        user.notify(LangString("hospital.2211b04c51d07d3c2092ea9d54dbf72b"), "success");
+        user.notify(LangString("hospital.2211b04c51d07d3c2092ea9d54dbf72b"), "success"); // 🈶 "You have successfully completed your treatment"
     }else{
         hospitalTime -= 1;
     }

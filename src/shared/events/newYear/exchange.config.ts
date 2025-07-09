@@ -4,7 +4,7 @@ import {ExchangeClothesItem, ExchangeInventoryItem, ExchangeItem} from "../hallo
 export const NEW_YEAR_EXCHANGE_DIALOG_ID = "new-year-exchange";
 export const NEW_YEAR_EXCHANGE_NPC_ID = "new-year-exchange-npc";
 
-export const NEW_YEAR_EXCHANGE_NPC_NAME = langStringDefault("events.newYear.exchange.config.8a485f4ef98761143c232611abaaa004");
+export const NEW_YEAR_EXCHANGE_NPC_NAME = langStringDefault("events.newYear.exchange.config.8a485f4ef98761143c232611abaaa004"); // 🈶 "Exchanger"
 
 export const NEW_YEAR_EXCHANGE_NPC_PARAMETERS: any = {
     Position: new mp.Vector3(1669.01, 3680.46, 34.48),

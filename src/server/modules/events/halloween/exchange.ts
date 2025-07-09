@@ -25,18 +25,18 @@ const HALLOWEEN_EXCHANGE_DIALOG_ID = "halloween-exchange";
 
 //const exchangeNpc = new ServerNpc(HALLOWEEN_EXCHANGE_NPC_ID, HALLOWEEN_EXCHANGE_NPC_PARAMETERS, HALLOWEEN_EXCHANGE_DIALOG_ID);
 
-registerDialog({
+registerDialog({ // 🈶 "Hello! Maybe you want to exchange candy for something interesting."
     id: HALLOWEEN_EXCHANGE_DIALOG_ID,
     characterName: HALLOWEEN_EXCHANGE_NPC_NAME,
     nodes: [
         {
             id: 0,
             npcReplies: [
-                { text: langStringDefault("exchange.f94d3f9d1b6a910962b19f476d486159") }
+                { text: langStringDefault("exchange.f94d3f9d1b6a910962b19f476d486159") } // 🈶 "Hello! Maybe you want to exchange candy for something interesting."
             ],
             answers: [
                 {
-                    text: langStringDefault("exchange.cd2ddfe1c90f494064239aec838d11be"),
+                    text: langStringDefault("exchange.cd2ddfe1c90f494064239aec838d11be"), // 🈶 "Yes, show me everything you have"
                     toNode: 2
                 }
             ]
@@ -45,21 +45,21 @@ registerDialog({
         {
             id: 1,
             npcReplies: [
-                { text: langStringDefault("exchange.17b9c627cb79e329512d5826e9821b49") },
-                { text: langStringDefault("exchange.29196cf995a8d535a8940c2420fdd523") }
+                { text: langStringDefault("exchange.17b9c627cb79e329512d5826e9821b49") }, // 🈶 "The thing is, all the cool stuff is still being delivered to me"
+                { text: langStringDefault("exchange.29196cf995a8d535a8940c2420fdd523") } // 🈶 "Come on November 8 at 5 am"
             ],
             answers: [
-                { text: langStringDefault("exchange.da3b048a8e86b67d9afab85c052fbda2"), isExit: true }
+                { text: langStringDefault("exchange.da3b048a8e86b67d9afab85c052fbda2"), isExit: true } // 🈶 "Okay, I`ll definitely come!"
             ]
         },
 
         {
             id: 2,
             npcReplies: [
-                { text: langStringDefault("exchange.b7a4115c3b344949050bbfa253b4688e") }
+                { text: langStringDefault("exchange.b7a4115c3b344949050bbfa253b4688e") } // 🈶 "Take everything you want"
             ],
             answers: [
-                { text: langStringDefault("exchange.c5aebb2a1bb423e202b5f26654f42114"), isExit: true, onReply: new FuncAnswer(openHalloweenMenu)  }
+                { text: langStringDefault("exchange.c5aebb2a1bb423e202b5f26654f42114"), isExit: true, onReply: new FuncAnswer(openHalloweenMenu)  } // 🈶 "Show me already"
             ]
         }
     ]
@@ -104,7 +104,7 @@ async function buyHalloweenItem(player: PlayerMp, itemIdx: number) {
 
     const checkCandies = () => {
         if (player.user.candyCount < item.price) {
-            player.notify(player.user.LangString("exchange.c44252a04e22faeb60dba52f6a073430"), "error")
+            player.notify(player.user.LangString("exchange.c44252a04e22faeb60dba52f6a073430"), "error") // 🈶 "You don`t have enough candy"
             return false;
         }
 

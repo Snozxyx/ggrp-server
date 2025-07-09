@@ -210,13 +210,13 @@ export class BoxGame extends Component<{
             <div className="provoda_browser" style={ {userSelect:"none", background: "radial-gradient(50% 50% at 50% 50%, rgba(71, 48, 31, 0.64) 0%, rgba(31, 24, 18, 0.94) 100%)"}}>
                 <div className="provoda_info">
                     <div>
-                        <h1>{LangString("components.MiniGame.Box.index.7ede0bf01d719ef4017bd8258d43a0b9")}</h1>
-                        <h2>{LangString("components.MiniGame.Box.index.61da1437a86f753d04b299ac0c3024a1")}</h2>
-                        <h3>{LangString("components.MiniGame.Box.index.59f1c43a85e07a498a59d0f9b3321195")}</h3>
+                        <h1>{LangString("components.MiniGame.Box.index.7ede0bf01d719ef4017bd8258d43a0b9")}</h1> // 🈶 "Pack"
+                        <h2>{LangString("components.MiniGame.Box.index.61da1437a86f753d04b299ac0c3024a1")}</h2> // 🈶 "The box"
+                        <h3>{LangString("components.MiniGame.Box.index.59f1c43a85e07a498a59d0f9b3321195")}</h3> // 🈶 "Close the box, fold the edges and tape it up."
                     </div>
                     <div className="provoda_bottom">
                         <img src={Mouse}/>
-                        <h4>{LangString("components.MiniGame.Box.index.ab7085e081b74b6f7e8b9bde939469c0")}</h4>
+                        <h4>{LangString("components.MiniGame.Box.index.ab7085e081b74b6f7e8b9bde939469c0")}</h4> // 🈶 "Move the mouse to close and seal the box"
                     </div>
                 </div>
                 <div style={{zIndex:( this.state.scotch.filter( i => i.attached === true ).length >= this.state.scotch.length ? 99999 : -1), display:"flex", position: "absolute", justifyContent:"center", width:"20vh", height:"20vh"}}>

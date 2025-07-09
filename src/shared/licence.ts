@@ -36,37 +36,37 @@ export const BUSINESS_BUY_NEED_LICENSE = false;
 export const REMOVE_LICENSE_RANK = 7;
 
 export const LicenseName = {
-    car: langStringDefault("licence.8f1dbe56b2278fde729ea9ad80539b5d") as any,
-    moto: langStringDefault("licence.fe6cc7aaf6e28b927dfe80d107de3ffd") as any,
-    air: langStringDefault("licence.3415507cae875d700133d8db63f3c080") as any,
-    boat: langStringDefault("licence.68f4125e3cadd1f7e6179b566cb70b7b") as any,
-    truck: langStringDefault("licence.bcd8f9d5cc1a88ef1c9095ec39f11c94") as any,
-    weapon: langStringDefault("licence.358239f60f6528f4ea9aaae392a6731d") as any,
-    fishrod: langStringDefault("licence.8cac64762bb4f9435911f97defd77e32") as any,
-    fishsell: langStringDefault("licence.9cc18541afc86973765050f195faf263") as any,
-    biz: langStringDefault("licence.67774221137377153094676be6d9c6d4") as any,
-    med: langStringDefault("licence.99868c926fd87b06cc712ed08d30f763") as any,
-    advokat: langStringDefault("licence.fef571ab187fd1aba9dc938b216c4cca") as any,
-    military: langStringDefault("licence.823d78673707cf0452a87b9c6fdb5249") as any,
-    hunting: langStringDefault("licence.0231820edd17f4f0467523de14affef6") as any,
-    reanimation: langStringDefault("licence.e5d7f97201f8c45e1205930ba84f7a71") as any,
+    car: langStringDefault("licence.8f1dbe56b2278fde729ea9ad80539b5d") as any, // 🈶 "Road transport"
+    moto: langStringDefault("licence.fe6cc7aaf6e28b927dfe80d107de3ffd") as any, // 🈶 "Moto transport"
+    air: langStringDefault("licence.3415507cae875d700133d8db63f3c080") as any, // 🈶 "Air transport"
+    boat: langStringDefault("licence.68f4125e3cadd1f7e6179b566cb70b7b") as any, // 🈶 "Water transport"
+    truck: langStringDefault("licence.bcd8f9d5cc1a88ef1c9095ec39f11c94") as any, // 🈶 "Truck transport"
+    weapon: langStringDefault("licence.358239f60f6528f4ea9aaae392a6731d") as any, // 🈶 "Weapons"
+    fishrod: langStringDefault("licence.8cac64762bb4f9435911f97defd77e32") as any, // 🈶 "Fishing"
+    fishsell: langStringDefault("licence.9cc18541afc86973765050f195faf263") as any, // 🈶 "Sell fish"
+    biz: langStringDefault("licence.67774221137377153094676be6d9c6d4") as any, // 🈶 "Business ownership"
+    med: langStringDefault("licence.99868c926fd87b06cc712ed08d30f763") as any, // 🈶 "Health insurance"
+    advokat: langStringDefault("licence.fef571ab187fd1aba9dc938b216c4cca") as any, // 🈶 "Lawyer`s license"
+    military: langStringDefault("licence.823d78673707cf0452a87b9c6fdb5249") as any, // 🈶 "Military ID"
+    hunting: langStringDefault("licence.0231820edd17f4f0467523de14affef6") as any, // 🈶 "Hunting permit"
+    reanimation: langStringDefault("licence.e5d7f97201f8c45e1205930ba84f7a71") as any, // 🈶 "First aid courses"
 }
 
 export const LicensesData: { id: LicenceType, name: string, ex?: string, pic: string, gradient: string, shadow: [string, string]}[] = [
-    { id: "car", name: langStringDefault("licence.8f1dbe56b2278fde729ea9ad80539b5d"), ex: "B", pic: "lic_1", gradient: "99,70,255", shadow: ["19, 18, 52, 0.75", "2, 0, 44, 0.51"] },
-    { id: "moto", name: langStringDefault("licence.fe6cc7aaf6e28b927dfe80d107de3ffd"), ex: "A", pic: "lic_1", gradient: "99,70,255", shadow: ["19, 18, 52, 0.75", "2, 0, 44, 0.51"] },
-    { id: "truck", name: langStringDefault("licence.bcd8f9d5cc1a88ef1c9095ec39f11c94"), ex: "C", pic: "lic_3", gradient: "255,70,70", shadow: ["52, 18, 18, 0.75", "44, 0, 0, 0.51"] },
-    { id: "boat", name: langStringDefault("licence.68f4125e3cadd1f7e6179b566cb70b7b"), ex: "W", pic: "lic_2", gradient: "70,157,255", shadow: ["18, 37, 52, 0.75", "0, 25, 44, 0.51"] },
-    { id: "air", name: langStringDefault("licence.3415507cae875d700133d8db63f3c080"), ex: "F", pic: "lic_3", gradient: "255,70,70", shadow: ["52, 18, 18, 0.75", "44, 0, 0, 0.51"] },
-    { id: "weapon", name: langStringDefault("licence.358239f60f6528f4ea9aaae392a6731d"), pic: "lic_4", gradient: "148,255,70", shadow: ["37, 52, 18, 0.75", "16, 44, 0, 0.51"] },
-    { id: "fishrod", name: langStringDefault("licence.8cac64762bb4f9435911f97defd77e32"), pic: "lic_4", gradient: "148,255,70", shadow: ["37, 52, 18, 0.75", "16, 44, 0, 0.51"] },
-    { id: "fishsell", name: langStringDefault("licence.9cc18541afc86973765050f195faf263"), pic: "lic_4", gradient: "148,255,70", shadow: ["37, 52, 18, 0.75", "16, 44, 0, 0.51"] },
-    { id: "biz", name: langStringDefault("licence.67774221137377153094676be6d9c6d4"), pic: "lic_4", gradient: "148,255,70", shadow: ["37, 52, 18, 0.75", "16, 44, 0, 0.51"] },
-    { id: "med", name: langStringDefault("licence.99868c926fd87b06cc712ed08d30f763"), pic: "lic_4", gradient: "148,255,70", shadow: ["37, 52, 18, 0.75", "16, 44, 0, 0.51"] },
-    { id: "advokat", name: langStringDefault("licence.fef571ab187fd1aba9dc938b216c4cca"), pic: "lic_4", gradient: "148,255,70", shadow: ["37, 52, 18, 0.75", "16, 44, 0, 0.51"] },
-    { id: "military", name: langStringDefault("licence.823d78673707cf0452a87b9c6fdb5249"), pic: "lic_4", gradient: "148,255,70", shadow: ["37, 52, 18, 0.75", "16, 44, 0, 0.51"] },
-    { id: "hunting", name: langStringDefault("licence.0231820edd17f4f0467523de14affef6"), pic: "lic_4", gradient: "148,255,70", shadow: ["37, 52, 18, 0.75", "16, 44, 0, 0.51"] },
-    { id: "reanimation", name: langStringDefault("licence.e5d7f97201f8c45e1205930ba84f7a71"), pic: "lic_4", gradient: "148,255,70", shadow: ["37, 52, 18, 0.75", "16, 44, 0, 0.51"] }
+    { id: "car", name: langStringDefault("licence.8f1dbe56b2278fde729ea9ad80539b5d"), ex: "B", pic: "lic_1", gradient: "99,70,255", shadow: ["19, 18, 52, 0.75", "2, 0, 44, 0.51"] }, // 🈶 "Road transport"
+    { id: "moto", name: langStringDefault("licence.fe6cc7aaf6e28b927dfe80d107de3ffd"), ex: "A", pic: "lic_1", gradient: "99,70,255", shadow: ["19, 18, 52, 0.75", "2, 0, 44, 0.51"] }, // 🈶 "Moto transport"
+    { id: "truck", name: langStringDefault("licence.bcd8f9d5cc1a88ef1c9095ec39f11c94"), ex: "C", pic: "lic_3", gradient: "255,70,70", shadow: ["52, 18, 18, 0.75", "44, 0, 0, 0.51"] }, // 🈶 "Truck transport"
+    { id: "boat", name: langStringDefault("licence.68f4125e3cadd1f7e6179b566cb70b7b"), ex: "W", pic: "lic_2", gradient: "70,157,255", shadow: ["18, 37, 52, 0.75", "0, 25, 44, 0.51"] }, // 🈶 "Water transport"
+    { id: "air", name: langStringDefault("licence.3415507cae875d700133d8db63f3c080"), ex: "F", pic: "lic_3", gradient: "255,70,70", shadow: ["52, 18, 18, 0.75", "44, 0, 0, 0.51"] }, // 🈶 "Air transport"
+    { id: "weapon", name: langStringDefault("licence.358239f60f6528f4ea9aaae392a6731d"), pic: "lic_4", gradient: "148,255,70", shadow: ["37, 52, 18, 0.75", "16, 44, 0, 0.51"] }, // 🈶 "Weapons"
+    { id: "fishrod", name: langStringDefault("licence.8cac64762bb4f9435911f97defd77e32"), pic: "lic_4", gradient: "148,255,70", shadow: ["37, 52, 18, 0.75", "16, 44, 0, 0.51"] }, // 🈶 "Fishing"
+    { id: "fishsell", name: langStringDefault("licence.9cc18541afc86973765050f195faf263"), pic: "lic_4", gradient: "148,255,70", shadow: ["37, 52, 18, 0.75", "16, 44, 0, 0.51"] }, // 🈶 "Sell fish"
+    { id: "biz", name: langStringDefault("licence.67774221137377153094676be6d9c6d4"), pic: "lic_4", gradient: "148,255,70", shadow: ["37, 52, 18, 0.75", "16, 44, 0, 0.51"] }, // 🈶 "Business ownership"
+    { id: "med", name: langStringDefault("licence.99868c926fd87b06cc712ed08d30f763"), pic: "lic_4", gradient: "148,255,70", shadow: ["37, 52, 18, 0.75", "16, 44, 0, 0.51"] }, // 🈶 "Health insurance"
+    { id: "advokat", name: langStringDefault("licence.fef571ab187fd1aba9dc938b216c4cca"), pic: "lic_4", gradient: "148,255,70", shadow: ["37, 52, 18, 0.75", "16, 44, 0, 0.51"] }, // 🈶 "Lawyer`s license"
+    { id: "military", name: langStringDefault("licence.823d78673707cf0452a87b9c6fdb5249"), pic: "lic_4", gradient: "148,255,70", shadow: ["37, 52, 18, 0.75", "16, 44, 0, 0.51"] }, // 🈶 "Military ID"
+    { id: "hunting", name: langStringDefault("licence.0231820edd17f4f0467523de14affef6"), pic: "lic_4", gradient: "148,255,70", shadow: ["37, 52, 18, 0.75", "16, 44, 0, 0.51"] }, // 🈶 "Hunting permit"
+    { id: "reanimation", name: langStringDefault("licence.e5d7f97201f8c45e1205930ba84f7a71"), pic: "lic_4", gradient: "148,255,70", shadow: ["37, 52, 18, 0.75", "16, 44, 0, 0.51"] } // 🈶 "First aid courses"
 ];
 
 
@@ -165,7 +165,7 @@ export const LICENCE_CENTER_LIST: {
             { id: "truck", cost: 5000, restore: 2500, time: 30, models: ["benson"], needTheory: true }
             ],
             icon: 77,
-            name: langStringDefault("licence.f6c5d23c8c2b6ce37bdb978ef16edc7a")
+            name: langStringDefault("licence.f6c5d23c8c2b6ce37bdb978ef16edc7a") // 🈶 "Driving school"
         },
         {
             auto: true,
@@ -225,7 +225,7 @@ export const LICENCE_CENTER_LIST: {
             ],
             license: [{ id: "boat", cost: 4000, restore: 2000, time: 30, models: ["dinghy3"] }],
             icon: 77,
-            name: langStringDefault("licence.173b3c9a4e061e0adfc7cf492cdb10a0")
+            name: langStringDefault("licence.173b3c9a4e061e0adfc7cf492cdb10a0") // 🈶 "Water transport permit office"
         },
         {
             auto: true,
@@ -251,7 +251,7 @@ export const LICENCE_CENTER_LIST: {
             ],
             license: [{ id: "weapon", cost: 10000, restore: 5000, time: 30, guns: [501, 502, 503, 504, 505], need_document: "weapon_theory", need_document_remove: true }],
             // icon: 77,
-            name: langStringDefault("licence.45dbd5245639a9e4874e63730cea0447")
+            name: langStringDefault("licence.45dbd5245639a9e4874e63730cea0447") // 🈶 "Weapon permit center"
         },
         {
             auto: true,
@@ -276,7 +276,7 @@ export const LICENCE_CENTER_LIST: {
             ],
             license: [{ id: "air", cost: 37000, restore: 15000, time: 30, models: ["maverick"] }],
             icon: 77,
-            name: langStringDefault("licence.f8839ce53f864e53738171eb3ce8d6e0")
+            name: langStringDefault("licence.f8839ce53f864e53738171eb3ce8d6e0") // 🈶 "Air transport permit office"
         }
     ]
 

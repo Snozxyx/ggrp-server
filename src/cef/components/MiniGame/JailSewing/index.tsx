@@ -76,13 +76,13 @@ export class JailSewing extends Component<{
 
                 <div className="provoda_info">
                     <div>
-                        <h1>{LangString("components.MiniGame.JailSewing.index.3a8170c6b21d3382114720c3751209fc")}</h1>
-                        <h2>{LangString("components.MiniGame.JailSewing.index.c720d64440df307fdbcfc02c367209f9")}</h2>
-                        <h3>{LangString("components.MiniGame.JailSewing.index.31f369535433d0184aedbdca1ea0795c")}</h3>
+                        <h1>{LangString("components.MiniGame.JailSewing.index.3a8170c6b21d3382114720c3751209fc")}</h1> // 🈶 "Sew"
+                        <h2>{LangString("components.MiniGame.JailSewing.index.c720d64440df307fdbcfc02c367209f9")}</h2> // 🈶 "shreds"
+                        <h3>{LangString("components.MiniGame.JailSewing.index.31f369535433d0184aedbdca1ea0795c")}</h3> // 🈶 "Choose a patch and sew it together with a needle."
                     </div>
                     <div className="provoda_bottom">
                         <img src={Mouse}/>
-                        <h4>{LangString("components.MiniGame.JailSewing.index.e68e5d5e21d7219af3f161fed2aeba8a")}</h4>
+                        <h4>{LangString("components.MiniGame.JailSewing.index.e68e5d5e21d7219af3f161fed2aeba8a")}</h4> // 🈶 "Move the mouse to control the sewing machine"
                     </div>
                 </div>
                 <div style={{zIndex:( this.state.svarka.progress[0] >= this.state.svarka.progress[1] ? 99999 : -1), display:"flex", position: "absolute", justifyContent:"center", width:"20vh", height:"20vh"}}>

@@ -51,9 +51,9 @@ export class Wallpapers extends Component<
               strokeLinejoin="round"
             />
           </svg>
-          {LangString("components.new-phone.components.settings.components.wallpapers.wallpapers.5e3e0f2ed568445edc6c47ab171b0ebe")}
+          {LangString("components.new-phone.components.settings.components.wallpapers.wallpapers.5e3e0f2ed568445edc6c47ab171b0ebe")} // 🈶 "Back"
         </div>
-        <div className="np-settings-sub-title">{LangString("components.new-phone.components.settings.components.wallpapers.wallpapers.f22b97470dfae25522faf9ca280e0fbe")}</div>
+        <div className="np-settings-sub-title">{LangString("components.new-phone.components.settings.components.wallpapers.wallpapers.f22b97470dfae25522faf9ca280e0fbe")}</div> // 🈶 "Wallpapers"
         <div className="np-settings-wallpapers-list">
           {this.state.bgList.map((w) => {
             return (

@@ -82,7 +82,7 @@ mp.events.add("client:autosalon:changeCar", (id: number) => {
 
 let maxSpeed = 999;
 
-mp.events.add("client:autosalon:testDrive", () => {
+mp.events.add("client:autosalon:testDrive", () => { // 🈶 "You have 60 seconds for a test drive"
     respawnVehicle(true);
     player.freezePosition(false);
     player.setAlpha(0);
@@ -94,17 +94,17 @@ mp.events.add("client:autosalon:testDrive", () => {
         maxSpeed = await CustomEvent.callServer("vehicle:getMaxSpeed", cfg.model)
         currentVeh.setMaxSpeed(maxSpeed / 3.6);
     }, 100)
-    setTimeout(() => {
+    setTimeout(() => { // 🈶 "You have 60 seconds for a test drive"
         unFocusCamera();
-        user.notify(LangString("autosalon.f900b5d0cf84d1f195670ca2d367f923"), "success");
+        user.notify(LangString("autosalon.f900b5d0cf84d1f195670ca2d367f923"), "success"); // 🈶 "You have 60 seconds for a test drive"
         testDriveMode = true;
         let timer = 600;
-        let int = setInterval(() => {
+        let int = setInterval(() => { // 🈶 "Test drive completed"
             timer--;
             if (mp.players.local.vehicle) mp.players.local.vehicle.setMaxSpeed(maxSpeed / 3.6);
             if (timer <= 0 || !player.isInAnyVehicle(false)) {
                 player.setInvincible(false);
-                user.notify(LangString("autosalon.a886303cccd43ee900124158c0ee5480"), "error");
+                user.notify(LangString("autosalon.a886303cccd43ee900124158c0ee5480"), "error"); // 🈶 "Test drive completed"
                 clearInterval(int);
                 testDriveMode = false;
                 openSalonMenu()

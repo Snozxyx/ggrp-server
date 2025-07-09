@@ -7,12 +7,12 @@ let loadTime: number = -1;
 let timeBar: TextTimerBar | null;
 let veh: number | null;
 
-CustomEvent.registerServer("supplyWar:startLoading", (vehId: number) => {
+CustomEvent.registerServer("supplyWar:startLoading", (vehId: number) => { // 🈶 "Loading the car"
     if (loadTime !== -1) return user.notify("Погрузка уже начата");
     loadTime = 10;
-    timeBar = new TextTimerBar(LangString("index.7ef9aecd41cc24c83ce90ccd1f934526"), loadTime.toString());
+    timeBar = new TextTimerBar(LangString("index.7ef9aecd41cc24c83ce90ccd1f934526"), loadTime.toString()); // 🈶 "Loading the car"
     veh = vehId;
-    user.notify(LangString("index.28d1293df89e7f2555e9acd692b9131a"), "info");
+    user.notify(LangString("index.28d1293df89e7f2555e9acd692b9131a"), "info"); // 🈶 "Loading started, please wait on site"
 });
 
 setInterval(() => {

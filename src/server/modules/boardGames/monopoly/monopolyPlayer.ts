@@ -94,7 +94,7 @@ export class MonopolyPlayer {
     public acceptCurrectFirmBuySuggestion() {
         const firm = (<FirmField>this._game.fields.find(f => f.id == this._currentFieldId))?.firm
         if (firm?.owner || this.balance < firm.cost)
-            return this._player.notify(this._player.user.LangString("monopolyPlayer.4032126e646ee30c753a89ef625a3c09"), "error")
+            return this._player.notify(this._player.user.LangString("monopolyPlayer.4032126e646ee30c753a89ef625a3c09"), "error") // 🈶 "Server error"
 
         this.balance -= firm.cost
         this._firms.push(firm)

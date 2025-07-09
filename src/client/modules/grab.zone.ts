@@ -10,7 +10,7 @@ import {MinigamePlay} from "./minigame";
 const player = mp.players.local;
 let exploded = new Map<number, boolean>();
 
-CustomEvent.registerServer("grab:start", (anim: string | [string, string], x: number, y: number, z: number, h: number, minigame?:MINIGAME_TYPE) => {
+CustomEvent.registerServer("grab:start", (anim: string | [string, string], x: number, y: number, z: number, h: number, minigame?:MINIGAME_TYPE) => { // 🈶 "Fundraising"
     return new Promise(async (resolve) => {
         player.taskGoStraightToCoord(x, y, z, 1.0, 30000, h, 0.0)
         let c = 0;
@@ -20,15 +20,15 @@ CustomEvent.registerServer("grab:start", (anim: string | [string, string], x: nu
         else user.playAnim([anim], false, true)
         await system.sleep(2000);
         let timer = GRAB_C4_SET_TIME;
-        let block = hudBar.timer(LangString("grab.zone.dd748dac22d1de558437a6684973e257"), timer);
-        let int = setInterval(async () => {
+        let block = hudBar.timer(LangString("grab.zone.dd748dac22d1de558437a6684973e257"), timer); // 🈶 "Fundraising"
+        let int = setInterval(async () => { // 🈶 "You interrupted a fundraising campaign"
             timer--;
             let playAnim = false;
             if (typeof anim === "string") playAnim = player.isUsingScenario(anim)
             else playAnim = player.isPlayingAnim(anim[0], anim[1], 3)
             if (timer <= 0 || !playAnim || system.distanceToPos2D(player.position, { x, y }) > 1.3) {
                 if (timer > 0) {
-                    user.notify(LangString("grab.zone.94caebf215820abb74584bd5972cf489"), "error");
+                    user.notify(LangString("grab.zone.94caebf215820abb74584bd5972cf489"), "error"); // 🈶 "You interrupted a fundraising campaign"
                     resolve(false)
                 } else {
                     if(minigame && !(await MinigamePlay(minigame))) return resolve(false);
@@ -42,7 +42,7 @@ CustomEvent.registerServer("grab:start", (anim: string | [string, string], x: nu
     })
 })
 
-CustomEvent.registerServer("grab:explode", (x: number, y: number, z: number, h: number) => {
+CustomEvent.registerServer("grab:explode", (x: number, y: number, z: number, h: number) => { // 🈶 "Planting explosives"
     return new Promise(async (resolve) => {
         player.taskGoStraightToCoord(x, y, z, 1.0, 30000, h, 0.1)
         let c = 0;
@@ -51,12 +51,12 @@ CustomEvent.registerServer("grab:explode", (x: number, y: number, z: number, h: 
         user.playScenario("CODE_HUMAN_MEDIC_TEND_TO_DEAD");
         await system.sleep(2000);
         let timer = GRAB_C4_SET_TIME;
-        let block = hudBar.timer(LangString("grab.zone.533427a4a13777ba39fcf07afabb605f"), timer);
-        let int = setInterval(() => {
+        let block = hudBar.timer(LangString("grab.zone.533427a4a13777ba39fcf07afabb605f"), timer); // 🈶 "Planting explosives"
+        let int = setInterval(() => { // 🈶 "You interrupted an explosive installation"
             timer--;
             if (timer <= 0 || !player.isUsingScenario("CODE_HUMAN_MEDIC_TEND_TO_DEAD") || system.distanceToPos2D(player.position, { x, y }) > 1.3) {
                 if (timer > 0) {
-                    user.notify(LangString("grab.zone.9b35baa2023432371f1c74ec2b834d8a"), "error");
+                    user.notify(LangString("grab.zone.9b35baa2023432371f1c74ec2b834d8a"), "error"); // 🈶 "You interrupted an explosive installation"
                     resolve(false)
                 } else {
                     resolve(true)

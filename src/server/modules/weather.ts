@@ -40,29 +40,29 @@ export const weather = {
     adminMenu: (player: PlayerMp) => {
         if(!player.user) return;
         const user = player.user;
-        if (!user.hasPermission("admin:weather:set")) return user.notify(user.LangString("weather.adminmenu.noperm"), "error");
-        let m = new MenuClass(player, player.user.LangString("weather.adminmenu.title"), player.user.LangString("weather.adminmenu.subtitle"));
+        if (!user.hasPermission("admin:weather:set")) return user.notify(user.LangString("weather.adminmenu.noperm"), "error"); // 🈶 "You do not have access"
+        let m = new MenuClass(player, player.user.LangString("weather.adminmenu.title"), player.user.LangString("weather.adminmenu.subtitle")); // 🈶 "Weather"
         // m.sprite = "admin";
-        m.newItem({
-            name: player.user.LangString("weather.adminmenu.item1"),
+        m.newItem({ // 🈶 "Weather status"
+            name: player.user.LangString("weather.adminmenu.item1"), // 🈶 "Weather status"
             more: player.user.LangString(weather.freezeWeather ? "weather.adminmenu.item1.more1" : "weather.adminmenu.item1.more2"),
             onpress: () => {
                 weather.freezeWeather = !weather.freezeWeather;
                 if(weather.freezeWeather){
-                    user.notify(user.LangString("weather.adminmenu.item1.notify1"), "success")
+                    user.notify(user.LangString("weather.adminmenu.item1.notify1"), "success") // 🈶 "Weather status: Frozen"
                 } else {
-                    user.notify(user.LangString("weather.adminmenu.item1.notify2"), "success")
+                    user.notify(user.LangString("weather.adminmenu.item1.notify2"), "success") // 🈶 "Weather status: Dynamic"
                 }
             }
         })
-        m.newItem({
-            name: user.LangString("weather.adminmenu.item2"),
+        m.newItem({ // 🈶 "Weather"
+            name: user.LangString("weather.adminmenu.item2"), // 🈶 "Weather"
             type: "list",
             list: weathersConfig.map(q => {return q[0]}),
             listSelected: weathersConfig.findIndex(q => q[0] == weather.weather),
             onpress: (itm) => {
                 weather.setWeather(weathersConfig[itm.listSelected][0]);
-                user.notify(user.LangString("weather.adminmenu.item2.notify"), "success");
+                user.notify(user.LangString("weather.adminmenu.item2.notify"), "success"); // 🈶 "The weather is set"
             }
         })
         // m.newItem({
@@ -124,9 +124,9 @@ export const weather = {
             mp.world.weather = name;
         }
         weather.weather = name;
-        mp.players.toArray().forEach(q => {
+        mp.players.toArray().forEach(q => { // 🈶 "Weather messages"
             if(q.user){
-                q.user.notifyWithPicture(`Weazel News [${weather.getFullRpTime()}]`, q.user.LangString("weather.notify"),
+                q.user.notifyWithPicture(`Weazel News [${weather.getFullRpTime()}]`, q.user.LangString("weather.notify"), // 🈶 "Weather messages"
                 `${weather.getWeatherName(weather.weather)}`,
                 "WEAZEL")
             }

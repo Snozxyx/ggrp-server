@@ -72,8 +72,8 @@ export class RadarClass extends Component<{}, typeof radarDefault> {
 
                     <div id="plateReader">
                         <div className="labels">
-                            <p className="title">{LangString("components.Radar.index.616f044bbc008b0eb9cd0ac1d9956514")}</p>
-                            <p className="title">{LangString("components.Radar.index.9bb3797858c6c7d17773822ba41bfe54")}</p>
+                            <p className="title">{LangString("components.Radar.index.616f044bbc008b0eb9cd0ac1d9956514")}</p> // 🈶 "FRONT RADAR"
+                            <p className="title">{LangString("components.Radar.index.9bb3797858c6c7d17773822ba41bfe54")}</p> // 🈶 "MAIN RADAR"
                         </div>
 
                         <div className="plates">
@@ -115,15 +115,15 @@ export class RadarClass extends Component<{}, typeof radarDefault> {
                             <div id="pwrBtn" data-nuitype="togglePower" className="pwr_button" onClick={e => {
                                 e.preventDefault()
                                 this.upLimit(1)
-                            }}>{LangString("components.Radar.index.527855bc066221c943174104a5ebbbf3")}</div>
+                            }}>{LangString("components.Radar.index.527855bc066221c943174104a5ebbbf3")}</div> // 🈶 "FL"
                             <div id="pwrBtn" data-nuitype="togglePower" className="pwr_button" onClick={e => {
                                 e.preventDefault()
                                 this.enable()
-                            }}>{LangString("components.Radar.index.ba10e08c3f538cf9e06b08fcd221e3be")}</div>
+                            }}>{LangString("components.Radar.index.ba10e08c3f538cf9e06b08fcd221e3be")}</div> // 🈶 "PWR"
                             <div id="pwrBtn" data-nuitype="togglePower" className="pwr_button" onClick={e => {
                                 e.preventDefault()
                                 this.upLimit(2)
-                            }}>{LangString("components.Radar.index.4012c0bd602a119acfde331846f4fc49")}</div>
+                            }}>{LangString("components.Radar.index.4012c0bd602a119acfde331846f4fc49")}</div> // 🈶 "RL"
                         </div>
 
                         <div className="modes_container">
@@ -166,13 +166,13 @@ export class RadarClass extends Component<{}, typeof radarDefault> {
 
                         <div className="modes_container">
                             <div className="modes fast_top">
-                                <p id="frontFastLabel"  className={this.getValue("fs") && this.getValue("fl") && this.getValue("fs") >= this.getValue("fl") ? "active" : ""}>{LangString("components.Radar.index.3355608182d23797999f1f8cfda348a4")}</p>
-                                <p id="frontFastLockLabel" className={this.getValue("fl") ? "active" : ""}>{LangString("components.Radar.index.4054fea52e2bbdfad19bb8501a607d8d")}</p>
+                                <p id="frontFastLabel"  className={this.getValue("fs") && this.getValue("fl") && this.getValue("fs") >= this.getValue("fl") ? "active" : ""}>{LangString("components.Radar.index.3355608182d23797999f1f8cfda348a4")}</p> // 🈶 "FAST"
+                                <p id="frontFastLockLabel" className={this.getValue("fl") ? "active" : ""}>{LangString("components.Radar.index.4054fea52e2bbdfad19bb8501a607d8d")}</p> // 🈶 "LOCK"
                             </div>
 
                             <div className="modes fast_bottom">
-                                <p id="rearFastLabel" className={this.getValue("rs") && this.getValue("rl") && this.getValue("rs") >= this.getValue("rl") ? "active" : ""}>{LangString("components.Radar.index.27a0c554b610ef44562bd03282d81f70")}</p>
-                                <p id="rearFastLockLabel" className={this.getValue("rl") ? "active" : ""}>{LangString("components.Radar.index.eb41c407e117fe71c5092d1b2da575c5")}</p>
+                                <p id="rearFastLabel" className={this.getValue("rs") && this.getValue("rl") && this.getValue("rs") >= this.getValue("rl") ? "active" : ""}>{LangString("components.Radar.index.27a0c554b610ef44562bd03282d81f70")}</p> // 🈶 "FAST"
+                                <p id="rearFastLockLabel" className={this.getValue("rl") ? "active" : ""}>{LangString("components.Radar.index.eb41c407e117fe71c5092d1b2da575c5")}</p> // 🈶 "LOCK"
                             </div>
                         </div>
 
@@ -201,7 +201,7 @@ export class RadarClass extends Component<{}, typeof radarDefault> {
                         </div>
 
                         <div className="patrol_and_logo_container">
-                            <div className="logo"><span className="name">{LangString("components.Radar.index.ec5e859d9732f1d6a955b65ad3179df8")}</span> {LangString("components.Radar.index.0b4abb78c2127712249adf96a533b82f")}</div>
+                            <div className="logo"><span className="name">{LangString("components.Radar.index.ec5e859d9732f1d6a955b65ad3179df8")}</span> {LangString("components.Radar.index.0b4abb78c2127712249adf96a533b82f")}</div> // 🈶 "Wraith"
 
                             <div className="speeds_container">
                                 <div className="display fast">
@@ -210,7 +210,7 @@ export class RadarClass extends Component<{}, typeof radarDefault> {
                                 </div>
                             </div>
 
-                            <div className="speed_label">{LangString("components.Radar.index.0e74c989cd0d99f82396edd164bdf4f4")}</div>
+                            <div className="speed_label">{LangString("components.Radar.index.0e74c989cd0d99f82396edd164bdf4f4")}</div> // 🈶 "PATROL SPEED"
                         </div>
 
                         {/*<div className="label label_bottom">ЗАДНИЙ РАДАР</div>*/}

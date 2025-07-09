@@ -208,19 +208,19 @@ export class Personage extends React.Component<{}, PersData> {
       !CEF.user.name &&
       (this.state.player.name.length < 2 || this.state.player.family.length < 2)
     )
-      return this.setState({
+      return this.setState({ // 🈶 "Short name"
         ...this.state,
         player: {
           ...this.state.player,
           nameError:
             this.state.player.name.length < 2
-              ? LangString(
+              ? LangString( // 🈶 "Short name"
                   "components.Personage.Personage.f4f43a64600f362945be00e6f09e53bb"
                 )
               : null,
           familyError:
             this.state.player.family.length < 2
-              ? LangString(
+              ? LangString( // 🈶 "Short surname"
                   "components.Personage.Personage.1860f5b8f8293d1878ce2c0cd8626ce8"
                 )
               : null,
@@ -233,21 +233,21 @@ export class Personage extends React.Component<{}, PersData> {
         this.state.player.family.charAt(0).toLowerCase() ==
           this.state.player.family.charAt(0))
     )
-      return this.setState({
+      return this.setState({ // 🈶 "The name must start with a capital letter"
         ...this.state,
         player: {
           ...this.state.player,
           nameError:
             this.state.player.name.charAt(0).toLowerCase() ==
             this.state.player.name.charAt(0)
-              ? LangString(
+              ? LangString( // 🈶 "The name must start with a capital letter"
                   "components.Personage.Personage.9bbbe64ef5aec74c83ccf2e215da75b8"
                 )
               : null,
           familyError:
             this.state.player.family.charAt(0).toLowerCase() ==
             this.state.player.family.charAt(0)
-              ? LangString(
+              ? LangString( // 🈶 "The surname must start with a capital letter"
                   "components.Personage.Personage.d0ea7b312ef913a1f97bf3d17474beff"
                 )
               : null,
@@ -262,14 +262,14 @@ export class Personage extends React.Component<{}, PersData> {
         this.state.player.family
       ))
     )
-      return this.setState({
+      return this.setState({ // 🈶 "Name and surname are already registered"
         ...this.state,
         player: {
           ...this.state.player,
-          nameError: LangString(
+          nameError: LangString( // 🈶 "Name and surname are already registered"
             "components.Personage.Personage.b7cb0ff993a9286072dcfcc567276af0"
           ),
-          familyError: LangString(
+          familyError: LangString( // 🈶 "Name and surname are already registered"
             "components.Personage.Personage.b7cb0ff993a9286072dcfcc567276af0"
           ),
         },
@@ -617,7 +617,7 @@ export class Personage extends React.Component<{}, PersData> {
           <div className="pers_random" onClick={this.random}>
             <img src={random} />
             <p>
-              {LangString(
+              {LangString( // 🈶 "Random"
                 "components.Personage.Personage.58438c3797eaa682d8951c43a2a4e7c3"
               )}
             </p>
@@ -722,7 +722,7 @@ const PageDataColor = (
         }`}
       >
         <p>
-          {LangString(
+          {LangString( // 🈶 "Primary color"
             "components.Personage.Personage.dbdd84cd53e531a2bf168a74da61df36"
           )}
         </p>
@@ -746,7 +746,7 @@ const PageDataColor = (
           }`}
         >
           <p>
-            {LangString(
+            {LangString( // 🈶 "Additional color"
               "components.Personage.Personage.0617b49da979c082662ee5cc9324b99d"
             )}
           </p>
@@ -776,8 +776,8 @@ const PageDataBody = (
   return (
     <>
       <div className="pers_box_body">
-        {AddButton(
-          LangString(
+        {AddButton( // 🈶 "Freckles"
+          LangString( // 🈶 "Freckles"
             "components.Personage.Personage.a8acc25a6f9f98ba17785916257dfb7c"
           ),
           state.freckles,
@@ -796,7 +796,7 @@ const PageDataBody = (
             (value: number) => setParam(params.FRECKLESOPACITY, value)
           )}
           <p className="pers_p_with_border">
-            {LangString(
+            {LangString( // 🈶 "Freckle intensity"
               "components.Personage.Personage.8bda00e8e635401ad97b92d81a07640e"
             )}
           </p>
@@ -908,8 +908,8 @@ const PageDataSubHair = (
     case page_hair.BROWS: {
       return (
         <div className="pers_face_subtype">
-          {AddButton(
-            LangString(
+          {AddButton( // 🈶 "Type of eyebrows"
+            LangString( // 🈶 "Type of eyebrows"
               "components.Personage.Personage.8f47d9c2d61f67b689bad53efb78251a"
             ),
             state.eyebrows,
@@ -928,7 +928,7 @@ const PageDataSubHair = (
               (value: number) => setParam(params.BROWOPACITY, value)
             )}
             <p className="pers_p_with_border">
-              {LangString(
+              {LangString( // 🈶 "Eyebrow intensity"
                 "components.Personage.Personage.3e5b16c8505d6826b270e33f96042363"
               )}
             </p>
@@ -943,8 +943,8 @@ const PageDataSubHair = (
       if (state.player.sex === 1)
         return (
           <div className="pers_face_subtype">
-            {AddButton(
-              LangString(
+            {AddButton( // 🈶 "Type of makeup"
+              LangString( // 🈶 "Type of makeup"
                 "components.Personage.Personage.ffa9edd2a7cc2fa5871436eb58eb44ec"
               ),
               state.makeup,
@@ -961,8 +961,8 @@ const PageDataSubHair = (
       else
         return (
           <div className="pers_face_subtype">
-            {AddButton(
-              LangString(
+            {AddButton( // 🈶 "Type of beard"
+              LangString( // 🈶 "Type of beard"
                 "components.Personage.Personage.7d33a96f0b766c45c3645751c2205742"
               ),
               state.beard,
@@ -981,7 +981,7 @@ const PageDataSubHair = (
                 (value: number) => setParam(params.BEARDOPACITY, value)
               )}
               <p className="pers_p_with_border">
-                {LangString(
+                {LangString( // 🈶 "Beard intensity"
                   "components.Personage.Personage.8030893b8548cd45b077ea0ee2535456"
                 )}
               </p>
@@ -1115,7 +1115,7 @@ const PageDataParent = (
           </div>
           <div className={"perent_slider"}>
             <p>
-              {LangString(
+              {LangString( // 🈶 "Similarities"
                 "components.Personage.Personage.1c65b0f7de2d40020164ec525a536304"
               )}
             </p>
@@ -1166,7 +1166,7 @@ const PersData = (
     <>
       <div className="pers_text">
         <h2>
-          {LangString(
+          {LangString( // 🈶 "Character creation"
             "components.Personage.Personage.628660950c6d7748427d44c07ca6a8d7"
           )}
         </h2>
@@ -1184,12 +1184,12 @@ const PersData = (
         </div>
         <div className="pers_sex_text">
           <p>
-            {LangString(
+            {LangString( // 🈶 "Choose the gender"
               "components.Personage.Personage.6ba25017aebd6f1bf168ee1f34b3a18e"
             )}
           </p>
           <p>
-            {LangString(
+            {LangString( // 🈶 "of the character"
               "components.Personage.Personage.c0d618683d16d5ef98b26780f2adda6a"
             )}
           </p>
@@ -1228,7 +1228,7 @@ const PersData = (
               }`}
             >
               <p>
-                {LangString(
+                {LangString( // 🈶 "Last name"
                   "components.Personage.Personage.b68104567014935cd06faf8238579bba"
                 )}
               </p>
@@ -1237,7 +1237,7 @@ const PersData = (
                 disabled={!!CEF.user.name ? true : false}
                 onFocus={() => inputName(1)}
                 onBlur={() => inputName(-1)}
-                placeholder={LangString(
+                placeholder={LangString( // 🈶 "Surname"
                   "components.Personage.Personage.8dfc149cbe2302be025fa6c7905307d9"
                 )}
                 onChange={(e: any) => setName(1, e)}
@@ -1257,7 +1257,7 @@ const PersData = (
             {/*</div>*/}
             <div className="pers_slider">
               <p>
-                {LangString(
+                {LangString( // 🈶 "Character age"
                   "components.Personage.Personage.afe1821e91f79d71ae44c46dd078abda"
                 )}
               </p>
@@ -1272,12 +1272,12 @@ const PersData = (
             </div>
             <div className={"pers_family"}>
               <p>
-                {LangString(
+                {LangString( // 🈶 "Promo code"
                   "components.Personage.Personage.fba2ece69172b484f2105a52d4d8ddc7"
                 )}
               </p>
               <input
-                placeholder={LangString(
+                placeholder={LangString( // 🈶 "Promo"
                   "components.Personage.Personage.79d60a610cc2c764742b01e2eff9a1e7"
                 )}
                 onChange={(e: any) => setPromo(e.currentTarget.value)}
@@ -1294,7 +1294,7 @@ const PersData = (
             <img className="pers_arrow" src={arrow} />
           </div>
           <p>
-            {LangString(
+            {LangString( // 🈶 "Use the mouse to rotate the figure"
               "components.Personage.Personage.e6c24700ba07403b2bc931db68931239"
             )}
           </p>

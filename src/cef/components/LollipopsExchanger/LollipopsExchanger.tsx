@@ -75,12 +75,12 @@ export class LollipopsExchanger extends Component<{}, {
                 <img src={png["background"]} className="lollipopsExchanger__background" alt=""/>
 
                 <div className="lollipopsExchanger__title">
-                    {LangString("components.LollipopsExchanger.LollipopsExchanger.ed4899b3a40966541ce6a0587414e01f")}
+                    {LangString("components.LollipopsExchanger.LollipopsExchanger.ed4899b3a40966541ce6a0587414e01f")} // 🈶 "Choose gifts!"
                     <img src={png["lollipops"]} alt=""/>
                 </div>
 
                 <div className="lollipopsExchanger__balance">
-                    {LangString("components.LollipopsExchanger.LollipopsExchanger.ba0fff3215ffdd41f28a142cdd432905")}
+                    {LangString("components.LollipopsExchanger.LollipopsExchanger.ba0fff3215ffdd41f28a142cdd432905")} // 🈶 "Total candies"
                     <div><img src={png["lollipops"]} alt=""/>{this.state.balance}</div>
                 </div>
 

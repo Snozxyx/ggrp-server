@@ -21,10 +21,10 @@ export class Dialogues extends Component<{}, DialoguesState> {
             node: {
                 id: 0,
                 npcReplies: [
-                    {text: LangString("components.Dialogues.Dialogues.bebe4de03f1046c70fb779424cf1778b")},
-                    {text: LangString("components.Dialogues.Dialogues.7c7bd44b45a11b2342fd3a9305490bf5")},
+                    {text: LangString("components.Dialogues.Dialogues.bebe4de03f1046c70fb779424cf1778b")}, // 🈶 "This Bot Says Something in Test Mode, Ignore It"
+                    {text: LangString("components.Dialogues.Dialogues.7c7bd44b45a11b2342fd3a9305490bf5")}, // 🈶 "And This Is a Continuation of What the Bot Says in Test Mode. So Ignore It Too. It Will Be Over Soon"
                 ],
-                answers: [LangString("components.Dialogues.Dialogues.8d2d05dfe32392f9247d5a553859242b")]
+                answers: [LangString("components.Dialogues.Dialogues.8d2d05dfe32392f9247d5a553859242b")] // 🈶 "Test Reply"
             },
             currentReplyIndex: 0
         };
@@ -93,13 +93,13 @@ export class Dialogues extends Component<{}, DialoguesState> {
 
 
             <div className="dialogues__topName">
-                <span>{LangString("components.Dialogues.Dialogues.51d216534f85d209c9055fdb8f4df4fd")}</span>
+                <span>{LangString("components.Dialogues.Dialogues.51d216534f85d209c9055fdb8f4df4fd")}</span> // 🈶 "You Are Having a Dialogue"
                 {this.state.characterName}
             </div>
 
 
             <div className="dialogues__name">
-                {this.state.characterName} {LangString("components.Dialogues.Dialogues.94bd9d40a67046658142693f857914a6")}
+                {this.state.characterName} {LangString("components.Dialogues.Dialogues.94bd9d40a67046658142693f857914a6")} // 🈶 "DIALOGUES."
             </div>
 
             <div className="dialogues__message">
@@ -109,7 +109,7 @@ export class Dialogues extends Component<{}, DialoguesState> {
 
             <div
                 className={`dialogues__prompt ${this.state.currentReplyIndex < this.state.node.npcReplies.length - 1 ? "" : "dialogues__opacity"}`}>
-                {LangString("components.Dialogues.Dialogues.99912710444cf0d603cf8b7842b51973")} <div>{LangString("components.Dialogues.Dialogues.af21287dc2b2d4ac5f42ab64b7bb68b8")}</div> {LangString("components.Dialogues.Dialogues.f386cf7c26a18fdceb15dfe56920ad20")}
+                {LangString("components.Dialogues.Dialogues.99912710444cf0d603cf8b7842b51973")} <div>{LangString("components.Dialogues.Dialogues.af21287dc2b2d4ac5f42ab64b7bb68b8")}</div> {LangString("components.Dialogues.Dialogues.f386cf7c26a18fdceb15dfe56920ad20")} // 🈶 "Click"
             </div>
 
 

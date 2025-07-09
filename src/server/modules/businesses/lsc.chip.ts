@@ -12,11 +12,11 @@ import {User} from "../user";
 export const openLscChipMenu = (player: PlayerMp, business: BusinessEntity) => {
     const vehicle = player.vehicle;
     if (!vehicle) {
-        return player.notify(player.user.LangString("lsc.chip.29118f7215c10b7fcb3c0932ab86d117"), "error");
+        return player.notify(player.user.LangString("lsc.chip.29118f7215c10b7fcb3c0932ab86d117"), "error"); // 🈶 "You must be in the vehicle"
     }
 
     if (isAMotorcycle(vehicle.modelname)) {
-        return player.notify(player.user.LangString("lsc.chip.c1f84684593393a8f5198b13130eec9d"));
+        return player.notify(player.user.LangString("lsc.chip.c1f84684593393a8f5198b13130eec9d")); // 🈶 "Chip tuning is not available for motorcycles"
     }
 
     if (!checkVehicleTuningAvailable(player, vehicle)) {
@@ -45,7 +45,7 @@ CustomEvent.registerClient("lsc:chip:exit", (player, businessId: number) => {
     exitLsc(player, businessId, vehicle.id, false);
 })
 
-CustomEvent.registerCef("lsc:chip:buy", (player, businessId: number, vehicleId: number, data: ChipTuningOption[], payType:PayType, pin:string) => {
+CustomEvent.registerCef("lsc:chip:buy", (player, businessId: number, vehicleId: number, data: ChipTuningOption[], payType:PayType, pin:string) => { // 🈶 "You don`t have enough money"
     if(!mp.players.exists(player) || !player.user) return true;
 
     player.user.setGui(null);
@@ -62,15 +62,15 @@ CustomEvent.registerCef("lsc:chip:buy", (player, businessId: number, vehicleId: 
     const chipTuningCost = CHIP_TUNING_COST;
     if (payType == PayType.CASH) {
         if (user.money < chipTuningCost) {
-            return player.notify(player.user.LangString("lsc.chip.de74f58e86d41be0b8c378125c954766"), "error");
+            return player.notify(player.user.LangString("lsc.chip.de74f58e86d41be0b8c378125c954766"), "error"); // 🈶 "You don`t have enough money"
         }
-        user.removeMoney(chipTuningCost, true, user.LangString("lsc.chip.49e7a9585a87a48ff6ba41c50953ea95"));
+        user.removeMoney(chipTuningCost, true, user.LangString("lsc.chip.49e7a9585a87a48ff6ba41c50953ea95")); // 🈶 "Purchase of chip tuning"
     }
     else if (payType == PayType.CARD) {
         if (!user.verifyBankCardPay(pin)) {
-            return player.notify(player.user.LangString("lsc.chip.d38d32de205882dd9c2ebdc25a87cfbc"), "error");
+            return player.notify(player.user.LangString("lsc.chip.d38d32de205882dd9c2ebdc25a87cfbc"), "error"); // 🈶 "Either you entered the wrong PIN code or you don`t have your bank card with you"
         }
-        if (!user.tryRemoveBankMoney(chipTuningCost, true, user.LangString("lsc.chip.114dfe4defb560c778bc8b3fcb47fb78"), `#${businessId}`)) {
+        if (!user.tryRemoveBankMoney(chipTuningCost, true, user.LangString("lsc.chip.114dfe4defb560c778bc8b3fcb47fb78"), `#${businessId}`)) { // 🈶 "Purchase of chip tuning"
             return;
         }
     }

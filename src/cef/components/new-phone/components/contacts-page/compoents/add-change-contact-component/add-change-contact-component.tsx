@@ -134,7 +134,7 @@ export class AddChangeContactComponent extends Component<
             ) : null}
           </div>
           <div className="np-add-contact-form-field">
-            <label>{LangString("components.new-phone.components.contacts-page.compoents.add-change-contact-component.add-change-contact-component.c8dc2d877e54e07cba4fcd377ab6ec6d")}</label>
+            <label>{LangString("components.new-phone.components.contacts-page.compoents.add-change-contact-component.add-change-contact-component.c8dc2d877e54e07cba4fcd377ab6ec6d")}</label> // 🈶 "Phone Number"
             <input
               className="np-contact-input"
               value={this.state.contactNumber}
@@ -145,7 +145,7 @@ export class AddChangeContactComponent extends Component<
           <button
             className="np-add-contact-btn"
             onClick={() => {
-              if (!this.state.contactNumber || !this.state.contactName) return CEF.alert.setAlert("error", LangString("components.new-phone.components.contacts-page.compoents.add-change-contact-component.add-change-contact-component.7865ef9d0c98cbcbe366d7d03efe1119"));
+              if (!this.state.contactNumber || !this.state.contactName) return CEF.alert.setAlert("error", LangString("components.new-phone.components.contacts-page.compoents.add-change-contact-component.add-change-contact-component.7865ef9d0c98cbcbe366d7d03efe1119")); // 🈶 "Entered wrong contact number or name"
               if (this.props.type === ContactRecordType.ADD)
                 CustomEvent.triggerServer("phone:newContact", this.props.id, this.state.contactName, this.state.contactNumber);
               
@@ -166,10 +166,10 @@ export class AddChangeContactComponent extends Component<
                     fillOpacity="0.9"
                   />
                 </svg>
-                {LangString("components.new-phone.components.contacts-page.compoents.add-change-contact-component.add-change-contact-component.6517881a26c4566baf3392cdb9fee5e2")}
+                {LangString("components.new-phone.components.contacts-page.compoents.add-change-contact-component.add-change-contact-component.6517881a26c4566baf3392cdb9fee5e2")} // 🈶 "Add contact"
               </>
             ) : (
-              LangString("components.new-phone.components.contacts-page.compoents.add-change-contact-component.add-change-contact-component.166bd8592ee481f011fec3566853f0e1")
+              LangString("components.new-phone.components.contacts-page.compoents.add-change-contact-component.add-change-contact-component.166bd8592ee481f011fec3566853f0e1") // 🈶 "Edit"
             )}
           </button>
         </div>

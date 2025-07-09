@@ -139,22 +139,22 @@ export default class NewAuth extends React.Component<
         }
       ));
 
-    registerDebugPage(
-      LangString("components.NewAuth.NewAuth.5069851f2e8ba85469046abf4b0532d7"),
+    registerDebugPage( // 🈶 "Login"
+      LangString("components.NewAuth.NewAuth.5069851f2e8ba85469046abf4b0532d7"), // 🈶 "Login"
       "login",
       () => {
         this.getShow(TYPE_LOGIN);
       }
     );
-    registerDebugPage(
-      LangString("components.NewAuth.NewAuth.170c79c73f314d8fc89dc57d20e53e36"),
+    registerDebugPage( // 🈶 "Register"
+      LangString("components.NewAuth.NewAuth.170c79c73f314d8fc89dc57d20e53e36"), // 🈶 "Register"
       "reg",
       () => {
         this.getShow(TYPE_REG);
       }
     );
-    registerDebugPage(
-      LangString("components.NewAuth.NewAuth.6149658e2f56a96a3fba04b0eff47238"),
+    registerDebugPage( // 🈶 "Character selection"
+      LangString("components.NewAuth.NewAuth.6149658e2f56a96a3fba04b0eff47238"), // 🈶 "Character selection"
       "login",
       () => {
         this.getShow(TYPE_SELECT_CHARACTER);
@@ -195,9 +195,9 @@ export default class NewAuth extends React.Component<
       case TYPE_EMAIL: {
         if (this.state.restore.length < 3)
           return (
-            this.getError(
+            this.getError( // 🈶 "Enter email"
               ERROR_RESTORE,
-              LangString(
+              LangString( // 🈶 "Enter email"
                 "components.NewAuth.NewAuth.ff9776e0d74364da9857b3771d4bd403"
               )
             ),
@@ -218,17 +218,17 @@ export default class NewAuth extends React.Component<
       case TYPE_LOGIN: {
         // login, pass
         if (this.state.login.length < 3)
-          this.getError(
+          this.getError( // 🈶 "Enter login"
             ERROR_LOGIN,
-            LangString(
+            LangString( // 🈶 "Enter login"
               "components.NewAuth.NewAuth.0c0025b2254c43251d50f2f9492d8e14"
             )
           ),
             (is_retun = true);
         if (this.state.pass.length < 3)
-          this.getError(
+          this.getError( // 🈶 "Set a password"
             ERROR_PASS,
-            LangString(
+            LangString( // 🈶 "Set a password"
               "components.NewAuth.NewAuth.22f3e6a0acd3c9ec83632b659767384c"
             )
           ),
@@ -263,42 +263,42 @@ export default class NewAuth extends React.Component<
       }
       case TYPE_REG: {
         if (this.state.reg_login.length < 3)
-          this.getError(
+          this.getError( // 🈶 "Enter login"
             ERROR_REGLOGIN,
-            LangString(
+            LangString( // 🈶 "Enter login"
               "components.NewAuth.NewAuth.089ada5d5bd57b6fb942f030e3485026"
             )
           ),
             (is_retun = true);
         if (this.state.reg_pass.length < 3)
-          this.getError(
+          this.getError( // 🈶 "Set a password"
             ERROR_REGPASS,
-            LangString(
+            LangString( // 🈶 "Set a password"
               "components.NewAuth.NewAuth.ac4fd12af6971a0912032a5d36e23b71"
             )
           ),
             (is_retun = true);
         if (this.state.reg_repeat.length < 3)
-          this.getError(
+          this.getError( // 🈶 "Repeat password"
             ERROR_REGREPEAT,
-            LangString(
+            LangString( // 🈶 "Repeat password"
               "components.NewAuth.NewAuth.000c18ce486e1865a53bdb6c3d616973"
             )
           ),
             (is_retun = true);
         if (this.state.reg_pass !== this.state.reg_repeat)
-          this.getError(
+          this.getError( // 🈶 "The passwords entered do not match"
             ERROR_PASS_NO_MATCH,
-            LangString(
+            LangString( // 🈶 "The passwords entered do not match"
               "components.NewAuth.NewAuth.67dcb33acc1e5a01e0aa3cfa355012c3"
             )
           ),
             (is_retun = true);
         if (!this.state.reg_mail.match(/.+@.+\..+/i))
           // !this.state.reg_mail.match(/^([A-Z|a-z|0-9](\.|_){0,1})+[A-Z|a-z|0-9]\@([A-Z|a-z|0-9])+((\.){0,1}[A-Z|a-z|0-9]){1}\.[a-z]{2,3}$/gm) )
-          this.getError(
+          this.getError( // 🈶 "Email entered incorrectly"
             ERROR_REGMAIL,
-            LangString(
+            LangString( // 🈶 "Email entered incorrectly"
               "components.NewAuth.NewAuth.a6053cd44f9e23eea0d285e4469eade7"
             )
           ),
@@ -762,14 +762,14 @@ export default class NewAuth extends React.Component<
                       <img src={logo} />
                     </div>
                     <h1>
-                      {LangString(
+                      {LangString( // 🈶 "Restoration"
                         "components.NewAuth.NewAuth.f734da77f33d2706ca230e2c6ae7434c"
                       )}
                     </h1>
                     {typeof this.state.restoreCode !== "string" ? (
                       <>
                         <p>
-                          {LangString(
+                          {LangString( // 🈶 "Enter your email, we will send you a new password"
                             "components.NewAuth.NewAuth.2a0f4f6cbd75fb20fc7be76b47169487"
                           )}
                         </p>
@@ -781,7 +781,7 @@ export default class NewAuth extends React.Component<
                           }`}
                         >
                           <p>
-                            {LangString(
+                            {LangString( // 🈶 "Your email"
                               "components.NewAuth.NewAuth.06a5ecb4e15356f88935eedeafba466b"
                             )}
                           </p>
@@ -813,7 +813,7 @@ export default class NewAuth extends React.Component<
                           onClick={() => this.sendData(TYPE_EMAIL)}
                         >
                           <p>
-                            {LangString(
+                            {LangString( // 🈶 "Send code"
                               "components.NewAuth.NewAuth.bf2e2041e35516445e4ac73c6b2b4919"
                             )}
                           </p>
@@ -822,7 +822,7 @@ export default class NewAuth extends React.Component<
                     ) : (
                       <>
                         <p>
-                          {LangString(
+                          {LangString( // 🈶 "Verification code will be sent to your email"
                             "components.NewAuth.NewAuth.4de1f49eb8b72a5636a0e35cf169a71a"
                           )}
                         </p>
@@ -834,7 +834,7 @@ export default class NewAuth extends React.Component<
                           }`}
                         >
                           <p>
-                            {LangString(
+                            {LangString( // 🈶 "Verification code"
                               "components.NewAuth.NewAuth.4852c8c774aa0dd4858e0b1763247add"
                             )}
                           </p>
@@ -887,7 +887,7 @@ export default class NewAuth extends React.Component<
                           }}
                         >
                           <p>
-                            {LangString(
+                            {LangString( // 🈶 "Confirm"
                               "components.NewAuth.NewAuth.d1b56535790130c640b71a47b846370d"
                             )}
                           </p>
@@ -897,7 +897,7 @@ export default class NewAuth extends React.Component<
                     {this.state.restore_error !== null ? (
                       <div className="auth_error_box">
                         <p>
-                          {LangString(
+                          {LangString( // 🈶 "Error"
                             "components.NewAuth.NewAuth.6102a40e83e1e1f5cd816ceaa761616f"
                           )}
                         </p>
@@ -911,7 +911,7 @@ export default class NewAuth extends React.Component<
                         className="auth_goto_reg"
                         onClick={() => this.gotoReg(TYPE_LOGIN)}
                       >
-                        {LangString(
+                        {LangString( // 🈶 "Back to authorization"
                           "components.NewAuth.NewAuth.176ce52a36791739c5ff4927c5b7a77d"
                         )}
                       </div>
@@ -951,12 +951,12 @@ export default class NewAuth extends React.Component<
                       <img src={logo} />
                     </div>
                     <h1>
-                      {LangString(
+                      {LangString( // 🈶 "Login"
                         "components.NewAuth.NewAuth.33bdb6a5c12d90aa0b23158b216bf484"
                       )}
                     </h1>
                     <p>
-                      {LangString(
+                      {LangString( // 🈶 "Log in to start the game"
                         "components.NewAuth.NewAuth.c2473dbe23fe14dc7a2b183cabebff31"
                       )}
                     </p>
@@ -966,7 +966,7 @@ export default class NewAuth extends React.Component<
                       }`}
                     >
                       <p>
-                        {LangString(
+                        {LangString( // 🈶 "Login"
                           "components.NewAuth.NewAuth.6bf08fc7add929588f0cfbf041b9c824"
                         )}
                       </p>
@@ -998,7 +998,7 @@ export default class NewAuth extends React.Component<
                       <div className="auth_pass_area">
                         <div>
                           <p>
-                            {LangString(
+                            {LangString( // 🈶 "Password"
                               "components.NewAuth.NewAuth.dbc00997aa2c7bebc93dcb4ca55c920b"
                             )}
                           </p>
@@ -1050,7 +1050,7 @@ export default class NewAuth extends React.Component<
                       onClick={() => this.sendData(TYPE_LOGIN)}
                     >
                       <p>
-                        {LangString(
+                        {LangString( // 🈶 "Play"
                           "components.NewAuth.NewAuth.45a8a86ca095442312c0986fcbd2f5f3"
                         )}
                       </p>
@@ -1059,7 +1059,7 @@ export default class NewAuth extends React.Component<
                     this.state.pass_error !== null ? (
                       <div className="auth_error_box">
                         <p>
-                          {LangString(
+                          {LangString( // 🈶 "Error"
                             "components.NewAuth.NewAuth.2d5584859c613edd8f81970a0f09ef02"
                           )}
                         </p>
@@ -1074,7 +1074,7 @@ export default class NewAuth extends React.Component<
                         className="auth_goto_reg"
                         onClick={() => this.gotoReg(TYPE_REG)}
                       >
-                        {LangString(
+                        {LangString( // 🈶 "Register"
                           "components.NewAuth.NewAuth.a0d8269fefea147a594796e06f1a7451"
                         )}
                       </div>
@@ -1082,7 +1082,7 @@ export default class NewAuth extends React.Component<
                         className="auth_goto_rest"
                         onClick={() => this.gotoReg(TYPE_EMAIL)}
                       >
-                        {LangString(
+                        {LangString( // 🈶 "forgot Password?"
                           "components.NewAuth.NewAuth.8e1cc4122f5401fcca2dd2147f43f0d7"
                         )}
                       </div>
@@ -1109,12 +1109,12 @@ export default class NewAuth extends React.Component<
                     <img src={logo} />
                   </div>
                   <h1>
-                    {LangString(
+                    {LangString( // 🈶 "Login"
                       "components.NewAuth.NewAuth.e13c6e1a1ff118a3b36bbfc3b847f5f7"
                     )}
                   </h1>
                   <p>
-                    {LangString(
+                    {LangString( // 🈶 "Login to play"
                       "components.NewAuth.NewAuth.9bc7f71b580cb0b094d67425b493ef6b"
                     )}
                   </p>
@@ -1124,7 +1124,7 @@ export default class NewAuth extends React.Component<
                     }`}
                   >
                     <p>
-                      {LangString(
+                      {LangString( // 🈶 "Login"
                         "components.NewAuth.NewAuth.2ce54c56ecfc605b0b0132281abe4375"
                       )}
                     </p>
@@ -1148,7 +1148,7 @@ export default class NewAuth extends React.Component<
                     }`}
                   >
                     <p>
-                      {LangString(
+                      {LangString( // 🈶 "Password"
                         "components.NewAuth.NewAuth.4a90aac0c1a9280a1b5cd7f89eb71289"
                       )}
                     </p>
@@ -1171,7 +1171,7 @@ export default class NewAuth extends React.Component<
                     }`}
                   >
                     <p>
-                      {LangString(
+                      {LangString( // 🈶 "Repeat password"
                         "components.NewAuth.NewAuth.ff7f57d6af1e009be411e18c3f4a89e6"
                       )}
                     </p>
@@ -1196,7 +1196,7 @@ export default class NewAuth extends React.Component<
                     }`}
                   >
                     <p>
-                      {LangString(
+                      {LangString( // 🈶 "Your email"
                         "components.NewAuth.NewAuth.f04d061dbd7571ed44734de9f6d6b441"
                       )}
                     </p>
@@ -1218,7 +1218,7 @@ export default class NewAuth extends React.Component<
                     onClick={() => this.sendData(TYPE_REG)}
                   >
                     <p>
-                      {LangString(
+                      {LangString( // 🈶 "Login"
                         "components.NewAuth.NewAuth.fe9055e5cfa33d79e25fd2dbcf25ec89"
                       )}
                     </p>
@@ -1228,7 +1228,7 @@ export default class NewAuth extends React.Component<
                   this.state.reg_email_error !== null ? (
                     <div className="auth_error_box">
                       <p>
-                        {LangString(
+                        {LangString( // 🈶 "Error"
                           "components.NewAuth.NewAuth.a733a1873b6057d14e8f4219905c39af"
                         )}
                       </p>
@@ -1244,7 +1244,7 @@ export default class NewAuth extends React.Component<
                       className="auth_goto_login"
                       onClick={() => this.gotoReg(TYPE_LOGIN)}
                     >
-                      {LangString(
+                      {LangString( // 🈶 "Back to login"
                         "components.NewAuth.NewAuth.0381bd15b759cbd5eb1435ef0265d77d"
                       )}
                     </div>

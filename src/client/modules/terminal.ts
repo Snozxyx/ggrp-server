@@ -38,16 +38,16 @@ CustomEvent.register("terminal:bruteforce:validterminal:interact", (handle: stri
     if (signal < (workDistance / 10)) return 0;
     return signal
 })
-mp.events.add("terminal:bruteforce:validterminal:done", (handle: string) => {
+mp.events.add("terminal:bruteforce:validterminal:done", (handle: string) => { // 🈶 "Signal lost"
     const model = mp.game.invoke("0x9F47B058362C84B5", parseInt(handle))
-    if (model !== doorTerminal) return sendToTerminal(LangString("terminal.41164057a6e885ebefc6cbab791e0ada"));
+    if (model !== doorTerminal) return sendToTerminal(LangString("terminal.41164057a6e885ebefc6cbab791e0ada")); // 🈶 "Signal lost"
     const pos = mp.game.invokeVector3("0x3FEF770D40960D5A", parseInt(handle), true)
-    if (!pos) return sendToTerminal(LangString("terminal.0fb4c25cc3388fe58afb10f2960840cc"));
+    if (!pos) return sendToTerminal(LangString("terminal.0fb4c25cc3388fe58afb10f2960840cc")); // 🈶 "Signal lost"
     const dist = system.distanceToPos(pos, player.position);
-    if (dist > (workDistance * 2)) return sendToTerminal(LangString("terminal.fa5c94262fa8f608ed06be6f9282602f"));
-    DOORS_LIST.map((door, index) => {
+    if (dist > (workDistance * 2)) return sendToTerminal(LangString("terminal.fa5c94262fa8f608ed06be6f9282602f")); // 🈶 "Signal lost"
+    DOORS_LIST.map((door, index) => { // 🈶 "Terminal informs me that the door is already open."
         if(!system.isPointInPoints(pos, [door.pos, ...door.doors], 5)) return;
-        if (!getDoorStatus(index)) return sendToTerminal(LangString("terminal.28fd34ce0ad959dc1bcb5f52192471cb"));
+        if (!getDoorStatus(index)) return sendToTerminal(LangString("terminal.28fd34ce0ad959dc1bcb5f52192471cb")); // 🈶 "Terminal informs me that the door is already open."
         setDoorStatus(index, false, true);
     })
 })

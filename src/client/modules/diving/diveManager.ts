@@ -49,21 +49,21 @@ export class DiveManager {
             rotation: this._chestData.rotation
         })
 
-        this._chestBlip = system.createBlip(
+        this._chestBlip = system.createBlip( // 🈶 "Treasure"
             351,
             6,
             this._chestData.position,
-            LangString("diveManager.4e309a157ab98c128a8921971ec5ef13"),
+            LangString("diveManager.4e309a157ab98c128a8921971ec5ef13"), // 🈶 "Treasure"
             0,
             true
         )
 
-        this._chestInteraction = colshapes.new(
+        this._chestInteraction = colshapes.new( // 🈶 "Crack the chest"
             new mp.Vector3(
                 this._chestObject.position.x,
                 this._chestObject.position.y,
                 this._chestObject.position.z - 1),
-            LangString("diveManager.f34667b6f640429f24b7808fae4a04ff"),
+            LangString("diveManager.f34667b6f640429f24b7808fae4a04ff"), // 🈶 "Crack the chest"
             () => {
                 if (!this._inClothes) return user.notify("Du musst einen Tauchanzug tragen");
                 this._player.freezePosition(true);
@@ -94,17 +94,17 @@ export class DiveManager {
 
          */
 
-        createRouteBlip(LangString("diveManager.f191b64709285f6e65df5606d7178706"), this._divePosition, 81);
+        createRouteBlip(LangString("diveManager.f191b64709285f6e65df5606d7178706"), this._divePosition, 81); // 🈶 "Diving site"
         this._routeBlip = true;
-        this._interaction = colshapes.new(
+        this._interaction = colshapes.new( // 🈶 "Wear a suit"
             new mp.Vector3(
                 this._divePosition.x,
                 this._divePosition.y,
                 this._divePosition.z - 1,
             ),
-            LangString("diveManager.84ddc62cab9c09dc5059d9b6cc1c1927"),
+            LangString("diveManager.84ddc62cab9c09dc5059d9b6cc1c1927"), // 🈶 "Wear a suit"
             () => {
-                if (this._inClothes) return user.notify(LangString("diveManager.8f73dbefd6fc8089fb7bf4f38ad2a826"), "error");
+                if (this._inClothes) return user.notify(LangString("diveManager.8f73dbefd6fc8089fb7bf4f38ad2a826"), "error"); // 🈶 "You are already wearing a diving suit"
                 CustomEvent.triggerServer("diving:dive");
             },
             {
@@ -145,7 +145,7 @@ export class DiveManager {
     chestGameFinishHandle(success: boolean) {
         if (!success) {
             gui.setGui(null);
-            user.notify(LangString("diveManager.0d71fbb711c849bf8c8ea4c2cc768931"), "error");
+            user.notify(LangString("diveManager.0d71fbb711c849bf8c8ea4c2cc768931"), "error"); // 🈶 "You failed the mini-game, try again"
             this._player.freezePosition(false);
             return;
         }
@@ -172,7 +172,7 @@ export class DiveManager {
         this._haveTime = 40;
         this._inClothes = true;
         this._isGoingToWater = true;
-        user.notify(LangString("diveManager.4f7bd31d7e9fdeb98d37746a7949f4ce"), "info");
+        user.notify(LangString("diveManager.4f7bd31d7e9fdeb98d37746a7949f4ce"), "info"); // 🈶 "You have 20 seconds to dive"
         this.activateOxygen();
     }
 
@@ -238,7 +238,7 @@ export class DiveManager {
             this._chestObject = undefined;
         }
         if (this._routeBlip) {
-            destroyRouteBlip(LangString("diveManager.ebbc2e27d5feabffa9bdaccad6fe6598"));
+            destroyRouteBlip(LangString("diveManager.ebbc2e27d5feabffa9bdaccad6fe6598")); // 🈶 "Diving site"
             this._routeBlip = false;
         }
         if (this._chestBlip && this._chestBlip.doesExist()) {

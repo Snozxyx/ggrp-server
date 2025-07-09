@@ -388,15 +388,15 @@ export class User extends UserStatic {
             if (this.grab_money) {
                 const sum = this.grab_money;
                 let pick = false;
-                const shape = colshapes.new(pos, this.LangString('user.deadLeaveEvent', system.numberFormat(this.grab_money)), target => {
+                const shape = colshapes.new(pos, this.LangString('user.deadLeaveEvent', system.numberFormat(this.grab_money)), target => { // 🈶 "You cannot pick up a bag of money"
                     const targetuser = target.user;
                     if (!targetuser) return;
                     const targetFraction = targetuser.fractionData;
-                    if (!targetFraction || targetFraction.id === 16) return target.notify(targetuser.LangString('user.deadLeaveEvent.errfaction'), "error");
-                    targetuser.playAnimationWithResult(['anim@heists@money_grab@duffel', 'loop'], 15, targetuser.LangString("user.deadLeaveEvent.anim"), target.heading, MINIGAME_TYPE.MONEY).then(status => {
+                    if (!targetFraction || targetFraction.id === 16) return target.notify(targetuser.LangString('user.deadLeaveEvent.errfaction'), "error"); // 🈶 "You cannot pick up a bag of money"
+                    targetuser.playAnimationWithResult(['anim@heists@money_grab@duffel', 'loop'], 15, targetuser.LangString("user.deadLeaveEvent.anim"), target.heading, MINIGAME_TYPE.MONEY).then(status => { // 🈶 "Pick up money"
                         if (!status) return;
                         if (!mp.players.exists(target)) return;
-                        if (pick) return target.notify(targetuser.LangString("user.deadLeaveEvent.anim.pick"), "error");
+                        if (pick) return target.notify(targetuser.LangString("user.deadLeaveEvent.anim.pick"), "error"); // 🈶 "The bag has already been picked up"
                         targetuser.grab_money += sum;
                         pick = true;
                         if (shape) shape.destroy();
@@ -420,15 +420,15 @@ export class User extends UserStatic {
             if (this.grab_item && this.grab_item.length > 0) {
                 const items = [...this.grab_item];
                 let pick = false;
-                const shape = colshapes.new(pos, target => target.user.LangString("user.deadLeaveEvent.colshape"), target => {
+                const shape = colshapes.new(pos, target => target.user.LangString("user.deadLeaveEvent.colshape"), target => { // 🈶 "Bag with things"
                     const targetuser = target.user;
                     if (!targetuser) return;
                     const targetFraction = targetuser.fractionData;
-                    if (!targetFraction || targetFraction.id === 16) return target.notify(targetuser.LangString("user.deadLeaveEvent.colshape.faction"), "error");
-                    targetuser.playAnimationWithResult(['anim@heists@money_grab@duffel', 'loop'], 20, targetuser.LangString('user.deadLeaveEvent.colshape.anim'), target.heading).then(status => {
+                    if (!targetFraction || targetFraction.id === 16) return target.notify(targetuser.LangString("user.deadLeaveEvent.colshape.faction"), "error"); // 🈶 "You cannot pick up a bag of money"
+                    targetuser.playAnimationWithResult(['anim@heists@money_grab@duffel', 'loop'], 20, targetuser.LangString('user.deadLeaveEvent.colshape.anim'), target.heading).then(status => { // 🈶 "Pack"
                         if (!status) return;
                         if (!mp.players.exists(target)) return;
-                        if (pick) return target.notify(targetuser.LangString("user.deadLeaveEvent.colshape.anim.pick"), "error");
+                        if (pick) return target.notify(targetuser.LangString("user.deadLeaveEvent.colshape.anim.pick"), "error"); // 🈶 "The bag has already been picked up"
                         items.map(q => targetuser.giveGrabItem(q.id, q.amount))
                         pick = true;
                         if (shape) shape.destroy();

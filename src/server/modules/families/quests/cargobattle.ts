@@ -213,7 +213,7 @@ export class CargoBattleFamilyQuest {
     private enterZone(player: PlayerMp) {
         if(this.isEnd) return;
         if(!player.user.isAdminNow() && player.user && player.user.family && player.user.health > 0) {
-            if(!this.familyInGame.includes(player.user.family)) return player.notify(player.user.LangString("cargoBattle.youCant"))
+            if(!this.familyInGame.includes(player.user.family)) return player.notify(player.user.LangString("cargoBattle.youCant")) // 🈶 "Your family cannot participate in the collection of the shipment"
             if(!this.players.find(p => p.player == player)) this.players.push({player: player, points: 0})
             this.attackersInside.push(player)
             this.checkZoneOwner()

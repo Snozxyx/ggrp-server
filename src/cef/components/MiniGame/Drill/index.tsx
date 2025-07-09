@@ -136,13 +136,13 @@ export class DrillGame extends Component<{
             <div className="provoda_browser" style={ {mixBlendMode: "normal",background: "radial-gradient(50% 50% at 50% 50%, rgba(58, 71, 31, 0.64) 0%, rgba(25, 31, 18, 0.94) 100%)"}}>
                 <div className="provoda_info">
                     <div>
-                        <h1>{LangString("components.MiniGame.Drill.index.aabcbfc2295754218eb19b6e31d5bc04")}</h1>
-                        <h2>{LangString("components.MiniGame.Drill.index.9dfc052f5482b81ac5097178d116487c")}</h2>
-                        <h3>{LangString("components.MiniGame.Drill.index.8b67c565328c791daeb8c87cb91f0e6d")}</h3>
+                        <h1>{LangString("components.MiniGame.Drill.index.aabcbfc2295754218eb19b6e31d5bc04")}</h1> // 🈶 "Drill"
+                        <h2>{LangString("components.MiniGame.Drill.index.9dfc052f5482b81ac5097178d116487c")}</h2> // 🈶 "Holes"
+                        <h3>{LangString("components.MiniGame.Drill.index.8b67c565328c791daeb8c87cb91f0e6d")}</h3> // 🈶 "Align the holes on the tags"
                     </div>
                     <div className="provoda_bottom">
                         <img src={Mouse}/>
-                        <h4>{LangString("components.MiniGame.Drill.index.d61851055c4eed4b92088f9b8fb0ded8")}</h4>
+                        <h4>{LangString("components.MiniGame.Drill.index.d61851055c4eed4b92088f9b8fb0ded8")}</h4> // 🈶 "Move the mouse to control the drill"
                     </div>
                 </div>
                 <img src={Wood} style={{zIndex:9999, mixBlendMode: "normal",isolation: "isolate", position: "absolute", right: 0, width: "30vh", height: "100vh"}}/>

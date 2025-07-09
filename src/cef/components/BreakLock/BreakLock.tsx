@@ -53,8 +53,8 @@ export class BreakLock extends Component<{}, {
         this.state = {
             lockHacked: false,
             stopped: false,
-            homeName: LangString("components.BreakLock.BreakLock.38ebe9c572f83d60c5c8b71cf5c2f17c"),
-            homeAddress: LangString("components.BreakLock.BreakLock.aa40c634390bc9ba3e43e81bb2bb6d74"),
+            homeName: LangString("components.BreakLock.BreakLock.38ebe9c572f83d60c5c8b71cf5c2f17c"), // 🈶 "HOUSE NAME IS LONG"
+            homeAddress: LangString("components.BreakLock.BreakLock.aa40c634390bc9ba3e43e81bb2bb6d74"), // 🈶 "HOUSE ADDRESS IS LONG"
             selectedPicklock: 0,
             boosts: [
                 0,
@@ -179,7 +179,7 @@ export class BreakLock extends Component<{}, {
                     <img src={exitIcon} alt="#"/>
                 </div>
                 <div className="exit__title">
-                    {LangString("components.BreakLock.BreakLock.4ad986108348fb2ece14cda63cb1539c")}
+                    {LangString("components.BreakLock.BreakLock.4ad986108348fb2ece14cda63cb1539c")} // 🈶 "Close"
                 </div>
             </div>
             <div className="br-lock">
@@ -196,18 +196,18 @@ export class BreakLock extends Component<{}, {
                 <img src={key} className='br-lock__key' alt=""/>
                 <div className="br-lock-content">
                     <h1>
-                        {LangString("components.BreakLock.BreakLock.1a8b5340f1e305677612e1e8ef623174")}
+                        {LangString("components.BreakLock.BreakLock.1a8b5340f1e305677612e1e8ef623174")} // 🈶 "PICK THE LOCK"
                     </h1>
                     <h2>
-                        {LangString("components.BreakLock.BreakLock.ecf49939970158e66c41d1d95464d844")}
+                        {LangString("components.BreakLock.BreakLock.ecf49939970158e66c41d1d95464d844")} // 🈶 "Lift the pick until it turns green."
                     </h2>
 
                     <div className="br-lock-content-keys">
                         <img src={arrowButton} alt=""/>
-                        <span>{LangString("components.BreakLock.BreakLock.e472c4c60229a0857204b26b58657da0")} <br/> {LangString("components.BreakLock.BreakLock.60aaea57839f3743add7985ff9e151db")}</span>
+                        <span>{LangString("components.BreakLock.BreakLock.e472c4c60229a0857204b26b58657da0")} <br/> {LangString("components.BreakLock.BreakLock.60aaea57839f3743add7985ff9e151db")}</span> // 🈶 "Raise"
                         <img src={spaceButton} alt=""/>
                         <span>
-                    {LangString("components.BreakLock.BreakLock.c9ec795ce6bb76c7e38478bb6538b8e8")} <br/> {LangString("components.BreakLock.BreakLock.bfcf699f7dc28bb55e97c3a2ebc78ac2")}
+                    {LangString("components.BreakLock.BreakLock.c9ec795ce6bb76c7e38478bb6538b8e8")} <br/> {LangString("components.BreakLock.BreakLock.bfcf699f7dc28bb55e97c3a2ebc78ac2")} // 🈶 "Repair"
                 </span>
                     </div>
                     <div className="br-lock-content-xray">

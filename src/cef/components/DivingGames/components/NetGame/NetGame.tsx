@@ -105,8 +105,8 @@ export class NetGame extends Component<{}, {
     render() {
         return <>
             <div className="divingGame-netTitle">
-                <div className="divingGame-netTitle__title">{LangString("components.DivingGames.components.NetGame.NetGame.d98d4d6fef3aaecd2db8791e318fc032")} <br/> <span>{LangString("components.DivingGames.components.NetGame.NetGame.5db28568006483ac7c8eff0732fe378a")}</span></div>
-                <div className="divingGame-netTitle__text">{LangString("components.DivingGames.components.NetGame.NetGame.200c569bfb3cce3e88b1729bba438178")} <br/> {LangString("components.DivingGames.components.NetGame.NetGame.c40b97ba47a1990116ee5920ce9e20a8")}</div>
+                <div className="divingGame-netTitle__title">{LangString("components.DivingGames.components.NetGame.NetGame.d98d4d6fef3aaecd2db8791e318fc032")} <br/> <span>{LangString("components.DivingGames.components.NetGame.NetGame.5db28568006483ac7c8eff0732fe378a")}</span></div> // 🈶 "COLLECT."
+                <div className="divingGame-netTitle__text">{LangString("components.DivingGames.components.NetGame.NetGame.200c569bfb3cce3e88b1729bba438178")} <br/> {LangString("components.DivingGames.components.NetGame.NetGame.c40b97ba47a1990116ee5920ce9e20a8")}</div> // 🈶 "Take Your Things and Pack Them"
             </div>
 
             <div className="netGame">

@@ -26,7 +26,7 @@ class CarryPlayerQuestStep extends QuestStep implements IQuestSavable {
 
     get hudDto(): QuestStepDto {
         return {
-            name: langStringDefault("carryPlayerQuestStep.81734dba19bc704736fcd9c9c6bd75eb"),
+            name: langStringDefault("carryPlayerQuestStep.81734dba19bc704736fcd9c9c6bd75eb"), // 🈶 "Carry people in your arms"
             completed: this.isComplete,
             count: this._carriedCount,
             countGoal: this._goalCount

@@ -32,13 +32,13 @@ CustomEvent.register('newHour', () => {
     })
 })
 
-CustomEvent.registerClient('npc:customer:open', (player, id: number) => {
+CustomEvent.registerClient('npc:customer:open', (player, id: number) => { // 🈶 "You do not have access"
     const user = player.user;
     if(!user) return;
     const cfg = NPC_CUSTOMERS_LIST[id];
     if(!cfg) return;
-    if(cfg.factions && !cfg.factions.includes(user.fraction)) return player.notify(player.user.LangString("npc.customer.a302644448d00e1b841345fc3d033b70"), 'error')
-    if(cfg.forFamily && !user.family) return player.notify(player.user.LangString("npc.customer.7c727325c89e769b8eedc26d3f576fa1"), 'error')
+    if(cfg.factions && !cfg.factions.includes(user.fraction)) return player.notify(player.user.LangString("npc.customer.a302644448d00e1b841345fc3d033b70"), 'error') // 🈶 "You do not have access"
+    if(cfg.forFamily && !user.family) return player.notify(player.user.LangString("npc.customer.7c727325c89e769b8eedc26d3f576fa1"), 'error') // 🈶 "You must be a member of the family"
 
     const data : NpcItemDto[] = cfg.items
         .map((item, index) => {
@@ -56,7 +56,7 @@ CustomEvent.registerClient('npc:customer:open', (player, id: number) => {
     return;
 });
 
-CustomEvent.registerCef('npc::customer::sellAll', (player: PlayerMp, itemIdsJson: string) => {
+CustomEvent.registerCef('npc::customer::sellAll', (player: PlayerMp, itemIdsJson: string) => { // 🈶 "Some of your items have not been sold yet."
     if (!player.user || player.currentNpcCustomerId == null) return null;
 
     const npcConfig = NPC_CUSTOMERS_LIST[player.currentNpcCustomerId];
@@ -71,7 +71,7 @@ CustomEvent.registerCef('npc::customer::sellAll', (player: PlayerMp, itemIdsJson
     }
 
     if (notSoldItems.length > 0) {
-        player.notify(player.user.LangString("npc.customer.367fb779abde08a9475ddddfbe5295d4"));
+        player.notify(player.user.LangString("npc.customer.367fb779abde08a9475ddddfbe5295d4")); // 🈶 "Some of your items have not been sold yet."
     }
 
     return notSoldItems;
@@ -108,7 +108,7 @@ function sellItem(player: PlayerMp, itemId: number, npcConfig: NpcCustomer, amou
     if (amount == null) {
         amount = playerItemsCount;
     } else if (playerItemsCount < amount) {
-        player.notify(player.user.LangString("npc.customer.2221d327659f60e658a2748046c2b47c"), 'error');
+        player.notify(player.user.LangString("npc.customer.2221d327659f60e658a2748046c2b47c"), 'error'); // 🈶 "You do not have that many items"
         return false;
     }
 

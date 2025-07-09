@@ -57,7 +57,7 @@ export const promocodes1x = {
         name = name.toLowerCase();
 
         if (promocodesPool.some(promocode => promocode.name === name && promocode.expiredAt > system.timestamp)) {
-            return langStringDefault("index.cbef5771bda0877d3d7d076fee71ed02");
+            return langStringDefault("index.cbef5771bda0877d3d7d076fee71ed02"); // 🈶 "A promo code with this name already exists"
         }
 
         const promocode = Promocodes1x.create({
@@ -90,18 +90,18 @@ export const promocodes1x = {
         promocodeName = promocodeName.toLowerCase();
 
         if (!promocodes1x.isActive(promocodeName)) {
-            return player.notify(player.user.LangString("index.9b31196592760059b8ef3a1c8eebd14e"), "error");
+            return player.notify(player.user.LangString("index.9b31196592760059b8ef3a1c8eebd14e"), "error"); // 🈶 "Promo code invalid"
         }
 
         if (!promocodeActivations.has(player.user.account.id)) {
-            return player.notify(player.user.LangString("index.a1753becaf7a2a99522614befcc081ee"), "error");
+            return player.notify(player.user.LangString("index.a1753becaf7a2a99522614befcc081ee"), "error"); // 🈶 "Try again later"
         }
 
         const promocode = promocodesPool.find(promocode => promocode.name === promocodeName && promocode.expiredAt > system.timestamp);
 
         const activatedPromocodes = promocodeActivations.get(player.user.account.id);
         if (activatedPromocodes.some(promocodeActivation => promocodeActivation.promocodeId === promocode.id)) {
-            return player.notify(player.user.LangString("index.c65b4546a89d47cc89664c0a465bedcc"), "error");
+            return player.notify(player.user.LangString("index.c65b4546a89d47cc89664c0a465bedcc"), "error"); // 🈶 "You have already used this promo code"
         }
 
         const bonusesData: BonusData[] = JSON.parse(promocode.bonuses);

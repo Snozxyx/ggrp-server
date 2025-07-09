@@ -95,7 +95,7 @@ export class MoneyChestClass {
         return this.data.id
     }
     get name() {
-        return langStringDefault("money.chest.ff655da93f0453bbb05faf0e971cd6ba") + fractionCfg.getFractionName(this.fraction);
+        return langStringDefault("money.chest.ff655da93f0453bbb05faf0e971cd6ba") + fractionCfg.getFractionName(this.fraction); // 🈶 "The safe with the money"
     }
     save(){
         saveEntity(this.data);
@@ -151,7 +151,7 @@ export class MoneyChestClass {
 
     showLogs(player: PlayerMp){
 
-        Logs.open(player, `money_${this.id}`, player.user.LangString("money.chest.34a6b33eb7ca27a01ed61f423b47b1f5"))
+        Logs.open(player, `money_${this.id}`, player.user.LangString("money.chest.34a6b33eb7ca27a01ed61f423b47b1f5")) // 🈶 "Safe"
 
     }
     addLog(who: PlayerMp, text: string){
@@ -163,8 +163,8 @@ export class MoneyChestClass {
             const user = player.user;
             if (!user) return;
             if (sum < 0) return this.menu(player);
-            if (pay && sum > user.money) return this.menu(player), player.notify(player.user.LangString("money.chest.09b3e4d0cd736ebe9b10549f7ba1870d"), "error");
-            this.addLog(player, langStringDefault("money.chest.7e7c46ece951fab0f8cab90995117478", system.timeStampString(system.timestamp, true), system.numberFormat(sum), pay ? langStringDefault("money.chest.759ab28105241d20770efeeff4c8d0b3") : ''))
+            if (pay && sum > user.money) return this.menu(player), player.notify(player.user.LangString("money.chest.09b3e4d0cd736ebe9b10549f7ba1870d"), "error"); // 🈶 "You do not have that much money"
+            this.addLog(player, langStringDefault("money.chest.7e7c46ece951fab0f8cab90995117478", system.timeStampString(system.timestamp, true), system.numberFormat(sum), pay ? langStringDefault("money.chest.759ab28105241d20770efeeff4c8d0b3") : '')) // 🈶 "from your own pocket"
         }
         this.money += sum;
         if(player && pay) player.user.removeMoney(sum, true, player.user.LangString("money.chest.7a55a947ce9d7ffc5fbe5e14247b2f89", this.id));
@@ -175,7 +175,7 @@ export class MoneyChestClass {
         const user = player.user;
         if (!user) return;
         if (sum < 0) return this.menu(player);
-        if (sum > this.money) return this.menu(player), player.notify(player.user.LangString("money.chest.09d8354df63ac2e3653260ff959163f9"), "error");
+        if (sum > this.money) return this.menu(player), player.notify(player.user.LangString("money.chest.09d8354df63ac2e3653260ff959163f9"), "error"); // 🈶 "There is not enough money in the safe"
         if (this.day_limit){
             if (sum + this.todayTaked > this.day_limit) return player.notify(player.user.LangString("money.chest.de50c9a66ff31fa3ecbe4cfca1bd5dbe", system.numberFormat(this.day_limit), system.numberFormat(this.todayTaked)), 'error')
             this.todayTaked += sum;
@@ -188,17 +188,17 @@ export class MoneyChestClass {
     menu(player: PlayerMp){
         const user = player.user;
         if(!user) return;
-        if (!user.hasPermission('admin:moneychest:access') && user.fraction !== this.fraction) return player.notify(player.user.LangString("money.chest.e36dd7cf74d9b3dbbd1a788b1ef85c51"), "error");
+        if (!user.hasPermission('admin:moneychest:access') && user.fraction !== this.fraction) return player.notify(player.user.LangString("money.chest.e36dd7cf74d9b3dbbd1a788b1ef85c51"), "error"); // 🈶 "You do not have access to this safe"
         const m = menu.new(player, "", player.user.LangString("money.chest.b2ae21dbd58e4f3a7ce2854f82674c63", this.name, this.id));
         m.sprite = "safe"
 
 
-        m.newItem({
-            name: langStringDefault("money.chest.354cc4be38fbe6bd9527892f7d5769d8"),
+        m.newItem({ // 🈶 "Balance"
+            name: langStringDefault("money.chest.354cc4be38fbe6bd9527892f7d5769d8"), // 🈶 "Balance"
             more: `$${system.numberFormat(this.money)}`,
             onpress: () => {
                 if(user.isAdminNow(6)){
-                    menu.input(player, player.user.LangString("money.chest.332acb584530de1adc84f85992b300c5"), 100, 8, 'int').then(sum => {
+                    menu.input(player, player.user.LangString("money.chest.332acb584530de1adc84f85992b300c5"), 100, 8, 'int').then(sum => { // 🈶 "Enter amount"
                         if (typeof sum !== "number" || sum < 0) return this.menu(player)
                         this.money = sum;
                         this.menu(player)
@@ -207,10 +207,10 @@ export class MoneyChestClass {
             }
         })
 
-        m.newItem({
-            name: langStringDefault("money.chest.5e0bb05e20f05eef0b9a39b3805426c6"),
+        m.newItem({ // 🈶 "Deliver cash"
+            name: langStringDefault("money.chest.5e0bb05e20f05eef0b9a39b3805426c6"), // 🈶 "Deliver cash"
             onpress: () => {
-                menu.input(player, player.user.LangString("money.chest.fc49ab726deae614d7f3c99b8189a442"), system.smallestNumber(user.money, 100), 8, 'int').then(sum => {
+                menu.input(player, player.user.LangString("money.chest.fc49ab726deae614d7f3c99b8189a442"), system.smallestNumber(user.money, 100), 8, 'int').then(sum => { // 🈶 "Enter amount"
                     if (typeof sum !== "number" || !sum) return this.menu(player)
                     this.addMoney(player, sum)
                 })
@@ -218,8 +218,8 @@ export class MoneyChestClass {
         })
 
         if(user.grab_money || user.grab_money_shop){
-            m.newItem({
-                name: langStringDefault("money.chest.926d642f8b8e410c4eb2ca08cbda9d4d"),
+            m.newItem({ // 🈶 "Unload the bag of money"
+                name: langStringDefault("money.chest.926d642f8b8e410c4eb2ca08cbda9d4d"), // 🈶 "Unload the bag of money"
                 more: `$${user.grab_money ? system.numberFormat(user.grab_money) :  system.numberFormat(user.grab_money_shop)}`,
                 onpress: () => {
                     if (!user.grab_money && !user.grab_money_shop) return;
@@ -228,93 +228,93 @@ export class MoneyChestClass {
                     this.addMoney(player, fractionCfg.getFraction(this.fraction).gos ? moneyToAdd * 0.15 : moneyToAdd, false)
                     user.grab_money = 0;
                     user.grab_money_shop = 0;
-                    player.notify(player.user.LangString("money.chest.276c3f3f5079e8f020d146e44188d17a"), "success");
+                    player.notify(player.user.LangString("money.chest.276c3f3f5079e8f020d146e44188d17a"), "success"); // 🈶 "You have successfully unloaded a bag of money"
                 }
             })
         }
 
         if (user.isSubLeader || user.hasPermission('admin:moneychest:access')){
-            m.newItem({
-                name: langStringDefault("money.chest.ed44b7e5b8bd8bf39bfbcbcf2a137284"),
+            m.newItem({ // 🈶 "Logs"
+                name: langStringDefault("money.chest.ed44b7e5b8bd8bf39bfbcbcf2a137284"), // 🈶 "Logs"
                 onpress: () => {
                     this.showLogs(player);
                 }
             })
         }
         if (user.isSubLeader || user.hasPermission('admin:moneychest:access')){
-            m.newItem({
-                name: langStringDefault("money.chest.6bedfe09b5542e482e97b93f364ab846"),
+            m.newItem({ // 🈶 "Withdraw cash"
+                name: langStringDefault("money.chest.6bedfe09b5542e482e97b93f364ab846"), // 🈶 "Withdraw cash"
                 onpress: () => {
-                    menu.input(player, langStringDefault("money.chest.f08e0e164d81bd3f666870d7267192ea"), system.smallestNumber(this.money, 100), 8, 'int').then(sum => {
+                    menu.input(player, langStringDefault("money.chest.f08e0e164d81bd3f666870d7267192ea"), system.smallestNumber(this.money, 100), 8, 'int').then(sum => { // 🈶 "Enter amount"
                         if (typeof sum !== "number" || !sum) return this.menu(player)
                         this.removeMoney(player, sum)
                     })
                 }
             })
             if(this.day_limit){
-                m.newItem({
-                    name: langStringDefault("money.chest.7f719e4b392764b05db4f2a16bf60cf0"),
+                m.newItem({ // 🈶 "Limit used"
+                    name: langStringDefault("money.chest.7f719e4b392764b05db4f2a16bf60cf0"), // 🈶 "Limit used"
                     more: `$${system.numberFormat(this.todayTaked)} / $${system.numberFormat(this.day_limit)}`,
-                    desc: langStringDefault("money.chest.d97e2ea64be48a1599002fb1afdcc203")
+                    desc: langStringDefault("money.chest.d97e2ea64be48a1599002fb1afdcc203") // 🈶 "If the limit is exceeded, you will not be able to withdraw any more money from the safe. The limit is valid until the server restarts"
                 })
             }
         }
 
         if (user.hasPermission('admin:moneychest:access')){
-            m.newItem({
-                name: langStringDefault("money.chest.fdbaaebfb0bff678f0a0b55ca3b4124b"),
+            m.newItem({ // 🈶 "Deposit"
+                name: langStringDefault("money.chest.fdbaaebfb0bff678f0a0b55ca3b4124b"), // 🈶 "Deposit"
                 onpress: () => {
-                    menu.input(player, player.user.LangString("money.chest.5831b479ce093233fdded11731895dd1"), this.money, 8, 'int').then(sum => {
+                    menu.input(player, player.user.LangString("money.chest.5831b479ce093233fdded11731895dd1"), this.money, 8, 'int').then(sum => { // 🈶 "Enter balance"
                         if(typeof sum !== "number" || sum < 0) return this.menu(player)
                         
                         this.money = sum;
-                        player.notify(player.user.LangString("money.chest.1480d60d538fdadb7f293922e6d32612"), "success");
+                        player.notify(player.user.LangString("money.chest.1480d60d538fdadb7f293922e6d32612"), "success"); // 🈶 "The new balance is here"
                         this.menu(player)
                     })
                 }
             })
-            m.newItem({
-                name: langStringDefault("money.chest.5c46af2e1ee168a88703ec5b22c1c2b8"),
-                desc: langStringDefault("money.chest.b3e6134b1f97ff3dd474d6fbed1a9f35"),
+            m.newItem({ // 🈶 "Set a daily limit"
+                name: langStringDefault("money.chest.5c46af2e1ee168a88703ec5b22c1c2b8"), // 🈶 "Set a daily limit"
+                desc: langStringDefault("money.chest.b3e6134b1f97ff3dd474d6fbed1a9f35"), // 🈶 "This parameter is responsible for how much money a leader can withdraw in one day. At 0, there is no limit"
                 more: `$${system.numberFormat(this.day_limit)}`,
                 onpress: () => {
-                    menu.input(player, player.user.LangString("money.chest.1bfc891e19c722df33278fa69d430bb8"), this.day_limit, 8, 'int').then(sum => {
+                    menu.input(player, player.user.LangString("money.chest.1bfc891e19c722df33278fa69d430bb8"), this.day_limit, 8, 'int').then(sum => { // 🈶 "Enter a new limit"
                         if(typeof sum !== "number" || sum < 0) return this.menu(player) 
                         this.day_limit = sum;
-                        player.notify(player.user.LangString("money.chest.360c955978f4cada3bbac633d1c9712f"), "success");
+                        player.notify(player.user.LangString("money.chest.360c955978f4cada3bbac633d1c9712f"), "success"); // 🈶 "The new limit has been set"
                         this.menu(player)
                     })
                 }
             })
             if(system.distanceToPos(player.position, this.position) > 10){
-                m.newItem({
-                    name: langStringDefault("money.chest.8b7afcdf2ad3b5eec1e6634641cdb75d"),
+                m.newItem({ // 🈶 "TP instead of safe"
+                    name: langStringDefault("money.chest.8b7afcdf2ad3b5eec1e6634641cdb75d"), // 🈶 "TP instead of safe"
                     onpress: () => {
                         user.teleport(this.position.x, this.position.y, this.position.z, 0, this.dimension)
                     }
                 })
             }
-            m.newItem({
-                name: langStringDefault("money.chest.568353146a2b08c8b8407cf92035e2ce"),
+            m.newItem({ // 🈶 "Bring it to my house"
+                name: langStringDefault("money.chest.568353146a2b08c8b8407cf92035e2ce"), // 🈶 "Bring it to my house"
                 onpress: () => {
-                    menu.accept(player).then(status => {
+                    menu.accept(player).then(status => { // 🈶 "The safe has been successfully relocated"
                         if(!status) return this.menu(player)
                         this.position = new mp.Vector3(player.position.x, player.position.y, player.position.z - 0.98);
-                        setTimeout(() => {
+                        setTimeout(() => { // 🈶 "The safe has been successfully relocated"
                             if(this.dimension !== player.dimension) this.dimension = player.dimension;
                             this.menu(player)
-                            player.notify(player.user.LangString("money.chest.96ef9708c74e885ccdcf782e134103ca"), "success")
+                            player.notify(player.user.LangString("money.chest.96ef9708c74e885ccdcf782e134103ca"), "success") // 🈶 "The safe has been successfully relocated"
                         }, 200);
                     })
                 }
             })
-            m.newItem({
-                name: langStringDefault("money.chest.1baf27bd06fc8b3557b848d116d106ce"),
+            m.newItem({ // 🈶 "Remove the safe"
+                name: langStringDefault("money.chest.1baf27bd06fc8b3557b848d116d106ce"), // 🈶 "Remove the safe"
                 onpress: () => {
-                    menu.accept(player).then(status => {
+                    menu.accept(player).then(status => { // 🈶 "The safe has been successfully removed"
                         if(!status) return this.menu(player)
                         this.delete()
-                        player.notify(player.user.LangString("money.chest.fffab00149444df9908c77a416161061"), "success")
+                        player.notify(player.user.LangString("money.chest.fffab00149444df9908c77a416161061"), "success") // 🈶 "The safe has been successfully removed"
                     })
                 }
             })
@@ -333,7 +333,7 @@ export class MoneyChestClass {
 const adminMenu = (player: PlayerMp) => {
     const user = player.user;
     if (!user) return;
-    const m = menu.new(player, player.user.LangString("money.chest.7f346294e2fd8941715f9eac1fb898b8"), player.user.LangString("money.chest.d6e6d6f523ee4ef8ee5e9b9cccb37997"));
+    const m = menu.new(player, player.user.LangString("money.chest.7f346294e2fd8941715f9eac1fb898b8"), player.user.LangString("money.chest.d6e6d6f523ee4ef8ee5e9b9cccb37997")); // 🈶 "Safes"
 
     MoneyChestClass.pool.forEach(item => {
         m.newItem({
@@ -345,14 +345,14 @@ const adminMenu = (player: PlayerMp) => {
         })
     })
 
-    m.newItem({
-        name: langStringDefault("money.chest.a6a007b229a0ec0d72d78d2aa3aeb91f"),
+    m.newItem({ // 🈶 "New safe"
+        name: langStringDefault("money.chest.a6a007b229a0ec0d72d78d2aa3aeb91f"), // 🈶 "New safe"
         onpress: () => {
-            menu.selectFraction(player).then(fraction => {
+            menu.selectFraction(player).then(fraction => { // 🈶 "A safe has already been created for this faction"
                 if(!fraction) return adminMenu(player)
-                if (MoneyChestClass.getByFraction(fraction)) return player.notify(player.user.LangString("money.chest.d3dedd92ead08dd5dd57b0199af02baa"), "error"), adminMenu(player);
+                if (MoneyChestClass.getByFraction(fraction)) return player.notify(player.user.LangString("money.chest.d3dedd92ead08dd5dd57b0199af02baa"), "error"), adminMenu(player); // 🈶 "A safe has already been created for this faction"
                 MoneyChestClass.create(player, fraction);
-                player.notify(player.user.LangString("money.chest.67dc3033cf203d5ccabb8f41ac397667"), "success");
+                player.notify(player.user.LangString("money.chest.67dc3033cf203d5ccabb8f41ac397667"), "success"); // 🈶 "The safe has been successfully created"
             })
         }
     })

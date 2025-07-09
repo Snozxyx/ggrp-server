@@ -9,7 +9,7 @@ interface Bonuses {
 
 export const promocodeBonuses: Bonuses = {
     types: [
-        { type: "coins", name: langStringDefault("index.beab92315586d6de2ec13aa55bac6e52"), bonus: new CoinsBonus() },
-        { type: "money", name: langStringDefault("index.c907db4e2a556ce2c1eb8a2166ecc4ff"), bonus: new MoneyBonus() }
+        { type: "coins", name: langStringDefault("index.beab92315586d6de2ec13aa55bac6e52"), bonus: new CoinsBonus() }, // 🈶 "Coins"
+        { type: "money", name: langStringDefault("index.c907db4e2a556ce2c1eb8a2166ecc4ff"), bonus: new MoneyBonus() } // 🈶 "Money"
     ]
 }

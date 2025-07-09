@@ -66,11 +66,11 @@ export class Bank extends Component<{}, {
     private getTaxName(cat: taxesCategory): string {
         switch (cat) {
             case "houses":
-                return LangString("components.Bank.Bank.3f2431f39ecd7f09c5ccdaabb1140659")
+                return LangString("components.Bank.Bank.3f2431f39ecd7f09c5ccdaabb1140659") // 🈶 "At Home"
             case "businesses":
-                return LangString("components.Bank.Bank.216c2307f9e9b3019748e32c3e7bf761")
+                return LangString("components.Bank.Bank.216c2307f9e9b3019748e32c3e7bf761") // 🈶 "Business"
             case "warehouse":
-                return LangString("components.Bank.Bank.3bd6344b26cc358cd6dd0d31b75818aa")
+                return LangString("components.Bank.Bank.3bd6344b26cc358cd6dd0d31b75818aa") // 🈶 "Warehouse"
         }
     }
 
@@ -97,28 +97,28 @@ export class Bank extends Component<{}, {
                 houses: [
                     {
                         id: 0,
-                        name: LangString("components.Bank.Bank.54c7eccec1b4bf2bdacf53d835fedc52"),
+                        name: LangString("components.Bank.Bank.54c7eccec1b4bf2bdacf53d835fedc52"), // 🈶 "House Name"
                         address: "3517 W. Gray St. Utica, Pennsylvania 57867",
                         taxAmountLeft: 21000,
                         maxTaxAmount: 30000,
                     },
                     {
                         id: 0,
-                        name: LangString("components.Bank.Bank.06fbfb3df83308336296984ca6e76565"),
+                        name: LangString("components.Bank.Bank.06fbfb3df83308336296984ca6e76565"), // 🈶 "House Name"
                         address: "3517 W. Gray St. Utica, Pennsylvania 57867",
                         taxAmountLeft: 21000,
                         maxTaxAmount: 30000,
                     },
                     {
                         id: 0,
-                        name: LangString("components.Bank.Bank.b2da1caf23cbe5d81eaea2b25f7f1301"),
+                        name: LangString("components.Bank.Bank.b2da1caf23cbe5d81eaea2b25f7f1301"), // 🈶 "House Name"
                         address: "3517 W. Gray St. Utica, Pennsylvania 57867",
                         taxAmountLeft: 21000,
                         maxTaxAmount: 30000,
                     },
                     {
                         id: 0,
-                        name: LangString("components.Bank.Bank.3977955ed9b1ce06ba5e68b9974cf567"),
+                        name: LangString("components.Bank.Bank.3977955ed9b1ce06ba5e68b9974cf567"), // 🈶 "House Name"
                         address: "3517 W. Gray St. Utica, Pennsylvania 57867",
                         taxAmountLeft: 21000,
                         maxTaxAmount: 30000,
@@ -130,7 +130,7 @@ export class Bank extends Component<{}, {
             taxesCat: "houses",
             rates: [
                 {
-                    name: LangString("components.Bank.Bank.6a11f1f1e7fbaf966871689cad742601"),
+                    name: LangString("components.Bank.Bank.6a11f1f1e7fbaf966871689cad742601"), // 🈶 "Debit"
                     amount: 1000,
                     benefits: [
                         "Max. Saldo 10000000",
@@ -139,7 +139,7 @@ export class Bank extends Component<{}, {
                     ]
                 },
                 {
-                    name: LangString("components.Bank.Bank.75773d3476872a32df3d972ec1b78dda"),
+                    name: LangString("components.Bank.Bank.75773d3476872a32df3d972ec1b78dda"), // 🈶 "Gold"
                     amount: 20000,
                     benefits: [
                         "Max. Saldo 100000000",
@@ -360,7 +360,7 @@ export class Bank extends Component<{}, {
                     <img src={exitIcon} alt="#"/>
                 </div>
                 <div className="exit__title">
-                    {LangString("components.Bank.Bank.516438be67be829e6d27f1412933a9ce")}
+                    {LangString("components.Bank.Bank.516438be67be829e6d27f1412933a9ce")} // 🈶 "Close"
                 </div>
             </div>
 
@@ -378,12 +378,12 @@ export class Bank extends Component<{}, {
                         <div className="bank-body-left-content-yourCard">
 
                             <div className="__title">
-                                {LangString("components.Bank.Bank.052e05e1377df80f61ccae8e1455e896")}
+                                {LangString("components.Bank.Bank.052e05e1377df80f61ccae8e1455e896")} // 🈶 "Your Balance"
                             </div>
 
                             <img src={cardIcon} className="bank-body-left-content-yourCard__cardIcon" alt=""/>
 
-                            <span className="bank-body-left-content-yourCard__cardName">{LangString("components.Bank.Bank.c2f09c7b29e5d8ccd704309f1b3f1e69")}</span>
+                            <span className="bank-body-left-content-yourCard__cardName">{LangString("components.Bank.Bank.c2f09c7b29e5d8ccd704309f1b3f1e69")}</span> // 🈶 "Fleeca card"
 
                             <span className="bank-body-left-content-yourCard__cardNumber">
                                 <img src={point} alt=""/>
@@ -399,23 +399,23 @@ export class Bank extends Component<{}, {
 
                         <div className="bank-body-left-content-row">
                             <img src={sharpIcon} alt=""/>
-                            <div className="bank-body-left-content-row__title">{LangString("components.Bank.Bank.41fd4b65e83c83c5630302afb431dd4c")}</div>
+                            <div className="bank-body-left-content-row__title">{LangString("components.Bank.Bank.41fd4b65e83c83c5630302afb431dd4c")}</div> // 🈶 "Account Number"
                             <span>{this.state.accountNumber}</span>
                             <div className="bank-body-left-content-row__hr"/>
                         </div>
 
                         <div className="bank-body-left-content-row">
                             <img src={starIcon} alt=""/>
-                            <div className="bank-body-left-content-row__title">{LangString("components.Bank.Bank.d911f184471b61a75e05269f95169704")}</div>
+                            <div className="bank-body-left-content-row__title">{LangString("components.Bank.Bank.d911f184471b61a75e05269f95169704")}</div> // 🈶 "Tariff"
                             <span>{this.state.rates[this.state.rate].name}</span>
                         </div>
 
                         <div className="bank-body-left-content-footer displayNone">
                             <div className="bank-body-left-content-footer__title">
-                                {LangString("components.Bank.Bank.c23d63021b6fe90ea2f18e218500cae5")}
+                                {LangString("components.Bank.Bank.c23d63021b6fe90ea2f18e218500cae5")} // 🈶 "Corporate Management"
                             </div>
                             <div className="bank-body-left-content-footer__text">
-                                {LangString("components.Bank.Bank.c43cb2a2d99318aaf217ddd3dea096d9")}
+                                {LangString("components.Bank.Bank.c43cb2a2d99318aaf217ddd3dea096d9")} // 🈶 "Percentage for Corporate Services"
                             </div>
                             <div className="bank-body-left-content-footer__input">
                                 <img src={minus} alt=""/>
@@ -435,16 +435,16 @@ export class Bank extends Component<{}, {
                     <div className="bank-body-right-nav">
                         <div className={`${this.state.component === "operations" ? "bank-active" : ""}`}
                              onClick={() => this.setComponent("operations")}>
-                            <span>{LangString("components.Bank.Bank.e2a9dad015853517d6a9babd0420ce9f")}</span></div>
+                            <span>{LangString("components.Bank.Bank.e2a9dad015853517d6a9babd0420ce9f")}</span></div> // 🈶 "Banking"
                         <div className={`${this.state.component === "taxes" ? "bank-active" : ""}`}
                              onClick={() => this.setComponent("taxes")}>
-                            <span>{LangString("components.Bank.Bank.4ee59a9c3673ea0ab6d7d22948aab059")}</span></div>
+                            <span>{LangString("components.Bank.Bank.4ee59a9c3673ea0ab6d7d22948aab059")}</span></div> // 🈶 "Tax Payment"
                         <div className={`${this.state.component === "rate" ? "bank-active" : ""}`}
                              onClick={() => this.setComponent("rate")}>
-                            <span>{LangString("components.Bank.Bank.f5f80e458568dce2554d14348a37aee4")}</span></div>
+                            <span>{LangString("components.Bank.Bank.f5f80e458568dce2554d14348a37aee4")}</span></div> // 🈶 "Change Card Tariff"
                         <div className={`${this.state.component === "settings" ? "bank-active" : ""}`}
                              onClick={() => this.setComponent("settings")}>
-                            <span>{LangString("components.Bank.Bank.6e029a8e3929361e9569bdfbff925739")}</span></div>
+                            <span>{LangString("components.Bank.Bank.6e029a8e3929361e9569bdfbff925739")}</span></div> // 🈶 "Settings and Management"
                     </div>
 
                     <div className={`bank-body-right-content bank-body-right-content0 
@@ -452,10 +452,10 @@ export class Bank extends Component<{}, {
 
                         <div className="bank-body-right-content0__switcher">
                             <div className={`${this.state.isCashOut ? "" : "bank-active"}`}
-                                 onClick={() => this.setIsCashOut(false)}>{LangString("components.Bank.Bank.e542fc89de31563c787b1c504f28d899")}
+                                 onClick={() => this.setIsCashOut(false)}>{LangString("components.Bank.Bank.e542fc89de31563c787b1c504f28d899")} // 🈶 "Account Replenishment"
                             </div>
                             <div className={`${this.state.isCashOut ? "bank-active" : ""}`}
-                                 onClick={() => this.setIsCashOut(true)}>{LangString("components.Bank.Bank.5eef371d852f1fef6e30af3f68a69639")}
+                                 onClick={() => this.setIsCashOut(true)}>{LangString("components.Bank.Bank.5eef371d852f1fef6e30af3f68a69639")} // 🈶 "Withdrawal"
                             </div>
                         </div>
 
@@ -467,7 +467,7 @@ export class Bank extends Component<{}, {
                             </div>
 
                             <div className="bank-body-right-content0-window__title">
-                                {LangString("components.Bank.Bank.f87b26323bd7e1abd8e4db43e18baa91")}
+                                {LangString("components.Bank.Bank.f87b26323bd7e1abd8e4db43e18baa91")} // 🈶 "Enter Amount"
                             </div>
 
                             <div className="bank-body-right-content0-window-input">
@@ -475,24 +475,26 @@ export class Bank extends Component<{}, {
                                 <div/>
                                 <input type="number" ref={this.state.refOperationAmount}
                                        onChange={() => this.onChangeOperation(true)}/>
-                                {this.state.showMax && <p>{LangString("components.Bank.Bank.4ab27f7290cf35ae855beb49b73386bf")} {this.maxAmount.toString().replace(/\B(?<!\.\d*)(?=(\d{3})+(?!\d))/g, " ")}</p>}
+                                {this.state.showMax && <p>{LangString("components.Bank.Bank.4ab27f7290cf35ae855beb49b73386bf")} {this.maxAmount.toString().replace(/\B(?<!\.\d*)(?=(\d{3})+(?!\d))/g, " ")}</p>} // 🈶 "Maximum Amount
+                                    $"
                             </div>
 
                             <div className="bank-body-right-content0-window-commission">
                                 <div>
-                                    {LangString("components.Bank.Bank.c43bb43cdad680949391c821b1ae798e")}{this.state.isCashOut ? REMOVAL_BANK_MONEY_PERCENT : 0}{LangString("components.Bank.Bank.ca53bf52629b4cbf4e2276b6c8e576e1")} <span>$
+                                    {LangString("components.Bank.Bank.c43bb43cdad680949391c821b1ae798e")}{this.state.isCashOut ? REMOVAL_BANK_MONEY_PERCENT : 0}{LangString("components.Bank.Bank.ca53bf52629b4cbf4e2276b6c8e576e1")} <span>$ // 🈶 "Commission
+                                    ("
                                     {this.state.isCashOut
                                         ? this.state.commission.toString().replace(/\B(?<!\.\d*)(?=(\d{3})+(?!\d))/g, " ") : 0}</span>
                                 </div>
                                 <div>
-                                    {LangString("components.Bank.Bank.55803a7ed842c6e9efa951b848dc0cbc")} <span>$ {this.state.totalAmount.toString().replace(/\B(?<!\.\d*)(?=(\d{3})+(?!\d))/g, " ")}</span>
+                                    {LangString("components.Bank.Bank.55803a7ed842c6e9efa951b848dc0cbc")} <span>$ {this.state.totalAmount.toString().replace(/\B(?<!\.\d*)(?=(\d{3})+(?!\d))/g, " ")}</span> // 🈶 "Bottom Line"
                                 </div>
                             </div>
 
                         </div>
 
                         <div className="bank-body-right-content0-pinTitle">
-                            {LangString("components.Bank.Bank.8dd293222868655047f80dafdb6f8b38")}
+                            {LangString("components.Bank.Bank.8dd293222868655047f80dafdb6f8b38")} // 🈶 "Enter PIN Code"
                         </div>
 
                         <div className="bank-body-right-content0-pin">
@@ -508,7 +510,7 @@ export class Bank extends Component<{}, {
                                             : CustomEvent.triggerServer("bank:deposit", this.state.bankId, this.state.totalAmount)
                                 }}
                             >
-                                {this.state.isCashOut ? LangString("components.Bank.Bank.3269d388b7f1471fde715a6d7875dae6") : LangString("components.Bank.Bank.168b60be60fdecce2992b051e065e569")}
+                                {this.state.isCashOut ? LangString("components.Bank.Bank.3269d388b7f1471fde715a6d7875dae6") : LangString("components.Bank.Bank.168b60be60fdecce2992b051e065e569")} // 🈶 "REMOVE"
                             </div>
                         </div>
 
@@ -523,8 +525,8 @@ export class Bank extends Component<{}, {
                                 className={`bank-body-right-content1-nav-block ${this.state.taxesCat === "houses" ? "bank-active" : ""}`}
                                 onClick={() => this.setTaxesCat("houses")}>
                                 <img src={houseIcon} alt=""/>
-                                <span>{LangString("components.Bank.Bank.e6fb7d1f72854dbb25470f6cad86e88c")}</span>
-                                <div>{LangString("components.Bank.Bank.e44a551e6f2c0dc8425b327349678adc")}
+                                <span>{LangString("components.Bank.Bank.e6fb7d1f72854dbb25470f6cad86e88c")}</span> // 🈶 "At Home"
+                                <div>{LangString("components.Bank.Bank.e44a551e6f2c0dc8425b327349678adc")} // 🈶 "Total"
                                     <p>$ {this.getTotalAmountForCat("houses").toString().replace(/\B(?<!\.\d*)(?=(\d{3})+(?!\d))/g, " ")}</p>
                                 </div>
                             </div>
@@ -532,8 +534,8 @@ export class Bank extends Component<{}, {
                                 className={`bank-body-right-content1-nav-block ${this.state.taxesCat === "businesses" ? "bank-active" : ""}`}
                                 onClick={() => this.setTaxesCat("businesses")}>
                                 <img src={businessIcon} alt=""/>
-                                <span>{LangString("components.Bank.Bank.82c057dbb77bc46434b6bc5161971e30")}</span>
-                                <div>{LangString("components.Bank.Bank.8c69458cd571e6cf8458c466f6275b5a")}
+                                <span>{LangString("components.Bank.Bank.82c057dbb77bc46434b6bc5161971e30")}</span> // 🈶 "Business"
+                                <div>{LangString("components.Bank.Bank.8c69458cd571e6cf8458c466f6275b5a")} // 🈶 "Total"
                                     <p>$ {this.getTotalAmountForCat("businesses").toString().replace(/\B(?<!\.\d*)(?=(\d{3})+(?!\d))/g, " ")}</p>
                                 </div>
                             </div>
@@ -541,8 +543,8 @@ export class Bank extends Component<{}, {
                                 className={`bank-body-right-content1-nav-block ${this.state.taxesCat === "warehouse" ? "bank-active" : ""}`}
                                 onClick={() => this.setTaxesCat("warehouse")}>
                                 <img src={businessIcon} alt=""/>
-                                <span>{LangString("components.Bank.Bank.b49bd52e8c97f14a02f427612169d1e7")}</span>
-                                <div>{LangString("components.Bank.Bank.42bec42113da9a1621fe9774b09ece08")}
+                                <span>{LangString("components.Bank.Bank.b49bd52e8c97f14a02f427612169d1e7")}</span> // 🈶 "Warehouse"
+                                <div>{LangString("components.Bank.Bank.42bec42113da9a1621fe9774b09ece08")} // 🈶 "Total"
                                     <p>$ {this.getTotalAmountForCat("warehouse").toString().replace(/\B(?<!\.\d*)(?=(\d{3})+(?!\d))/g, " ")}</p>
                                 </div>
                             </div>
@@ -552,13 +554,14 @@ export class Bank extends Component<{}, {
                             {this.getTaxName(this.state.taxesCat)}
                             <div className="bank-body-right-content1-title__button"
                                  onClick={() => this.payAllTaxesForCat()}>
-                                {LangString("components.Bank.Bank.889dfdf081caa201ea621eed33d420ec")} <span>$ {this.getTotalAmountForCat(this.state.taxesCat).toString().replace(/\B(?<!\.\d*)(?=(\d{3})+(?!\d))/g, " ")}</span>
+                                {LangString("components.Bank.Bank.889dfdf081caa201ea621eed33d420ec")} <span>$ {this.getTotalAmountForCat(this.state.taxesCat).toString().replace(/\B(?<!\.\d*)(?=(\d{3})+(?!\d))/g, " ")}</span> // 🈶 "Pay All
+                                for"
                             </div>
                         </div>
 
                         <div className="bank-body-right-content1-scroll">
                             {
-                                this.state.taxes[this.state.taxesCat].map((el, key) => {
+                                this.state.taxes[this.state.taxesCat].map((el, key) => { // 🈶 "Pay"
                                     const bottomTitle: string = el.address ? el.address : el.numberPlate;
 
                                     return <div className="bank-body-right-content1-scroll-block" key={key}>
@@ -569,7 +572,7 @@ export class Bank extends Component<{}, {
                                         </div>
                                         <div className="bank-body-right-content1-scroll-block__right">
                                             <span>$ {(el.maxTaxAmount - el.taxAmountLeft < 0 ? 0 : el.maxTaxAmount - el.taxAmountLeft).toString().replace(/\B(?<!\.\d*)(?=(\d{3})+(?!\d))/g, " ")}</span>
-                                            <div onClick={() => this.payForItem(el.id)}>{LangString("components.Bank.Bank.8bd174e83c38330afe1fd1a0547fa464")}</div>
+                                            <div onClick={() => this.payForItem(el.id)}>{LangString("components.Bank.Bank.8bd174e83c38330afe1fd1a0547fa464")}</div> // 🈶 "Pay"
                                         </div>
                                     </div>
                                 })
@@ -607,7 +610,7 @@ export class Bank extends Component<{}, {
 
                         <div className="bank-body-right-content2-cardInfo">
                             <div className="bank-body-right-content2-cardInfo__title">
-                                {this.state.rates[this.state.chooseRate].name} {LangString("components.Bank.Bank.77d4938bedb1999f01ffcc28dc1a2909")}
+                                {this.state.rates[this.state.chooseRate].name} {LangString("components.Bank.Bank.77d4938bedb1999f01ffcc28dc1a2909")} // 🈶 "Card"
                                 {/*  Premium, VIP  */}
                             </div>
                             <div className="bank-body-right-content2-cardInfo__li">
@@ -621,7 +624,7 @@ export class Bank extends Component<{}, {
                                 <span>$ {this.state.rates[this.state.chooseRate].amount.toString().replace(/\B(?<!\.\d*)(?=(\d{3})+(?!\d))/g, " ")}</span>
                                 <div onClick={() => this.changeRate()}
                                      className={`${this.state.chooseRate <= this.state.rate ? "bank-active" : ""}`}>
-                                    {this.state.chooseRate === this.state.rate ? LangString("components.Bank.Bank.e3a27f8e76c0bc0e89efe3367feade1e") : this.state.chooseRate > this.state.rate ? LangString("components.Bank.Bank.a26ad22879455981a6a447a3ce1301f5") : LangString("components.Bank.Bank.80cedcb60f6a0588f1723a23d772d6d9")}
+                                    {this.state.chooseRate === this.state.rate ? LangString("components.Bank.Bank.e3a27f8e76c0bc0e89efe3367feade1e") : this.state.chooseRate > this.state.rate ? LangString("components.Bank.Bank.a26ad22879455981a6a447a3ce1301f5") : LangString("components.Bank.Bank.80cedcb60f6a0588f1723a23d772d6d9")} // 🈶 "Your Tariff"
                                 </div>
                             </div>
                         </div>
@@ -633,13 +636,13 @@ export class Bank extends Component<{}, {
 
                         <div className="bank-body-right-content3-buttons">
                             <div className={`${this.state.settingsComponent === "changeCode" ? "bank-active" : ""}`}
-                                 onClick={() => this.setSettingsComponent("changeCode")}>{LangString("components.Bank.Bank.a30220aca6c89dadd90e6ed43f341fd3")}
+                                 onClick={() => this.setSettingsComponent("changeCode")}>{LangString("components.Bank.Bank.a30220aca6c89dadd90e6ed43f341fd3")} // 🈶 "Change PIN Code"
                             </div>
                             <div className={`${this.state.settingsComponent === "orderCard" ? "bank-active" : ""}`}
-                                 onClick={() => this.setSettingsComponent("orderCard")}>{LangString("components.Bank.Bank.bd0f85197002c1a9d2a5399547a54902")}
+                                 onClick={() => this.setSettingsComponent("orderCard")}>{LangString("components.Bank.Bank.bd0f85197002c1a9d2a5399547a54902")} // 🈶 "Reissue Card"
                             </div>
                             <div className={`${this.state.settingsComponent === "closeAccount" ? "bank-active" : ""}`}
-                                 onClick={() => this.setSettingsComponent("closeAccount")}>{LangString("components.Bank.Bank.d69b6d0782efef7162f7c886913a7212")}
+                                 onClick={() => this.setSettingsComponent("closeAccount")}>{LangString("components.Bank.Bank.d69b6d0782efef7162f7c886913a7212")} // 🈶 "Close Account"
                             </div>
                         </div>
 
@@ -648,40 +651,40 @@ export class Bank extends Component<{}, {
                         {this.state.settingsComponent === "changeCode" &&
                         <div className={"bank-body-right-content3-content "}>
                             <div className="bank-body-right-content3-content__title">
-                                {LangString("components.Bank.Bank.912dd0651041a4d8f22001242a5e56c0")}
+                                {LangString("components.Bank.Bank.912dd0651041a4d8f22001242a5e56c0")} // 🈶 "Change PIN Code"
                             </div>
                             <div className="bank-body-right-content3-content__descriptionBig">
-                                {LangString("components.Bank.Bank.78457f57197276d2845b1f1a4f568dd8")}
+                                {LangString("components.Bank.Bank.78457f57197276d2845b1f1a4f568dd8")} // 🈶 "Enter Old PIN Code"
                             </div>
                             <input type="password" placeholder="••••" ref={this.state.refOldCode}
                                    onChange={() => this.onChangeCode(true)}/>
                             <div className="bank-body-right-content3-content__descriptionBig">
-                                {LangString("components.Bank.Bank.8dc67b95727180831c5c28568d4bc4e8")}
+                                {LangString("components.Bank.Bank.8dc67b95727180831c5c28568d4bc4e8")} // 🈶 "Enter New PIN Code"
                             </div>
                             <input type="number" placeholder="••••" ref={this.state.refNewCode}
                                    onChange={() => this.onChangeCode(false)}/>
                             <div className="bank-body-right-content3-content__buttonBig"
                                  onClick={() => this.onClickChangeCode()}>
-                                {LangString("components.Bank.Bank.cecaa0aea97f5698dc78ef17a1cad25f")}
+                                {LangString("components.Bank.Bank.cecaa0aea97f5698dc78ef17a1cad25f")} // 🈶 "CHANGE"
                             </div>
                         </div>}
 
                         {this.state.settingsComponent === "orderCard" &&
                         <div className={"bank-body-right-content3-content"}>
                             <div className="bank-body-right-content3-content__title">
-                                {LangString("components.Bank.Bank.9b9ad99e70c0cbba8a8cbeae649c1b32")}
+                                {LangString("components.Bank.Bank.9b9ad99e70c0cbba8a8cbeae649c1b32")} // 🈶 "Reissue Card"
                             </div>
                             <div className="bank-body-right-content3-content__description">
-                                {LangString("components.Bank.Bank.894662f5508dcde2670de63715305b49")}
+                                {LangString("components.Bank.Bank.894662f5508dcde2670de63715305b49")} // 🈶 "Enter PIN Code to Reissue Card"
                             </div>
                             <input type="password" placeholder="••••" ref={this.state.refChangePin}
                                    onChange={() => this.onChangeCode(true)}/>
                             <div className="bank-body-right-content3-content__price">
-                                <span>{LangString("components.Bank.Bank.0610da5a727f6c1b456a0b4239b0c899")}</span>
+                                <span>{LangString("components.Bank.Bank.0610da5a727f6c1b456a0b4239b0c899")}</span> // 🈶 "Cost"
                                 <p>$ {systemUtil.numberFormat(newBankCardCost)}</p>
                                 <div className="bank-body-right-content3-content__button"
                                      onClick={() => this.orderCard()}>
-                                    {LangString("components.Bank.Bank.388fc88e69da512c58b5c756d91b6712")}
+                                    {LangString("components.Bank.Bank.388fc88e69da512c58b5c756d91b6712")} // 🈶 "REPEAT"
                                 </div>
                             </div>
                         </div>}
@@ -689,14 +692,16 @@ export class Bank extends Component<{}, {
                         {this.state.settingsComponent === "closeAccount" &&
                         <div className={"bank-body-right-content3-content"}>
                             <div className="bank-body-right-content3-content__title">
-                                {LangString("components.Bank.Bank.516aa8f7917095a6670e8e37b1c7c058")}
+                                {LangString("components.Bank.Bank.516aa8f7917095a6670e8e37b1c7c058")} // 🈶 "Close Account"
                             </div>
                             <div className="bank-body-right-content3-content__description">
-                                {LangString("components.Bank.Bank.6ca10189cbf7475e56cc3d9824b9c63d")}
+                                {LangString("components.Bank.Bank.6ca10189cbf7475e56cc3d9824b9c63d")} // 🈶 "Once your account is closed, your card will be blocked. All balances on the card
+                                will be converted to cash. Once the account is closed, the card number
+                                cannot be retrieved."
                             </div>
                             <div className="bank-body-right-content3-content__button"
                                  onClick={() => this.closeAccount()}>
-                                {LangString("components.Bank.Bank.8a89e6e6c613dd25ce695021f6da133c")}
+                                {LangString("components.Bank.Bank.8a89e6e6c613dd25ce695021f6da133c")} // 🈶 "CLOSE"
                             </div>
                         </div>}
 

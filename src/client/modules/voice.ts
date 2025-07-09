@@ -13,22 +13,22 @@ import {
 } from "../../shared/megaphone";
 
 
-mp.events.add("saveVoiceSettings", (params: string) => {
+mp.events.add("saveVoiceSettings", (params: string) => { // 🈶 "Voice chat settings are being saved"
     const cfg:[number, number, number] = JSON.parse(params);
     if (mp.storage.data.voiceSettings[0] != cfg[0]) {
         CustomEvent.triggerServer("setMicrophoneVolume", mp.storage.data.voiceSettings[0])
     }
     mp.storage.data.voiceSettings = cfg
-    user.notify(LangString("voice.191309fc6ed187c321dee2bbbb6292c6"), "success");
+    user.notify(LangString("voice.191309fc6ed187c321dee2bbbb6292c6"), "success"); // 🈶 "Voice chat settings are being saved"
     setTimeout(() => {
         voiceConfig()
     }, 100)
 })
 
 
-CustomEvent.register("vreload", () => {
+CustomEvent.register("vreload", () => { // 🈶 "Voice chat has been reinstated"
     mp.voiceChat.cleanupAndReload(true, true, true)
-    user.notify(LangString("voice.b3258829b193f4ab0e4d32814a9d6c11"), "success");
+    user.notify(LangString("voice.b3258829b193f4ab0e4d32814a9d6c11"), "success"); // 🈶 "Voice chat has been reinstated"
 })
 
 
@@ -140,13 +140,13 @@ setInterval(() => {
 
 
 export function restartVoice() {
-    if (block) return mp.game.ui.notifications.show(LangString("voice.4165a295ba1c93490cf67d51a21fc3b8"));
+    if (block) return mp.game.ui.notifications.show(LangString("voice.4165a295ba1c93490cf67d51a21fc3b8")); // 🈶 "~r~You can`t restart voice chat so often"
     block = true;
     setTimeout(() => {
         block = false;
     }, 10000)
     mp.voiceChat.cleanupAndReload(true, true, true);
-    mp.game.ui.notifications.show(LangString("voice.558cac1a710e8da5e3769423efcbf143"));
+    mp.game.ui.notifications.show(LangString("voice.558cac1a710e8da5e3769423efcbf143")); // 🈶 "~g~Voice chat has been reinstated"
 }
 
 function removeWorldVoice(nplayer: PlayerMp | number, disconnect = true, triggerServer = true) {

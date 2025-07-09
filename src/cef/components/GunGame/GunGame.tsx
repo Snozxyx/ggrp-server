@@ -57,29 +57,29 @@ export class GunGame extends Component<{}, {
     refKillsForEnd: React.RefObject<any>
 }> {
     description: any = {
-        "deathmatch": LangString("components.GunGame.GunGame.0c2b33ff100811d2e3991fcd0e0b470b"),
-        "gungame": LangString("components.GunGame.GunGame.c7a9f01882579252c47a86e4b82c4bd7"),
-        "teamfight": LangString("components.GunGame.GunGame.54fdff0b1beb5b57b0ee68145e0e8636")
+        "deathmatch": LangString("components.GunGame.GunGame.0c2b33ff100811d2e3991fcd0e0b470b"), // 🈶 "A fight to the death where the main goal is to eliminate all opponents."
+        "gungame": LangString("components.GunGame.GunGame.c7a9f01882579252c47a86e4b82c4bd7"), // 🈶 "An interesting mode where you can not only have fun but also train your shooting skills."
+        "teamfight": LangString("components.GunGame.GunGame.54fdff0b1beb5b57b0ee68145e0e8636") // 🈶 "A mode where you can fight against the opposing team with your team."
     }
 
     places: any = [
         {
-            name: LangString("components.GunGame.GunGame.72b5e2a2d3c0053b81bb7f07defa41ef"),
+            name: LangString("components.GunGame.GunGame.72b5e2a2d3c0053b81bb7f07defa41ef"), // 🈶 "Altruist Camp"
             imgPlace: imgPlaces["lager"],
             imgLocation: imgLocations["lager"]
         },
         {
-            name: LangString("components.GunGame.GunGame.d86f17a4de154fefa44d04d79a23632d"),
+            name: LangString("components.GunGame.GunGame.d86f17a4de154fefa44d04d79a23632d"), // 🈶 "Aircraft Dump"
             imgPlace: imgPlaces["svalka"],
             imgLocation: imgLocations["svalka"]
         },
         {
-            name: LangString("components.GunGame.GunGame.f3ee9f88b902c4838c5cd2f52db92b47"),
+            name: LangString("components.GunGame.GunGame.f3ee9f88b902c4838c5cd2f52db92b47"), // 🈶 "Bars in Sandy Shores"
             imgPlace: imgPlaces["baraki"],
             imgLocation: imgLocations["baraki"]
         },
         {
-            name: LangString("components.GunGame.GunGame.29d7f7a84369a4c6a22d728fba5b427d"),
+            name: LangString("components.GunGame.GunGame.29d7f7a84369a4c6a22d728fba5b427d"), // 🈶 "Fountain (Quick Map)"
             imgPlace: imgPlaces["fontan"],
             imgLocation: imgLocations["fontan"]
         }
@@ -92,21 +92,21 @@ export class GunGame extends Component<{}, {
         name: string,
         img: string
     }[] = [
-        {weapon: "weapon_machinepistol", name: LangString("components.GunGame.GunGame.a180418d9f2be50e80bc00fe796a70c8"), img: "item"},
-        {weapon: "weapon_combatpdw", name: LangString("components.GunGame.GunGame.3112bd01c9c5d9a908454a23f5a10c15"), img: "item"},
-        {weapon: "weapon_smg", name: LangString("components.GunGame.GunGame.c80e7c193cd39e793bebc6e91506b444"), img: "item"},
-        {weapon: "weapon_musket", name: LangString("components.GunGame.GunGame.c3cd64e3fd3dc06eaca1d13bd88f6b09"), img: "item"},
-        {weapon: "weapon_dbshotgun", name: LangString("components.GunGame.GunGame.c0ad26fbe8c4d49b67f298a32b122290"), img: "item"},
-        {weapon: "weapon_heavyshotgun", name: LangString("components.GunGame.GunGame.b743ab4d983dd15938a5b8fb2aed6ec6"), img: "item"},
-        {weapon: "weapon_bullpuprifle_mk2", name: LangString("components.GunGame.GunGame.6eb0575855aad46270de9869594e5252"), img: "item"},
-        {weapon: "weapon_militaryrifle", name: LangString("components.GunGame.GunGame.2905c782c330925eaea3b2b05cb9b4c7"), img: "item"},
-        {weapon: "weapon_carbinerifle", name: LangString("components.GunGame.GunGame.a056efe185b18ddf831a513c5baa476d"), img: "item"},
-        {weapon: "weapon_assaultrifle_mk2", name: LangString("components.GunGame.GunGame.2b34e3b2590bba6e3958f970a1bc07b4"), img: "item"},
-        {weapon: "weapon_sniperrifle", name: LangString("components.GunGame.GunGame.eeb4c7bc71804b8eab87bcc4b3e1119d"), img: "item"},
-        {weapon: "weapon_mg", name: LangString("components.GunGame.GunGame.8b84000a984992e3ed65e4a6531b008d"), img: "item"},
-        {weapon: "weapon_combatmg_mk2", name: LangString("components.GunGame.GunGame.0b11ec762e04676f2acc93345b0f1850"), img: "item"},
-        {weapon: "weapon_pistol50", name: LangString("components.GunGame.GunGame.1dadadbed43dc161240aced93c688d0d"), img: "item"},
-        {weapon: "weapon_revolver", name: LangString("components.GunGame.GunGame.a4bdfdf802a11a0e03f3b68f5078afe3"), img: "item"},
+        {weapon: "weapon_machinepistol", name: LangString("components.GunGame.GunGame.a180418d9f2be50e80bc00fe796a70c8"), img: "item"}, // 🈶 "Machine Pistol"
+        {weapon: "weapon_combatpdw", name: LangString("components.GunGame.GunGame.3112bd01c9c5d9a908454a23f5a10c15"), img: "item"}, // 🈶 "Combat PDW"
+        {weapon: "weapon_smg", name: LangString("components.GunGame.GunGame.c80e7c193cd39e793bebc6e91506b444"), img: "item"}, // 🈶 "MP5K"
+        {weapon: "weapon_musket", name: LangString("components.GunGame.GunGame.c3cd64e3fd3dc06eaca1d13bd88f6b09"), img: "item"}, // 🈶 "Musket"
+        {weapon: "weapon_dbshotgun", name: LangString("components.GunGame.GunGame.c0ad26fbe8c4d49b67f298a32b122290"), img: "item"}, // 🈶 "Double Barrel Shotgun"
+        {weapon: "weapon_heavyshotgun", name: LangString("components.GunGame.GunGame.b743ab4d983dd15938a5b8fb2aed6ec6"), img: "item"}, // 🈶 "Saiga"
+        {weapon: "weapon_bullpuprifle_mk2", name: LangString("components.GunGame.GunGame.6eb0575855aad46270de9869594e5252"), img: "item"}, // 🈶 "Bullpup Rifle Mk II"
+        {weapon: "weapon_militaryrifle", name: LangString("components.GunGame.GunGame.2905c782c330925eaea3b2b05cb9b4c7"), img: "item"}, // 🈶 "Military Rifle"
+        {weapon: "weapon_carbinerifle", name: LangString("components.GunGame.GunGame.a056efe185b18ddf831a513c5baa476d"), img: "item"}, // 🈶 "HK-416"
+        {weapon: "weapon_assaultrifle_mk2", name: LangString("components.GunGame.GunGame.2b34e3b2590bba6e3958f970a1bc07b4"), img: "item"}, // 🈶 "Assault Rifle Mk II"
+        {weapon: "weapon_sniperrifle", name: LangString("components.GunGame.GunGame.eeb4c7bc71804b8eab87bcc4b3e1119d"), img: "item"}, // 🈶 "Sniper Rifle"
+        {weapon: "weapon_mg", name: LangString("components.GunGame.GunGame.8b84000a984992e3ed65e4a6531b008d"), img: "item"}, // 🈶 "Pecheneg"
+        {weapon: "weapon_combatmg_mk2", name: LangString("components.GunGame.GunGame.0b11ec762e04676f2acc93345b0f1850"), img: "item"}, // 🈶 "Combat MG Mk II"
+        {weapon: "weapon_pistol50", name: LangString("components.GunGame.GunGame.1dadadbed43dc161240aced93c688d0d"), img: "item"}, // 🈶 "Pistol .50"
+        {weapon: "weapon_revolver", name: LangString("components.GunGame.GunGame.a4bdfdf802a11a0e03f3b68f5078afe3"), img: "item"}, // 🈶 "Revolver"
     ]
 
     mapTypeToMode: Map<sessionType, number> = new Map<sessionType, number>([
@@ -123,7 +123,7 @@ export class GunGame extends Component<{}, {
             sessions: [
                 {
                     id: 228,
-                    name: LangString("components.GunGame.GunGame.1af44239306c5b6a29702c3cdfe960c7"),
+                    name: LangString("components.GunGame.GunGame.1af44239306c5b6a29702c3cdfe960c7"), // 🈶 "Room #1"
                     type: "deathmatch",
                     place: 0,
                     btnType: "connect",
@@ -232,7 +232,7 @@ export class GunGame extends Component<{}, {
             useArmour = this.state.useArmour,
             reborn = this.state.rebornAfterDeath
 
-        if (!name) return CEF.alert.setAlert("error", LangString("components.GunGame.GunGame.23fae16c43c8f6b0c3760c8320747e3c"))
+        if (!name) return CEF.alert.setAlert("error", LangString("components.GunGame.GunGame.23fae16c43c8f6b0c3760c8320747e3c")) // 🈶 "Enter the name"
         if (type === "deathmatch") {
             const selectedGun = this.state.selectedGun;
         }
@@ -240,7 +240,7 @@ export class GunGame extends Component<{}, {
         const killsForEnd = this.state.refKillsForEnd.current.value;
 
         if (killsForEnd < 5 || killsForEnd > 100) {
-            return CEF.alert.setAlert("error", LangString("components.GunGame.GunGame.5fb11cf9050adfbacffcc708263d5f6c"))
+            return CEF.alert.setAlert("error", LangString("components.GunGame.GunGame.5fb11cf9050adfbacffcc708263d5f6c")) // 🈶 "The number of kills is incorrect"
         }
         
         if (price > 50000) 
@@ -321,14 +321,14 @@ export class GunGame extends Component<{}, {
                         this.state.refPassInput.current.value = "";
                     }}>
                         <div className="exit__icon"><img src={backIcon} alt="#"/></div>
-                        <div className="exit__title">{LangString("components.GunGame.GunGame.e7709464d4d6056418a4b607af7372bb")}</div>
+                        <div className="exit__title">{LangString("components.GunGame.GunGame.e7709464d4d6056418a4b607af7372bb")}</div> // 🈶 "Back"
                     </div>
 
                     <img src={bigRevolver} className="gunGame-password__bigRevolver" alt=""/>
                     <img src={bigRevolverBlur} className="gunGame-password__bigRevolverBlur" alt=""/>
 
                     <div className="gunGame-password__title">
-                        {LangString("components.GunGame.GunGame.860482dbc749e896a8e8a227902e152f")}
+                        {LangString("components.GunGame.GunGame.860482dbc749e896a8e8a227902e152f")} // 🈶 "Enter the lobby"
                         <div>{this.state.selectedSessionName}</div>
                     </div>
 
@@ -337,7 +337,7 @@ export class GunGame extends Component<{}, {
                         <div className="gunGame-password-content-row">
                             <input spellCheck="false" type="password" ref={this.state.refPassInput}
                                    onChange={() => this.changePasswordInput()}/>
-                            <div className="gunGame-password-content-row__placeholder">{LangString("components.GunGame.GunGame.d6487ee2231f341792f6d761f0d40494")}</div>
+                            <div className="gunGame-password-content-row__placeholder">{LangString("components.GunGame.GunGame.d6487ee2231f341792f6d761f0d40494")}</div> // 🈶 "Room password"
                         </div>
 
                         <div className="gunGame-password-content-buttons">
@@ -366,7 +366,7 @@ export class GunGame extends Component<{}, {
 
                 {this.state.component === "select" && <div className="exit" onClick={() => this.close()}>
                     <div className="exit__icon"><img src={closeIcon} alt="#"/></div>
-                    <div className="exit__title">{LangString("components.GunGame.GunGame.523203eccaca2ba3a3857529068206a4")}</div>
+                    <div className="exit__title">{LangString("components.GunGame.GunGame.523203eccaca2ba3a3857529068206a4")}</div> // 🈶 "Close"
                 </div>}
 
 
@@ -380,20 +380,20 @@ export class GunGame extends Component<{}, {
 
                     <div className="gunGame-matchList-body-head">
                         <div className="gunGame-matchList-body-head__title">
-                            {LangString("components.GunGame.GunGame.536173624f20ed46cdf575a23282f317")}
-                            <span>{LangString("components.GunGame.GunGame.43b9c5fa324ca80790ecb9f862c1f489")}</span>
+                            {LangString("components.GunGame.GunGame.536173624f20ed46cdf575a23282f317")} // 🈶 "GunGame"
+                            <span>{LangString("components.GunGame.GunGame.43b9c5fa324ca80790ecb9f862c1f489")}</span> // 🈶 "Active sessions"
                         </div>
                         <div className="gunGame-matchList-body-head__button"
                              onClick={() => this.setComponent("create")}>
                             <img src={fire} alt=""/>
-                            {LangString("components.GunGame.GunGame.60fda112fea268c01f1b4608fa897c5e")}
+                            {LangString("components.GunGame.GunGame.60fda112fea268c01f1b4608fa897c5e")} // 🈶 "Create a game"
                         </div>
                     </div>
 
                     <div className="gunGame-matchList-body-content">
 
                         {
-                            this.state.sessions.map((el, key) => {
+                            this.state.sessions.map((el, key) => { // 🈶 "DEATHMATCH"
 
                                 return <div
                                     className={`gunGame-matchList-body-content-block
@@ -429,9 +429,9 @@ export class GunGame extends Component<{}, {
                                                 <img src={gungame} alt="" className="gunGame-gungame"/>
                                                 <img src={randomgun} alt="" className=" gunGame-randomgun"/>
 
-                                                <p className="gunGame-deathmatch">{LangString("components.GunGame.GunGame.efe15bbbb67bf1c4bb21424a40cc230f")}</p>
-                                                <p className="gunGame-gungame">{LangString("components.GunGame.GunGame.55b70d95921dd969d85febe07c488e17")}</p>
-                                                <p className="gunGame-randomgun">{LangString("components.GunGame.GunGame.d59a597d09f20947cc9003d322675b29")}</p>
+                                                <p className="gunGame-deathmatch">{LangString("components.GunGame.GunGame.efe15bbbb67bf1c4bb21424a40cc230f")}</p> // 🈶 "DEATHMATCH"
+                                                <p className="gunGame-gungame">{LangString("components.GunGame.GunGame.55b70d95921dd969d85febe07c488e17")}</p> // 🈶 "GUNGAME"
+                                                <p className="gunGame-randomgun">{LangString("components.GunGame.GunGame.d59a597d09f20947cc9003d322675b29")}</p> // 🈶 "TEAM FIGHT"
 
                                                 <span
                                                     className="gunGame-matchList-body-content-block-right-row__mode__help">
@@ -474,13 +474,13 @@ export class GunGame extends Component<{}, {
                                                 <img src={closeIcon}
                                                      className="gunGame-button__connect gunGame-button__cancel" alt=""/>
                                                 <img src={fire} className="gunGame-button__create" alt=""/>
-                                                <div className="gunGame__cancel">{LangString("components.GunGame.GunGame.2a4f45b9560b175da14a0ece8817c94b")}</div>
-                                                <div className="gunGame__connect">{LangString("components.GunGame.GunGame.e23f7adb15120b21735290e811908cdc")}</div>
-                                                <div className="gunGame__create">{LangString("components.GunGame.GunGame.b4ccb02e8ca7a4f756a322fe1a7609de")}</div>
+                                                <div className="gunGame__cancel">{LangString("components.GunGame.GunGame.2a4f45b9560b175da14a0ece8817c94b")}</div> // 🈶 "Cancel"
+                                                <div className="gunGame__connect">{LangString("components.GunGame.GunGame.e23f7adb15120b21735290e811908cdc")}</div> // 🈶 "Join"
+                                                <div className="gunGame__create">{LangString("components.GunGame.GunGame.b4ccb02e8ca7a4f756a322fe1a7609de")}</div> // 🈶 "Start the game"
                                             </div>
                                             <div className="gunGame-matchList-body-content-block-right-row__price">
-                                                <span className="gunGame__connect">{LangString("components.GunGame.GunGame.e72d6b03e6ddd02a9eb2daff787f1721")}</span>
-                                                <span className="gunGame__create">{LangString("components.GunGame.GunGame.ec265fedd36c66fc680a6c2d369ff2b2")}</span>
+                                                <span className="gunGame__connect">{LangString("components.GunGame.GunGame.e72d6b03e6ddd02a9eb2daff787f1721")}</span> // 🈶 "Participation cost"
+                                                <span className="gunGame__create">{LangString("components.GunGame.GunGame.ec265fedd36c66fc680a6c2d369ff2b2")}</span> // 🈶 "It`s free"
                                                 <div>${`${el.price}`.replace(/\B(?<!\.\d*)(?=(\d{3})+(?!\d))/g, " ")}</div>
                                             </div>
                                         </div>
@@ -501,7 +501,7 @@ export class GunGame extends Component<{}, {
 
                 <div className="exit" onClick={() => this.close()}>
                     <div className="exit__icon"><img src={closeIcon} alt="#"/></div>
-                    <div className="exit__title">{LangString("components.GunGame.GunGame.6817d9f2f3473dc920b370c73e00f035")}</div>
+                    <div className="exit__title">{LangString("components.GunGame.GunGame.6817d9f2f3473dc920b370c73e00f035")}</div> // 🈶 "Close"
                 </div>
 
                 <img src={bigRifle} className="gunGame-matchCreate__bigRifle" alt=""/>
@@ -509,8 +509,8 @@ export class GunGame extends Component<{}, {
                 <img src={bigRevolverBlur} className="gunGame-matchCreate__bigRevolverBlur" alt=""/>
 
                 <div className="gunGame-matchCreate__title">
-                    {LangString("components.GunGame.GunGame.5f71fd25917bd2ad8aa385f6e8a0217a")}
-                    <div>{LangString("components.GunGame.GunGame.df39730a3824beca6d9f0700beb95254")}</div>
+                    {LangString("components.GunGame.GunGame.5f71fd25917bd2ad8aa385f6e8a0217a")} // 🈶 "Creation"
+                    <div>{LangString("components.GunGame.GunGame.df39730a3824beca6d9f0700beb95254")}</div> // 🈶 "Game"
                 </div>
 
                 <div className={`gunGame-matchCreate-content
@@ -524,19 +524,19 @@ export class GunGame extends Component<{}, {
                             className={`gunGame-matchCreate-content-row-modeButton ${this.state.createType === "deathmatch" ? "gunGame-matchCreate-modeButton-active" : ""}`}
                             onClick={() => this.changeCreateType("deathmatch")}>
                             <img src={deathmatch} alt=""/>
-                            {LangString("components.GunGame.GunGame.7304a89f2581323336fdffe8ffce1796")}
+                            {LangString("components.GunGame.GunGame.7304a89f2581323336fdffe8ffce1796")} // 🈶 "DEATHMATCH"
                         </div>
                         <div
                             className={`gunGame-matchCreate-content-row-modeButton ${this.state.createType === "gungame" ? "gunGame-matchCreate-modeButton-active" : ""}`}
                             onClick={() => this.changeCreateType("gungame")}>
                             <img src={gungame} alt=""/>
-                            {LangString("components.GunGame.GunGame.3a52c673b1fdf91c4ac161e7314f0b76")}
+                            {LangString("components.GunGame.GunGame.3a52c673b1fdf91c4ac161e7314f0b76")} // 🈶 "GUNGAME"
                         </div>
                         <div
                             className={`gunGame-matchCreate-content-row-modeButton ${this.state.createType === "teamfight" ? "gunGame-matchCreate-modeButton-active" : ""}`}
                             onClick={() => this.changeCreateType("teamfight")}>
                             <img src={randomgun} alt=""/>
-                            {LangString("components.GunGame.GunGame.0293776ac3bf7dba12cdcb204710473a")}
+                            {LangString("components.GunGame.GunGame.0293776ac3bf7dba12cdcb204710473a")} // 🈶 "TEAM FIGHT"
                         </div>
                     </div>
 
@@ -550,7 +550,7 @@ export class GunGame extends Component<{}, {
                     <div className="gunGame-matchCreate-content-row">
                         <div className="gunGame-matchCreate-content-row-textLocation">
                             <div/>
-                            <p>{LangString("components.GunGame.GunGame.180c2b1c581445b5e2caa258d40e923f")}</p>
+                            <p>{LangString("components.GunGame.GunGame.180c2b1c581445b5e2caa258d40e923f")}</p> // 🈶 "Select a location"
                             <div/>
                         </div>
                     </div>
@@ -569,7 +569,7 @@ export class GunGame extends Component<{}, {
 
                     <div className="gunGame-matchCreate-content-row">
                         <input ref={this.state.refRoomName} spellCheck="false" type="text" defaultValue={LangString("components.GunGame.GunGame.c8b9a24f3bbd2fa797380ca9f1902ef4", CEF.user.name)}/>
-                        <div className="gunGame-matchCreate-content-row__placeholder">{LangString("components.GunGame.GunGame.b31a64512c717bb493cc8733d505aeba")}</div>
+                        <div className="gunGame-matchCreate-content-row__placeholder">{LangString("components.GunGame.GunGame.b31a64512c717bb493cc8733d505aeba")}</div> // 🈶 "Room name"
                     </div>
 
                     <div
@@ -577,25 +577,25 @@ export class GunGame extends Component<{}, {
                         <div className="gunGame-matchCreate-content-row__checkbox"
                              onClick={() => this.changeCreateFreeEnter()}>
                             <div/>
-                            <span>{LangString("components.GunGame.GunGame.912c8fc18fe4e4ed8e563d36bfc80666")}</span>
+                            <span>{LangString("components.GunGame.GunGame.912c8fc18fe4e4ed8e563d36bfc80666")}</span> // 🈶 "Free entry"
                         </div>
                     </div>
 
                     <div
                         className={`gunGame-matchCreate-content-row ${this.state.createFreeEnter ? "gunGame-matchCreate-deActive" : ""}`}>
                         <input ref={this.state.refRoomPass} spellCheck="false" type="password"/>
-                        <div className="gunGame-matchCreate-content-row__placeholder">{LangString("components.GunGame.GunGame.47c10db3fced3d771fab7b88a3134863")}</div>
+                        <div className="gunGame-matchCreate-content-row__placeholder">{LangString("components.GunGame.GunGame.47c10db3fced3d771fab7b88a3134863")}</div> // 🈶 "Password"
                     </div>
 
                     <div className="gunGame-matchCreate-content-row">
                         <input ref={this.state.refRoomPrice} spellCheck="false" type="text" defaultValue={0}/>
-                        <div className="gunGame-matchCreate-content-row__placeholder">{LangString("components.GunGame.GunGame.90f0ac36673261e3ec0886977b40ac50")}</div>
+                        <div className="gunGame-matchCreate-content-row__placeholder">{LangString("components.GunGame.GunGame.90f0ac36673261e3ec0886977b40ac50")}</div> // 🈶 "Participation cost $ (rate)"
                     </div>
 
                     <div className="gunGame-matchCreate-content-row">
                         <div className="gunGame-matchCreate-content-row__information">
                             <img src={info} alt=""/>
-                            <p>{LangString("components.GunGame.GunGame.615fdffba236124317372c50267c3e06")}</p>
+                            <p>{LangString("components.GunGame.GunGame.615fdffba236124317372c50267c3e06")}</p> // 🈶 "The bet is placed by each player upon joining the game. The maximum value is $50,000"
                         </div>
                     </div>
 
@@ -610,7 +610,7 @@ export class GunGame extends Component<{}, {
 
                     <div className="gunGame-matchCreate-content-row2">
                         <div className="gunGame-matchCreate-content-row2__title">
-                            {LangString("components.GunGame.GunGame.e9e2ea205b3f13e47a1051b6e6f54527")} <span>{LangString("components.GunGame.GunGame.e17368335dcb9a10a250a2d7182921d2")}</span>
+                            {LangString("components.GunGame.GunGame.e9e2ea205b3f13e47a1051b6e6f54527")} <span>{LangString("components.GunGame.GunGame.e17368335dcb9a10a250a2d7182921d2")}</span> // 🈶 "Number of kills to end the battle"
                         </div>
                         <div className="gunGame-matchCreate-content-row2-block">
                             <input type="number" ref={this.state.refKillsForEnd} defaultValue={5}/>
@@ -619,38 +619,38 @@ export class GunGame extends Component<{}, {
 
                     <div className="gunGame-matchCreate-content-row2">
                         <div className="gunGame-matchCreate-content-row2__title">
-                            {LangString("components.GunGame.GunGame.5e7d3a3c5c4d2acb3e0c409d5f24f13a")}
+                            {LangString("components.GunGame.GunGame.5e7d3a3c5c4d2acb3e0c409d5f24f13a")} // 🈶 "Use body armor"
                         </div>
                         <div className="gunGame-matchCreate-content-row2-block">
                             <div onClick={() => this.setUseArmour(true)}
                                 className={`gunGame-matchCreate-content-row2-block__button ${this.state.useArmour ? "gunGame-matchCreate-content-row2__active" : null}`}>
-                                {LangString("components.GunGame.GunGame.de29caae8b49aea06431ab04802c7616")}
+                                {LangString("components.GunGame.GunGame.de29caae8b49aea06431ab04802c7616")} // 🈶 "Yes"
                             </div>
                             <div onClick={() => this.setUseArmour(false)} className={`gunGame-matchCreate-content-row2-block__button ${this.state.useArmour ? null : "gunGame-matchCreate-content-row2__active"}`}>
-                                {LangString("components.GunGame.GunGame.55480c9f84d2055a96b00402440c1253")}
+                                {LangString("components.GunGame.GunGame.55480c9f84d2055a96b00402440c1253")} // 🈶 "No"
                             </div>
                         </div>
                     </div>
 
                     <div className="gunGame-matchCreate-content-row2">
                         <div className="gunGame-matchCreate-content-row2__title">
-                            {LangString("components.GunGame.GunGame.ce3d3eba76548fde641a709cb93c9704")}
+                            {LangString("components.GunGame.GunGame.ce3d3eba76548fde641a709cb93c9704")} // 🈶 "Regenerate on death"
                         </div>
                         <div className="gunGame-matchCreate-content-row2-block">
                             <div onClick={() => this.setRebornAfterDeath(true)}
                                 className={`gunGame-matchCreate-content-row2-block__button ${this.state.rebornAfterDeath ? "gunGame-matchCreate-content-row2__active" : null}`}>
-                                {LangString("components.GunGame.GunGame.93bf382fdbe6ec9a077774e4da8de30b")}
+                                {LangString("components.GunGame.GunGame.93bf382fdbe6ec9a077774e4da8de30b")} // 🈶 "Yes"
                             </div>
                             <div onClick={() => this.setRebornAfterDeath(false)} className={`gunGame-matchCreate-content-row2-block__button ${this.state.rebornAfterDeath ? null : "gunGame-matchCreate-content-row2__active"}`}>
-                                {LangString("components.GunGame.GunGame.02fa8614575540a929ef2200bc5bb158")}
+                                {LangString("components.GunGame.GunGame.02fa8614575540a929ef2200bc5bb158")} // 🈶 "No"
                             </div>
                         </div>
                     </div>
 
                     {this.state.createType === "deathmatch" && <div className="gunGame-matchCreate-content-row2">
                         <div className="gunGame-matchCreate-content-row2__title">
-                            {LangString("components.GunGame.GunGame.727644cb833332a08ec211ca6286a5ac")} <br/>
-                            {LangString("components.GunGame.GunGame.e70f0164b3f2bd17614f51317ee40067")}
+                            {LangString("components.GunGame.GunGame.727644cb833332a08ec211ca6286a5ac")} <br/> // 🈶 "Select"
+                            {LangString("components.GunGame.GunGame.e70f0164b3f2bd17614f51317ee40067")} // 🈶 "Weapon"
                         </div>
                         <div
                             className="gunGame-matchCreate-content-row2-block gunGame-matchCreate-content-row2-block_big">
@@ -674,7 +674,7 @@ export class GunGame extends Component<{}, {
                     <div className="gunGame-matchCreate-content-row">
                         <div className="gunGame-matchCreate-content-row__startButton"
                              onClick={() => this.createMatch()}>
-                            {LangString("components.GunGame.GunGame.41ecd61b43605b1c2fd1d50212134e30")}
+                            {LangString("components.GunGame.GunGame.41ecd61b43605b1c2fd1d50212134e30")} // 🈶 "CREATE MATCH"
                         </div>
                     </div>
 

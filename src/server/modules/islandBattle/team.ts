@@ -55,14 +55,14 @@ export class Team {
     private enterShapeHandler = (player: PlayerMp, shape: ColshapeMp) => {
         if (shape !== this.registrationShape) return;
         if (!player.user || player.user.fraction !== this.config.id) return;
-        if (player.vehicle) return player.notify(player.user.LangString("team.31864311dd9ca76d346900720d4f20c3"), "error");
+        if (player.vehicle) return player.notify(player.user.LangString("team.31864311dd9ca76d346900720d4f20c3"), "error"); // 🈶 "Get out of the car"
 
         if (this.players.size >= ISLAND_BATTLE_MAX_COMMAND_PLAYERS)
-            return player.notify(player.user.LangString("team.d6490e5271c1d653dbc3536e37302762"), "error",
+            return player.notify(player.user.LangString("team.d6490e5271c1d653dbc3536e37302762"), "error", // 🈶 "Unfortunately, there are no more seats, try again later."
                 ISLAND_BATTLE_NOTIFY_IMAGE);
 
         this.players.set(player.user.id, player);
-        player.notify(player.user.LangString("team.6eac1e72c8c56e86d9e96e45064ea71f"), "success",
+        player.notify(player.user.LangString("team.6eac1e72c8c56e86d9e96e45064ea71f"), "success", // 🈶 "Great, you are on the list for the battle for the island."
             ISLAND_BATTLE_NOTIFY_IMAGE);
     }
 
@@ -72,7 +72,7 @@ export class Team {
         if (!this.players.has(player.user.id)) return;
 
         this.players.delete(player.user.id);
-        player.notify(player.user.LangString("team.4f81285a605857ceed288e04f8b3c54a"),
+        player.notify(player.user.LangString("team.4f81285a605857ceed288e04f8b3c54a"), // 🈶 "You have left the meeting point, come back if there is still room for you."
             "warning", ISLAND_BATTLE_NOTIFY_IMAGE);
     }
 

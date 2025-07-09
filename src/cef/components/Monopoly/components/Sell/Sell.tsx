@@ -32,16 +32,16 @@ const Sell = (props: {firmIds: number[], hide: () => void, type: "buyFirm" | "pa
 
         <div className="monopoly-sell-header">
             <div className="monopoly-sell-header__title">
-                {LangString("components.Monopoly.components.Sell.Sell.3b13a0f25b0aade9af0a0657389a340f")}
+                {LangString("components.Monopoly.components.Sell.Sell.3b13a0f25b0aade9af0a0657389a340f")} // 🈶 "Sale of business"
             </div>
             <div className="monopoly-sell-header-close" onClick={reject}>
-                <div>{LangString("components.Monopoly.components.Sell.Sell.f9a7abf44dbc1b6198963956bf22475d")}</div>
+                <div>{LangString("components.Monopoly.components.Sell.Sell.f9a7abf44dbc1b6198963956bf22475d")}</div> // 🈶 "Close"
                 <img src={svg["close"]} alt=""/>
             </div>
         </div>
 
         <div className="monopoly-sell-list">
-            {props.firmIds.map(id => {
+            {props.firmIds.map(id => { // 🈶 "Sell"
                 return <div className="monopoly-sell-list-block">
                     <div className="monopoly-sell-list-block-card">
                         <div className="monopoly-sell-list-block-card__price">$ {Math.floor(FIRM_ID_TO_COST.get(id) / 2)}</div>
@@ -50,7 +50,7 @@ const Sell = (props: {firmIds: number[], hide: () => void, type: "buyFirm" | "pa
                         </div>
                         <img src={png["card"]} className="monopoly-sell-list-block-card__background" alt=""/>
                     </div>
-                    <div className="monopoly-sell-list-block__button" onClick={() => onSell(id)}>{LangString("components.Monopoly.components.Sell.Sell.e26e95d18350b453472172fd76b2e098")}</div>
+                    <div className="monopoly-sell-list-block__button" onClick={() => onSell(id)}>{LangString("components.Monopoly.components.Sell.Sell.e26e95d18350b453472172fd76b2e098")}</div> // 🈶 "Sell"
                 </div>
             })}
         </div>

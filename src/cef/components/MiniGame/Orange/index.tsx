@@ -119,13 +119,13 @@ export class OrangeGame extends Component<{
             <div className="provoda_browser" style={ {userSelect:"none", background: "radial-gradient(50% 50% at 50% 50%, rgba(48, 71, 31, 0.64) 0%, rgba(35, 25, 17, 0.94) 100%)"}}>
                 <div className="provoda_info">
                     <div>
-                        <h1>{LangString("components.MiniGame.Orange.index.44db22f28b92691b5b2b21c1a14456f0")}</h1>
-                        <h2>{this.props.type === 1 ?  LangString("components.MiniGame.Orange.index.632ab7d0de783fff48fb9792428c1665"): LangString("components.MiniGame.Orange.index.1f674bb331d1931b28072c6865a03ee0")}</h2>
-                        <h3>{LangString("components.MiniGame.Orange.index.8bfb91df3ffafb869c25e4f449865914")} {this.props.type === 1 ?  LangString("components.MiniGame.Orange.index.d94da16c65d514b5cf48d86115d0c1ab"): LangString("components.MiniGame.Orange.index.d56c02acc99f9e87911634996d1e507a")} {LangString("components.MiniGame.Orange.index.56b839f4a458669932a7a270f63a668e")}</h3>
+                        <h1>{LangString("components.MiniGame.Orange.index.44db22f28b92691b5b2b21c1a14456f0")}</h1> // 🈶 "Assemble"
+                        <h2>{this.props.type === 1 ?  LangString("components.MiniGame.Orange.index.632ab7d0de783fff48fb9792428c1665"): LangString("components.MiniGame.Orange.index.1f674bb331d1931b28072c6865a03ee0")}</h2> // 🈶 "Marijuana leaves"
+                        <h3>{LangString("components.MiniGame.Orange.index.8bfb91df3ffafb869c25e4f449865914")} {this.props.type === 1 ?  LangString("components.MiniGame.Orange.index.d94da16c65d514b5cf48d86115d0c1ab"): LangString("components.MiniGame.Orange.index.d56c02acc99f9e87911634996d1e507a")} {LangString("components.MiniGame.Orange.index.56b839f4a458669932a7a270f63a668e")}</h3> // 🈶 "You are required to collect the following"
                     </div>
                     <div className="provoda_bottom">
                         <img src={Mouse}/>
-                        <h4>{LangString("components.MiniGame.Orange.index.3226be88819acb827905763ce717a7a4")} {this.props.type === 1 ?  LangString("components.MiniGame.Orange.index.e2ad58bc5bdb891796bd1ec801e306c9"): LangString("components.MiniGame.Orange.index.018b89b19997bce14bd5ab48390772f9")}</h4>
+                        <h4>{LangString("components.MiniGame.Orange.index.3226be88819acb827905763ce717a7a4")} {this.props.type === 1 ?  LangString("components.MiniGame.Orange.index.e2ad58bc5bdb891796bd1ec801e306c9"): LangString("components.MiniGame.Orange.index.018b89b19997bce14bd5ab48390772f9")}</h4> // 🈶 "Move the mouse to move"
                     </div>
                 </div>
                 <div style={{zIndex:( this.state.orange.filter( (data)=>data.attached === true).length >= this.state.orange.length ? 99999 : -1), display:"flex", position: "absolute", justifyContent:"center", width:"20vh", height:"20vh"}}>

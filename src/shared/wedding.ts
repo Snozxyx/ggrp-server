@@ -6,7 +6,7 @@ export const WEDDING_POS = [
     new mp.Vector3(-1669.60, -291.65, 51.62)
 
 ];
-export const WEDDING_NAME = langStringDefault("wedding.f130959c77c3d2ed4798a552584f9442");
+export const WEDDING_NAME = langStringDefault("wedding.f130959c77c3d2ed4798a552584f9442"); // 🈶 "Marriage registration center"
 /** Стоимость развода без обоюдного согласия */
 export const WEEDING_PAY = 7000;
 

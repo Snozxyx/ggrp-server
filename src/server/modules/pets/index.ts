@@ -18,13 +18,13 @@ class PetController {
     public pets: Array<Pet> = []
     
     constructor() {
-        registerHookHandler(INVENTORY_USE_ITEM_HOOK, (player: PlayerMp, item: ItemEntity, itemConfig: itemConfig) => {
+        registerHookHandler(INVENTORY_USE_ITEM_HOOK, (player: PlayerMp, item: ItemEntity, itemConfig: itemConfig) => { // 🈶 "You already have control over another dog"
             const petConf = petsConfig.find(p => p.itemId === itemConfig.item_id) 
             if (!petConf)
                 return
             
             if (this.pets.find(p => p.data.controllerId == player.id))
-                return player.user.notify(player.user.LangString("index.f0778a075316770770ddd59134a8f6d6"))
+                return player.user.notify(player.user.LangString("index.f0778a075316770770ddd59134a8f6d6")) // 🈶 "You already have control over another dog"
 
             this.createPet(player, {
                 controllerId: player.id,

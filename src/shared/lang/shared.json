@@ -1,3 +1,10 @@
 {
-    "example": "Example"
+  "battlePass": {
+    "seasons": {
+      "may": {
+        "1c79cc89f5fd9c692e6947866eb7afb1": "Hunt"
+      }
+    }
+  },
+  "example": "Example"
 }

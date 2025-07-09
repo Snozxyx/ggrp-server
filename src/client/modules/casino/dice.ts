@@ -148,13 +148,13 @@ const enterTable = (id: number) => {
     }
 
 
-    if (seatsDist.length === 0) return user.notify(LangString("dice.112a2fea65c07853036f03bc9aeec61e"), "error");
+    if (seatsDist.length === 0) return user.notify(LangString("dice.112a2fea65c07853036f03bc9aeec61e"), "error"); // 🈶 "Stand behind the seat you want to occupy"
     seatsDist = system.sortArrayObjects(seatsDist, [
         {id: "dist", type: "ASC"},
     ])
     const seat = seatsDist[0].id
 
-    if(typeof seat !== "number") return user.notify(LangString("dice.2092a9803aa6609ccdd1c7b9ae93002e"), "error");
+    if(typeof seat !== "number") return user.notify(LangString("dice.2092a9803aa6609ccdd1c7b9ae93002e"), "error"); // 🈶 "There is no place for you"
 
     CustomEvent.callServer("casino:dice:enter", id, seat).then((status: string) => {
         if(typeof status !== "object") return user.notify(status, "error")

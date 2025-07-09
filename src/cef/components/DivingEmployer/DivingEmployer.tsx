@@ -46,7 +46,7 @@ export class DivingEmployer extends Component<{}, {
 
             <div className="exit" onClick={() => CEF.gui.setGui(null)}>
                 <div className="exit__icon"><img src={svg["closeIcon"]} alt="#"/></div>
-                <div className="exit__title">{LangString("components.DivingEmployer.DivingEmployer.d962d68c1d650a6dcdc44178c3c1201d")}</div>
+                <div className="exit__title">{LangString("components.DivingEmployer.DivingEmployer.d962d68c1d650a6dcdc44178c3c1201d")}</div> // 🈶 "Close"
             </div>
 
             <div className="divingEmployer-block">
@@ -54,23 +54,23 @@ export class DivingEmployer extends Component<{}, {
                 <img src={png["block"]} alt="" className="divingEmployer-block__background"/>
 
                 <div className="divingEmployer-block__title">
-                    {LangString("components.DivingEmployer.DivingEmployer.38baf98a649010262e9e58aec9a4e47c")} <br/> {LangString("components.DivingEmployer.DivingEmployer.39f72696b3337bca8d0f5b06aff7db87")}
+                    {LangString("components.DivingEmployer.DivingEmployer.38baf98a649010262e9e58aec9a4e47c")} <br/> {LangString("components.DivingEmployer.DivingEmployer.39f72696b3337bca8d0f5b06aff7db87")} // 🈶 "WORK"
                 </div>
 
                 <div className="divingEmployer-block__text">
-                    {LangString("components.DivingEmployer.DivingEmployer.1b9247a6064e0154a66bcbeabdb17ccf")}
+                    {LangString("components.DivingEmployer.DivingEmployer.1b9247a6064e0154a66bcbeabdb17ccf")} // 🈶 "Welcome to the Diving Profession!"
                     <br/><br/>
-                    {LangString("components.DivingEmployer.DivingEmployer.401d07f7b7318e285f85b2c63fd99f77")}
+                    {LangString("components.DivingEmployer.DivingEmployer.401d07f7b7318e285f85b2c63fd99f77")} // 🈶 "To Fully Experience the Work of a Diver, You Must Love the Sea, Well, and Sharks....."
                 </div>
 
                 {
                     this.state.isWorking ?
                         <div className="divingEmployer-block__button divingEmployer-block__buttonTransparent" onClick={() => this.onClickHandle()}>
-                            {LangString("components.DivingEmployer.DivingEmployer.01c0ebd5db76121334780bdb475ab216")}
+                            {LangString("components.DivingEmployer.DivingEmployer.01c0ebd5db76121334780bdb475ab216")} // 🈶 "WITHDRAW"
                         </div>
                         :
                         <div className="divingEmployer-block__button" onClick={() => this.onClickHandle()}>
-                            {LangString("components.DivingEmployer.DivingEmployer.41288fd2338866a224aa63ea684a6786")}
+                            {LangString("components.DivingEmployer.DivingEmployer.41288fd2338866a224aa63ea684a6786")} // 🈶 "START"
                         </div>
                 }
             </div>

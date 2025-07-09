@@ -388,15 +388,15 @@ export class User extends UserStatic {
             if (this.grab_money) {
                 const sum = this.grab_money;
                 let pick = false;
-                const shape = colshapes.new(pos, this.LangString('user.deadLeaveEvent', system.numberFormat(this.grab_money)), target => {
+                const shape = colshapes.new(pos, this.LangString('user.deadLeaveEvent', system.numberFormat(this.grab_money)), target => { // 🈶 "You cannot pick up a bag of money"
                     const targetuser = target.user;
                     if (!targetuser) return;
                     const targetFraction = targetuser.fractionData;
-                    if (!targetFraction || targetFraction.id === 16) return target.notify(targetuser.LangString('user.deadLeaveEvent.errfaction'), "error");
-                    targetuser.playAnimationWithResult(['anim@heists@money_grab@duffel', 'loop'], 15, targetuser.LangString("user.deadLeaveEvent.anim"), target.heading, MINIGAME_TYPE.MONEY).then(status => {
+                    if (!targetFraction || targetFraction.id === 16) return target.notify(targetuser.LangString('user.deadLeaveEvent.errfaction'), "error"); // 🈶 "You cannot pick up a bag of money"
+                    targetuser.playAnimationWithResult(['anim@heists@money_grab@duffel', 'loop'], 15, targetuser.LangString("user.deadLeaveEvent.anim"), target.heading, MINIGAME_TYPE.MONEY).then(status => { // 🈶 "Pick up money"
                         if (!status) return;
                         if (!mp.players.exists(target)) return;
-                        if (pick) return target.notify(targetuser.LangString("user.deadLeaveEvent.anim.pick"), "error");
+                        if (pick) return target.notify(targetuser.LangString("user.deadLeaveEvent.anim.pick"), "error"); // 🈶 "The bag has already been picked up"
                         targetuser.grab_money += sum;
                         pick = true;
                         if (shape) shape.destroy();
@@ -419,15 +419,15 @@ export class User extends UserStatic {
             if (this.grab_item && this.grab_item.length > 0) {
                 const items = [...this.grab_item];
                 let pick = false;
-                const shape = colshapes.new(pos, target => target.user.LangString("user.deadLeaveEvent.colshape"), target => {
+                const shape = colshapes.new(pos, target => target.user.LangString("user.deadLeaveEvent.colshape"), target => { // 🈶 "Bag with things"
                     const targetuser = target.user;
                     if (!targetuser) return;
                     const targetFraction = targetuser.fractionData;
-                    if (!targetFraction || targetFraction.id === 16) return target.notify(targetuser.LangString("user.deadLeaveEvent.colshape.faction"), "error");
-                    targetuser.playAnimationWithResult(['anim@heists@money_grab@duffel', 'loop'], 20, targetuser.LangString('user.deadLeaveEvent.colshape.anim'), target.heading).then(status => {
+                    if (!targetFraction || targetFraction.id === 16) return target.notify(targetuser.LangString("user.deadLeaveEvent.colshape.faction"), "error"); // 🈶 "You cannot pick up a bag of money"
+                    targetuser.playAnimationWithResult(['anim@heists@money_grab@duffel', 'loop'], 20, targetuser.LangString('user.deadLeaveEvent.colshape.anim'), target.heading).then(status => { // 🈶 "Pack"
                         if (!status) return;
                         if (!mp.players.exists(target)) return;
-                        if (pick) return target.notify(targetuser.LangString("user.deadLeaveEvent.colshape.anim.pick"), "error");
+                        if (pick) return target.notify(targetuser.LangString("user.deadLeaveEvent.colshape.anim.pick"), "error"); // 🈶 "The bag has already been picked up"
                         items.map(q => targetuser.giveGrabItem(q.id, q.amount))
                         pick = true;
                         if (shape) shape.destroy();
@@ -969,11 +969,11 @@ export class User extends UserStatic {
         if (this.jail_time_admin) {
             this.teleport(ADMIN_PRISON_COORD.x, ADMIN_PRISON_COORD.y, ADMIN_PRISON_COORD.z, 0, this.player.id + 1);
             CustomEvent.triggerClient(this.player, 'jail:sync', this.jail_time_admin, this.jail_reason_admin, true);
-            this.notify(this.LangString("user.jailadmin.sync"), "warning")
+            this.notify(this.LangString("user.jailadmin.sync"), "warning") // 🈶 "You were sent to the admin jail."
             inventory.removeAllWeapons(this.player);
             return true
         } else if (this.jail_time) {
-            this.notify(this.LangString("user.jail.time"), "warning")
+            this.notify(this.LangString("user.jail.time"), "warning") // 🈶 "You were imprisoned"
             this.teleport(PRISON_DATA[0].x, PRISON_DATA[0].y, PRISON_DATA[0].z, 0, 0);
             CustomEvent.triggerClient(this.player, 'jail:sync', this.jail_time, this.jail_reason, false)
             return true
@@ -1103,17 +1103,17 @@ export class User extends UserStatic {
 
             const cardTr = (pin: string) => {
                 if(!this.bank_have){
-                    this.notify(this.LangString("user.tryPayment.bankHave"), 'error');
+                    this.notify(this.LangString("user.tryPayment.bankHave"), 'error'); // 🈶 "You do not have a bank account"
                     return resolve(false);
                 }
                 const card = this.allMyItems.find(item => item.item_id == 801 && this.bank_number == item.serial);
                 if(!card){
-                    this.notify(this.LangString("user.tryPayment.noCard"), 'error');
+                    this.notify(this.LangString("user.tryPayment.noCard"), 'error'); // 🈶 "You do not have a bank card in your inventory"
                     return resolve(false);
                 }
-                if (account.hashPassword(pin) != card.extra) return this.notify(this.LangString("user.tryPayment.pass"), 'error'), resolve(false);
+                if (account.hashPassword(pin) != card.extra) return this.notify(this.LangString("user.tryPayment.pass"), 'error'), resolve(false); // 🈶 "The pin code is incorrect"
                 if (this.bank_money < sum) {
-                    this.notify(this.LangString("user.tryPayment.money"), "error");
+                    this.notify(this.LangString("user.tryPayment.money"), "error"); // 🈶 "Insufficient funds to pay"
                     return resolve(false);
                 }
                 if (checkBeforePay) {
@@ -1137,7 +1137,7 @@ export class User extends UserStatic {
             if (type == "cash") {
                 cashTr()
             } else if (type == "card") {
-                menu.input(this.player, this.LangString("user.tryPayment.card.pin"), '', 4, 'passwordNumber').then(res => {
+                menu.input(this.player, this.LangString("user.tryPayment.card.pin"), '', 4, 'passwordNumber').then(res => { // 🈶 "Enter the pin code"
                     res = String(res);
                     cardTr(res)
                 })
@@ -1352,12 +1352,12 @@ export class User extends UserStatic {
             this.entity.exp -= getMaxExpLevel(this.level);
             this.level += 1;
             if (LEVEL_MONEY_REWARD_MULTIPLER) {
-                this.addMoney(LEVEL_MONEY_REWARD_MULTIPLER * this.level, true, this.LangString("user.giveExp"));
+                this.addMoney(LEVEL_MONEY_REWARD_MULTIPLER * this.level, true, this.LangString("user.giveExp")); // 🈶 "Reward for a new player level"
                 this.notify(this.LangString("user.giveExp.notify", this.level, system.numberFormat(LEVEL_MONEY_REWARD_MULTIPLER * this.level))
                 , "success");
             }
             if(this.account.promocode && MEDIA_PROMOCODE.LEVEL_TWO === this.level){
-                this.addMoney(MEDIA_PROMOCODE.GIVE_MONEY_PLAYER_LEVEL, true, this.LangString("user.giveExp.promo"))
+                this.addMoney(MEDIA_PROMOCODE.GIVE_MONEY_PLAYER_LEVEL, true, this.LangString("user.giveExp.promo")) // 🈶 "Promo code reward"
                 if(this.exists) this.player.outputChatBox(this.LangString('user.giveExp.promo.chat', system.numberFormat(MEDIA_PROMOCODE.GIVE_MONEY_PLAYER_LEVEL))
                 );
             }
@@ -1815,7 +1815,7 @@ export class User extends UserStatic {
                 donateBlock = dressCfg.donateBlock;
                 advancedNumber = userdress.gloves;
                 serial = dressCfg.name;
-            } else if (!value) return this.player.notify(this.LangString("user.dress.err"), "error");
+            } else if (!value) return this.player.notify(this.LangString("user.dress.err"), "error"); // 🈶 "You are not wearing gloves."
             this.setDressData({gloves: value});
             this.playAnimation([["clothingspecs", "take_off"]], true)
         }
@@ -1826,7 +1826,7 @@ export class User extends UserStatic {
                 donateBlock = dressCfg.donateBlock;
                 advancedNumber = userdress.mask;
                 serial = dressCfg.name;
-            } else if (!value) return this.player.notify(this.LangString("user.dress.err2"), "error");
+            } else if (!value) return this.player.notify(this.LangString("user.dress.err2"), "error"); // 🈶 "You are not wearing a mask."
             this.setDressData({mask: value});
             this.playAnimation([["mp_masks@standard_car@ds@", "put_on_mask"]], true)
         }
@@ -1837,7 +1837,7 @@ export class User extends UserStatic {
                 donateBlock = dressCfg.donateBlock;
                 advancedNumber = userdress.torso;
                 serial = dressCfg.name;
-            } else if (!value) return this.player.notify(this.LangString("user.dress.err3"), "error");
+            } else if (!value) return this.player.notify(this.LangString("user.dress.err3"), "error"); // 🈶 "There is nothing on your upper body"
             this.setDressData({torso: value});
             this.playAnimation([["missmic4", "michael_tux_fidget"]], true)
         }
@@ -1848,7 +1848,7 @@ export class User extends UserStatic {
                 donateBlock = dressCfg.donateBlock;
                 advancedNumber = userdress.leg;
                 serial = dressCfg.name;
-            } else if (!value) return this.player.notify(this.LangString("user.dress.err4"), "error");
+            } else if (!value) return this.player.notify(this.LangString("user.dress.err4"), "error"); // 🈶 "You are not wearing pants"
             this.setDressData({leg: value});
             this.playAnimation([["re@construction", "out_of_breath"]], true)
         }
@@ -1859,7 +1859,7 @@ export class User extends UserStatic {
                 donateBlock = dressCfg.donateBlock;
                 advancedNumber = userdress.foot;
                 serial = dressCfg.name;
-            } else if (!value) return this.player.notify(this.LangString("user.dress.err5"), "error");
+            } else if (!value) return this.player.notify(this.LangString("user.dress.err5"), "error"); // 🈶 "You are not wearing shoes"
             this.setDressData({foot: value});
             this.playAnimation([["random@domestic", "pickup_low"]], true)
         }
@@ -1870,7 +1870,7 @@ export class User extends UserStatic {
                 donateBlock = dressCfg.donateBlock;
                 advancedNumber = userdress.hat;
                 serial = dressCfg.name;
-            } else if (!value) return this.player.notify(this.LangString("user.dress.err6"), "error");
+            } else if (!value) return this.player.notify(this.LangString("user.dress.err6"), "error"); // 🈶 "You are not wearing a hat"
             this.setDressData({hat: value});
             this.playAnimation([["mp_masks@standard_car@ds@", value ? "put_on_mask" : "take_off_helmet_stand"]], true)
         }
@@ -1881,7 +1881,7 @@ export class User extends UserStatic {
                 donateBlock = dressCfg.donateBlock;
                 advancedNumber = userdress.glasses;
                 serial = dressCfg.name;
-            } else if (!value) return this.player.notify(this.LangString("user.dress.err7"), "error");
+            } else if (!value) return this.player.notify(this.LangString("user.dress.err7"), "error"); // 🈶 "You are not wearing glasses."
             this.setDressData({glasses: value});
             this.playAnimation([["clothingspecs", "take_off"]], true)
         }
@@ -1892,7 +1892,7 @@ export class User extends UserStatic {
                 donateBlock = dressCfg.donateBlock;
                 advancedNumber = userdress.ear;
                 serial = dressCfg.name;
-            } else if (!value) return this.player.notify(this.LangString("user.dress.err8"), "error");
+            } else if (!value) return this.player.notify(this.LangString("user.dress.err8"), "error"); // 🈶 "You are not wearing earrings"
             this.setDressData({ear: value});
             this.playAnimation([["mp_cp_stolen_tut", "b_think"]], true)
         }
@@ -1903,7 +1903,7 @@ export class User extends UserStatic {
                 donateBlock = dressCfg.donateBlock;
                 advancedNumber = userdress.watch;
                 serial = dressCfg.name;
-            } else if (!value) return this.player.notify(this.LangString("user.dress.err9"), "error");
+            } else if (!value) return this.player.notify(this.LangString("user.dress.err9"), "error"); // 🈶 "You are not wearing a watch"
             this.setDressData({watch: value});
             this.playAnimation([["nmt_3_rcm-10", "cs_nigel_dual-10"]], true)
         }
@@ -1914,7 +1914,7 @@ export class User extends UserStatic {
                 donateBlock = dressCfg.donateBlock;
                 advancedNumber = userdress.accessorie;
                 serial = dressCfg.name;
-            } else if (!value) return this.player.notify(this.LangString("user.dress.err10"), "error");
+            } else if (!value) return this.player.notify(this.LangString("user.dress.err10"), "error"); // 🈶 "You are not wearing an accessory"
             this.setDressData({accessorie: value});
             this.playAnimation([["clothingtie", "try_tie_positive_a"]], true)
         }
@@ -1925,7 +1925,7 @@ export class User extends UserStatic {
                 donateBlock = dressCfg.donateBlock;
                 advancedNumber = userdress.bracelet;
                 serial = dressCfg.name;
-            } else if (!value) return this.player.notify(this.LangString("user.dress.err11"), "error");
+            } else if (!value) return this.player.notify(this.LangString("user.dress.err11"), "error"); // 🈶 "You are not wearing a bracelet."
             this.setDressData({bracelet: value});
             this.playAnimation([["nmt_3_rcm-10", "cs_nigel_dual-10"]], true)
         }
@@ -1936,7 +1936,7 @@ export class User extends UserStatic {
                 donateBlock = dressCfg.donateBlock;
                 advancedNumber = userdress.armor;
                 serial = dressCfg.name;
-            } else if (!value) return this.player.notify(this.LangString("user.dress.err12"), "error");
+            } else if (!value) return this.player.notify(this.LangString("user.dress.err12"), "error"); // 🈶 "You are not wearing a bulletproof vest."
 
             if (value === 0) {
                 this.setDress(9, 0, 0);
@@ -2151,10 +2151,10 @@ export class User extends UserStatic {
         if (!this.exists) return;
         if (!mp.players.exists(target)) return;
 
-        if (target.vehicle) return this.player.notify(this.LangString("user.setUncuffedTarget.vehicle"), "error");
+        if (target.vehicle) return this.player.notify(this.LangString("user.setUncuffedTarget.vehicle"), "error"); // 🈶 "The player is in the car"
 
         if (target.user.cuffed && target.user.policeCuffed && !this.is_police && !this.is_government && target.user.getNearestPlayers(25).find(q => q && q.user && q.user.is_police && q.health > 0))
-            return this.notify(this.LangString("user.setUncuffedTarget.err"), 'error')
+            return this.notify(this.LangString("user.setUncuffedTarget.err"), 'error') // 🈶 "You cannot remove the handcuffs when an officer is nearby"
 
         if (!target.user.cuffed) {
             return this.notify('Spieler nicht in Handschellen', 'error');
@@ -2162,17 +2162,17 @@ export class User extends UserStatic {
 
         if (target.user.policeCuffed) {
             if (this.getArrayItem(CUFFS_KEY_ITEM_ID).length === 0) {
-                this.notify(this.LangString("user.setUncuffedTarget.cuffed"));
+                this.notify(this.LangString("user.setUncuffedTarget.cuffed")); // 🈶 "To remove the handcuffs, you need a handcuff key."
                 return;
             }
         } else {
             if (this.getItemsByIds(SCREWS_DESTROYER_ITEM_IDS).length === 0) {
-                this.notify(this.LangString("user.setUncuffedTarget.noscrews"));
+                this.notify(this.LangString("user.setUncuffedTarget.noscrews")); // 🈶 "To cut the cable ties, you need a knife"
                 return;
             }
         }
 
-        const cuffsItemName = (target.user.policeCuffed) ? this.LangString("user.setUncuffedTarget.itemname1") : this.LangString("user.setUncuffedTarget.itemname2");
+        const cuffsItemName = (target.user.policeCuffed) ? this.LangString("user.setUncuffedTarget.itemname1") : this.LangString("user.setUncuffedTarget.itemname2"); // 🈶 "Handcuffs"
 
         target.user.cuffed = false;
         target.user.policeCuffed = false;
@@ -2180,7 +2180,7 @@ export class User extends UserStatic {
         target.notify(target.user.LangString("user.setUncuffedTarget.itemerr.notify", cuffsItemName), "success");
 
         if (this.is_police) {
-            this.log('gosJob', this.LangString("user.setUncuffedTarget.policeLog"), target)
+            this.log('gosJob', this.LangString("user.setUncuffedTarget.policeLog"), target) // 🈶 "He is without handcuffs"
         }
 
         this.playAnimation([['mp_arresting', 'a_uncuff', 1]], false, false);
@@ -2190,17 +2190,17 @@ export class User extends UserStatic {
         if(!this.exists) return;
         if(!mp.players.exists(target)) return;
 
-        if(target.vehicle) return this.player.notify(this.LangString("user.setCuffedTarget.vehicle"), "error");
+        if(target.vehicle) return this.player.notify(this.LangString("user.setCuffedTarget.vehicle"), "error"); // 🈶 "The player is in the car"
 
         if (handCuff && handCuff.item_id === CUFFS_ITEM_ID && !this.is_police && !this.is_government && this.fraction !== 1) {
-            return this.player.notify(this.LangString("user.setCuffedTarget.item"), 'error');
+            return this.player.notify(this.LangString("user.setCuffedTarget.item"), 'error'); // 🈶 "Handcuffs can only be used by state employees"
         }
 
         if(!this.is_police && !this.is_government && this.fraction !== 16 && this.fraction != 1 && this.inSaveZone)
-            return this.player.notify(this.LangString("user.setCuffedTarget.savezone"), 'error');
+            return this.player.notify(this.LangString("user.setCuffedTarget.savezone"), 'error'); // 🈶 "You cannot use handcuffs in this area"
 
         if (target.user.cuffed) {
-            return this.notify(this.LangString("user.setCuffedTarget.cuffed"), 'error');
+            return this.notify(this.LangString("user.setCuffedTarget.cuffed"), 'error'); // 🈶 "The player is already in handcuffs"
         }
 
         if ((this.is_police || this.is_government) && !handCuff) {
@@ -2210,7 +2210,7 @@ export class User extends UserStatic {
         }
 
         if (!handCuff) {
-            this.player.notify(this.LangString("user.setCuffedTarget.nohandCuff"), "error");
+            this.player.notify(this.LangString("user.setCuffedTarget.nohandCuff"), "error"); // 🈶 "You do not have handcuffs or cable ties within reach"
             return;
         }
 
@@ -2218,7 +2218,7 @@ export class User extends UserStatic {
         target.user.cuffed = true;
         target.user.policeCuffed = handCuff.item_id === CUFFS_ITEM_ID;
 
-        const cuffsItemName = target.user.policeCuffed ? this.LangString("user.setUncuffedTarget.itemname1") : this.LangString("user.setUncuffedTarget.itemname2");
+        const cuffsItemName = target.user.policeCuffed ? this.LangString("user.setUncuffedTarget.itemname1") : this.LangString("user.setUncuffedTarget.itemname2"); // 🈶 "Handcuffs"
 
         gui.chat.sendMeCommandToPlayer(this.player, target, this.LangString('user.setCuffedTarget.chat', cuffsItemName));
         target.notify(target.user.LangString('user.setCuffedTarget.notify', cuffsItemName), "error");
@@ -2234,12 +2234,12 @@ export class User extends UserStatic {
     setFollowTarget = (target: PlayerMp) => {
         if (!target.user.cuffed) return
         if (target.user.follow && target.user.follow !== this.player.id + 1) {
-            return this.notify(this.LangString("user.setCuffedTarget.setFollowTarget.followed"), 'error');
+            return this.notify(this.LangString("user.setCuffedTarget.setFollowTarget.followed"), 'error'); // 🈶 "You cannot do that"
         }
 
         target.user.follow = target.user.follow ? null : this.player.id + 1;
-        target.notify(target.user.follow ? target.user.LangString("user.setCuffedTarget.setFollowTarget.err1") :  target.user.LangString("user.setCuffedTarget.setFollowTarget.err2"), target.user.follow ? "error" : "success");
-        this.notify(target.user.follow ? this.LangString("user.setCuffedTarget.setFollowTarget.err3") : this.LangString("user.setCuffedTarget.setFollowTarget.err4"), target.user.follow ? "error" : "success");
+        target.notify(target.user.follow ? target.user.LangString("user.setCuffedTarget.setFollowTarget.err1") :  target.user.LangString("user.setCuffedTarget.setFollowTarget.err2"), target.user.follow ? "error" : "success"); // 🈶 "You were led"
+        this.notify(target.user.follow ? this.LangString("user.setCuffedTarget.setFollowTarget.err3") : this.LangString("user.setCuffedTarget.setFollowTarget.err4"), target.user.follow ? "error" : "success"); // 🈶 "You made a man follow you"
         this.log('gosJob', this.LangString(target.user.follow ? "user.setCuffedTarget.setFollowTarget.log1" : "user.setCuffedTarget.setFollowTarget.log2"), target)
     }
     get pos(){
@@ -2331,13 +2331,13 @@ export class User extends UserStatic {
         }
         if(this.bank_have) return false;
         if(this.bank_money < sum) return false;
-        this.removeBankMoney(sum, true, this.LangString('user.newFine.removeMoney', 
+        this.removeBankMoney(sum, true, this.LangString('user.newFine.removeMoney',  // 🈶 "Government"
         who.user.fraction ? who.user.fractionData.name : "", 
         who.user.name, 
         who.user.id, 
         system.numberFormat(sum), 
         system.filterInput(reason)
-    ), `${who.user.fraction ? who.user.fractionData.name : this.LangString("user.newFine.removeMoney.who")}`);
+    ), `${who.user.fraction ? who.user.fractionData.name : this.LangString("user.newFine.removeMoney.who")}`); // 🈶 "Government"
         this.writeRpHistory(this.LangString('user.newFine.removeMoney', 
         who.user.fraction ? who.user.fractionData.name : "", 
         who.user.name, 
@@ -2480,18 +2480,18 @@ export class User extends UserStatic {
         this.entity.wanted_level = 0;
         this.entity.wanted_reason = null;
         tablet.gosSearchDataReload(this.id)
-        if (this.exists) this.notify(this.LangString("user.newFine.clearWanted.notify"), 'error')
+        if (this.exists) this.notify(this.LangString("user.newFine.clearWanted.notify"), 'error') // 🈶 "Your warrant has been canceled"
     }
 
     giveWanted = (level: 0 | 1 | 2 | 3 | 4 | 5, reason: string, who?: User) => {
-        if(!reason) reason = this.LangString("user.newFine.giveWanted.reason")
+        if(!reason) reason = this.LangString("user.newFine.giveWanted.reason") // 🈶 "Not specified"
         if (reason.length > 512) reason = reason.slice(0, 512);
         this.entity.wanted_level = level;
         this.entity.wanted_reason = reason;
         if(!who) this.writeRpHistory(this.LangString("user.newFine.giveWanted.reason.history", level, reason));
         else this.writeRpHistory(this.LangString("user.newFine.giveWanted.reason.history2", who.name, who.id, level, reason))
         tablet.gosSearchDataReload(this.id)
-        if (this.exists) this.notify(this.LangString('user.newFine.giveWanted.reason.notify'), 'error')
+        if (this.exists) this.notify(this.LangString('user.newFine.giveWanted.reason.notify'), 'error') // 🈶 "You are wanted, visit the nearest police station."
     }
 
     /** Сделать запись в РП истории персонажа */
@@ -2527,9 +2527,9 @@ export class User extends UserStatic {
     getChatNameString = (target: PlayerMp) => {
         if (!mp.players.exists(target)) return this.LangString("user.getChatNameString", target && target.dbid ? target.dbid : -1);
         const adminString = target.user && target.user.isAdminNow() ? '[Admin] ' : ''
-        if (target.dbid === this.id) return `${this.name} [${this.LangString("user.getChatNameString.you")}] ${adminString}(${this.id})`;
+        if (target.dbid === this.id) return `${this.name} [${this.LangString("user.getChatNameString.you")}] ${adminString}(${this.id})`; // 🈶 "You"
         const fam = this.getFamiliar(target);
-        if (!fam) return `${this.LangString("user.getChatNameString.player")} ${adminString}(${target.dbid})`;
+        if (!fam) return `${this.LangString("user.getChatNameString.player")} ${adminString}(${target.dbid})`; // 🈶 "Player"
         return `${fam.name} ${adminString}(${target.dbid})`;
     }
 
@@ -2558,13 +2558,13 @@ export class User extends UserStatic {
 
     getShowingNameString = (target: PlayerMp | number) => {
         const targetid = typeof target !== "number" ? target.user.dbid : target
-        if (!targetid) return this.LangString("user.getShowingNameString.notarget");
+        if (!targetid) return this.LangString("user.getShowingNameString.notarget"); // 🈶 "Stranger"
         if (targetid == this.id) return this.name
         const dating = this.dating.find(d => d.targetId === targetid);
         if (dating) return dating.name;
         const targetPlayer = target as PlayerMp;
         if (targetPlayer && targetPlayer.user && this.fraction === targetPlayer.user.fraction) return targetPlayer.user.name
-        return this.LangString("user.getShowingNameString.notarget")
+        return this.LangString("user.getShowingNameString.notarget") // 🈶 "Stranger"
     }
 
     setSkinParam = (vals: Partial<CharacterSkinData>) => {
@@ -2703,7 +2703,7 @@ export class User extends UserStatic {
     revive = (cost = 0) => {
         if (!this.exists) return;
         this.health = 100;
-        if (cost > 0) this.removeMoney(cost, true, this.LangString("user.revivecost"));
+        if (cost > 0) this.removeMoney(cost, true, this.LangString("user.revivecost")); // 🈶 "Payment for resurrection"
     }
 
     get position() {
@@ -2992,11 +2992,11 @@ export class User extends UserStatic {
             return false;
         }
         if (money <= 0) {
-            if (notify) this.sendSmsBankOperation(this.LangString("user.tryRemoveBankMoney.money"))
+            if (notify) this.sendSmsBankOperation(this.LangString("user.tryRemoveBankMoney.money")) // 🈶 "Payment rejection with incorrect amount"
             return false;
         }
         if (!this.bank_have) {
-            if (notify) this.sendSmsBankOperation(this.LangString("user.tryRemoveBankMoney.bank_have"))
+            if (notify) this.sendSmsBankOperation(this.LangString("user.tryRemoveBankMoney.bank_have")) // 🈶 "A bank account is required"
             return false;
         }
         if (this.bank_money < money) {
@@ -3099,7 +3099,7 @@ export class User extends UserStatic {
         this.entity.fishStats = currentStats
     }
     
-    sendSmsBankOperation = (text: string, title = this.LangString("user.sendSmsBankOperation.title"), time = 8000) => {
+    sendSmsBankOperation = (text: string, title = this.LangString("user.sendSmsBankOperation.title"), time = 8000) => { // 🈶 "Account management"
         if (!this.exists) return;
         if (typeof this.myBankType !== "number") return;
         if (this.havePhone) {
@@ -3145,7 +3145,7 @@ export class User extends UserStatic {
         this.clearRegeneration();
         // this.save(true);
         if(this.cuffed && this.policeCuffed){
-            prison.systemJail(this.entity, CUFF_LEAVE_JAIL_MINUTES, this.LangString("user.exit.jail"));
+            prison.systemJail(this.entity, CUFF_LEAVE_JAIL_MINUTES, this.LangString("user.exit.jail")); // 🈶 "Leave the game in handcuffs"
             
             mp.players.toArray().filter(q => q.user && q.user.id !== this.id && ((q.dimension === this.player.dimension && system.distanceToPos(this.player.position, q.position) < 50))).map(target => {
                 target.outputChatBox(target.user.LangString("user.exit.jail.chat", gui.chat.getTime(), target.user.getChatNameString(this.player))
@@ -3339,7 +3339,7 @@ export class User extends UserStatic {
     selectNearestPlayer = (r = 3): Promise<PlayerMp> => {
         return new Promise((resolve, reject) => {
             if (!this.exists) return resolve(null)
-            const m = menu.new(this.player, "", this.LangString("user.selectNearestPlayer.menu.subtitle"));
+            const m = menu.new(this.player, "", this.LangString("user.selectNearestPlayer.menu.subtitle")); // 🈶 "Choose a player"
             User.getNearestPlayers(this.player, r).map(pl => {
                 if (!pl.user) return;
                 if (!pl.alpha) return;
@@ -3423,7 +3423,7 @@ export class User extends UserStatic {
         CustomEvent.triggerClient(this.player, 'gps:blips', list)
     }
 
-    notifyPhone = (program: string, title: string, text: string, type: "default" | "success" | "error" = "default", timer = 5000, time = this.LangString("user.notifyPhone.timedefault")) => {
+    notifyPhone = (program: string, title: string, text: string, type: "default" | "success" | "error" = "default", timer = 5000, time = this.LangString("user.notifyPhone.timedefault")) => { // 🈶 "Now"
         if (!this.exists) return;
         if (this.havePhone) CustomEvent.triggerCef(this.player, "phone:showalert", program, title, text, type, timer, time);
         else this.notifyWithPicture(title, program, text, 'WEAZEL', timer)
@@ -3576,9 +3576,9 @@ export class User extends UserStatic {
             this.startCustomization();
         } else {
             weather.sync(this.player);
-            this.notifyWithPicture(
+            this.notifyWithPicture( // 🈶 "Weather messages"
                 `Weazel News [${weather.getFullRpTime()}]`,
-                this.LangString("user.afterLogin.notifyWithPicture"),
+                this.LangString("user.afterLogin.notifyWithPicture"), // 🈶 "Weather messages"
                 `${weather.getWeatherName(weather.weather)}`,
                 'WEAZEL'
             );
@@ -3596,13 +3596,13 @@ export class User extends UserStatic {
         }
         this.afterLoginEvents.map(handle => handle())
         // Загрузка данных по конфигурации одежды
-        setTimeout(() => {
+        setTimeout(() => { // 🈶 "!{25B000} Now active promotion: X2 exchange of coins for in-game currency"
             if (!this.exists) return;
-            if (getX2Param('donate')) this.player.outputChatBox(this.LangString("user.afterLogin.chat.notify.donate"));
-            if (getX2Param('donate3')) this.player.outputChatBox(this.LangString('user.afterLogin.chat.notify.donate3'));
-            if (getX2Param('exp')) this.player.outputChatBox(this.LangString('user.afterLogin.chat.notify.exp'));
-            if (getX2Param('exp3')) this.player.outputChatBox(this.LangString('user.afterLogin.chat.notify.exp3'));
-            if (getX2Param('job')) this.player.outputChatBox(this.LangString('user.afterLogin.chat.notify.job'));
+            if (getX2Param('donate')) this.player.outputChatBox(this.LangString("user.afterLogin.chat.notify.donate")); // 🈶 "!{25B000} Now active promotion: X2 exchange of coins for in-game currency"
+            if (getX2Param('donate3')) this.player.outputChatBox(this.LangString('user.afterLogin.chat.notify.donate3')); // 🈶 "!{25B000} Now active promotion: X3 exchange of coins for in-game currency"
+            if (getX2Param('exp')) this.player.outputChatBox(this.LangString('user.afterLogin.chat.notify.exp')); // 🈶 "!{25B000} Now active: X2 basic experience every hour"
+            if (getX2Param('exp3')) this.player.outputChatBox(this.LangString('user.afterLogin.chat.notify.exp3')); // 🈶 "!{25B000} Now active: X3 basic experience every hour"
+            if (getX2Param('job')) this.player.outputChatBox(this.LangString('user.afterLogin.chat.notify.job')); // 🈶 "!{25B000} Now active: X2 income on first jobs"
             if (getX2Param('playtime') && system.playtimeCanNow) this.player.outputChatBox(this.LangString('user.afterLogin.chat.notify.playtime', PLAYTIME_TIME, '', system.numberFormat(PLAYTIME_MONEY), PLAYTIME_TYPE === "donate" ? DONATE_MONEY_NAMES[2] : '')
             );
             if (getX2Param('playtimecar') && !this.account.playtimecar && (this.level <= LEVEL_FOR_PLAY_REWARD_MAX || this.entity.playtimecar > 0)) {
@@ -3632,7 +3632,7 @@ export class User extends UserStatic {
         if (this.warehouseEntity) CustomEvent.triggerClient(this.player, 'warehouseBlip:create', this.warehouseEntity.position)
         
         this.sendClientQuestsData();
-        if(!this.load) this.log('PlayerJoin', this.LangString("user.afterLogin.load"))
+        if(!this.load) this.log('PlayerJoin', this.LangString("user.afterLogin.load")) // 🈶 "I logged into the server"
         syncDeathId(this.id)
         this.checkFamilyQuests()
         this.inventoryAttachSync()
@@ -3651,7 +3651,7 @@ export class User extends UserStatic {
     showTimeEvents = ()=> {
         if(!mp.players.exists(this.player)) return;
         let sendListHud: { type: number, time: number, desc?:string, amount?:number, pic:string }[] = []
-        if (getX2Param('playtime') && !this.entity.successItem.includes(100000)) sendListHud.push({type:0, time: 5, desc: this.LangString("user.showTimeEvents.playtime"), amount: PLAYTIME_MONEY, pic: 'coins-action' })
+        if (getX2Param('playtime') && !this.entity.successItem.includes(100000)) sendListHud.push({type:0, time: 5, desc: this.LangString("user.showTimeEvents.playtime"), amount: PLAYTIME_MONEY, pic: 'coins-action' }) // 🈶 "The promotion is active around the clock"
         if (getX2Param('playtimecar') && !this.account.playtimecar && (this.level <= LEVEL_FOR_PLAY_REWARD_MAX || this.entity.playtimecar > 0)) {
             const cfg = Vehicle.getVehicleConfig(CAR_FOR_PLAY_REWARD_MAX)
             if(cfg && !this.entity.successItem.includes(100001)){
@@ -3990,7 +3990,7 @@ mp.events.add('playerQuit', (player, exitType, reason) => {
     }, 60 * 1000); 
 });
 
-mp.events.add('playerDeath', (player, reason?: number, killer?: PlayerMp) => {
+mp.events.add('playerDeath', (player, reason?: number, killer?: PlayerMp) => { // 🈶 "Dead"
     const user = player.user;
     if (!user) return;
     if (player.dimension === COMMAND_EVENT_DIMENSION) return;
@@ -4006,13 +4006,13 @@ mp.events.add('playerDeath', (player, reason?: number, killer?: PlayerMp) => {
         killer.user.stats.kill()
         player.user.stats.death()
     }
-    user.log('PlayerDeath', user.LangString("user.death.reason3", killer && killer.user ? user.LangString("user.death.reason1", killer.user.name, killer.user.id) : user.LangString("user.death.reason2"), reason), killer && killer.user ? killer.user.id : null);
+    user.log('PlayerDeath', user.LangString("user.death.reason3", killer && killer.user ? user.LangString("user.death.reason1", killer.user.name, killer.user.id) : user.LangString("user.death.reason2"), reason), killer && killer.user ? killer.user.id : null); // 🈶 "Dead"
 
     if(!!killer && !!killer.user && player != killer && user.is_gos
         && user.getJobDress && !player.dimension && !killer.dimension
         && !killer.user.is_gos && nonHiddenMasksIds.includes(killer.getClothes(1).drawable)
     ) {
-        killer.user.giveWanted(killer.user.wanted_level+2 > 5 ? 5 : killer.user.wanted_level+2 as 0 | 1 | 2 | 3 | 4 | 5, killer.user.LangString("user.death.wanted"))
+        killer.user.giveWanted(killer.user.wanted_level+2 > 5 ? 5 : killer.user.wanted_level+2 as 0 | 1 | 2 | 3 | 4 | 5, killer.user.LangString("user.death.wanted")) // 🈶 "Attack on a public official"
     }
 
     if(!!killer && !!killer.user && player != killer && !player.dimension && !killer.dimension && user.wanted_level && killer.user.is_police && !user.is_police) {
@@ -4059,36 +4059,36 @@ CustomEvent.registerClient('user:playAnimCustom', (player, scenario: string, son
     })
 })
 
-CustomEvent.registerCef('server:user:account:register', (player, login: string, password: string, email: string, promocode: string): Promise<{ status: boolean, text: string }> => {
+CustomEvent.registerCef('server:user:account:register', (player, login: string, password: string, email: string, promocode: string): Promise<{ status: boolean, text: string }> => { // 🈶 "You do not have access to the test server"
     return new Promise((resolve, reject) => {
         if (!mp.config.announce && player.ip !== '127.0.0.1') {
-            if (!testUsers.data.find(q => q.toLowerCase() == player.socialClub.toLowerCase())) return resolve({
+            if (!testUsers.data.find(q => q.toLowerCase() == player.socialClub.toLowerCase())) return resolve({ // 🈶 "You do not have access to the test server"
                 status: false,
-                text: langStringDefault("user.register.test")
+                text: langStringDefault("user.register.test") // 🈶 "You do not have access to the test server"
             });
         }
-        account.existAnyAccount(player, true).then(async exist => {
+        account.existAnyAccount(player, true).then(async exist => { // 🈶 "You already have an account"
             if (!mp.players.exists(player)) return reject();
             if (exist) {
                 system.debug.info(`social_name: ${player.socialClub}, social_id: ${player.rgscId}, hash: ${player.serial}`)
-                resolve({status: false, text: langStringDefault('user.register.exist')});
+                resolve({status: false, text: langStringDefault('user.register.exist')}); // 🈶 "You already have an account"
             } else {
                 let existsWithLogin = await AccountEntity.count({where: [{login}, {email}]})
                 if (!mp.players.exists(player)) return reject();
-                if (existsWithLogin > 0) return resolve({
+                if (existsWithLogin > 0) return resolve({ // 🈶 "An account with these details already exists"
                     status: false,
-                    text: langStringDefault("user.register.existLogin")
+                    text: langStringDefault("user.register.existLogin") // 🈶 "An account with these details already exists"
                 });
 
-                BlackListEntity.count({
+                BlackListEntity.count({ // 🈶 "Error creating account"
                     where: {
                         social_name: player.socialClub.toLowerCase()
                     }
                 }).then(block => {
                     if(block) return resolve({status: false, text: langStringDefault("user.register.blockSC", player.socialClub)});
-                    account.registerAccount(player, login, password, email, promocode).then(res => {
+                    account.registerAccount(player, login, password, email, promocode).then(res => { // 🈶 "Error creating account"
                         if (!mp.players.exists(player)) return reject();
-                        if (!res) return resolve({status: false, text: langStringDefault( "user.register.nores")});
+                        if (!res) return resolve({status: false, text: langStringDefault( "user.register.nores")}); // 🈶 "Error creating account"
                         player.account = res;
                         player.usersList = []
                         resolve({status: true, text: ""});
@@ -4102,12 +4102,12 @@ CustomEvent.registerCef('server:user:account:register', (player, login: string, 
 })
 
 export let testUsers = new NoSQLbase<string>('testUsers');
-gui.chat.registerCommand('addwl', (player, social) => {
-    if (!player.user.isAdminNow(6)) return player.notify(player.user.LangString("user.addWL.admin"))
-    if (testUsers.data.find(q => q.toLowerCase() == social.toLowerCase())) return player.notify(player.user.LangString("user.addWL.exist"), "error")
+gui.chat.registerCommand('addwl', (player, social) => { // 🈶 "You do not have access"
+    if (!player.user.isAdminNow(6)) return player.notify(player.user.LangString("user.addWL.admin")) // 🈶 "You do not have access"
+    if (testUsers.data.find(q => q.toLowerCase() == social.toLowerCase())) return player.notify(player.user.LangString("user.addWL.exist"), "error") // 🈶 "This social form has already been introduced"
     testUsers.insert(social.toLowerCase());
     testUsers.save();
-    player.notify(player.user.LangString("user.addWL.added"), "success")
+    player.notify(player.user.LangString("user.addWL.added"), "success") // 🈶 "Social successfully"
 })
 
 gui.chat.registerCommand('testmarker', (player) => {
@@ -4139,19 +4139,19 @@ gui.chat.registerCommand('testmarker', (player) => {
 });
 
 
-gui.chat.registerCommand('removewl', (player, social) => {
-    if (!player.user.isAdminNow(6)) return player.notify(player.user.LangString("user.removewl.admin"))
-    if (!testUsers.data.find(q => q.toLowerCase() == social.toLowerCase())) return player.notify(player.user.LangString("user.removewl.fnd"), "error")
+gui.chat.registerCommand('removewl', (player, social) => { // 🈶 "You do not have access"
+    if (!player.user.isAdminNow(6)) return player.notify(player.user.LangString("user.removewl.admin")) // 🈶 "You do not have access"
+    if (!testUsers.data.find(q => q.toLowerCase() == social.toLowerCase())) return player.notify(player.user.LangString("user.removewl.fnd"), "error") // 🈶 "This social security number has not been entered"
     testUsers.remove(social.toLowerCase());
     testUsers.save();
-    player.notify(player.user.LangString("user.removewl.ok"), "success")
+    player.notify(player.user.LangString("user.removewl.ok"), "success") // 🈶 "Social successfully deleted"
 })
 
-CustomEvent.registerCef('server:user:account:login', (player, login: string, password: string): Promise<{ status: boolean, text?: string, personages?: personageLoginData[], donate?: number }> => {
+CustomEvent.registerCef('server:user:account:login', (player, login: string, password: string): Promise<{ status: boolean, text?: string, personages?: personageLoginData[], donate?: number }> => { // 🈶 "Wait a few seconds before re-entering your login and password."
     return new Promise((resolve, reject) => {
-        if (player.spamProtect) return resolve({
+        if (player.spamProtect) return resolve({ // 🈶 "Wait a few seconds before re-entering your login and password."
             status: false,
-            text: langStringDefault("user.login.spam")
+            text: langStringDefault("user.login.spam") // 🈶 "Wait a few seconds before re-entering your login and password."
         });
         if(player.account) return;
         player.spamProtect = true;
@@ -4159,15 +4159,15 @@ CustomEvent.registerCef('server:user:account:login', (player, login: string, pas
             if (!mp.players.exists(player)) return;
             player.spamProtect = false;
         }, 3000)
-        account.auth(player, login, password).then(async acc => {
+        account.auth(player, login, password).then(async acc => { // 🈶 "Login or password is incorrect or you cannot log into this account"
             if (!mp.players.exists(player)) return reject();
 
-            if (!acc) return resolve({
+            if (!acc) return resolve({ // 🈶 "Login or password is incorrect or you cannot log into this account"
                 status: false,
-                text: langStringDefault("user.login.acc")
+                text: langStringDefault("user.login.acc") // 🈶 "Login or password is incorrect or you cannot log into this account"
             });
 
-            BlackListEntity.findOne({
+            BlackListEntity.findOne({ // 🈶 "This account is already authorized on the server"
                 where: [
                     {social_name: player.socialClub.toLowerCase()},
                     {social_name: acc.social_name.toLowerCase()},
@@ -4185,14 +4185,14 @@ CustomEvent.registerCef('server:user:account:login', (player, login: string, pas
                 )
                 
                 });
-                if (mp.players.toArray().find(target => (target.account && target.account.id === acc.id) || (target.user && target.user.account.id === acc.id))) return resolve({
+                if (mp.players.toArray().find(target => (target.account && target.account.id === acc.id) || (target.user && target.user.account.id === acc.id))) return resolve({ // 🈶 "This account is already authorized on the server"
                     status: false,
-                    text: langStringDefault("user.login.err")
+                    text: langStringDefault("user.login.err") // 🈶 "This account is already authorized on the server"
                 });
                 if (!mp.config.announce && player.ip !== '127.0.0.1') {
-                    if (!testUsers.data.find(q => q.toLowerCase() == player.socialClub.toLowerCase())) return resolve({
+                    if (!testUsers.data.find(q => q.toLowerCase() == player.socialClub.toLowerCase())) return resolve({ // 🈶 "You do not have access to the test server"
                         status: false,
-                        text: langStringDefault('user.login.testserver')
+                        text: langStringDefault('user.login.testserver') // 🈶 "You do not have access to the test server"
                     });
                 }
                 let pers = await UserEntity.find({account: acc})
@@ -4273,17 +4273,17 @@ CustomEvent.registerCef('cef:user:select', (player, id: number) => {
     })
 })
 
-gui.chat.registerCommand('vipuninvite', (player) => {
+gui.chat.registerCommand('vipuninvite', (player) => { // 🈶 "You are not in a faction"
     const user = player.user;
     if (!user) return;
     const vip = user.vipData;
     if (!vip || !vip.vipuninvite) return player.notify(player.user.LangString('user.vipuninvite.novip', VIP_TARIFS.filter(q => q.vipuninvite).map(q => q.name).join(', '))
     , 'error');
-    if (!user.fractionData) return player.notify(player.user.LangString("user.vipuninvite.faction"), "error");
-    menu.accept(player).then(status => {
+    if (!user.fractionData) return player.notify(player.user.LangString("user.vipuninvite.faction"), "error"); // 🈶 "You are not in a faction"
+    menu.accept(player).then(status => { // 🈶 "You have successfully left the faction"
         if (!status) return;
         user.fraction = null;
-        player.notify(player.user.LangString("user.vipuninvite.ok"), "success")
+        player.notify(player.user.LangString("user.vipuninvite.ok"), "success") // 🈶 "You have successfully left the faction"
     })
 })
 
@@ -4304,32 +4304,32 @@ CustomEvent.registerClient('anticheat:detect', (player, type: ANTICHEAT_TYPE, re
 // })
 
 
-CustomEvent.registerClient('users:whitelist', player => {
+CustomEvent.registerClient('users:whitelist', player => { // 🈶 "Add to WhiteList"
     const user = player.user;
     if (!user) return;
     if (user.admin_level < 6) return;
     const s = () => {
         const m = menu.new(player, 'WhiteList', 'List');
-        m.newItem({
-            name: player.user.LangString("user.whitelist.menu"),
+        m.newItem({ // 🈶 "Add to WhiteList"
+            name: player.user.LangString("user.whitelist.menu"), // 🈶 "Add to WhiteList"
             onpress: () => {
-                menu.input(player, player.user.LangString("user.whitelist.menu.input")).then(val => {
+                menu.input(player, player.user.LangString("user.whitelist.menu.input")).then(val => { // 🈶 "Enter SocialClub"
                     if (!val) return;
-                    if (testUsers.data.find(q => q.toLowerCase() === val.toLowerCase())) return player.notify(player.user.LangString("user.whitelist.menu.err"), 'error');
+                    if (testUsers.data.find(q => q.toLowerCase() === val.toLowerCase())) return player.notify(player.user.LangString("user.whitelist.menu.err"), 'error'); // 🈶 "Such social has already been added"
                     testUsers.insert(val.toLowerCase());
                     testUsers.save();
-                    player.notify(player.user.LangString("user.whitelist.menu.notify"), 'success');
+                    player.notify(player.user.LangString("user.whitelist.menu.notify"), 'success'); // 🈶 "Saved"
                     s();
                 })
             }
         })
-        testUsers.data.map((social, socialid) => {
-            m.newItem({
+        testUsers.data.map((social, socialid) => { // 🈶 "Record deleted"
+            m.newItem({ // 🈶 "Record deleted"
                 name: social,
                 onpress: () => {
                     testUsers.remove(social)
                     testUsers.save();
-                    player.notify(player.user.LangString("user.whitelist.menu.notify2"), 'success');
+                    player.notify(player.user.LangString("user.whitelist.menu.notify2"), 'success'); // 🈶 "Record deleted"
                     s();
                 }
             })
@@ -4341,15 +4341,15 @@ CustomEvent.registerClient('users:whitelist', player => {
 
 let restoreCodes = new Map<string, string>();
 
-CustomEvent.registerCef('account:restorePassword', (player, email: string) => {
+CustomEvent.registerCef('account:restorePassword', (player, email: string) => { // 🈶 "The address is incorrect"
     return new Promise((resolve) => {
-        AccountEntity.findOne({where: {email: email}}).then(acc => {
-            if (!acc) return resolve(langStringDefault("user.restoreEmail"));
+        AccountEntity.findOne({where: {email: email}}).then(acc => { // 🈶 "The address is incorrect"
+            if (!acc) return resolve(langStringDefault("user.restoreEmail")); // 🈶 "The address is incorrect"
             if (restoreCodes.has(email)) return resolve(null);
             const code = system.randomStr(4);
             restoreCodes.set(email, code);
             resolve(null)
-            Mail.sendMail('GTA5ONYX | Password Reset', email, langStringDefault("user.restoreEmail.title"), langStringDefault('user.restoreEmail.text', acc.login, code, RESTORE_CODE_LIFETIME)
+            Mail.sendMail('GTA5ONYX | Password Reset', email, langStringDefault("user.restoreEmail.title"), langStringDefault('user.restoreEmail.text', acc.login, code, RESTORE_CODE_LIFETIME) // 🈶 "Password recovery request"
             )
             setTimeout(() => {
                 if (restoreCodes.get(email) === code) restoreCodes.delete(email)
@@ -4357,23 +4357,23 @@ CustomEvent.registerCef('account:restorePassword', (player, email: string) => {
         })
     })
 })
-CustomEvent.registerCef('account:verifyRestore', (player, email: string, code: string) => {
+CustomEvent.registerCef('account:verifyRestore', (player, email: string, code: string) => { // 🈶 "The address is incorrect"
     return new Promise((resolve) => {
-        AccountEntity.findOne({where: {email: email}}).then(acc => {
-            if (!acc) return resolve(langStringDefault("user.restoreEmail"));
-            if (!restoreCodes.has(email)) return resolve(langStringDefault("user.verifyRestore.codehas"));
+        AccountEntity.findOne({where: {email: email}}).then(acc => { // 🈶 "The address is incorrect"
+            if (!acc) return resolve(langStringDefault("user.restoreEmail")); // 🈶 "The address is incorrect"
+            if (!restoreCodes.has(email)) return resolve(langStringDefault("user.verifyRestore.codehas")); // 🈶 "The recovery code is outdated, you need to request a new one"
             if (restoreCodes.get(email) === code) {
                 const newPassword = system.randomStr(9);
                 acc.password = account.hashPassword(newPassword)
                 acc.save();
                 const kicktarget = mp.players.toArray().find(q => q.user && q.user.account.id === acc.id);
                 if (kicktarget) {
-                    User.kickUser(kicktarget, langStringDefault("user.verifyRestore.kick"));
+                    User.kickUser(kicktarget, langStringDefault("user.verifyRestore.kick")); // 🈶 "Account password recovery"
                 }
-                Mail.sendMail('GTA5ONYX | Password Reset', email, langStringDefault("user.verifyRestore.mail.title"), langStringDefault("user.verifyRestore.mail.text", acc.login, newPassword))
+                Mail.sendMail('GTA5ONYX | Password Reset', email, langStringDefault("user.verifyRestore.mail.title"), langStringDefault("user.verifyRestore.mail.text", acc.login, newPassword)) // 🈶 "Your password has been recovered"
                 resolve(null)
             } else {
-                return resolve(langStringDefault("user.verifyRestore.resolve"))
+                return resolve(langStringDefault("user.verifyRestore.resolve")) // 🈶 "The confirmation code is incorrect"
             }
         })
     })

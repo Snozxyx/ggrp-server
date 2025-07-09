@@ -22,9 +22,9 @@ export class Tickets extends Component<{}, {
     }
 
     sendMessage() {
-        if (this.state.inputMessage === "") return CEF.alert.setAlert(
+        if (this.state.inputMessage === "") return CEF.alert.setAlert( // 🈶 "Enter the text of the question"
             "error",
-            LangString("components.UserMenu.components.Tickets.Tickets.463e6ebf40cf92a7d1458dbfa53ba069")
+            LangString("components.UserMenu.components.Tickets.Tickets.463e6ebf40cf92a7d1458dbfa53ba069") // 🈶 "Enter the text of the question"
         )
         CustomEvent.triggerServer("ticket:create", systemUtil.filterInput(this.state.inputMessage))
 
@@ -47,7 +47,7 @@ export class Tickets extends Component<{}, {
                             if (el.key !== "Enter") return
                             this.sendMessage()
                         }}
-                        type="text" placeholder={LangString("components.UserMenu.components.Tickets.Tickets.9f8772b15bdb7bc7b5775243185caa50")}
+                        type="text" placeholder={LangString("components.UserMenu.components.Tickets.Tickets.9f8772b15bdb7bc7b5775243185caa50")} // 🈶 "Write a message . . ."
                     />
                     <img onClick={() => {
                         this.sendMessage()
@@ -57,9 +57,9 @@ export class Tickets extends Component<{}, {
                 <div className={"tickets-leftMessage showMessage"}>
                     <div className="tickets__name">System</div>
                     <div className="tickets__message">
-                        {LangString("components.UserMenu.components.Tickets.Tickets.2002b38c0f3581ca57fb740ac2ffe1f4")} <br/>
-                        {LangString("components.UserMenu.components.Tickets.Tickets.60dc902e27ec0edfb59d4edeacd4daa3")} <br/>
-                        {LangString("components.UserMenu.components.Tickets.Tickets.8d7aa73d36535aea4e01a708dddac5a7")}
+                        {LangString("components.UserMenu.components.Tickets.Tickets.2002b38c0f3581ca57fb740ac2ffe1f4")} <br/> // 🈶 "The complaint/question should be as accurate and detailed as possible."
+                        {LangString("components.UserMenu.components.Tickets.Tickets.60dc902e27ec0edfb59d4edeacd4daa3")} <br/> // 🈶 "If you are complaining about an offender, provide their ID and the offense, for example: 12 DM."
+                        {LangString("components.UserMenu.components.Tickets.Tickets.8d7aa73d36535aea4e01a708dddac5a7")} // 🈶 "Once the message is sent, the ticket will be forwarded to the administration."
                     </div>
                 </div>
 

@@ -103,7 +103,7 @@ export const CRAFTING_TABLES: TableData[] = [
             {x: -347.97, y: 182.69, z: 81.95, h: 260}
         ],
         type: "gun103",
-        name: langStringDefault("crafting.e5a006e1f9b3cf4de393eb53cbe96c72"),
+        name: langStringDefault("crafting.e5a006e1f9b3cf4de393eb53cbe96c72"), // 🈶 "Craft AK-103"
         anim: ["anim@heists@money_grab@duffel", "loop"],
         mode: "long",
         fractions: [18, 19, 20, 21, 22,23,24,25],
@@ -118,7 +118,7 @@ export const CRAFTING_TABLES: TableData[] = [
             {x: 450.48, y: -1322.39, z: 28.27, h: 50}
         ],
         type: "gunTec",
-        name: langStringDefault("crafting.ed7847d616e7e898df460eb024b71c30"),
+        name: langStringDefault("crafting.ed7847d616e7e898df460eb024b71c30"), // 🈶 "Craft Revolver"
         anim: ["anim@heists@money_grab@duffel", "loop"],
         mode: "long",
         fractions: [18, 19, 20, 21, 22]
@@ -149,7 +149,7 @@ export const CRAFTING_TABLES: TableData[] = [
             {x: 465.11, y: -1331.95, z: 28.27, h: 324}
         ],
         type: "trava",
-        name: langStringDefault("crafting.96513438cfdd00c1c19c3be16d5351c8"),
+        name: langStringDefault("crafting.96513438cfdd00c1c19c3be16d5351c8"), // 🈶 "Craft Marijuana"
         anim: ["anim@heists@money_grab@duffel", "loop"],
         mode: "short",
         fractions: [21, 19, 22, 18, 20]
@@ -163,7 +163,7 @@ export const CRAFTING_TABLES: TableData[] = [
             {x: 466.54, y: -1330.12, z: 28.27, h: 324}
         ],
         type: "lsd",
-        name: langStringDefault("crafting.0fcde697eb485ef74396d872b7d854db"),
+        name: langStringDefault("crafting.0fcde697eb485ef74396d872b7d854db"), // 🈶 "Craft LSD"
         anim: ["anim@heists@money_grab@duffel", "loop"],
         mode: "short",
         fractions: [21, 19, 22, 18, 20]
@@ -175,7 +175,7 @@ export const CRAFTING_TABLES: TableData[] = [
             {x: 1384.03, y: 1136.31, z: 106.33, h: 120}
         ],
         type: "DMT",
-        name: langStringDefault("crafting.80cadac14e4e75e994eebee0a08da5c3"),
+        name: langStringDefault("crafting.80cadac14e4e75e994eebee0a08da5c3"), // 🈶 "Craft DMT"
         anim: ["anim@heists@money_grab@duffel", "loop"],
         mode: "short",
         fractions: [23,24,25]
@@ -187,7 +187,7 @@ export const CRAFTING_TABLES: TableData[] = [
             {x: 1386.48, y: 1136.40, z: 106.33, h: 120}
         ],
         type: "mef",
-        name: langStringDefault("crafting.23977f35120632cba19a2ec460f5e81b"),
+        name: langStringDefault("crafting.23977f35120632cba19a2ec460f5e81b"), // 🈶 "Craft Amphetamine"
         anim: ["anim@heists@money_grab@duffel", "loop"],
         mode: "short",
         fractions: [23,24,25]
@@ -199,7 +199,7 @@ export const CRAFTING_TABLES: TableData[] = [
         { x: 426.98, y: 6464.19, z: 27.78, h: 133 },
     ], 
         type: "winepress",
-        name: langStringDefault("crafting.a38409a40ea7a15a8c0b639073e24ea0"), 
+        name: langStringDefault("crafting.a38409a40ea7a15a8c0b639073e24ea0"),  // 🈶 "Press Grapes"
         anim: ["special_ped@mountain_dancer@monologue_1@monologue_1a", "mtn_dnc_if_you_want_to_get_to_heaven"], 
         mode: "short",
         blipid: 365,
@@ -213,7 +213,7 @@ export const CRAFTING_TABLES: TableData[] = [
         { x: 406.10, y: 6452.09, z: 27.81, h: 177 },
     ], 
         type: "winebottle", 
-        name: langStringDefault("crafting.deee7506b4e316bd1b000718f4e37d94"), 
+        name: langStringDefault("crafting.deee7506b4e316bd1b000718f4e37d94"),  // 🈶 "Make Wine"
         anim: ["mini@repair", "fixing_a_ped"], 
         mode: "short", 
         blipid: 365,
@@ -226,7 +226,7 @@ export const CRAFTING_TABLES: TableData[] = [
             { x: 360.83, y: 3404.44, z: 35.40, h: 116 },
         ],
         type: "biofuel",
-        name: langStringDefault("crafting.dc948201580acafe7ea867a6ff487203"),
+        name: langStringDefault("crafting.dc948201580acafe7ea867a6ff487203"), // 🈶 "Produce Biofuel"
         anim: ["mini@repair", "fixing_a_ped"],
         mode: "short",
         blipid: 361,
@@ -239,7 +239,7 @@ export const CRAFTING_TABLES: TableData[] = [
             { x: -64.82, y: 6241.92, z: 30.09, h: 303 },
         ],
         type: "silos",
-        name: langStringDefault("crafting.f471217b6ded42de5ed70c8d31c735f5"),
+        name: langStringDefault("crafting.f471217b6ded42de5ed70c8d31c735f5"), // 🈶 "Build Silo"
         anim: ["mini@repair", "fixing_a_ped"],
         mode: "short",
         blipid: 361,
@@ -252,7 +252,7 @@ export const CRAFTING_TABLES: TableData[] = [
             { x: -96.05, y: 2811.75, z: 52.26, h: 333 },
         ],
         type: "sushi",
-        name: langStringDefault("crafting.2b1727f969cf931330010c7316137897"),
+        name: langStringDefault("crafting.2b1727f969cf931330010c7316137897"), // 🈶 "Make Sushi"
         anim: ["mini@repair", "fixing_a_ped"],
         mode: "short",
         blipid: 760,

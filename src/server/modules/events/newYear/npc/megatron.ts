@@ -12,17 +12,17 @@ export function SpawnMegatronNPC() {
 
     const MegatronNPC = new ServerNpc(NEW_YEAR_MEGATRON_NPC_ID, NEW_YEAR_MEGATRON_NPC_PARAMETERS, DEFAULT_MEGATRON_DIALOG_ID);
 
-    registerDialog({
+    registerDialog({ // 🈶 "I don`t talk to worms like you"
         id: DEFAULT_MEGATRON_DIALOG_ID,
         characterName: NEW_YEAR_MEGATRON_NPC_NAME,
         nodes: [
             {
                 id: 0,
                 npcReplies: [
-                    { text: langStringDefault("megatron.999045be4be160091719fcd970a675ca") }
+                    { text: langStringDefault("megatron.999045be4be160091719fcd970a675ca") } // 🈶 "I don`t talk to worms like you"
                 ],
                 answers: [
-                    { text: langStringDefault("megatron.0ad0a2e3dd06f79f4abf7fcb9d2981ad"), isExit: true }
+                    { text: langStringDefault("megatron.0ad0a2e3dd06f79f4abf7fcb9d2981ad"), isExit: true } // 🈶 "You are a worm yourself"
                 ]
             }
         ]

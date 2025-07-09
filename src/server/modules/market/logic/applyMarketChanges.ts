@@ -10,11 +10,11 @@ import {inventory} from "../../inventory";
 import {ItemEntity} from "../../typeorm/entities/inventory";
 import {AlertType} from "../../../../shared/alert";
 
-const ITEMS_MOVED_STOCK_MSG = langStringDefault("applyMarketChanges.8c31909e1a8a44865307fb46d04eae61");
+const ITEMS_MOVED_STOCK_MSG = langStringDefault("applyMarketChanges.8c31909e1a8a44865307fb46d04eae61"); // 🈶 "Some items were brought to the market warehouse. Pick them up within 24 hours, otherwise they will be gone."
 
 type NotifyType = { msg: string, type: AlertType }
 
-CustomEvent.registerCef("market::applyChanges", async (player, changes: MarketItemChangesDto[]) => {
+CustomEvent.registerCef("market::applyChanges", async (player, changes: MarketItemChangesDto[]) => { // 🈶 "The changes have been successfully applied"
     const notifies = new Map<string, NotifyType>();
 
     const tent = getPlayerTent(player);
@@ -34,7 +34,7 @@ CustomEvent.registerCef("market::applyChanges", async (player, changes: MarketIt
 
     await marketItemsDb.save(marketItems);
     player.user.setGui(null);
-    player.notify(player.user.LangString("applyMarketChanges.24d092da41d279429fb41cee7f6cc905"), "success");
+    player.notify(player.user.LangString("applyMarketChanges.24d092da41d279429fb41cee7f6cc905"), "success"); // 🈶 "The changes have been successfully applied"
 
     for (let notify of [...notifies.values()]) {
         player.notify(notify.msg, notify.type);

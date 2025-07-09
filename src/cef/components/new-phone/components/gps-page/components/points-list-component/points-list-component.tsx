@@ -43,7 +43,7 @@ export class PointsListComponent extends Component<
                   strokeLinejoin="round"
                 />
               </svg>
-              {LangString("components.new-phone.components.gps-page.components.points-list-component.points-list-component.006ab79d865986e5ece38e9542a03a01")}
+              {LangString("components.new-phone.components.gps-page.components.points-list-component.points-list-component.006ab79d865986e5ece38e9542a03a01")} // 🈶 "Back"
             </button>
             <button
               className="np-gps-page-location-categories-close"
@@ -68,7 +68,7 @@ export class PointsListComponent extends Component<
             {this.props.pointsCategory}
           </div>
           <div className="np-gps-points-list">
-            {this.props.points.map((p) => {
+            {this.props.points.map((p) => { // 🈶 "Distance:"
               return (
                 <div className="np-gps-point-item">
                   <div className="np-gps-point-icon">
@@ -77,7 +77,7 @@ export class PointsListComponent extends Component<
                   <div className="np-gps-point-info">
                     <div className="np-gps-point-name">{p.name}</div>
                     <div className="np-gps-point-distance">
-                      {LangString("components.new-phone.components.gps-page.components.points-list-component.points-list-component.2f1ab7a108c1ad1ed0ce9190818301da")} {p.distance}м
+                      {LangString("components.new-phone.components.gps-page.components.points-list-component.points-list-component.2f1ab7a108c1ad1ed0ce9190818301da")} {p.distance}м // 🈶 "Distance:"
                     </div>
                   </div>
                   <div className="np-gps-point-select-btn" onClick={() => this.props.selectingPoint(p)}>

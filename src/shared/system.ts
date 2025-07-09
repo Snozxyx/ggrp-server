@@ -538,37 +538,37 @@ export class systemUtil {
             case "EXTRASUNNY":
             case "CLEAR":
                 // return "Klares Wetter";
-                return langStringDefault("weather.clear");
+                return langStringDefault("weather.clear"); // 🈶 "Clear weather"
             case "CLOUDS":
                 //return "Bewölkt";
-                return langStringDefault("weather.clouds");
+                return langStringDefault("weather.clouds"); // 🈶 "Cloudy"
             case "SMOG":
                 //return "Smog";
-                return langStringDefault("weather.smog");
+                return langStringDefault("weather.smog"); // 🈶 "Smog"
             case "FOGGY":
                 //return "Nebel";
-                return langStringDefault("weather.foggy");
+                return langStringDefault("weather.foggy"); // 🈶 "Fog"
             case "OVERCAST":
                 //return "Bedeckt";
-                return langStringDefault("weather.overcast");
+                return langStringDefault("weather.overcast"); // 🈶 "Covered"
             case "RAIN":
                 //return "Regen";
-                return langStringDefault("weather.rain");
+                return langStringDefault("weather.rain"); // 🈶 "Rain"
             case "THUNDER":
                 //return "Gewitter";
-                return langStringDefault("weather.thunder");
+                return langStringDefault("weather.thunder"); // 🈶 "Thunderstorm"
             case "CLEARING":
                 //return "Leichter Regen";
-                return langStringDefault("weather.clearing");
+                return langStringDefault("weather.clearing"); // 🈶 "light rain"
             case "SNOW":
                 //return "Schnee";
-                return langStringDefault("weather.snow");
+                return langStringDefault("weather.snow"); // 🈶 "Snow"
             case "XMAS":
                 //return "Schnee";
-                return langStringDefault("weather.xmas");
+                return langStringDefault("weather.xmas"); // 🈶 "Snow"
         }
         return "Klares Wetter";
-        return langStringDefault("weather.clear");
+        return langStringDefault("weather.clear"); // 🈶 "Clear weather"
     }
     static addVectors(v1: Vector3Mp, v2: Vector3Mp): Vector3Mp {
         return new mp.Vector3(v1.x + v2.x, v1.y + v2.y, v1.z + v2.z);

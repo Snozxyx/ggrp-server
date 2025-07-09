@@ -8,7 +8,7 @@ interface SexProps {
 const Sex: FunctionComponent<SexProps> = ({ setFloor }) => {
   return (
     <div className="enter-sex">
-      <p>{LangString("components.Personage.Sex.579b505c2ae0a05e93b295bbef8d9d8e")}</p>
+      <p>{LangString("components.Personage.Sex.579b505c2ae0a05e93b295bbef8d9d8e")}</p> // 🈶 "Your gender"
       <input
         className="enter-checkbox"
         type="radio"

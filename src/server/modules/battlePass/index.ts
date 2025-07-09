@@ -47,13 +47,13 @@ class BattlePass {
 
         const target = User.get(parseInt(id));
 
-        if (!target || !target.user) return player.notify(player.user.LangString("index.fab55cfc42b8de44cbf4e5609282f97c"), "error");
+        if (!target || !target.user) return player.notify(player.user.LangString("index.fab55cfc42b8de44cbf4e5609282f97c"), "error"); // 🈶 "Player not found"
         if (!target.user.battlePass || !target.user.battlePass.battlePassEntity)
-            return player.notify(player.user.LangString("index.38f40913fd79a4b5727afa79f9847417"), "error");
+            return player.notify(player.user.LangString("index.38f40913fd79a4b5727afa79f9847417"), "error"); // 🈶 "The player does not have a battle pass"
 
         const exp = parseInt(count);
 
-        if (exp < 0 || exp > 9999) return player.notify(player.user.LangString("index.7d042feb4e3a249a83e982799aa1890b"), "error");
+        if (exp < 0 || exp > 9999) return player.notify(player.user.LangString("index.7d042feb4e3a249a83e982799aa1890b"), "error"); // 🈶 "Incorrect amount of experience"
 
         target.user.battlePass.addExp(exp);
         writeSpecialLog(langStringDefault("index.c72bc2004be8ac32c9ee079d41d49f6d", exp), player, target.user.id);
@@ -183,7 +183,7 @@ class BattlePass {
         const cost = levels * this._season.levelPrice;
 
         if (player.user.donate_money < cost)
-            return player.user.notify(player.user.LangString("index.6606bc5a7680ec4378a95e0460baaa16"));
+            return player.user.notify(player.user.LangString("index.6606bc5a7680ec4378a95e0460baaa16")); // 🈶 "You don`t have enough coins"
 
         let online = true,
             target = User.get(staticId)
@@ -192,11 +192,11 @@ class BattlePass {
 
         const userEntity = await User.getData(staticId)
 
-        if (!userEntity) return player.notify(player.user.LangString("index.1862336ede7f7da4df25dfbbfa98e9a9"), "error");
+        if (!userEntity) return player.notify(player.user.LangString("index.1862336ede7f7da4df25dfbbfa98e9a9"), "error"); // 🈶 "Player not found"
 
         if (online) {
             if (target.user.battlePass.battlePassEntity === undefined)
-                return player.notify(player.user.LangString("index.c8c06138d9cc3ea428ce0a5f251a924c"), "error");
+                return player.notify(player.user.LangString("index.c8c06138d9cc3ea428ce0a5f251a924c"), "error"); // 🈶 "The player does not have a battle pass"
             player.user.donate_money = player.user.donate_money - cost;
 
             target.user.battlePass.addExp(levels * this._season.levelExp);
@@ -210,7 +210,7 @@ class BattlePass {
             });
 
             if (!battlePassEntities || !battlePassEntities[0])
-                return player.notify(player.user.LangString("index.23f90ef29e168124ad118ac544c113a9"), "error");
+                return player.notify(player.user.LangString("index.23f90ef29e168124ad118ac544c113a9"), "error"); // 🈶 "The player does not have a battle pass"
 
             player.user.donate_money = player.user.donate_money - cost;
 
@@ -225,7 +225,7 @@ class BattlePass {
             this._rating.set(staticId, {name: UserEntity.rp_name, exp: battlePassEntities[0].exp})
         }
 
-        player.notify(player.user.LangString("index.7ee6351f43b7abdbb6c95e7683e3a38b"));
+        player.notify(player.user.LangString("index.7ee6351f43b7abdbb6c95e7683e3a38b")); // 🈶 "You have successfully donated battle pass levels"
         player.user.log("battlePass", langStringDefault("index.84b487c9d707d2a3b10650dda2924e49", levels), staticId);
     }
 
@@ -241,7 +241,7 @@ class BattlePass {
         }
 
         if (player.user.donate_money < cost)
-            return player.notify(player.user.LangString("index.12b32ddc6817b5b7808148328bf9facb"), "error");
+            return player.notify(player.user.LangString("index.12b32ddc6817b5b7808148328bf9facb"), "error"); // 🈶 "You don`t have enough coins"
 
         let online = true,
             target = User.get(staticId)
@@ -250,15 +250,15 @@ class BattlePass {
 
         const userEntity = await User.getData(staticId)
 
-        if (!userEntity) return player.notify(player.user.LangString("index.f62429432e0ed1d6e262e3a44a8f0387"), "error");
+        if (!userEntity) return player.notify(player.user.LangString("index.f62429432e0ed1d6e262e3a44a8f0387"), "error"); // 🈶 "Player not found"
 
         if (online) {
             if (target.user.battlePass.battlePassEntity !== undefined)
-                return player.notify(player.user.LangString("index.3dd9fd33702bc1fadfcf34116ef884cd"), "error");
+                return player.notify(player.user.LangString("index.3dd9fd33702bc1fadfcf34116ef884cd"), "error"); // 🈶 "The player already has a pass"
             player.user.donate_money = player.user.donate_money - cost;
 
             target.user.battlePass.giftBattlePass();
-            target.notify(target.user.LangString("index.829b08ff30276b969c29532a35712319"), "info");
+            target.notify(target.user.LangString("index.829b08ff30276b969c29532a35712319"), "info"); // 🈶 "You received a battle pass"
         } else {
             const battlePassEntities = await BattlePassEntity.find({
                 where: {
@@ -268,7 +268,7 @@ class BattlePass {
             });
 
             if (battlePassEntities && battlePassEntities[0])
-                return player.notify(player.user.LangString("index.e3520120e936fbbd90c8ba4e2a53a1f2"), "error");
+                return player.notify(player.user.LangString("index.e3520120e936fbbd90c8ba4e2a53a1f2"), "error"); // 🈶 "The player already has a pass"
 
             player.user.donate_money = player.user.donate_money - cost;
 
@@ -285,8 +285,8 @@ class BattlePass {
             this._rating.set(staticId, {name: userEntity.rp_name, exp: 0});
         }
 
-        player.notify(player.user.LangString("index.ce223d11040d53e369c2ab757cd37e1a"));
-        player.user.log("battlePass", langStringDefault("index.c0c71df1beb9c4d73deeef631b5b8977"), staticId);
+        player.notify(player.user.LangString("index.ce223d11040d53e369c2ab757cd37e1a")); // 🈶 "You have successfully donated a battle pass"
+        player.user.log("battlePass", langStringDefault("index.c0c71df1beb9c4d73deeef631b5b8977"), staticId); // 🈶 "Presented battle pass"
 
         //data = target && target.user ? target.user.entity : await User.getData(staticId);
     }
@@ -300,7 +300,7 @@ class BattlePass {
         if (!player.user) return;
         if (!player.user.battlePass || !player.user.battlePass.battlePassEntity) return;
         if (Math.trunc(player.user.battlePass.battlePassEntity.exp / this._season.levelExp) < level + 1)
-            return player.notify(player.user.LangString("index.73f1162b5cd29d21d81d2fa8ba8cd57e"), "error");
+            return player.notify(player.user.LangString("index.73f1162b5cd29d21d81d2fa8ba8cd57e"), "error"); // 🈶 "This prize is not available to you"
         player.user.battlePass.giveReward(level);
     }
 
@@ -324,13 +324,13 @@ class BattlePass {
 
             player.user.setGui("battlePass", "battlePass:setComponent", "main");
 
-            CustomEvent.triggerCef(player, "battlePass:setData", {
+            CustomEvent.triggerCef(player, "battlePass:setData", { // 🈶 "Received"
                 exp: player.user.battlePass.battlePassEntity.exp,
                 receivedRewards: player.user.battlePass.battlePassEntity.receiveRewards,
                 battlePassExpires: expires,
                 coins: player.user.donate_money,
                 discountActive: this._season.discount.expires - system.timestamp > 5,
-                everyDayExp: player.user.battlePass.haveEveryDayExp ? player.user.LangString("index.3dcabaf900972756b7ae7d91163e08bb")
+                everyDayExp: player.user.battlePass.haveEveryDayExp ? player.user.LangString("index.3dcabaf900972756b7ae7d91163e08bb") // 🈶 "Received"
                     :
                     player.user.LangString("index.2d1b63cc04a7fadcdba5644f652ef6fa", this._season.everyDayExp.time - player.user.stats.getDto().dailyOnline)
             });

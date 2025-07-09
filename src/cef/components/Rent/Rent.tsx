@@ -99,7 +99,7 @@ export class Rent extends Component<{}, {
 
             <div className="exit" onClick={() => this.close()}>
                 <div className="exit__icon"><img src={closeIcon} alt="#"/></div>
-                <div className="exit__title">{LangString("components.Rent.Rent.4c39b1cdd4763fb16677aca7eb9c8d7c")}</div>
+                <div className="exit__title">{LangString("components.Rent.Rent.4c39b1cdd4763fb16677aca7eb9c8d7c")}</div> // 🈶 "Close"
             </div>
 
             <img src={tireTracksBackground} className="rentCar-tireTracksBackground" alt=""/>
@@ -108,18 +108,18 @@ export class Rent extends Component<{}, {
 
             <div className="rentCar-content">
                 <div className="rentCar-content__description">SHOP</div>
-                <div className="rentCar-content__title">{LangString("components.Rent.Rent.dc3dadc9227a278ed93369071867f816")}</div>
+                <div className="rentCar-content__title">{LangString("components.Rent.Rent.dc3dadc9227a278ed93369071867f816")}</div> // 🈶 "CAR RENTAL"
                 <div className={`rentCar-content-cars ${this.state.rentedVehicle.active ? "" : "rentCar__active"}`}>
 
                     {
-                        this.state.vehicles.map((el, key) => {
+                        this.state.vehicles.map((el, key) => { // 🈶 "Rent"
                             return <div className="rentCar-content-cars-block" key={key}>
                                 <img src={CEF.getVehicleURL(el.modelName)} className="rentCar-content-cars-block__image" alt=""/>
                                 <div className="rentCar-content-cars-block__name">{el.showName}</div>
                                 <div className="rentCar-content-cars-block__button"
                                      onClick={() => this.startRent(el.modelName)}>
                                     <img src={keyIcon} alt=""/>
-                                    {LangString("components.Rent.Rent.58c86a7e4560abdac99b63023b04facd")}
+                                    {LangString("components.Rent.Rent.58c86a7e4560abdac99b63023b04facd")} // 🈶 "Rent"
                                 </div>
                                 <div className="rentCar-content-cars-block__price">${el.price}</div>
                             </div>
@@ -131,16 +131,16 @@ export class Rent extends Component<{}, {
 
             {this.state.rentedVehicle.active && <div className="rentCar-notify">
                 <div className="rentCar-notify__header">
-                    {LangString("components.Rent.Rent.aca75d1cf90a01f931e42aae99a2c291")} { this.state.rentedVehicle.name }
+                    {LangString("components.Rent.Rent.aca75d1cf90a01f931e42aae99a2c291")} { this.state.rentedVehicle.name } // 🈶 "In use:"
                 </div>
                 <div className="rentCar-notify__text">
-                    <span>{LangString("components.Rent.Rent.c1760f3552d1899c3e500bcc8732a47e")}</span><br/>
-                    {LangString("components.Rent.Rent.aea496421b0bff4c1da69133e7568321")}
+                    <span>{LangString("components.Rent.Rent.c1760f3552d1899c3e500bcc8732a47e")}</span><br/> // 🈶 "You have rented a car!"
+                    {LangString("components.Rent.Rent.aea496421b0bff4c1da69133e7568321")} // 🈶 "You cannot rent another car as you already have one on rent"
                 </div>
                 <div className="rentCar-notify__btn" onClick={
                     () => CustomEvent.triggerServer("rentCar:stopRent")
                 }>
-                    {LangString("components.Rent.Rent.0852102b6b4fc9192954a7246134503f")}
+                    {LangString("components.Rent.Rent.0852102b6b4fc9192954a7246134503f")} // 🈶 "Return"
                 </div>
             </div>}
         </div>

@@ -33,18 +33,18 @@ export class Exchange {
     }
 
     createNPCDialog() {
-        registerDialog({
+        registerDialog({ // 🈶 "Hello! You probably want to exchange lollipops for something interesting?"
             id: NEW_YEAR_EXCHANGE_DIALOG_ID,
             characterName: NEW_YEAR_EXCHANGE_NPC_NAME,
             nodes: [
                 {
                     id: 0,
                     npcReplies: [
-                        { text: langStringDefault("index.786f4e56a345e97b38329757242d3c6a") }
+                        { text: langStringDefault("index.786f4e56a345e97b38329757242d3c6a") } // 🈶 "Hello! You probably want to exchange lollipops for something interesting?"
                     ],
                     answers: [
                         {
-                            text: langStringDefault("index.b86fcf2ec0ce680acdacf7c4f7d163f6"),
+                            text: langStringDefault("index.b86fcf2ec0ce680acdacf7c4f7d163f6"), // 🈶 "Yes, show me everything you have"
                             toNode: NEW_YEAR_EXCHANGE_ACTIVE ? 2 : 1
                         }
                     ]
@@ -53,21 +53,21 @@ export class Exchange {
                 {
                     id: 1,
                     npcReplies: [
-                        { text: langStringDefault("index.2f53656fb0cf5a2d0c1fb85b06c90ed6") },
-                        { text: langStringDefault("index.e1b24bf3738db955bb16d3cdda8287e0") }
+                        { text: langStringDefault("index.2f53656fb0cf5a2d0c1fb85b06c90ed6") }, // 🈶 "The thing is, all the cool stuff is still being delivered to me"
+                        { text: langStringDefault("index.e1b24bf3738db955bb16d3cdda8287e0") } // 🈶 "Come on December 30 at 4 am"
                     ],
                     answers: [
-                        { text: langStringDefault("index.35d08afcaa2147437b7d1cda14672501"), isExit: true }
+                        { text: langStringDefault("index.35d08afcaa2147437b7d1cda14672501"), isExit: true } // 🈶 "Okay, I`ll definitely come!"
                     ]
                 },
 
                 {
                     id: 2,
                     npcReplies: [
-                        { text: langStringDefault("index.2b03638c9cb63adbb71c63706b7ccd04") }
+                        { text: langStringDefault("index.2b03638c9cb63adbb71c63706b7ccd04") } // 🈶 "Take everything you want"
                     ],
                     answers: [
-                        { text: langStringDefault("index.d812913eacbab47c4af1b04754dbcf5f"), isExit: true, onReply: new FuncAnswer((player) => this.openMenuHandle(player))  }
+                        { text: langStringDefault("index.d812913eacbab47c4af1b04754dbcf5f"), isExit: true, onReply: new FuncAnswer((player) => this.openMenuHandle(player))  } // 🈶 "Show me already"
                     ]
                 }
             ]
@@ -105,7 +105,7 @@ export class Exchange {
         const item = EXCHANGE_ITEMS[itemIdx];
         if (!item) return;
 
-        if (player.user.lollipops < item.price) return player.notify(player.user.LangString("index.07684b0d7889d5cd355824b1a8cfce24"));
+        if (player.user.lollipops < item.price) return player.notify(player.user.LangString("index.07684b0d7889d5cd355824b1a8cfce24")); // 🈶 "You don`t have enough lollipops"
 
         player.user.setGui(null);
 

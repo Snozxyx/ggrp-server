@@ -53,13 +53,13 @@ class Sanitation {
 
     private joinSquadHandler = (player: PlayerMp, squadId: number, password: string) => {
         if (player.user.sanitationSquad)
-            return player.notify(player.user.LangString("index.5ddfe640b083df8be6c97bedcb4fede3"), "error");
+            return player.notify(player.user.LangString("index.5ddfe640b083df8be6c97bedcb4fede3"), "error"); // 🈶 "You are already in the session"
 
         if (!this.squads.has(squadId))
-            return player.notify(player.user.LangString("index.eccf4a70ca453aa86a297a4d44d5df10"), "error");
+            return player.notify(player.user.LangString("index.eccf4a70ca453aa86a297a4d44d5df10"), "error"); // 🈶 "Session not found"
 
         if (this.squads.get(squadId).password !== password)
-            return player.notify(player.user.LangString("index.a0767144ca3b21162de9178566663e42"), "error");
+            return player.notify(player.user.LangString("index.a0767144ca3b21162de9178566663e42"), "error"); // 🈶 "Wrong password"
 
         this.squads.get(squadId).addPlayer(player);
         this.openMyLobby(player);
@@ -67,10 +67,10 @@ class Sanitation {
 
     private leaveSquadHandler = (player: PlayerMp) => {
         if (!player.user.sanitationSquad)
-            return player.notify(player.user.LangString("index.dbb360fe7abb240f12b308f4113e6f68"), "error");
+            return player.notify(player.user.LangString("index.dbb360fe7abb240f12b308f4113e6f68"), "error"); // 🈶 "You are not in the session"
 
         if (!this.squads.has(player.user.sanitationSquad))
-            return player.notify(player.user.LangString("index.9ff82db37bc280827daa648a4a50b0b8"), "error");
+            return player.notify(player.user.LangString("index.9ff82db37bc280827daa648a4a50b0b8"), "error"); // 🈶 "Your session was not found"
 
         this.squads.get(player.user.sanitationSquad).removePlayer(player);
         CustomEvent.triggerCef(player, "sanitation:setComponent", "enter");
@@ -101,7 +101,7 @@ class Sanitation {
     public openInterface(player: PlayerMp) {
         if (!player.user) return;
 
-        player.user.setGui(langStringDefault("index.ce96a20202acd257cf26ac63eabadaac"));
+        player.user.setGui(langStringDefault("index.ce96a20202acd257cf26ac63eabadaac")); // 🈶 "garbageLobby"
         if (player.user.sanitationSquad) {
             this.openMyLobby(player);
         } else {

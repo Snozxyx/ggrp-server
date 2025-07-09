@@ -76,7 +76,7 @@ class TabletBusiness {
 
     /** Обновление цены в каталоге */
     private updatePriceFromCatalog(player: PlayerMp, item: number, price: number) {
-        if (!player.user.business) return player.notify(player.user.LangString("tablet.aa025dc52a449a2893ac5b935d43678f"), "error");
+        if (!player.user.business) return player.notify(player.user.LangString("tablet.aa025dc52a449a2893ac5b935d43678f"), "error"); // 🈶 "You don`t have a business"
 
         const biz = player.user.business;
 
@@ -90,7 +90,7 @@ class TabletBusiness {
 
         player.user.business.catalog = catalogCopy;
 
-        player.notify(player.user.LangString("tablet.e3dea99b90e676051c06d9d2ed72cd2d"), "success");
+        player.notify(player.user.LangString("tablet.e3dea99b90e676051c06d9d2ed72cd2d"), "success"); // 🈶 "The price has been successfully changed"
         CustomEvent.triggerCef(player, "tablet:business:update:pricesCatalog");
     }
 
@@ -132,18 +132,18 @@ class TabletBusiness {
 
     /** Оплата налогов */
     private payTaxHandler = (player: PlayerMp, days: number) => {
-        if (!player.user || !player.user.business) return player.notify(player.user.LangString("tablet.6393da4a59b1d84c7941651b4c7280a8"), "error");
-        if (days === 0) return player.notify(player.user.LangString("tablet.53176d7e7c83d012941af8875a57f894"), "error");
+        if (!player.user || !player.user.business) return player.notify(player.user.LangString("tablet.6393da4a59b1d84c7941651b4c7280a8"), "error"); // 🈶 "An error occurred"
+        if (days === 0) return player.notify(player.user.LangString("tablet.53176d7e7c83d012941af8875a57f894"), "error"); // 🈶 "Cannot pay for 0 days"
         const biz = player.user.business;
         let taxMoney = days * biz.taxDay;
 
         if (taxMoney + biz.tax > biz.taxMax) taxMoney = biz.taxMax - biz.tax;
         biz.tax += taxMoney
 
-        const res = player.user.tryRemoveBankMoney(taxMoney, true, player.user.LangString("tablet.1ea3b1362375373d586e95a8f2844a7f", biz.id, days), player.user.LangString("tablet.ce73f644b57e0c27c2cb2be5a681e318"));
+        const res = player.user.tryRemoveBankMoney(taxMoney, true, player.user.LangString("tablet.1ea3b1362375373d586e95a8f2844a7f", biz.id, days), player.user.LangString("tablet.ce73f644b57e0c27c2cb2be5a681e318")); // 🈶 "Business"
 
         if (res) {
-            player.notify(player.user.LangString("tablet.5b59b1eaa9ed35934e84ff438b1763f8"), "success");
+            player.notify(player.user.LangString("tablet.5b59b1eaa9ed35934e84ff438b1763f8"), "success"); // 🈶 "You have successfully paid your business tax"
             CustomEvent.triggerCef(player, "tablet:business:update:taxData");
 
             const data = BusinessTaxLogEntity.create({
@@ -366,9 +366,9 @@ class TabletBusiness {
     /** Заказ продукции */
     private orderProductsHandler = (player: PlayerMp, items: IOrderCatalogDTO[]) => {
         if (!player.user) return;
-        if (!player.user.business) return player.notify(player.user.LangString("tablet.0c5862db96fd274a894f7c37a6170f7c"), "error");
+        if (!player.user.business) return player.notify(player.user.LangString("tablet.0c5862db96fd274a894f7c37a6170f7c"), "error"); // 🈶 "An error occurred"
         const biz = player.user.business;
-        if (order_list.find(q => q.biz === biz.id)) return player.notify(player.user.LangString("tablet.0f2bddaef69f0f55d2693bceda76edbe"), "error");
+        if (order_list.find(q => q.biz === biz.id)) return player.notify(player.user.LangString("tablet.0f2bddaef69f0f55d2693bceda76edbe"), "error"); // 🈶 "You already have an active order. Wait for it to be fulfilled"
 
         let sum = 0;
         const discount = TabletBusiness.getOrderDiscount(biz);
@@ -384,9 +384,9 @@ class TabletBusiness {
 
         const comission = Math.floor(((sum / 100) * ORDER_CONFIG.COMISSION));
 
-        if (sum < 10000) return player.notify(player.user.LangString("tablet.f7fd09319d773b958c2bc7323dcee42e"), "error");
+        if (sum < 10000) return player.notify(player.user.LangString("tablet.f7fd09319d773b958c2bc7323dcee42e"), "error"); // 🈶 "The order value must not be less than $10000"
 
-        if (biz.money < sum) return player.notify(player.user.LangString("tablet.bf45cd3bdbdd2e30cba850d1f0bf0599"), "error")
+        if (biz.money < sum) return player.notify(player.user.LangString("tablet.bf45cd3bdbdd2e30cba850d1f0bf0599"), "error") // 🈶 "The business account does not have sufficient funds to pay for this order"
 
         order_list.push({
             sum: sum + comission,
@@ -398,7 +398,7 @@ class TabletBusiness {
             deliver: 0
         })
 
-        business.removeMoney(biz, sum + comission, langStringDefault("tablet.05f9a0600aa0be27284891a45db2d77d"), true);
+        business.removeMoney(biz, sum + comission, langStringDefault("tablet.05f9a0600aa0be27284891a45db2d77d"), true); // 🈶 "Payment for product order"
 
         const data = BusinessTaxLogEntity.create({
             userId: player.user.id,
@@ -410,7 +410,7 @@ class TabletBusiness {
         biz.save();
         data.save();
 
-        player.notify(player.user.LangString("tablet.d74641f68c6c6e130a38b1f2792f5139"), "success");
+        player.notify(player.user.LangString("tablet.d74641f68c6c6e130a38b1f2792f5139"), "success"); // 🈶 "Order successfully placed"
     }
 }
 

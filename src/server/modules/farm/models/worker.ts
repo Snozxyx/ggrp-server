@@ -27,7 +27,7 @@ export class FarmWorker {
     
     public addSalary(cashToAdd: number): void {
         if (this.activity.capital <= 0)
-            return this.player.notify(this.player.user.LangString("worker.73fc4fc6ac2e6e1ba5fabf7e9262fd98"), "warning")
+            return this.player.notify(this.player.user.LangString("worker.73fc4fc6ac2e6e1ba5fabf7e9262fd98"), "warning") // 🈶 "The operation does not have the money to pay your salary."
 
         this.activity.capital -= cashToAdd
         this._totalEarned += cashToAdd

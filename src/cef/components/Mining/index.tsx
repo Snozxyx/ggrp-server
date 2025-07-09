@@ -18,16 +18,16 @@ import svg from "./styles/assets/images/*.svg"
 import {system} from "../../modules/system";
 import iconsItems from "../../../shared/icons/*.png";
 let stats = {
-    amount: [LangString("components.Mining.index.8cbdb4249975d5477c066e2d9c8337b9"), ""],
-    profit: [LangString("components.Mining.index.bb83d6b4c5a850e7ab671e5c99dfe575"), "%"],
-    tf: [LangString("components.Mining.index.b90e7f673dd5e6ea701ba48c3c43828a"), "TF"],
+    amount: [LangString("components.Mining.index.8cbdb4249975d5477c066e2d9c8337b9"), ""], // 🈶 "Earned"
+    profit: [LangString("components.Mining.index.bb83d6b4c5a850e7ab671e5c99dfe575"), "%"], // 🈶 "Efficiency"
+    tf: [LangString("components.Mining.index.b90e7f673dd5e6ea701ba48c3c43828a"), "TF"], // 🈶 "Performance"
     cpu: ["CPU", "mHz"],
     ram: ["RAM", "MB"],
-    power: [LangString("components.Mining.index.d6242de5bafe0165a0ba95111c8be5fd"), "W"],
+    power: [LangString("components.Mining.index.d6242de5bafe0165a0ba95111c8be5fd"), "W"], // 🈶 "Power"
 }
 
 let upgradeNames = {
-    videocards: [LangString("components.Mining.index.0ce5ec28cb2cedcd0fab8c64cd52dc50"), <svg
+    videocards: [LangString("components.Mining.index.0ce5ec28cb2cedcd0fab8c64cd52dc50"), <svg // 🈶 "Video cards"
         width="32"
         height="26"
         className="title-icon-svg"
@@ -474,35 +474,35 @@ export class MiningComponent extends Component<{}, {
                         <div className="icon">
                             <img src={svg["close"]} alt=""/>
                         </div>
-                        <span>{LangString("components.Mining.index.ed56bc428d1ab164ae624cd7c46dd5ed")}</span>
+                        <span>{LangString("components.Mining.index.ed56bc428d1ab164ae624cd7c46dd5ed")}</span> // 🈶 "Close"
                     </button>
                     <div className="modal-content">
                         <div className="info-block">
                             <div className="modal-title title-xl">
-                                {LangString("components.Mining.index.36c45afd7a6ed7edbec4d0cf6208dfec")} <br/>
-                                {LangString("components.Mining.index.fa41f7d6667b343b5f13c0399288e709")}
+                                {LangString("components.Mining.index.36c45afd7a6ed7edbec4d0cf6208dfec")} <br/> // 🈶 "Mining"
+                                {LangString("components.Mining.index.fa41f7d6667b343b5f13c0399288e709")} // 🈶 "Farm"
                             </div>
                             <div className="info-content">
                                 <div className="level-info">
                                     <div className="level-img">
                                         <img src={png["RTX-3080-large"]}/>
                                     </div>
-                                    <p className="level title-l">{this.state.level} {LangString("components.Mining.index.6d77a55e6279ebe05ae59a181bef3313")}</p>
+                                    <p className="level title-l">{this.state.level} {LangString("components.Mining.index.6d77a55e6279ebe05ae59a181bef3313")}</p> // 🈶 "Level"
                                     {this.nextcfg ? <button className="btn green" onClick={e => {
                                         e.preventDefault()
                                         this.setState({upgradeMenu: !this.state.upgradeMenu})
                                     }}>
                                         <img className="btn-icon up-icon" src={svg["up"]}/>
-                                        <span>{LangString("components.Mining.index.fbfc1b6b594128c8e366fe2c903914d2")}</span>
+                                        <span>{LangString("components.Mining.index.fbfc1b6b594128c8e366fe2c903914d2")}</span> // 🈶 "Improve"
                                     </button> : <></>}
                                 </div>
                                 <div className="scroll">
                                     {this.state.upgradeMenu ? <>
-                                        <div className="info-title">{LangString("components.Mining.index.3a216db8e0716e63330f9c6471398147")}</div>
+                                        <div className="info-title">{LangString("components.Mining.index.3a216db8e0716e63330f9c6471398147")}</div> // 🈶 "Expansion"
                                         <div className={`improvement animated ${this.state.upgradeMenu ? "flipInX" : "flipOutX"}`} style={{height: this.state.upgradeMenu ? "auto" : 0}}>
                                             <div className="title-m">
-                                                {LangString("components.Mining.index.e4c9b8c0eee2df9112436869ec1ea1fe")} <br/>
-                                                {LangString("components.Mining.index.723f510147625b6fcbe7195773236be8")} {this.nextcfg.id} {LangString("components.Mining.index.cd2898deaff66b029e771d69dede091e")}{system.numberFormat(this.nextcfg.requireMoney)}?
+                                                {LangString("components.Mining.index.e4c9b8c0eee2df9112436869ec1ea1fe")} <br/> // 🈶 "Improve the miner"
+                                                {LangString("components.Mining.index.723f510147625b6fcbe7195773236be8")} {this.nextcfg.id} {LangString("components.Mining.index.cd2898deaff66b029e771d69dede091e")}{system.numberFormat(this.nextcfg.requireMoney)}? // 🈶 "before"
                                             </div>
                                             <div className="improvement-btns">
                                                 <button className="btn green" onClick={e => {
@@ -515,21 +515,21 @@ export class MiningComponent extends Component<{}, {
                                                         src={svg["checkmark"]}
                                                         alt=""
                                                     />
-                                                    <span>{LangString("components.Mining.index.86ef292ab69d920683f7006cbed7c9df")}</span>
+                                                    <span>{LangString("components.Mining.index.86ef292ab69d920683f7006cbed7c9df")}</span> // 🈶 "Confirm"
                                                 </button>
                                                 <button className="btn purple"  onClick={e => {
                                                     e.preventDefault()
                                                     this.setState({upgradeMenu: false})
                                                 }}>
-                                                    <span>{LangString("components.Mining.index.eb46c1e96da5f894632ec4e0802051c4")}</span>
+                                                    <span>{LangString("components.Mining.index.eb46c1e96da5f894632ec4e0802051c4")}</span> // 🈶 "Cancel"
                                                 </button>
                                             </div>
                                         </div>
 
                                     </> : <></>}
-                                    <div className="info-title">{LangString("components.Mining.index.60b9a310bfa17938e015e9456f53051e")}</div>
+                                    <div className="info-title">{LangString("components.Mining.index.60b9a310bfa17938e015e9456f53051e")}</div> // 🈶 "farm information"
                                     <div className="stats">
-                                        {Object.keys(stats).map((key, i) => {
+                                        {Object.keys(stats).map((key, i) => { // 🈶 "Withdraw"
                                             let [name, prefix]: [string, string] = (stats as any)[key];
                                             let val: number | {current: number, max: number} = (this.farmData as any)[key]
                                             return <div className="stats-item" key={`mining_stat_${key}`}>
@@ -541,7 +541,7 @@ export class MiningComponent extends Component<{}, {
                                                 {i === 0 ? (<button className="btn purple" onClick={e => {
                                                     e.preventDefault()
                                                     CustomEvent.triggerServer("mining:sell")
-                                                }}>{LangString("components.Mining.index.3a7a0291d43b84e6b0e2a15b09cffe53")}</button>) : <></>}
+                                                }}>{LangString("components.Mining.index.3a7a0291d43b84e6b0e2a15b09cffe53")}</button>) : <></>} // 🈶 "Withdraw"
                                             </div>
                                         })}
                                     </div>
@@ -554,7 +554,7 @@ export class MiningComponent extends Component<{}, {
                                 this.openUpgrade("videocards")
                             }}>
                                 <div className="title-m">
-                                    <p>{LangString("components.Mining.index.ea2dfa1dcd11518ac3caff39581f732b")}</p>
+                                    <p>{LangString("components.Mining.index.ea2dfa1dcd11518ac3caff39581f732b")}</p> // 🈶 "Video cards"
                                     <div className="title-icon">
                                         {upgradeNames.videocards[1]}
                                     </div>
@@ -573,7 +573,7 @@ export class MiningComponent extends Component<{}, {
                                 this.openUpgrade("cpu")
                             }}>
                                 <div className="title-m">
-                                    <p>{LangString("components.Mining.index.17191a313c1ef10afeb4ca385efa83e0")}</p>
+                                    <p>{LangString("components.Mining.index.17191a313c1ef10afeb4ca385efa83e0")}</p> // 🈶 "Processor"
                                     <div className="title-icon">
                                         {upgradeNames.cpu[1]}
                                     </div>
@@ -584,7 +584,7 @@ export class MiningComponent extends Component<{}, {
                                 this.openUpgrade("powers")
                             }}>
                                 <div className="title-m">
-                                    <p>{LangString("components.Mining.index.0d2a243462ba45c4ef7451fc76250955")}</p>
+                                    <p>{LangString("components.Mining.index.0d2a243462ba45c4ef7451fc76250955")}</p> // 🈶 "Units"
                                     <div className="title-icon">
                                         {upgradeNames.powers[1]}
                                     </div>
@@ -603,7 +603,7 @@ export class MiningComponent extends Component<{}, {
                                 this.openUpgrade("alghoritm")
                             }}>
                                 <div className="title-m">
-                                    <p>{LangString("components.Mining.index.e5d379202b5faec942ad35a01c3cad4d")}</p>
+                                    <p>{LangString("components.Mining.index.e5d379202b5faec942ad35a01c3cad4d")}</p> // 🈶 "Software"
                                     <div className="title-icon">
                                         {upgradeNames.alghoritm[1]}
                                     </div>
@@ -614,7 +614,7 @@ export class MiningComponent extends Component<{}, {
                                 this.openUpgrade("rams")
                             }}>
                                 <div className="title-m">
-                                    <p>{LangString("components.Mining.index.e90ac15e5f577f20f54dfa7cdca0ac6f")}</p>
+                                    <p>{LangString("components.Mining.index.e90ac15e5f577f20f54dfa7cdca0ac6f")}</p> // 🈶 "RAM"
                                     <div className="title-icon">
                                         {upgradeNames.rams[1]}
                                     </div>
@@ -634,7 +634,7 @@ export class MiningComponent extends Component<{}, {
                                 this.setState({upgradeComponent: null})
                             }}>
                                 <img className="back-icon" src={svg["back"]}/>
-                                <span>{LangString("components.Mining.index.334d18fdfecba8e0064907f558a2cfb0")}</span>
+                                <span>{LangString("components.Mining.index.334d18fdfecba8e0064907f558a2cfb0")}</span> // 🈶 "Back"
                             </button>
                             <div className="title-m upgrade-title">
                                 {(upgradeNames as any)[this.state.upgradeComponent][1]}
@@ -673,7 +673,7 @@ export class MiningComponent extends Component<{}, {
                                     else return <div className="circle-wrapper" key={`qweeee_${i}`}>{this.emptyUpgradeSlot}</div>
                                 })}
                             </div>
-                            <div className="info-title left">{LangString("components.Mining.index.f214f4b27d50508fa25c443d053b03c6")}</div>
+                            <div className="info-title left">{LangString("components.Mining.index.f214f4b27d50508fa25c443d053b03c6")}</div> // 🈶 "Inventory items"
                             <div className="inventory">
                                 {[...new Array(18 * 2)].map((_, i) => {
                                     // console.log(i)

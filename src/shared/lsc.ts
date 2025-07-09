@@ -55,45 +55,45 @@ export interface LSC_SECTION_TYPES_I {
 }
 
 export const LSC_COLOR_MODS = [
-    { name: langStringDefault("lsc.345af30d5854e219046197bba2a165f3"), index: 0 }, {name:langStringDefault("lsc.559839343ecba7ef0e42afb3445716fc"),index:2},{name:langStringDefault("lsc.5a97616dfc5115503ea191b860361972"),index:12},{name:langStringDefault("lsc.360853d754ac7956b6ed3b91ea97827b"),index:85},{name:langStringDefault("lsc.8777720352d5523a5c768965c3530a19"),index:120},{name:langStringDefault("lsc.60871586e638eb8491617e68341bdfc4"),index:157},{name:langStringDefault("lsc.7af936f21b6d76f43789e668e1630804"),index:158},{name:langStringDefault("lsc.12fb8e7e5d8eafc0bc1a4e7fa8cc97e1"),index:159},{name:langStringDefault("lsc.57e55a3d1a9493b50ca0a9c89f365e9f"),index:160}
+    { name: langStringDefault("lsc.345af30d5854e219046197bba2a165f3"), index: 0 }, {name:langStringDefault("lsc.559839343ecba7ef0e42afb3445716fc"),index:2},{name:langStringDefault("lsc.5a97616dfc5115503ea191b860361972"),index:12},{name:langStringDefault("lsc.360853d754ac7956b6ed3b91ea97827b"),index:85},{name:langStringDefault("lsc.8777720352d5523a5c768965c3530a19"),index:120},{name:langStringDefault("lsc.60871586e638eb8491617e68341bdfc4"),index:157},{name:langStringDefault("lsc.7af936f21b6d76f43789e668e1630804"),index:158},{name:langStringDefault("lsc.12fb8e7e5d8eafc0bc1a4e7fa8cc97e1"),index:159},{name:langStringDefault("lsc.57e55a3d1a9493b50ca0a9c89f365e9f"),index:160} // 🈶 "No additional color"
 ]
 
 
 export const LSC_WHEEL_COLOR_MODS = [
-    { name: langStringDefault("lsc.e69a2bd3eb9252a8d4079c345f996e14"), index: 0 }, {name:langStringDefault("lsc.668aaf5936d599ec8154b2c4d85f6a0e"),index:1},{name:langStringDefault("lsc.f45b6a1eae5629ff38b94627eee5b691"),index:2},{name:langStringDefault("lsc.e0192140da56720d3c81e92dfc9da444"),index:3},
-    {name:langStringDefault("lsc.5d00f7063507b6dd01549c9cecee27f0"),index:4},{name:langStringDefault("lsc.b5d058e923ff3f3a3b571e8ef1c8cde9"),index:5}, { name: langStringDefault("lsc.fe71c684495c0f5e56ded440f4c21eb1"), index: 6 }, { name: langStringDefault("lsc.f903a7ef5e8594b163c55caecb36f35f"), index: 7 },
-    {name: langStringDefault("lsc.56cca57657f99b7ff29faf5e65e585a9"), index: 8 }, { name: langStringDefault("lsc.639dba9ef3a363bb7b2d865a3b67260e"), index: 9 }, { name: langStringDefault("lsc.c6e0e9ef92c05a522fe35c688babbd87"), index: 10 }, { name:langStringDefault("lsc.8d244cbf34a93eb0a81630773725e3a1"),index:11},
-    {name:langStringDefault("lsc.99cd2b7f1718f588ae2d7f59581ec301"),index:12},{name:langStringDefault("lsc.728bf2c9086a1615baf827a689ba346c"),index:13},{name:langStringDefault("lsc.b377d412e1f5ca79f4f003f6c76821b8"),index:14},{name:langStringDefault("lsc.f3a77557c0db87a3c50d494b934e4757"),index:21},{name:langStringDefault("lsc.41490c0b01cd956a38151f9a626ac418"),index:22},
-    {name:langStringDefault("lsc.dea9b1453d797fa3a4934d923950852e"),index:23}, {name:langStringDefault("lsc.bd8bf08c38ac3de8c0c8c898ff50074f"),index:24},{name:langStringDefault("lsc.3331d179501387c9575202e4327be59d"),index:25},
-    {name:langStringDefault("lsc.8ed88da250abaca4c6911b51a26997a5"),index:26},{name:langStringDefault("lsc.6ff88385a644c1fd235266789a273f7c"),index:27}, {name:langStringDefault("lsc.afd265e2b75551344068b16e5a0aed1c"),index:28},{name:langStringDefault("lsc.37aa2f7c4a4b70c94ed75d4fb8523b48"),index:29},
-    {name:langStringDefault("lsc.d4fcfd78784434d77b7a4561ead12880"),index:33},{name:langStringDefault("lsc.20c5c707a6293f8b4fedbd792f29047b"),index:34},{name:langStringDefault("lsc.d73cae5ae4b4dcf7e52b185ed6c28d0f"),index:35},
-    {name:langStringDefault("lsc.b942fcced4cc5a3f7853ba2aeced66e5"),index:36},{name:langStringDefault("lsc.1d8b4ddb82099b800f1d387bec86d310"),index:37},{name:langStringDefault("lsc.c53f49b3577ab4edf36de3a5ec0fdea3"),index:38},{name:langStringDefault("lsc.3fa7483381b6190055d6f7348cd7ed67"),index:39},
-    {name:langStringDefault("lsc.3404c30608b7653cf23585ee66f32574"),index:40},{name:langStringDefault("lsc.fcbd1263da7e9be85320c35d445df39a"),index:41},
-    {name:langStringDefault("lsc.51ff0578619e9f775210aae4edf0636d"),index:42},{name:langStringDefault("lsc.e3616ab9f7ff22a27acc0e80b3cc6cea"),index:49},{name:langStringDefault("lsc.c390338621272bedd08c5b7f6337ae36"),index:50},{name:langStringDefault("lsc.eb801641dbbb80e6852f25413c3f852c"),index:51},
-    {name:langStringDefault("lsc.3e1e4d0da5c7b0e0bed0e3c5e4c9eadd"),index:52},{name:langStringDefault("lsc.e9188958fd66bcdba548051d7f8279c6"),index:53},{name:langStringDefault("lsc.9c8b0c23e401cf19c863f86d42acf6d9"),index:54},{name:langStringDefault("lsc.167cd6f13df640dd1bbec19f3bb536f3"),index:55},{name:langStringDefault("lsc.f4d876dc09f5e57fc443839b3a75ef61"),index:64},
-    {name:langStringDefault("lsc.24581a43bf3851abaadec04ded846eb4"),index:70},{name:langStringDefault("lsc.8f48fb17006ce0153a4b68e615449856"),index:71}, {name:langStringDefault("lsc.e7dc49a73881c204689cc743c83cca13"),index:81},{name:langStringDefault("lsc.648ebcaf9ae7a9417b19f688737f9dd2"),index:82},{name:langStringDefault("lsc.5f7078532991316f3d9511f58064b93c"),index:83},
-    {name:langStringDefault("lsc.34d66c363a7d5d160ef5fd5ec5daad02"),index:84},{name:langStringDefault("lsc.5d3ae30985f61fd0967cc449c9d73145"),index:88},{name:langStringDefault("lsc.fb5a6eb75e2cb86f757616570548ef04"),index:89},
-    {name:langStringDefault("lsc.c866514c194016e7fa0b1718b54f06e1"),index:90},{name:langStringDefault("lsc.359493ff2495249083504ea8ba279b53"),index:91},{name:langStringDefault("lsc.e05dda48e4ad3189a62db0107af03a86"),index:94},{name:langStringDefault("lsc.f61c59f58d9c8b9212e3b3e08c325cc9"),index:95},
-    {name:langStringDefault("lsc.be11730e25d26899a3f323ab369f7ac9"),index:102},{name:langStringDefault("lsc.86dfb820d070cfd854ab043322a7ae72"),index:103},{name:langStringDefault("lsc.7d098b28c58ff5c98a0dd6aedb1e1fa6"),index:104},{name:langStringDefault("lsc.8b50437f8354fbbb765681e58749363c"),index:105},{name:langStringDefault("lsc.b6ed31d64b3fa8ab8b2123060a96f4b3"),index:107},
-    {name:langStringDefault("lsc.561cf81fc6ccf86f55804ac53673da96"),index:111},{name:langStringDefault("lsc.f6531b1238de99e5c66966288dbae831"),index:112},{name:langStringDefault("lsc.709512a5aa54393b042e249f74caa36a"),index:113},{name:langStringDefault("lsc.8b351581792a9c2ca1e3e3254310cac4"),index:124},
-    {name:langStringDefault("lsc.7826546dc0ea4f2aeb51faa880a3e9da"),index:127},{name:langStringDefault("lsc.76ebae8061bf4540e63e5c51ed9d3455"),index:128},{name:langStringDefault("lsc.3ed80923fc2836adb8459890d4414831"),index:129},{name:langStringDefault("lsc.2461290f12725a93059f28795491e383"),index:135},
-    {name:langStringDefault("lsc.d6319f219fad341bafaf7930f2dfcc6d"),index:145},{name:langStringDefault("lsc.84dca78353ce436fa2554a7eb1b007c5"),index:160}
+    { name: langStringDefault("lsc.e69a2bd3eb9252a8d4079c345f996e14"), index: 0 }, {name:langStringDefault("lsc.668aaf5936d599ec8154b2c4d85f6a0e"),index:1},{name:langStringDefault("lsc.f45b6a1eae5629ff38b94627eee5b691"),index:2},{name:langStringDefault("lsc.e0192140da56720d3c81e92dfc9da444"),index:3}, // 🈶 "Black metallic"
+    {name:langStringDefault("lsc.5d00f7063507b6dd01549c9cecee27f0"),index:4},{name:langStringDefault("lsc.b5d058e923ff3f3a3b571e8ef1c8cde9"),index:5}, { name: langStringDefault("lsc.fe71c684495c0f5e56ded440f4c21eb1"), index: 6 }, { name: langStringDefault("lsc.f903a7ef5e8594b163c55caecb36f35f"), index: 7 }, // 🈶 "Silver"
+    {name: langStringDefault("lsc.56cca57657f99b7ff29faf5e65e585a9"), index: 8 }, { name: langStringDefault("lsc.639dba9ef3a363bb7b2d865a3b67260e"), index: 9 }, { name: langStringDefault("lsc.c6e0e9ef92c05a522fe35c688babbd87"), index: 10 }, { name:langStringDefault("lsc.8d244cbf34a93eb0a81630773725e3a1"),index:11}, // 🈶 "Comb Silver"
+    {name:langStringDefault("lsc.99cd2b7f1718f588ae2d7f59581ec301"),index:12},{name:langStringDefault("lsc.728bf2c9086a1615baf827a689ba346c"),index:13},{name:langStringDefault("lsc.b377d412e1f5ca79f4f003f6c76821b8"),index:14},{name:langStringDefault("lsc.f3a77557c0db87a3c50d494b934e4757"),index:21},{name:langStringDefault("lsc.41490c0b01cd956a38151f9a626ac418"),index:22}, // 🈶 "Matte Black"
+    {name:langStringDefault("lsc.dea9b1453d797fa3a4934d923950852e"),index:23}, {name:langStringDefault("lsc.bd8bf08c38ac3de8c0c8c898ff50074f"),index:24},{name:langStringDefault("lsc.3331d179501387c9575202e4327be59d"),index:25}, // 🈶 "Worn Silver Gray"
+    {name:langStringDefault("lsc.8ed88da250abaca4c6911b51a26997a5"),index:26},{name:langStringDefault("lsc.6ff88385a644c1fd235266789a273f7c"),index:27}, {name:langStringDefault("lsc.afd265e2b75551344068b16e5a0aed1c"),index:28},{name:langStringDefault("lsc.37aa2f7c4a4b70c94ed75d4fb8523b48"),index:29}, // 🈶 "Tattered Dark Silver"
+    {name:langStringDefault("lsc.d4fcfd78784434d77b7a4561ead12880"),index:33},{name:langStringDefault("lsc.20c5c707a6293f8b4fedbd792f29047b"),index:34},{name:langStringDefault("lsc.d73cae5ae4b4dcf7e52b185ed6c28d0f"),index:35}, // 🈶 "Red Desert"
+    {name:langStringDefault("lsc.b942fcced4cc5a3f7853ba2aeced66e5"),index:36},{name:langStringDefault("lsc.1d8b4ddb82099b800f1d387bec86d310"),index:37},{name:langStringDefault("lsc.c53f49b3577ab4edf36de3a5ec0fdea3"),index:38},{name:langStringDefault("lsc.3fa7483381b6190055d6f7348cd7ed67"),index:39}, // 🈶 "Orange Sangria"
+    {name:langStringDefault("lsc.3404c30608b7653cf23585ee66f32574"),index:40},{name:langStringDefault("lsc.fcbd1263da7e9be85320c35d445df39a"),index:41}, // 🈶 "Matte Dark Red"
+    {name:langStringDefault("lsc.51ff0578619e9f775210aae4edf0636d"),index:42},{name:langStringDefault("lsc.e3616ab9f7ff22a27acc0e80b3cc6cea"),index:49},{name:langStringDefault("lsc.c390338621272bedd08c5b7f6337ae36"),index:50},{name:langStringDefault("lsc.eb801641dbbb80e6852f25413c3f852c"),index:51}, // 🈶 "Matte Yellow"
+    {name:langStringDefault("lsc.3e1e4d0da5c7b0e0bed0e3c5e4c9eadd"),index:52},{name:langStringDefault("lsc.e9188958fd66bcdba548051d7f8279c6"),index:53},{name:langStringDefault("lsc.9c8b0c23e401cf19c863f86d42acf6d9"),index:54},{name:langStringDefault("lsc.167cd6f13df640dd1bbec19f3bb536f3"),index:55},{name:langStringDefault("lsc.f4d876dc09f5e57fc443839b3a75ef61"),index:64}, // 🈶 "Olive Green"
+    {name:langStringDefault("lsc.24581a43bf3851abaadec04ded846eb4"),index:70},{name:langStringDefault("lsc.8f48fb17006ce0153a4b68e615449856"),index:71}, {name:langStringDefault("lsc.e7dc49a73881c204689cc743c83cca13"),index:81},{name:langStringDefault("lsc.648ebcaf9ae7a9417b19f688737f9dd2"),index:82},{name:langStringDefault("lsc.5f7078532991316f3d9511f58064b93c"),index:83}, // 🈶 "Blue"
+    {name:langStringDefault("lsc.34d66c363a7d5d160ef5fd5ec5daad02"),index:84},{name:langStringDefault("lsc.5d3ae30985f61fd0967cc449c9d73145"),index:88},{name:langStringDefault("lsc.fb5a6eb75e2cb86f757616570548ef04"),index:89}, // 🈶 "Midnight Blue"
+    {name:langStringDefault("lsc.c866514c194016e7fa0b1718b54f06e1"),index:90},{name:langStringDefault("lsc.359493ff2495249083504ea8ba279b53"),index:91},{name:langStringDefault("lsc.e05dda48e4ad3189a62db0107af03a86"),index:94},{name:langStringDefault("lsc.f61c59f58d9c8b9212e3b3e08c325cc9"),index:95}, // 🈶 "Metallic Bronze"
+    {name:langStringDefault("lsc.be11730e25d26899a3f323ab369f7ac9"),index:102},{name:langStringDefault("lsc.86dfb820d070cfd854ab043322a7ae72"),index:103},{name:langStringDefault("lsc.7d098b28c58ff5c98a0dd6aedb1e1fa6"),index:104},{name:langStringDefault("lsc.8b50437f8354fbbb765681e58749363c"),index:105},{name:langStringDefault("lsc.b6ed31d64b3fa8ab8b2123060a96f4b3"),index:107}, // 🈶 "Metallic Beech"
+    {name:langStringDefault("lsc.561cf81fc6ccf86f55804ac53673da96"),index:111},{name:langStringDefault("lsc.f6531b1238de99e5c66966288dbae831"),index:112},{name:langStringDefault("lsc.709512a5aa54393b042e249f74caa36a"),index:113},{name:langStringDefault("lsc.8b351581792a9c2ca1e3e3254310cac4"),index:124}, // 🈶 "Metallic White"
+    {name:langStringDefault("lsc.7826546dc0ea4f2aeb51faa880a3e9da"),index:127},{name:langStringDefault("lsc.76ebae8061bf4540e63e5c51ed9d3455"),index:128},{name:langStringDefault("lsc.3ed80923fc2836adb8459890d4414831"),index:129},{name:langStringDefault("lsc.2461290f12725a93059f28795491e383"),index:135}, // 🈶 "Turquoise"
+    {name:langStringDefault("lsc.d6319f219fad341bafaf7930f2dfcc6d"),index:145},{name:langStringDefault("lsc.84dca78353ce436fa2554a7eb1b007c5"),index:160} // 🈶 "Metallic Purple"
 ]
 
 export const LSC_SECTION_TYPES: LSC_SECTION_TYPES_I[] = [
     {
         id: 1,
-        name: langStringDefault("lsc.97d204db9c36433b6d30e237a6973d85"),
+        name: langStringDefault("lsc.97d204db9c36433b6d30e237a6973d85"), // 🈶 "External Tune"
         imgName: "tuning-tab-1"
     },
     {
         id: 2,
-        name: langStringDefault("lsc.20bf52235c4a79db7d6794a7d8a9c0de"),
+        name: langStringDefault("lsc.20bf52235c4a79db7d6794a7d8a9c0de"), // 🈶 "Internal Tune"
         imgName: "tuning-tab-2"
     },
     {
         id: 3,
-        name: langStringDefault("lsc.e948bc40d471d5f062b38f7ff01c2d4c"),
+        name: langStringDefault("lsc.e948bc40d471d5f062b38f7ff01c2d4c"), // 🈶 "Lighting"
         imgName: "tuning-tab-3"
     }
 ]
@@ -105,7 +105,7 @@ type LSC_WHEELS_TYPE = {
 }[]
 export const LSC_WHEELS:LSC_WHEELS_TYPE = [
     {
-        name: langStringDefault("lsc.aec12fa892aa8723c941aea6d7821720"),
+        name: langStringDefault("lsc.aec12fa892aa8723c941aea6d7821720"), // 🈶 "Sport Wheels"
         type: 0,
         percent: 0.06,
         elements: [
@@ -115,7 +115,7 @@ export const LSC_WHEELS:LSC_WHEELS_TYPE = [
         ]
     },
     {
-        name: langStringDefault("lsc.9bb35cfad4155e61c076b3a018e9ee30"),
+        name: langStringDefault("lsc.9bb35cfad4155e61c076b3a018e9ee30"), // 🈶 "Muscle Wheels"
         type: 1,
         percent: 0.06,
         elements: [
@@ -125,7 +125,7 @@ export const LSC_WHEELS:LSC_WHEELS_TYPE = [
         ]
     },
     {
-        name: langStringDefault("lsc.79dbf9aea8034439cefa7f2829dc0233"),
+        name: langStringDefault("lsc.79dbf9aea8034439cefa7f2829dc0233"), // 🈶 "Lowrider Wheels"
         type: 2,
         percent: 0.06,
         elements: [
@@ -135,7 +135,7 @@ export const LSC_WHEELS:LSC_WHEELS_TYPE = [
         ]
     },
     {
-        name: langStringDefault("lsc.ff46555e38c5354901da1a587340a833"),
+        name: langStringDefault("lsc.ff46555e38c5354901da1a587340a833"), // 🈶 "SUV Wheels"
         type: 3,
         percent: 0.06,
         elements: [
@@ -145,7 +145,7 @@ export const LSC_WHEELS:LSC_WHEELS_TYPE = [
         ]
     },
     {
-        name: langStringDefault("lsc.34d50f77d3c4112eebd71537c1f500b2"),
+        name: langStringDefault("lsc.34d50f77d3c4112eebd71537c1f500b2"), // 🈶 "Offroad Wheels"
         type: 4,
         percent: 0.06,
         elements: [
@@ -154,7 +154,7 @@ export const LSC_WHEELS:LSC_WHEELS_TYPE = [
         ]
     },
     {
-        name: langStringDefault("lsc.d2edca86272f84300272652149bda6c0"),
+        name: langStringDefault("lsc.d2edca86272f84300272652149bda6c0"), // 🈶 "Tuner Wheels"
         type: 5,
         percent: 0.06,
         elements: [
@@ -164,7 +164,7 @@ export const LSC_WHEELS:LSC_WHEELS_TYPE = [
         ]
     },
     {
-        name: langStringDefault("lsc.1de6e0bebd463fc514316a0b502412ab"),
+        name: langStringDefault("lsc.1de6e0bebd463fc514316a0b502412ab"), // 🈶 "High-End Wheels"
         type: 7,
         percent: 0.06,
         elements: [
@@ -241,81 +241,81 @@ export const VEHICLE_LIVERY_COST = 15000
  * !!! LEGACY конфиг. Предоставляет стандартные значения для конфига, который в бд (LscConfigEntity)
  */
 export const vehicleModsList: (vehicleModItemBase)[] = [
-    { level: 0, percent: 0.07, id: 1000, name: langStringDefault("lsc.0e8818656997ebf698d739244cc29746"), sector: MOD_SECTOR.VISUAL, isColor: true, isColorMod: true, cost: 15000 },
-    { level: 0, percent: 0.05, id: 1001, name: langStringDefault("lsc.72f402148dda36dd74f76e9aad8a37bc"), sector: MOD_SECTOR.VISUAL, isColor: true, isColorMod: true, cost: 13000 },
+    { level: 0, percent: 0.07, id: 1000, name: langStringDefault("lsc.0e8818656997ebf698d739244cc29746"), sector: MOD_SECTOR.VISUAL, isColor: true, isColorMod: true, cost: 15000 }, // 🈶 "Primary Color"
+    { level: 0, percent: 0.05, id: 1001, name: langStringDefault("lsc.72f402148dda36dd74f76e9aad8a37bc"), sector: MOD_SECTOR.VISUAL, isColor: true, isColorMod: true, cost: 13000 }, // 🈶 "Secondary Color"
 
 
-    { level: 0, percent: 0.05, id: 0, name: langStringDefault("lsc.3bccbb5d38755fd39f98b3fa53d25931"), sector: MOD_SECTOR.VISUAL, default: -1, cost: 18000 }, // +
-    { level: 0, percent: 0.05, id: 1, name: langStringDefault("lsc.cd2b10e5139f066863dd66b9e7762f5a"), sector: MOD_SECTOR.VISUAL, default: -1, cost: 22000 }, // +
-    { level: 0, percent: 0.05, id: 2, name: langStringDefault("lsc.932f46f559909531941051327a035e5d"), sector: MOD_SECTOR.VISUAL, default: -1, cost: 22000 }, // +
-    { level: 0, percent: 0.05, id: 3, name: langStringDefault("lsc.fd7e016fbdfd3967e617469aa4200c38"), sector: MOD_SECTOR.VISUAL, default: -1, cost: 22000 }, // +
-    { level: 0, percent: 0.05, id: 4, name: langStringDefault("lsc.15478e27b95fbb084ee226a55f83366a"), sector: MOD_SECTOR.VISUAL, default: -1, cost: 15000 }, // +
-    { level: 0, percent: 0.05, id: 5, name: langStringDefault("lsc.b115729fcf49b4fd29d663261051962a"), sector: MOD_SECTOR.VISUAL, default: -1, cost: 30000 }, // +
-    { level: 0, percent: 0.05, id: 6, name: langStringDefault("lsc.d081cda0cbdfbc6b40339bf114e597de"), sector: MOD_SECTOR.VISUAL, default: -1, cost: 12000 }, // +
-    { level: 0, percent: 0.06, id: 7, name: langStringDefault("lsc.69d2d2646ced64fe2f2652e9eefcb82e"), sector: MOD_SECTOR.VISUAL, default: -1, cost: 30000 }, // +
-    { level: 0, percent: 0.05, id: 8, name: langStringDefault("lsc.da7e6e2d99c2fb03e5072dd879971758"), sector: MOD_SECTOR.VISUAL, default: -1, cost: 30000 }, // +
-    { level: 0, percent: 0.05, id: 9, name: langStringDefault("lsc.9a31b4d430bf2388e22d5f22e7a5c988"), sector: MOD_SECTOR.VISUAL, default: -1, cost: 30000 }, // +
-    { level: 0, percent: 0.05, id: 10, name: langStringDefault("lsc.484ba829c391f6ff96bfe0b41afee8d8"), sector: MOD_SECTOR.VISUAL, default: -1, cost: 40000 }, // +
-    { level: 0, percent: 0.02, id: 11, name: langStringDefault("lsc.7f2284f8c75328cc74929e4cef97efbb"), sector: MOD_SECTOR.PERMORMANCE, default: -1, cost: 70000 }, // +
-    { level: 0, percent: 0.02, id: 12, name: langStringDefault("lsc.319cf30ed7816e1e8c537e32473ab696"), sector: MOD_SECTOR.PERMORMANCE, default: -1, cost: 50000 }, // +
-    { level: 0, percent: 0.02, id: 13, name: langStringDefault("lsc.bfc7123dfd62fe61271ecd128f2896f4"), sector: MOD_SECTOR.PERMORMANCE, default: -1, cost: 60000 }, // +
-    { level: 0, percent: 0.01, id: 14, name: langStringDefault("lsc.71e86d21eabfcc5cb7c1d53371bd25d7"), sector: MOD_SECTOR.VISUAL, default: -1, cost: 15000 }, // +
-    { level: 0, percent: 0.02, id: 15, name: langStringDefault("lsc.196ba100a800b7dc3a9dd406e0e5785c"), sector: MOD_SECTOR.PERMORMANCE, default: -1, cost: 55000 }, // +
-    { level: 0, percent: 0.11, id: 18, name: langStringDefault("lsc.6e45feba7fc3fac10009510e5d6ead07"), sector: MOD_SECTOR.PERMORMANCE, default: -1, cost: 100000 }, // +
-    { level: 0, percent: 0.04, id: 27, name: langStringDefault("lsc.5a975a8c9f703fcc52b12ab1d27ea307"), sector: MOD_SECTOR.VISUAL, default: -1, cost: 10000 }, // +
-    { level: 0, percent: 0.04, id: 28, name: langStringDefault("lsc.76b8a8e00c605c1d67e48f02ee5686ea"), sector: MOD_SECTOR.VISUAL, default: -1, cost: 5000 }, // ?
-    { level: 0, percent: 0.04, id: 29, name: langStringDefault("lsc.f8b4956a5390a124f31889e7b5288370"), sector: MOD_SECTOR.VISUAL, default: -1, cost: 10000 }, // +
-    { level: 0, percent: 0.03, id: 30, name: langStringDefault("lsc.35987498f6f869993f1e2909974a2b52"), sector: MOD_SECTOR.VISUAL, default: -1, cost: 5000 }, // +
-    { level: 0, percent: 0.03, id: 31, name: langStringDefault("lsc.93313acbfbfa6d82500c0117e0421bdb"), sector: MOD_SECTOR.VISUAL, default: -1, cost: 2000 }, // +
-    { level: 0, percent: 0.03, id: 32, name: langStringDefault("lsc.e796e5740b898ea110961fbd8e7092e3"), sector: MOD_SECTOR.VISUAL, default: -1, cost: 5000 }, // +
-    { level: 0, percent: 0.03, id: 33, name: langStringDefault("lsc.be30a902c7004a0a74c29cc7ee615eb3"), sector: MOD_SECTOR.VISUAL, default: -1, cost: 1000 }, // +
-    { level: 0, percent: 0.03, id: 34, name: langStringDefault("lsc.52c07426d45ddce4429adbeef1c181f4"), sector: MOD_SECTOR.VISUAL, default: -1, cost: 1000 }, // +
-    { level: 0, percent: 0.03, id: 35, name: langStringDefault("lsc.9ec63dd59aec88825fa464059dad2cad"), sector: MOD_SECTOR.VISUAL, default: -1, cost: 1000 }, // +
-    { level: 0, percent: 0.2, id: 38, name: langStringDefault("lsc.9bd9f8bb5ae9447eeffa34d8aa2161cb"), sector: MOD_SECTOR.PERMORMANCE, default: -1, cost: 80000 }, // +
-    { level: 0, percent: 0.1, id: 39, name: langStringDefault("lsc.364b7ac0c07beda2f1da7f0e8b8d8486"), sector: MOD_SECTOR.VISUAL, default: -1, cost: 70000 }, // ?
-    { level: 0, percent: 0.07, id: 40, name: langStringDefault("lsc.9365abdff210fb44ae347ab61f7cdf43"), sector: MOD_SECTOR.VISUAL, default: -1, cost: 12000 }, // +
-    { level: 0, percent: 0.07, id: 41, name: langStringDefault("lsc.cefce4259282de73cf177089def4003c"), sector: MOD_SECTOR.VISUAL, default: -1, cost: 5000 }, // +
-    { level: 0, percent: 0.05, id: 42, name: langStringDefault("lsc.2d241850619ac7c51f559b33b8618c8a"), sector: MOD_SECTOR.VISUAL, default: -1, cost: 5000 }, // +
-    { level: 0, percent: 0.02, id: 43, name: langStringDefault("lsc.fe33d550d117bc6e52af661666dff4bb"), sector: MOD_SECTOR.VISUAL, default: -1, cost: 1000 }, // +
-    { level: 0, percent: 0.15, id: 55, name: langStringDefault("lsc.866d3c41b4630753f0f4b9653a692ca2"), sector: MOD_SECTOR.VISUAL, default: -1, cost: 30000 },
-    { level: 0, percent: 0.17, id: 48, name: langStringDefault("lsc.4209a2fd4096da170f31c1fb413c897b"), sector: MOD_SECTOR.VISUAL, default: -1, cost: 20000 }, // +
-    { level: 0, percent: 0.03, id: 46, name: langStringDefault("lsc.381fbc7e6972fd379b89a1ad03715a5e"), sector: MOD_SECTOR.VISUAL, default: -1, cost: 1000 }, // +
+    { level: 0, percent: 0.05, id: 0, name: langStringDefault("lsc.3bccbb5d38755fd39f98b3fa53d25931"), sector: MOD_SECTOR.VISUAL, default: -1, cost: 18000 }, // + // 🈶 "Spoiler"
+    { level: 0, percent: 0.05, id: 1, name: langStringDefault("lsc.cd2b10e5139f066863dd66b9e7762f5a"), sector: MOD_SECTOR.VISUAL, default: -1, cost: 22000 }, // + // 🈶 "Front bumper"
+    { level: 0, percent: 0.05, id: 2, name: langStringDefault("lsc.932f46f559909531941051327a035e5d"), sector: MOD_SECTOR.VISUAL, default: -1, cost: 22000 }, // + // 🈶 "Rear bumper"
+    { level: 0, percent: 0.05, id: 3, name: langStringDefault("lsc.fd7e016fbdfd3967e617469aa4200c38"), sector: MOD_SECTOR.VISUAL, default: -1, cost: 22000 }, // + // 🈶 "Skirts"
+    { level: 0, percent: 0.05, id: 4, name: langStringDefault("lsc.15478e27b95fbb084ee226a55f83366a"), sector: MOD_SECTOR.VISUAL, default: -1, cost: 15000 }, // + // 🈶 "Muffler"
+    { level: 0, percent: 0.05, id: 5, name: langStringDefault("lsc.b115729fcf49b4fd29d663261051962a"), sector: MOD_SECTOR.VISUAL, default: -1, cost: 30000 }, // + // 🈶 "Chassis frame"
+    { level: 0, percent: 0.05, id: 6, name: langStringDefault("lsc.d081cda0cbdfbc6b40339bf114e597de"), sector: MOD_SECTOR.VISUAL, default: -1, cost: 12000 }, // + // 🈶 "Grill"
+    { level: 0, percent: 0.06, id: 7, name: langStringDefault("lsc.69d2d2646ced64fe2f2652e9eefcb82e"), sector: MOD_SECTOR.VISUAL, default: -1, cost: 30000 }, // + // 🈶 "Hood"
+    { level: 0, percent: 0.05, id: 8, name: langStringDefault("lsc.da7e6e2d99c2fb03e5072dd879971758"), sector: MOD_SECTOR.VISUAL, default: -1, cost: 30000 }, // + // 🈶 "Wing"
+    { level: 0, percent: 0.05, id: 9, name: langStringDefault("lsc.9a31b4d430bf2388e22d5f22e7a5c988"), sector: MOD_SECTOR.VISUAL, default: -1, cost: 30000 }, // + // 🈶 "Right wing"
+    { level: 0, percent: 0.05, id: 10, name: langStringDefault("lsc.484ba829c391f6ff96bfe0b41afee8d8"), sector: MOD_SECTOR.VISUAL, default: -1, cost: 40000 }, // + // 🈶 "Roof"
+    { level: 0, percent: 0.02, id: 11, name: langStringDefault("lsc.7f2284f8c75328cc74929e4cef97efbb"), sector: MOD_SECTOR.PERMORMANCE, default: -1, cost: 70000 }, // + // 🈶 "Engine"
+    { level: 0, percent: 0.02, id: 12, name: langStringDefault("lsc.319cf30ed7816e1e8c537e32473ab696"), sector: MOD_SECTOR.PERMORMANCE, default: -1, cost: 50000 }, // + // 🈶 "Brakes"
+    { level: 0, percent: 0.02, id: 13, name: langStringDefault("lsc.bfc7123dfd62fe61271ecd128f2896f4"), sector: MOD_SECTOR.PERMORMANCE, default: -1, cost: 60000 }, // + // 🈶 "Transmission"
+    { level: 0, percent: 0.01, id: 14, name: langStringDefault("lsc.71e86d21eabfcc5cb7c1d53371bd25d7"), sector: MOD_SECTOR.VISUAL, default: -1, cost: 15000 }, // + // 🈶 "Beep"
+    { level: 0, percent: 0.02, id: 15, name: langStringDefault("lsc.196ba100a800b7dc3a9dd406e0e5785c"), sector: MOD_SECTOR.PERMORMANCE, default: -1, cost: 55000 }, // + // 🈶 "Suspension"
+    { level: 0, percent: 0.11, id: 18, name: langStringDefault("lsc.6e45feba7fc3fac10009510e5d6ead07"), sector: MOD_SECTOR.PERMORMANCE, default: -1, cost: 100000 }, // + // 🈶 "Turbo"
+    { level: 0, percent: 0.04, id: 27, name: langStringDefault("lsc.5a975a8c9f703fcc52b12ab1d27ea307"), sector: MOD_SECTOR.VISUAL, default: -1, cost: 10000 }, // + // 🈶 "Interior trim"
+    { level: 0, percent: 0.04, id: 28, name: langStringDefault("lsc.76b8a8e00c605c1d67e48f02ee5686ea"), sector: MOD_SECTOR.VISUAL, default: -1, cost: 5000 }, // ? // 🈶 "Jewelry"
+    { level: 0, percent: 0.04, id: 29, name: langStringDefault("lsc.f8b4956a5390a124f31889e7b5288370"), sector: MOD_SECTOR.VISUAL, default: -1, cost: 10000 }, // + // 🈶 "Interior"
+    { level: 0, percent: 0.03, id: 30, name: langStringDefault("lsc.35987498f6f869993f1e2909974a2b52"), sector: MOD_SECTOR.VISUAL, default: -1, cost: 5000 }, // + // 🈶 "Dial design"
+    { level: 0, percent: 0.03, id: 31, name: langStringDefault("lsc.93313acbfbfa6d82500c0117e0421bdb"), sector: MOD_SECTOR.VISUAL, default: -1, cost: 2000 }, // + // 🈶 "Door panel"
+    { level: 0, percent: 0.03, id: 32, name: langStringDefault("lsc.e796e5740b898ea110961fbd8e7092e3"), sector: MOD_SECTOR.VISUAL, default: -1, cost: 5000 }, // + // 🈶 "Seats"
+    { level: 0, percent: 0.03, id: 33, name: langStringDefault("lsc.be30a902c7004a0a74c29cc7ee615eb3"), sector: MOD_SECTOR.VISUAL, default: -1, cost: 1000 }, // + // 🈶 "Steering wheel"
+    { level: 0, percent: 0.03, id: 34, name: langStringDefault("lsc.52c07426d45ddce4429adbeef1c181f4"), sector: MOD_SECTOR.VISUAL, default: -1, cost: 1000 }, // + // 🈶 "Control lever"
+    { level: 0, percent: 0.03, id: 35, name: langStringDefault("lsc.9ec63dd59aec88825fa464059dad2cad"), sector: MOD_SECTOR.VISUAL, default: -1, cost: 1000 }, // + // 🈶 "Plaques"
+    { level: 0, percent: 0.2, id: 38, name: langStringDefault("lsc.9bd9f8bb5ae9447eeffa34d8aa2161cb"), sector: MOD_SECTOR.PERMORMANCE, default: -1, cost: 80000 }, // + // 🈶 "Hydraulics"
+    { level: 0, percent: 0.1, id: 39, name: langStringDefault("lsc.364b7ac0c07beda2f1da7f0e8b8d8486"), sector: MOD_SECTOR.VISUAL, default: -1, cost: 70000 }, // ? // 🈶 "Engine type"
+    { level: 0, percent: 0.07, id: 40, name: langStringDefault("lsc.9365abdff210fb44ae347ab61f7cdf43"), sector: MOD_SECTOR.VISUAL, default: -1, cost: 12000 }, // + // 🈶 "Air filter"
+    { level: 0, percent: 0.07, id: 41, name: langStringDefault("lsc.cefce4259282de73cf177089def4003c"), sector: MOD_SECTOR.VISUAL, default: -1, cost: 5000 }, // + // 🈶 "Stands"
+    { level: 0, percent: 0.05, id: 42, name: langStringDefault("lsc.2d241850619ac7c51f559b33b8618c8a"), sector: MOD_SECTOR.VISUAL, default: -1, cost: 5000 }, // + // 🈶 "Headlights"
+    { level: 0, percent: 0.02, id: 43, name: langStringDefault("lsc.fe33d550d117bc6e52af661666dff4bb"), sector: MOD_SECTOR.VISUAL, default: -1, cost: 1000 }, // + // 🈶 "Hood lock"
+    { level: 0, percent: 0.15, id: 55, name: langStringDefault("lsc.866d3c41b4630753f0f4b9653a692ca2"), sector: MOD_SECTOR.VISUAL, default: -1, cost: 30000 }, // 🈶 "Tint"
+    { level: 0, percent: 0.17, id: 48, name: langStringDefault("lsc.4209a2fd4096da170f31c1fb413c897b"), sector: MOD_SECTOR.VISUAL, default: -1, cost: 20000 }, // + // 🈶 "Vinyl"
+    { level: 0, percent: 0.03, id: 46, name: langStringDefault("lsc.381fbc7e6972fd379b89a1ad03715a5e"), sector: MOD_SECTOR.VISUAL, default: -1, cost: 1000 }, // + // 🈶 "Window treatment"
 
 
-    { level: 0, percent: 0.03, id: 4000, name: langStringDefault("lsc.b16bfd400b28f13bb1df60c54aee12c9"), sector: MOD_SECTOR.LIGHT, target: "car", default: -1, cost: 15000 },
-    { level: 0, percent: 0.03, id: 4001, name: langStringDefault("lsc.42dd92e1625303d5ec404d8b6a6b7ff8"), sector: MOD_SECTOR.LIGHT, target: "car", default: -1, cost: 15000 },
-    { level: 0, percent: 0.03, id: 4002, name: langStringDefault("lsc.68e088ff07f1d5535026b62fb8140d20"), sector: MOD_SECTOR.LIGHT, target: "car", default: -1, cost: 15000 },
-    { level: 0, percent: 0.03, id: 4003, name: langStringDefault("lsc.5411f3e4788e32d48b7930fa1e14cbc1"), sector: MOD_SECTOR.LIGHT, target: "car", default: -1, cost: 15000 },
-    { level: 0, percent: 0.03, id: 4004, name: langStringDefault("lsc.32c285894bc704b6cebdb200b131a171"), sector: MOD_SECTOR.LIGHT, isColor: true, target: "car", cost: 25000 },
+    { level: 0, percent: 0.03, id: 4000, name: langStringDefault("lsc.b16bfd400b28f13bb1df60c54aee12c9"), sector: MOD_SECTOR.LIGHT, target: "car", default: -1, cost: 15000 }, // 🈶 "Neon on the left side"
+    { level: 0, percent: 0.03, id: 4001, name: langStringDefault("lsc.42dd92e1625303d5ec404d8b6a6b7ff8"), sector: MOD_SECTOR.LIGHT, target: "car", default: -1, cost: 15000 }, // 🈶 "Neon on the right side"
+    { level: 0, percent: 0.03, id: 4002, name: langStringDefault("lsc.68e088ff07f1d5535026b62fb8140d20"), sector: MOD_SECTOR.LIGHT, target: "car", default: -1, cost: 15000 }, // 🈶 "Neon on the front side"
+    { level: 0, percent: 0.03, id: 4003, name: langStringDefault("lsc.5411f3e4788e32d48b7930fa1e14cbc1"), sector: MOD_SECTOR.LIGHT, target: "car", default: -1, cost: 15000 }, // 🈶 "Neon on the back"
+    { level: 0, percent: 0.03, id: 4004, name: langStringDefault("lsc.32c285894bc704b6cebdb200b131a171"), sector: MOD_SECTOR.LIGHT, isColor: true, target: "car", cost: 25000 }, // 🈶 "Neon color"
 
-    { level: 0, percent: 0.04, id: 1005, name: langStringDefault("lsc.b200b38626577c271ea0bc5fbd23ac17"), sector: MOD_SECTOR.VISUAL, default: 0, cost: 5000 },
-    { level: 0, percent: 0.03, id: 1006, name: langStringDefault("lsc.d123feb4e5487ba8c3afa3a89ea904ca"), sector: MOD_SECTOR.VISUAL, default: 0, cost: 5000 },
+    { level: 0, percent: 0.04, id: 1005, name: langStringDefault("lsc.b200b38626577c271ea0bc5fbd23ac17"), sector: MOD_SECTOR.VISUAL, default: 0, cost: 5000 }, // 🈶 "Primary color material"
+    { level: 0, percent: 0.03, id: 1006, name: langStringDefault("lsc.d123feb4e5487ba8c3afa3a89ea904ca"), sector: MOD_SECTOR.VISUAL, default: 0, cost: 5000 }, // 🈶 "Complementary color material"
 
-    { level: 0, percent: 0.05, id: 25, name: langStringDefault("lsc.e4f8e47b33c47e497ed8fc258c081edc"), sector: MOD_SECTOR.VISUAL, default: 0, cost: 12000 }, // +
-    { level: 0, percent: 0.05, id: 1007, name: langStringDefault("lsc.84afdb26b6696054f3cd5280c8e6c810"), sector: MOD_SECTOR.VISUAL, target: "car", default: 0, cost: 12000 }, // +
+    { level: 0, percent: 0.05, id: 25, name: langStringDefault("lsc.e4f8e47b33c47e497ed8fc258c081edc"), sector: MOD_SECTOR.VISUAL, default: 0, cost: 12000 }, // + // 🈶 "Number frame"
+    { level: 0, percent: 0.05, id: 1007, name: langStringDefault("lsc.84afdb26b6696054f3cd5280c8e6c810"), sector: MOD_SECTOR.VISUAL, target: "car", default: 0, cost: 12000 }, // + // 🈶 "Number frame style"
 
-    { level: 0, percent: 0.02, id: 22, name: langStringDefault("lsc.9a45f01916b3fedf6b4bedfbaf5bfcfd"), sector: MOD_SECTOR.LIGHT, target: "car", default: -1, cost: 25000 }, // +
-    { level: 0, percent: 0.01, id: 1008, name: langStringDefault("lsc.38dcee5e34b1cdb607e6df16e9b13f35"), sector: MOD_SECTOR.LIGHT, target: "car", cost: 30000 },
-
-
-    { level: 0, percent: 0.05, id: 2999, name: langStringDefault("lsc.71aefcfd2ee49dc1122608810943ea42"), sector: MOD_SECTOR.VISUAL, target: "car", cost: 20000 }, // +
-    { level: 0, percent: 0.03, id: 62, name: langStringDefault("lsc.e12d424d898297349be09cd1bcca0375"), sector: MOD_SECTOR.VISUAL, target: "car", cost: 20000 }, // +
-    { level: 0, percent: 0.01, id: 3000, name: langStringDefault("lsc.a652dc10b6dc8d8437422908dc57285f"), sector: MOD_SECTOR.VISUAL, target: "car", cost: 12000 }, // +
-
-    { level: 0, percent: 0.02, id: 3001, name: langStringDefault("lsc.8cf8e732e44c4a7c0a49ef2ec1577862"), sector: MOD_SECTOR.VISUAL, default: -1, cost: 35000 }, // +
-    { level: 0, percent: 0.02, id: 3002, name: langStringDefault("lsc.0a07230ed482437e4ef5148d2c9a3b8e"), sector: MOD_SECTOR.VISUAL, isColor: true, cost: 40000 }, // +
+    { level: 0, percent: 0.02, id: 22, name: langStringDefault("lsc.9a45f01916b3fedf6b4bedfbaf5bfcfd"), sector: MOD_SECTOR.LIGHT, target: "car", default: -1, cost: 25000 }, // + // 🈶 "Xenon"
+    { level: 0, percent: 0.01, id: 1008, name: langStringDefault("lsc.38dcee5e34b1cdb607e6df16e9b13f35"), sector: MOD_SECTOR.LIGHT, target: "car", cost: 30000 }, // 🈶 "Xenon color"
 
 
-    { level: 0, percent: 0.25, id: 3004, name: langStringDefault("lsc.536c7b06854d6a75561216ef2c2a41fa"), sector: MOD_SECTOR.PERMORMANCE, target: "car", default: -1, cost: 150000 }, // +
+    { level: 0, percent: 0.05, id: 2999, name: langStringDefault("lsc.71aefcfd2ee49dc1122608810943ea42"), sector: MOD_SECTOR.VISUAL, target: "car", cost: 20000 }, // + // 🈶 "Wheel type"
+    { level: 0, percent: 0.03, id: 62, name: langStringDefault("lsc.e12d424d898297349be09cd1bcca0375"), sector: MOD_SECTOR.VISUAL, target: "car", cost: 20000 }, // + // 🈶 "Wheels"
+    { level: 0, percent: 0.01, id: 3000, name: langStringDefault("lsc.a652dc10b6dc8d8437422908dc57285f"), sector: MOD_SECTOR.VISUAL, target: "car", cost: 12000 }, // + // 🈶 "Wheel color"
+
+    { level: 0, percent: 0.02, id: 3001, name: langStringDefault("lsc.8cf8e732e44c4a7c0a49ef2ec1577862"), sector: MOD_SECTOR.VISUAL, default: -1, cost: 35000 }, // + // 🈶 "Wheel smoke"
+    { level: 0, percent: 0.02, id: 3002, name: langStringDefault("lsc.0a07230ed482437e4ef5148d2c9a3b8e"), sector: MOD_SECTOR.VISUAL, isColor: true, cost: 40000 }, // + // 🈶 "Wheel smoke color"
+
+
+    { level: 0, percent: 0.25, id: 3004, name: langStringDefault("lsc.536c7b06854d6a75561216ef2c2a41fa"), sector: MOD_SECTOR.PERMORMANCE, target: "car", default: -1, cost: 150000 }, // + // 🈶 "Drift mod"
 ]
 
 // Тонировка
 export const lscTintUpgrades = [
-    { name: langStringDefault("lsc.06cf0ba89f18810554ceb52a001a926b"), value: 0, percent: 0.02 },
-    { name: langStringDefault("lsc.39ff90b6cbef99b7edd96e2ca6391e68"), value: 1, percent: 0.08 },
-    { name: langStringDefault("lsc.542dbc362b9c0461554a87747c7cc339"), value: 2, percent: 0.03 },
-    { name: langStringDefault("lsc.ba045a5886c268522b9cf9609b406f7c"), value: 3, percent: 0.025 },
-    { name: langStringDefault("lsc.61f96bfbdd901d579011f325c5a44c11"), value: 4, percent: 0.025 },
+    { name: langStringDefault("lsc.06cf0ba89f18810554ceb52a001a926b"), value: 0, percent: 0.02 }, // 🈶 "Pure Black"
+    { name: langStringDefault("lsc.39ff90b6cbef99b7edd96e2ca6391e68"), value: 1, percent: 0.08 }, // 🈶 "Darksmoke"
+    { name: langStringDefault("lsc.542dbc362b9c0461554a87747c7cc339"), value: 2, percent: 0.03 }, // 🈶 "Lightsmoke"
+    { name: langStringDefault("lsc.ba045a5886c268522b9cf9609b406f7c"), value: 3, percent: 0.025 }, // 🈶 "Limo"
+    { name: langStringDefault("lsc.61f96bfbdd901d579011f325c5a44c11"), value: 4, percent: 0.025 }, // 🈶 "Green"
 ]
 
 
@@ -330,64 +330,64 @@ export const lscTintUpgrades = [
 
 
 export const lscSuspensionUpgrades = [
-    { name: langStringDefault("lsc.0de8951fa571e888fe4c6a8dbc0a6eaa"), value: -1, percent: 0.02 },
-    { name: langStringDefault("lsc.4c727caabecbadda4e9c02027a700597"), value: 0, percent: 0.03 },
-    { name: langStringDefault("lsc.6a4683e52a4e18cfb2d85fcd494d0c3d"), value: 1, percent: 0.04 },
-    { name: langStringDefault("lsc.78a98a675bda9bc9ff0770508329ebcf"), value: 2, percent: 0.05 },
-    { name: langStringDefault("lsc.adcd82b20346035fef03ed13f6e36192"), value: 3, percent: 0.06 }
+    { name: langStringDefault("lsc.0de8951fa571e888fe4c6a8dbc0a6eaa"), value: -1, percent: 0.02 }, // 🈶 "Standard Suspension"
+    { name: langStringDefault("lsc.4c727caabecbadda4e9c02027a700597"), value: 0, percent: 0.03 }, // 🈶 "Lowered Suspension"
+    { name: langStringDefault("lsc.6a4683e52a4e18cfb2d85fcd494d0c3d"), value: 1, percent: 0.04 }, // 🈶 "Street Suspension"
+    { name: langStringDefault("lsc.78a98a675bda9bc9ff0770508329ebcf"), value: 2, percent: 0.05 }, // 🈶 "Sport Suspension"
+    { name: langStringDefault("lsc.adcd82b20346035fef03ed13f6e36192"), value: 3, percent: 0.06 } // 🈶 "Race Suspension"
 ]
 
 
 export const lscTransmissionUpgrades = [
-    { name: langStringDefault("lsc.9204402c6110ac8f2bc44d001acd745c"), value: -1, percent: 0.02 },
-    { name: langStringDefault("lsc.726e0086bb44f3a0fe3fe5767076ba08"), value: 0, percent: 0.03 },
-    { name: langStringDefault("lsc.9b0b55f83dfeed63277e5ddaedebdc39"), value: 1, percent: 0.04 },
-    { name: langStringDefault("lsc.41f640ee2e4bea3a87f901530261afc1"), value: 2, percent: 0.05 }
+    { name: langStringDefault("lsc.9204402c6110ac8f2bc44d001acd745c"), value: -1, percent: 0.02 }, // 🈶 "Standard Transmission"
+    { name: langStringDefault("lsc.726e0086bb44f3a0fe3fe5767076ba08"), value: 0, percent: 0.03 }, // 🈶 "Street Transmission"
+    { name: langStringDefault("lsc.9b0b55f83dfeed63277e5ddaedebdc39"), value: 1, percent: 0.04 }, // 🈶 "Sport Transmission"
+    { name: langStringDefault("lsc.41f640ee2e4bea3a87f901530261afc1"), value: 2, percent: 0.05 } // 🈶 "Race Transmission"
 ]
 
 
 export const lscBrakeUpgrades = [
-    { name: langStringDefault("lsc.b8580fedcf06ad9c5ad8c5cf43be022e"), value: -1, percent: 0.02 },
-    { name: langStringDefault("lsc.665319c8d594fc08bdfffb6f1dfc36e2"), value: 0, percent: 0.03 },
-    { name: langStringDefault("lsc.77ab2ae4209745d914d4185542281acf"), value: 1, percent: 0.04 },
-    { name: langStringDefault("lsc.0be696c1886fb976f67272d4485ffa7b"), value: 2, percent: 0.05 }
+    { name: langStringDefault("lsc.b8580fedcf06ad9c5ad8c5cf43be022e"), value: -1, percent: 0.02 }, // 🈶 "Standard Brakes"
+    { name: langStringDefault("lsc.665319c8d594fc08bdfffb6f1dfc36e2"), value: 0, percent: 0.03 }, // 🈶 "Street Brakes"
+    { name: langStringDefault("lsc.77ab2ae4209745d914d4185542281acf"), value: 1, percent: 0.04 }, // 🈶 "Sport Brakes"
+    { name: langStringDefault("lsc.0be696c1886fb976f67272d4485ffa7b"), value: 2, percent: 0.05 } // 🈶 "Race Brakes"
 ]
 
 
 export const lscNumberUpgrades = [
-    { name: langStringDefault("lsc.461ed971e1fd44af7fae0db629f49a04"), value: 0, percent: 0.02 },
-    { name: langStringDefault("lsc.27bd9a4a62d296bf230ebd789feb85e6"), value: 1, percent: 0.02 },
-    { name: langStringDefault("lsc.53ee8a8da21c21ba5783fcdb4db05aea"), value: 2, percent: 0.02 },
-    { name: langStringDefault("lsc.652dbd572dce6e8e3c9b3501bffa3d19"), value: 3, percent: 0.02 },
-    { name: langStringDefault("lsc.41cca5de5849d264452ef54f983a6d8a"), value: 4, percent: 0.02 },
-    { name: langStringDefault("lsc.df8297c649a3e584f5c6ae765ba286c4"), value: 5, percent: 0.02 }
+    { name: langStringDefault("lsc.461ed971e1fd44af7fae0db629f49a04"), value: 0, percent: 0.02 }, // 🈶 "Frame 1"
+    { name: langStringDefault("lsc.27bd9a4a62d296bf230ebd789feb85e6"), value: 1, percent: 0.02 }, // 🈶 "Frame 2"
+    { name: langStringDefault("lsc.53ee8a8da21c21ba5783fcdb4db05aea"), value: 2, percent: 0.02 }, // 🈶 "Frame 3"
+    { name: langStringDefault("lsc.652dbd572dce6e8e3c9b3501bffa3d19"), value: 3, percent: 0.02 }, // 🈶 "Frame 4"
+    { name: langStringDefault("lsc.41cca5de5849d264452ef54f983a6d8a"), value: 4, percent: 0.02 }, // 🈶 "Frame 5"
+    { name: langStringDefault("lsc.df8297c649a3e584f5c6ae765ba286c4"), value: 5, percent: 0.02 } // 🈶 "Frame 6"
 ]
 
 
 export const lscEngineUpgrades = [
-    { name: langStringDefault("lsc.bb2cc9fba5bf8a5173c0da6b176f3f19"), value: -1, percent: 0.02 },
-    { name: langStringDefault("lsc.c0fc03a39a1978d0da4372d8d28342a1"), value: 0, percent: 0.04 },
-    { name: langStringDefault("lsc.16e6b33777707517c134df77b36744e9"), value: 1, percent: 0.06 },
-    { name: langStringDefault("lsc.c384b05ff99238dd656968a7542214b3"), value: 2, percent: 0.08 },
-    { name: langStringDefault("lsc.297f56e37659d4d6126ba5d7f6175891"), value: 3, percent: 0.1 }
+    { name: langStringDefault("lsc.bb2cc9fba5bf8a5173c0da6b176f3f19"), value: -1, percent: 0.02 }, // 🈶 "Standard Engine"
+    { name: langStringDefault("lsc.c0fc03a39a1978d0da4372d8d28342a1"), value: 0, percent: 0.04 }, // 🈶 "EMS Improvement 1"
+    { name: langStringDefault("lsc.16e6b33777707517c134df77b36744e9"), value: 1, percent: 0.06 }, // 🈶 "EMS Improvement 2"
+    { name: langStringDefault("lsc.c384b05ff99238dd656968a7542214b3"), value: 2, percent: 0.08 }, // 🈶 "EMS Improvement 3"
+    { name: langStringDefault("lsc.297f56e37659d4d6126ba5d7f6175891"), value: 3, percent: 0.1 } // 🈶 "EMS Improvement 4"
 ]
 
 
 export const lscXenonColorUpgrades = [
-    { name: langStringDefault("lsc.813006637121b53858f6ef3f1f67e526"), value: 255, percent: 0.02 },
-    { name: langStringDefault("lsc.ed5b05456a80cb23c35c30329cc58cbc"), value: 0, percent: 0.02 },
-    { name: langStringDefault("lsc.55a39dd9baa9e636232d35f4b00387a1"), value: 1, percent: 0.02 },
-    { name: langStringDefault("lsc.ad1ca9820178b5502c0c90d9f6f3fc79"), value: 2, percent: 0.02 },
-    { name: langStringDefault("lsc.837290f9288a10f344ad1155ad74e0e3"), value: 3, percent: 0.02 },
-    { name: langStringDefault("lsc.d83eaf94bdbc03002745712d2c5e14b7"), value: 4, percent: 0.02 },
-    { name: langStringDefault("lsc.0416d196fa5f9371e8a715cde2aac125"), value: 5, percent: 0.02 },
-    { name: langStringDefault("lsc.87ff8f6a6865bef1976a6b3b647cff24"), value: 6, percent: 0.02 },
-    { name: langStringDefault("lsc.5fac560826add401a6e7176ca102ac00"), value: 7, percent: 0.02 },
-    { name: langStringDefault("lsc.1ae3d77cf611e0f69462f8d1b7d8ae05"), value: 8, percent: 0.02 },
-    { name: langStringDefault("lsc.00bed4daf22afd1740690e23bfac9f73"), value: 9, percent: 0.02 },
-    { name: langStringDefault("lsc.6c50f854c9779eefc346e364d3283f88"), value: 10, percent: 0.02 },
-    { name: langStringDefault("lsc.4c2fe3ed1c7ee9905f007527bd61caae"), value: 11, percent: 0.02 },
-    { name: langStringDefault("lsc.f901dba9b042d8259b929bcf23ba0ba0"), value: 12, percent: 0.02 },
+    { name: langStringDefault("lsc.813006637121b53858f6ef3f1f67e526"), value: 255, percent: 0.02 }, // 🈶 "Stock"
+    { name: langStringDefault("lsc.ed5b05456a80cb23c35c30329cc58cbc"), value: 0, percent: 0.02 }, // 🈶 "White"
+    { name: langStringDefault("lsc.55a39dd9baa9e636232d35f4b00387a1"), value: 1, percent: 0.02 }, // 🈶 "Blue"
+    { name: langStringDefault("lsc.ad1ca9820178b5502c0c90d9f6f3fc79"), value: 2, percent: 0.02 }, // 🈶 "Electric Blue"
+    { name: langStringDefault("lsc.837290f9288a10f344ad1155ad74e0e3"), value: 3, percent: 0.02 }, // 🈶 "Mint Green"
+    { name: langStringDefault("lsc.d83eaf94bdbc03002745712d2c5e14b7"), value: 4, percent: 0.02 }, // 🈶 "Lime Green"
+    { name: langStringDefault("lsc.0416d196fa5f9371e8a715cde2aac125"), value: 5, percent: 0.02 }, // 🈶 "Yellow"
+    { name: langStringDefault("lsc.87ff8f6a6865bef1976a6b3b647cff24"), value: 6, percent: 0.02 }, // 🈶 "Golden Shower"
+    { name: langStringDefault("lsc.5fac560826add401a6e7176ca102ac00"), value: 7, percent: 0.02 }, // 🈶 "Orange"
+    { name: langStringDefault("lsc.1ae3d77cf611e0f69462f8d1b7d8ae05"), value: 8, percent: 0.02 }, // 🈶 "Red"
+    { name: langStringDefault("lsc.00bed4daf22afd1740690e23bfac9f73"), value: 9, percent: 0.02 }, // 🈶 "Pony Pink"
+    { name: langStringDefault("lsc.6c50f854c9779eefc346e364d3283f88"), value: 10, percent: 0.02 }, // 🈶 "Hot Pink"
+    { name: langStringDefault("lsc.4c2fe3ed1c7ee9905f007527bd61caae"), value: 11, percent: 0.02 }, // 🈶 "Purple"
+    { name: langStringDefault("lsc.f901dba9b042d8259b929bcf23ba0ba0"), value: 12, percent: 0.02 }, // 🈶 "Blacklight"
 ]
 
 /** Профит бизнеса от покупки игроком на totalTuningCost */
@@ -450,30 +450,30 @@ export interface HandlingConfig {
 }
 
 export const handlingConfigs: HandlingConfig[] = [
-    { id: 0, name: langStringDefault("lsc.43d446803261ac4f57384e76381c6c2b"), handlingName: "fDriveBiasFront", minValue: 0, maxValue: 1, step: 0.5 },
-    { id: 1, name: langStringDefault("lsc.8d5a7faccb3296bfec5d93ec399946b9"), handlingName: "nInitialDriveGears", minValue: 3, maxValue: 7, step: 1 },
-    { id: 2, name: langStringDefault("lsc.aa63164115354312efb23c206371c1a8"), handlingName: "fInitialDriveForce", minValue: 0.1, maxValue: 2, step: 0.05 },
-    { id: 3, name: langStringDefault("lsc.bb3623ab941e16d7e84bb82a932736e7"), handlingName: "fDriveInertia", minValue: 0.1, maxValue: 1.5, step: 0.05 },
-    { id: 4, name: langStringDefault("lsc.299f7983c5142ae30a5a4eab140b818b"), handlingName: "fClutchChangeRateScaleUpShift", minValue: 1, maxValue: 2, step: 0.1 },
-    { id: 5, name: langStringDefault("lsc.95dccc945a5a060a1082870d562ce119"), handlingName: "fClutchChangeRateScaleDownShift", minValue: 1, maxValue: 2, step: 0.1 },
+    { id: 0, name: langStringDefault("lsc.43d446803261ac4f57384e76381c6c2b"), handlingName: "fDriveBiasFront", minValue: 0, maxValue: 1, step: 0.5 }, // 🈶 "Drive"
+    { id: 1, name: langStringDefault("lsc.8d5a7faccb3296bfec5d93ec399946b9"), handlingName: "nInitialDriveGears", minValue: 3, maxValue: 7, step: 1 }, // 🈶 "Number of Transmissions"
+    { id: 2, name: langStringDefault("lsc.aa63164115354312efb23c206371c1a8"), handlingName: "fInitialDriveForce", minValue: 0.1, maxValue: 2, step: 0.05 }, // 🈶 "Engine Rods"
+    { id: 3, name: langStringDefault("lsc.bb3623ab941e16d7e84bb82a932736e7"), handlingName: "fDriveInertia", minValue: 0.1, maxValue: 1.5, step: 0.05 }, // 🈶 "Engine Inertia"
+    { id: 4, name: langStringDefault("lsc.299f7983c5142ae30a5a4eab140b818b"), handlingName: "fClutchChangeRateScaleUpShift", minValue: 1, maxValue: 2, step: 0.1 }, // 🈶 "Offset Multiplier (Upward)"
+    { id: 5, name: langStringDefault("lsc.95dccc945a5a060a1082870d562ce119"), handlingName: "fClutchChangeRateScaleDownShift", minValue: 1, maxValue: 2, step: 0.1 }, // 🈶 "Offset Multiplier (Downward)"
 
-    { id: 6, name: langStringDefault("lsc.381876c479df6fb70d019dbd9b37e139"), handlingName: "fBrakeForce", minValue: 0.2, maxValue: 2, step: 0.05 },
-    { id: 7, name: langStringDefault("lsc.a9b55e22863a3c038c99feace2d0e6b4"), handlingName: "fBrakeBiasFront", minValue: 0.4, maxValue: 0.7, step: 0.05 },
-    { id: 8, name: langStringDefault("lsc.768366344ede6a16e20f017d5295b803"), handlingName: "fHandBrakeForce", minValue: 0, maxValue: 2, step: 0.1 },
+    { id: 6, name: langStringDefault("lsc.381876c479df6fb70d019dbd9b37e139"), handlingName: "fBrakeForce", minValue: 0.2, maxValue: 2, step: 0.05 }, // 🈶 "Braking Force"
+    { id: 7, name: langStringDefault("lsc.a9b55e22863a3c038c99feace2d0e6b4"), handlingName: "fBrakeBiasFront", minValue: 0.4, maxValue: 0.7, step: 0.05 }, // 🈶 "Brake Distribution"
+    { id: 8, name: langStringDefault("lsc.768366344ede6a16e20f017d5295b803"), handlingName: "fHandBrakeForce", minValue: 0, maxValue: 2, step: 0.1 }, // 🈶 "Handbrake Power"
 
-    { id: 9, name: langStringDefault("lsc.a2a8d37a24e12bde5d6559256b1f395d"), handlingName: "fSteeringLock", minValue: 0, maxValue: 1.5, step: 0.05 },
-    { id: 10, name: langStringDefault("lsc.3333f1d1a9a6292c899e3b444415fab5"), handlingName: "fTractionCurveMax", minValue: 0, maxValue: 4, step: 0.5 },
-    { id: 11, name: langStringDefault("lsc.70c2def13cbf049c50690975f28503f2"), handlingName: "fTractionCurveMin", minValue: 1, maxValue: 3, step: 0.1 },
-    { id: 12, name: langStringDefault("lsc.04d14ce755599d1366d0a1fcbef676d2"), handlingName: "fTractionCurveLateral", minValue: 20, maxValue: 35, step: 0.5 },
-    { id: 13, name: langStringDefault("lsc.342764b54bc32f43bdbfd77f7b95edf9"), handlingName: "fLowSpeedTractionLossMult", minValue: 0.1, maxValue: 1.5, step: 0.1 },
-    { id: 14, name: langStringDefault("lsc.714b9fca8d8f0d266dbe758026c9f662"), handlingName: "fTractionBiasFront", minValue: 0.4, maxValue: 0.6, step: 0.05 },
+    { id: 9, name: langStringDefault("lsc.a2a8d37a24e12bde5d6559256b1f395d"), handlingName: "fSteeringLock", minValue: 0, maxValue: 1.5, step: 0.05 }, // 🈶 "Wheel Rotation"
+    { id: 10, name: langStringDefault("lsc.3333f1d1a9a6292c899e3b444415fab5"), handlingName: "fTractionCurveMax", minValue: 0, maxValue: 4, step: 0.5 }, // 🈶 "Wheel Traction"
+    { id: 11, name: langStringDefault("lsc.70c2def13cbf049c50690975f28503f2"), handlingName: "fTractionCurveMin", minValue: 1, maxValue: 3, step: 0.1 }, // 🈶 "Wheel Slip"
+    { id: 12, name: langStringDefault("lsc.04d14ce755599d1366d0a1fcbef676d2"), handlingName: "fTractionCurveLateral", minValue: 20, maxValue: 35, step: 0.5 }, // 🈶 "Side Clutch Force"
+    { id: 13, name: langStringDefault("lsc.342764b54bc32f43bdbfd77f7b95edf9"), handlingName: "fLowSpeedTractionLossMult", minValue: 0.1, maxValue: 1.5, step: 0.1 }, // 🈶 "Low Speed Grip Strength"
+    { id: 14, name: langStringDefault("lsc.714b9fca8d8f0d266dbe758026c9f662"), handlingName: "fTractionBiasFront", minValue: 0.4, maxValue: 0.6, step: 0.05 }, // 🈶 "Distribution of traction between the axles"
 
-    { id: 15, name: langStringDefault("lsc.305df46c01a09e4b0eae722d063220fe"), handlingName: "fSuspensionForce", minValue: 1, maxValue: 4, step: 0.5 },
-    { id: 16, name: langStringDefault("lsc.b4970ab91b8edd617d61e8b5480f9e0e"), handlingName: "fSuspensionCompDamp", minValue: 0.6, maxValue: 2, step: 0.05 },
-    { id: 17, name: langStringDefault("lsc.7ca776586f6c8e1ce3f6f441b01b11d4"), handlingName: "fSuspensionReboundDamp", minValue: 0.4, maxValue: 3.5, step: 0.1 },
-    { id: 20, name: langStringDefault("lsc.81e0c3f9fcbc3bb41a768d4fd9e30981"), handlingName: "fSuspensionRaise", minValue: -0.015, maxValue: 0.04, step: 0.005 },
-    { id: 21, name: langStringDefault("lsc.2da50642ac80e2531a6e49e1af715952"), handlingName: "fRollCentreHeightFront", minValue: 0, maxValue: 0.7, step: 0.1 },
-    { id: 22, name: langStringDefault("lsc.4d54a517178d24ec844eed7fccfbf28b"), handlingName: "fRollCentreHeightRear", minValue: 0, maxValue: 0.6, step: 0.1 },
+    { id: 15, name: langStringDefault("lsc.305df46c01a09e4b0eae722d063220fe"), handlingName: "fSuspensionForce", minValue: 1, maxValue: 4, step: 0.5 }, // 🈶 "Suspension force"
+    { id: 16, name: langStringDefault("lsc.b4970ab91b8edd617d61e8b5480f9e0e"), handlingName: "fSuspensionCompDamp", minValue: 0.6, maxValue: 2, step: 0.05 }, // 🈶 "Suspension oscillation force"
+    { id: 17, name: langStringDefault("lsc.7ca776586f6c8e1ce3f6f441b01b11d4"), handlingName: "fSuspensionReboundDamp", minValue: 0.4, maxValue: 3.5, step: 0.1 }, // 🈶 "Suspension vibration intensity at high speeds"
+    { id: 20, name: langStringDefault("lsc.81e0c3f9fcbc3bb41a768d4fd9e30981"), handlingName: "fSuspensionRaise", minValue: -0.015, maxValue: 0.04, step: 0.005 }, // 🈶 "Suspension height"
+    { id: 21, name: langStringDefault("lsc.2da50642ac80e2531a6e49e1af715952"), handlingName: "fRollCentreHeightFront", minValue: 0, maxValue: 0.7, step: 0.1 }, // 🈶 "Roll center height (front)"
+    { id: 22, name: langStringDefault("lsc.4d54a517178d24ec844eed7fccfbf28b"), handlingName: "fRollCentreHeightRear", minValue: 0, maxValue: 0.6, step: 0.1 }, // 🈶 "Roll center height (rear)"
 ]
 
 export interface ChipTuningOption {

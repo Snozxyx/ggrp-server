@@ -42,7 +42,7 @@ export class Hookah {
             }
         );
 
-        this.interaction = colshapes.new(this.position, player => player?.user?.LangString("Hookah.ad4bf74f5e1152de3330069c41f326e0") ?? langStringDefault("Hookah.ad4bf74f5e1152de3330069c41f326e0"), this.interactionHandler, {
+        this.interaction = colshapes.new(this.position, player => player?.user?.LangString("Hookah.ad4bf74f5e1152de3330069c41f326e0") ?? langStringDefault("Hookah.ad4bf74f5e1152de3330069c41f326e0"), this.interactionHandler, { // 🈶 "Hookah"
             dimension: this.dimension,
             radius: 1.5,
             type: -1
@@ -50,17 +50,17 @@ export class Hookah {
     }
 
     interactionHandler = (player: PlayerMp) => {
-        const menu = new MenuClass(player, player.user.LangString("Hookah.6cc4137f36b436be5c8b22d84132d65e"));
+        const menu = new MenuClass(player, player.user.LangString("Hookah.6cc4137f36b436be5c8b22d84132d65e")); // 🈶 "Hookah"
 
-        menu.newItem({
-            name: langStringDefault("Hookah.759da44da8c3593fda200ad9ebff10ff"),
+        menu.newItem({ // 🈶 "Take a puff"
+            name: langStringDefault("Hookah.759da44da8c3593fda200ad9ebff10ff"), // 🈶 "Take a puff"
             onpress: () => {
                 this.use(player)
             }
         })
 
-        menu.newItem({
-            name: langStringDefault("Hookah.e9d3f4d2a778d9b9ce1cee8b3e93ab17"),
+        menu.newItem({ // 🈶 "Refill the hookah"
+            name: langStringDefault("Hookah.e9d3f4d2a778d9b9ce1cee8b3e93ab17"), // 🈶 "Refill the hookah"
             more: `${this.puffs}`,
             onpress: () => {
                 this.fill(player);
@@ -68,8 +68,8 @@ export class Hookah {
         })
 
         if (player.user.isAdminNow() || player.user.id === this.ownerId) {
-            menu.newItem({
-                name: langStringDefault("Hookah.c9167a3c48399079052932ed30be41da"),
+            menu.newItem({ // 🈶 "~r~Take the hookah"
+                name: langStringDefault("Hookah.c9167a3c48399079052932ed30be41da"), // 🈶 "~r~Take the hookah"
                 onpress: () => {
                     this.remove(player);
                 }
@@ -81,10 +81,10 @@ export class Hookah {
 
     use (player: PlayerMp) {
         if (system.timestamp - player.user.lastSmoke < 5)
-            return player.notify(player.user.LangString("Hookah.85e5a1088077db8959378ae6e0a06ab3"), "error");
+            return player.notify(player.user.LangString("Hookah.85e5a1088077db8959378ae6e0a06ab3"), "error"); // 🈶 "It`s too fast"
 
         if (this.puffs === 0)
-            return player.notify(player.user.LangString("Hookah.f3e06cd34826faa79bd26bca4da47784"));
+            return player.notify(player.user.LangString("Hookah.f3e06cd34826faa79bd26bca4da47784")); // 🈶 "The hookah needs to be refilled first"
         this.puffs -= 1;
 
         player.user.lastSmoke = system.timestamp;
@@ -93,30 +93,30 @@ export class Hookah {
 
     fill (player: PlayerMp) {
         if (this.puffs + PUFFS_IN_ONE_FILL > MAX_PUFFS)
-            return player.notify(player.user.LangString("Hookah.aed947f2e71648f7ddabe78bc9f3812a"), "error");
+            return player.notify(player.user.LangString("Hookah.aed947f2e71648f7ddabe78bc9f3812a"), "error"); // 🈶 "It doesn`t fit in the bong anymore"
 
         const items: ItemEntity[] = inventory.getInventory(OWNER_TYPES.PLAYER, player.user.id);
 
         const charcoal: boolean = items.find(el => el.item_id === HOOKAH_CHARCOAL) !== undefined;
 
         if (!charcoal)
-            return player.notify(player.user.LangString("Hookah.d18d730140ebc637c2be5f2ab70de431"), "error");
+            return player.notify(player.user.LangString("Hookah.d18d730140ebc637c2be5f2ab70de431"), "error"); // 🈶 "You have no coal"
 
         const tobacco = items.find(el => HOOKAH_TOBACCO.includes(el.item_id));
 
         if (!tobacco)
-            return player.notify(player.user.LangString("Hookah.7366ace2a9d4076cfc77e839b64fa388"), "error");
+            return player.notify(player.user.LangString("Hookah.7366ace2a9d4076cfc77e839b64fa388"), "error"); // 🈶 "You have no tobacco"
 
         inventory.deleteItemsById(player, tobacco.item_id, 1);
         inventory.deleteItemsById(player, HOOKAH_CHARCOAL, 1);
 
         this.puffs += PUFFS_IN_ONE_FILL;
-        player.notify(player.user.LangString("Hookah.a03090d5a7621a43a2232f2f397547ca"), "success");
+        player.notify(player.user.LangString("Hookah.a03090d5a7621a43a2232f2f397547ca"), "success"); // 🈶 "The hookah has been successfully refilled"
     }
 
     remove(player: PlayerMp) {
         if (player.user.id !== this.ownerId && !player.user.isAdminNow())
-            return player.notify(player.user.LangString("Hookah.0c5c043b59eeb93ee64e1685cfca57fc"), "error");
+            return player.notify(player.user.LangString("Hookah.0c5c043b59eeb93ee64e1685cfca57fc"), "error"); // 🈶 "No access"
 
         this.interaction.destroy();
         this.prop.destroy();

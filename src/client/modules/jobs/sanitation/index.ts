@@ -26,14 +26,14 @@ class SyncSteps {
             this.step = step;
 
             if (step !== 5) {
-                completedPoints.forEach((el, key) => {
+                completedPoints.forEach((el, key) => { // 🈶 "Collect the garbage"
                     if (el === true) return;
 
-                    this.interactions.set(key, colshapes.new(
+                    this.interactions.set(key, colshapes.new( // 🈶 "Collect the garbage"
                         new mp.Vector3(points[key].x, points[key].y, points[key].z - 1),
-                        LangString("index.10444520e234da086b47a0d71b20592b"),
+                        LangString("index.10444520e234da086b47a0d71b20592b"), // 🈶 "Collect the garbage"
                         () => {
-                            if (this.trashBag) return user.notify(LangString("index.fad50e26d5ddc5c88037cf4635510be1"), "error");
+                            if (this.trashBag) return user.notify(LangString("index.fad50e26d5ddc5c88037cf4635510be1"), "error"); // 🈶 "Put the garbage bag in the car first"
                             gui.setGui("collectGarbage");
                             CustomEvent.triggerCef("sanitation:collectGarbage", this.step, key);
                         },
@@ -45,19 +45,19 @@ class SyncSteps {
                     ));
                 })
 
-                this.blip = mp.blips.new(514, points[0], {
+                this.blip = mp.blips.new(514, points[0], { // 🈶 "Garbage bin"
                     color: 10,
                     dimension: 0,
                     shortRange: true,
                     scale: 0.8,
-                    name: LangString("index.75780f5e024c7a8755efe2d4ae8fc87c")
+                    name: LangString("index.75780f5e024c7a8755efe2d4ae8fc87c") // 🈶 "Garbage bin"
                 });
 
                 mp.game.ui.setNewWaypoint(points[0].x, points[0].y);
             } else {
-                this.interactions.set(0, colshapes.new(
+                this.interactions.set(0, colshapes.new( // 🈶 "Unload the garbage"
                     DUMP_POSITION,
-                    LangString("index.f187871d1affdacf31293bea8abfc322"),
+                    LangString("index.f187871d1affdacf31293bea8abfc322"), // 🈶 "Unload the garbage"
                     () => {
                         mp.events.callRemote("sanitation:completeStep", this.getStep(), true);
                     },
@@ -68,12 +68,12 @@ class SyncSteps {
                     }
                 ));
 
-                this.blip = mp.blips.new(318, DUMP_POSITION, {
+                this.blip = mp.blips.new(318, DUMP_POSITION, { // 🈶 "Unload"
                     color: 31,
                     dimension: 0,
                     shortRange: true,
                     scale: 0.8,
-                    name: LangString("index.c9a01c743ea9e988f2e93536031527ec")
+                    name: LangString("index.c9a01c743ea9e988f2e93536031527ec") // 🈶 "Unload"
                 });
             }
         } else {

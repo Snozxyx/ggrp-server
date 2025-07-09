@@ -92,7 +92,7 @@ CustomEvent.register('player:teleport:start', (player: PlayerMp, x?:any, y?:any,
     target.user.teleport(x, y, z, h, d);
 });
 
-mp.events.add('interaction:openPlayer', (
+mp.events.add('interaction:openPlayer', ( // 🈶 "Take her in your arms"
     player: PlayerMp,
     target: PlayerMp,
     interactionMenu: InterractionMenu
@@ -101,8 +101,8 @@ mp.events.add('interaction:openPlayer', (
         return;
     }
 
-    CARRY_LIST.forEach((cfg, idx) => {
-        interactionMenu.add(cfg.name, langStringDefault("carry.063ff24db13431053255102dc3a611f7"), 'handcuffs', async () => {
+    CARRY_LIST.forEach((cfg, idx) => { // 🈶 "Take her in your arms"
+        interactionMenu.add(cfg.name, langStringDefault("carry.063ff24db13431053255102dc3a611f7"), 'handcuffs', async () => { // 🈶 "Take her in your arms"
             player.notify(player.user.LangString("carry.870a5269d6d43e5fd7d54b822faa8953", target.user.name, cfg.name));
 
             const isAccepted = await menu.accept(target, target.user.LangString("carry.6e2ec6b17b3bdbb8c429718c4ce42603", player.user.name, cfg.name), 'small');
@@ -112,7 +112,7 @@ mp.events.add('interaction:openPlayer', (
 
             if (system.distanceToPos(player.position, target.position) > 3) {
                 player.notify(player.user.LangString("carry.c29bb7c6a2b1edfe4d8ee2177b21692e", target?.user?.name), 'error');
-                target.notify(target.user.LangString("carry.104af36692ad4ad10b0970228da69a2d"), 'error');
+                target.notify(target.user.LangString("carry.104af36692ad4ad10b0970228da69a2d"), 'error'); // 🈶 "You have gone too far"
                 return;
             }
 

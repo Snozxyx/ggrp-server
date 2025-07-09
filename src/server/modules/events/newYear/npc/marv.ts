@@ -12,17 +12,17 @@ export function SpawnMarvNPC() {
 
     const MarvNPC = new ServerNpc(NEW_YEAR_HOMELESS_NPC_ID, NEW_YEAR_HOMELESS_NPC_PARAMETERS, DEFAULT_MARV_DIALOG_ID);
 
-    registerDialog({
+    registerDialog({ // 🈶 "*Mumbling indistinctly with a burp*"
         id: DEFAULT_MARV_DIALOG_ID,
         characterName: NEW_YEAR_HOMELESS_NPC_NAME,
         nodes: [
             {
                 id: 0,
                 npcReplies: [
-                    {text: langStringDefault("marv.f4ea23593f43aa53527cf4fee6eabf0b")}
+                    {text: langStringDefault("marv.f4ea23593f43aa53527cf4fee6eabf0b")} // 🈶 "*Mumbling indistinctly with a burp*"
                 ],
                 answers: [
-                    {text: langStringDefault("marv.79aa16907b2f392d61e0344592ad60cb"), isExit: true}
+                    {text: langStringDefault("marv.79aa16907b2f392d61e0344592ad60cb"), isExit: true} // 🈶 "Don`t growl"
                 ]
             }
         ]

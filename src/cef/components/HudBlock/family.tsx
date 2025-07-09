@@ -54,7 +54,7 @@ export class HudFamily extends Component<{}, {
             <i className="fam-circle-rotate"></i>
             <div className="fam-battle-hud-wrap tc">
                 <p className="font32 fontw600 mb8">{this.state.name}</p>
-                <p className="info-p font20 upper op4 mb12">{LangString("family.Zone")}</p>
+                <p className="info-p font20 upper op4 mb12">{LangString("family.Zone")}</p> // 🈶 "Zone holding"
                 <div className={`progress-line ${this.state.timer === 0 ? "stopit " : ""}mb12`}><i style={{width: `${this.state.points}%`}}></i></div>
                 <div className="count-battle"><p className="font32 fontw600">{this.state.points}</p><p className="op4">
                     <sup>/ 100</sup>

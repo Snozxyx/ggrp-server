@@ -112,11 +112,11 @@ export class Fuel extends React.Component<{}, {
                 </div>
                 <div className="fuel_center">
                     <div className="fuel_name">
-                        <h1>{LangString("components.Fuel.Fuel.a6cd207fcc20abadc275b7a538fdb585")}</h1>
+                        <h1>{LangString("components.Fuel.Fuel.a6cd207fcc20abadc275b7a538fdb585")}</h1> // 🈶 "Refuel"
                         <h2>{this.state.fuelName}</h2>
                     </div>
                     {!this.isEletro() ? <>
-                        <p>{LangString("components.Fuel.Fuel.5f4d0b8d43fda2189df62089561b738b")}</p>
+                        <p>{LangString("components.Fuel.Fuel.5f4d0b8d43fda2189df62089561b738b")}</p> // 🈶 "Select fuel"
                         <div className="fuel_type">
                             {this.state.fuelTypes.map((data, index) => {
                                 return <div key={index} className={`fuel_key_type ${this.state.fuelSelectType == index ? "fuel_type_select" : ""}`}
@@ -127,19 +127,19 @@ export class Fuel extends React.Component<{}, {
                     <div className="fuel_pay_info">
                         <h3 className={this.isEletro() ? "fuel_electro" : ""}>${systemUtil.numberFormat(this.state.fuelPrice[this.state.fuelSelectType] * this.state.fuelFilling)}</h3>
                         <h3>${systemUtil.numberFormat(this.state.fuelPrice[this.state.fuelSelectType])}</h3>
-                        <h3>{(this.state.fuelFilling).toFixed(2)} {this.isEletro() ? LangString("components.Fuel.Fuel.a09f8963f1240122b9d5bf60c1044b16") : "L"}</h3>
-                        <p>{LangString("components.Fuel.Fuel.2decf544e3add4c519376f11c878c191")}</p>
-                        <p>{this.isEletro() ? LangString("components.Fuel.Fuel.b2123c49c926997ff5f6d5e3cd380679") : LangString("components.Fuel.Fuel.1df1ba864a3804e11abcf9f117a62b52")}</p>
-                        <p>{LangString("components.Fuel.Fuel.f468a29b971270817d15a008886fba7a")}</p>
+                        <h3>{(this.state.fuelFilling).toFixed(2)} {this.isEletro() ? LangString("components.Fuel.Fuel.a09f8963f1240122b9d5bf60c1044b16") : "L"}</h3> // 🈶 "kWh"
+                        <p>{LangString("components.Fuel.Fuel.2decf544e3add4c519376f11c878c191")}</p> // 🈶 "Cost"
+                        <p>{this.isEletro() ? LangString("components.Fuel.Fuel.b2123c49c926997ff5f6d5e3cd380679") : LangString("components.Fuel.Fuel.1df1ba864a3804e11abcf9f117a62b52")}</p> // 🈶 "Price per kWh"
+                        <p>{LangString("components.Fuel.Fuel.f468a29b971270817d15a008886fba7a")}</p> // 🈶 "Amount"
                     </div>
                     <PayBox ref={this._child} allowCompany={true} />
-                    <div onClick={this.clickPay} className={`fuel_pay ${this.isEletro() ? "fuel_electro" : ""}`}>{this.isEletro() ? LangString("components.Fuel.Fuel.64718ed5f852474d0c58ffbd5bfc0e4e") : LangString("components.Fuel.Fuel.a3a79b4c757daa034e260abd8d1dfe07")}</div>
+                    <div onClick={this.clickPay} className={`fuel_pay ${this.isEletro() ? "fuel_electro" : ""}`}>{this.isEletro() ? LangString("components.Fuel.Fuel.64718ed5f852474d0c58ffbd5bfc0e4e") : LangString("components.Fuel.Fuel.a3a79b4c757daa034e260abd8d1dfe07")}</div> // 🈶 "Connect the charger"
                 </div>
                 {!this.isEletro() && this.state.canisterPrice ?
                     <div className="fuel_right">
                         <div>
-                            <h1>{LangString("components.Fuel.Fuel.5cedcab59bb127047df208e1225f1032")}</h1>
-                            <h2>{LangString("components.Fuel.Fuel.f6a1b68ac8dbf96b1ab628510ca15049")}</h2>
+                            <h1>{LangString("components.Fuel.Fuel.5cedcab59bb127047df208e1225f1032")}</h1> // 🈶 "Buy"
+                            <h2>{LangString("components.Fuel.Fuel.f6a1b68ac8dbf96b1ab628510ca15049")}</h2> // 🈶 "Canister"
                             <h3>${this.state.canisterPrice}</h3>
                         </div>
                         <img src={filling} />
@@ -155,7 +155,7 @@ export class Fuel extends React.Component<{}, {
 
 const FormatSlider = (value: number, price: number, isElectro: boolean) => {
     return <div className="fuel_slider">
-        <h1>{value}{isElectro ? "kW" : "L"}</h1><h2>{LangString("components.Fuel.Fuel.0f26b4acc0ab351df26b55a283f71628")}{systemUtil.numberFormat(price)}</h2>
+        <h1>{value}{isElectro ? "kW" : "L"}</h1><h2>{LangString("components.Fuel.Fuel.0f26b4acc0ab351df26b55a283f71628")}{systemUtil.numberFormat(price)}</h2> // 🈶 "/$"
     </div>
 }
 export const AddSlider = (isElectro: boolean, value: number, price: number, step: number, min: number, max: number, handler: (newValue: number) => void) => {

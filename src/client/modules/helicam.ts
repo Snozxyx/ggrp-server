@@ -37,12 +37,12 @@ const camera = CamerasManager.hasCamera("heli_cam") ?
 
 
 
-mp.events.add("render", () => {
+mp.events.add("render", () => { // 🈶 "Only the co-pilot can use the camera"
     if(!IsPlayerInPolmav()) return quit();
     if(IsHeliHighEnough()){
         const veh = mp.players.local.vehicle
         if(mp.game.controls.isControlJustPressed(0, toggle_helicam)){
-            if(mp.players.local.handle !== veh.getPedInSeat(0)) return user.notify(LangString("helicam.3d51c5a2cd6d4b16236c07efc4185223"), "error")
+            if(mp.players.local.handle !== veh.getPedInSeat(0)) return user.notify(LangString("helicam.3d51c5a2cd6d4b16236c07efc4185223"), "error") // 🈶 "Only the co-pilot can use the camera"
             mp.game.audio.playSoundFrontend(-1, "SELECT", "HUD_FRONTEND_DEFAULT_SOUNDSET", false);
             helicam = !helicam;
         }
@@ -84,7 +84,7 @@ mp.events.add("render", () => {
                 if(target){
                     const model = mp.game.ui.getLabelText(mp.game.vehicle.getDisplayNameFromVehicleModel(target.model));
                     const plate = target.getNumberPlateText()
-                    gui.drawText(LangString("helicam.fa3087071a34b0627a0beaa661ca6d50", model, plate || LangString("helicam.a5157a5dd1a683d0515bd19847e42da5")), 0.45, 0.9, [0.0, 0.55])
+                    gui.drawText(LangString("helicam.fa3087071a34b0627a0beaa661ca6d50", model, plate || LangString("helicam.a5157a5dd1a683d0515bd19847e42da5")), 0.45, 0.9, [0.0, 0.55]) // 🈶 "Unknown"
                 }
             }
             let zoomvalue = (1.0/(fov_max-fov_min))*(fov-fov_min)

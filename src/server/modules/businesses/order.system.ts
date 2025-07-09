@@ -25,8 +25,8 @@ export const order_list: { sum: number, comission: number, id: number, biz: numb
 const createFakeOrder = (player: PlayerMp) => {
     const user = player.user;
     if (!user) return;
-    if (order_list.find(item => !item.deliver && !item.fake)) return player.notify(user.LangString("order.system.1736d0632949dc0dc25d8ad434de31c5"), "error", player.user.LangString("order.system.37d7fcd1527c8ba8a816fac0b9754cef"));
-    if (order_list.find(q => q.deliver === user.id)) return player.notify(player.user.LangString("order.system.1b1a9d19854ebc7248c6ec3d43c390e9"), "error", player.user.LangString("order.system.e8bff8c437538c83c238838e24b9a8b2"));
+    if (order_list.find(item => !item.deliver && !item.fake)) return player.notify(user.LangString("order.system.1736d0632949dc0dc25d8ad434de31c5"), "error", player.user.LangString("order.system.37d7fcd1527c8ba8a816fac0b9754cef")); // 🈶 "Currently, you can only accept orders from the list"
+    if (order_list.find(q => q.deliver === user.id)) return player.notify(player.user.LangString("order.system.1b1a9d19854ebc7248c6ec3d43c390e9"), "error", player.user.LangString("order.system.e8bff8c437538c83c238838e24b9a8b2")); // 🈶 "You already have an active order"
     const commission = system.getRandomInt(ORDER_CONFIG.NPC_DELIVER_COST_MIN, ORDER_CONFIG.NPC_DELIVER_COST_MAX);
 
     const biz = system.randomArrayElement(
@@ -44,8 +44,8 @@ const createFakeOrder = (player: PlayerMp) => {
 
     if(!biz) return;
     let deposit = ((commission / 100) * ORDER_CONFIG.ZALOG)
-    if (!user.tryRemoveBankMoney(deposit, true, user.LangString("order.system.c8b5b0a89ec67f6421e542328a6a9439"), user.LangString("order.system.e91179b930e28261b4f73b9e0e6a89f2"))) return;
-    player.notify(player.user.LangString("order.system.90884857436c9521aaf8fa51f588330a"), "success", player.user.LangString("order.system.7210d913c40e6ec174c060e118136580"));
+    if (!user.tryRemoveBankMoney(deposit, true, user.LangString("order.system.c8b5b0a89ec67f6421e542328a6a9439"), user.LangString("order.system.e91179b930e28261b4f73b9e0e6a89f2"))) return; // 🈶 "Securities for the execution of the order"
+    player.notify(player.user.LangString("order.system.90884857436c9521aaf8fa51f588330a"), "success", player.user.LangString("order.system.7210d913c40e6ec174c060e118136580")); // 🈶 "You successfully picked up the order. Go to the free loading area to load the order"
     menu.close(player);
     order_list.push({
         sum: 0,
@@ -59,22 +59,22 @@ const createFakeOrder = (player: PlayerMp) => {
     })
 }
 
-colshapes.new(ORDER_CAR_POS, player => player?.user?.LangString("order.system.63e7cbde4bb97c0b19fb53f41ea2c40b") ?? langStringDefault("order.system.63e7cbde4bb97c0b19fb53f41ea2c40b"), (player, index) => {
+colshapes.new(ORDER_CAR_POS, player => player?.user?.LangString("order.system.63e7cbde4bb97c0b19fb53f41ea2c40b") ?? langStringDefault("order.system.63e7cbde4bb97c0b19fb53f41ea2c40b"), (player, index) => { // 🈶 "Rental station for delivery vehicles"
     const user = player.user;
     if (!user) return;
     if (user.level < LEVEL_PERMISSIONS.DELIVER) return player.notify(player.user.LangString("order.system.c44292a6d9da2df75cea51ddb817d401", LEVEL_PERMISSIONS.DELIVER))
-    const m = menu.new(player, player.user.LangString("order.system.e9d6f1efa7f4dbac99680a6503ef6961"), player.user.LangString("order.system.b87c67b26c80d65e87b8adb6e57f133c"));
+    const m = menu.new(player, player.user.LangString("order.system.e9d6f1efa7f4dbac99680a6503ef6961"), player.user.LangString("order.system.b87c67b26c80d65e87b8adb6e57f133c")); // 🈶 "Rental point"
     if (user.deliverJobCar && !mp.vehicles.exists(user.deliverJobCar)) user.deliverJobCar = null, user.deliverJobLoaded = false;
 
     if (user.deliverJobCar) {
-        m.newItem({
-            name: langStringDefault("order.system.3b7d0f03c1cc5812ad1dbb0fd06e46a7"),
+        m.newItem({ // 🈶 "Return transport"
+            name: langStringDefault("order.system.3b7d0f03c1cc5812ad1dbb0fd06e46a7"), // 🈶 "Return transport"
             more: `$${system.numberFormat(ORDER_CONFIG.VEHICLE_RENT_RETURN)}`,
             onpress: () => {
                 if (user.deliverJobCar && !mp.vehicles.exists(user.deliverJobCar)) user.deliverJobCar = null, user.deliverJobLoaded = false;
-                if (!user.deliverJobCar) return player.notify(player.user.LangString("order.system.6b62bc9177ba15a77f7010d268486916"), "error");
-                if (user.deliverJobLoaded) return player.notify(player.user.LangString("order.system.ad101cf57dca5410ed213b344f80472e"), "error");
-                user.addBankMoney(ORDER_CONFIG.VEHICLE_RENT_RETURN, true, user.LangString("order.system.69b49d433745e983442bed636c85cc8d"), user.LangString("order.system.deae59263487311327b4480caa64b7d1"))
+                if (!user.deliverJobCar) return player.notify(player.user.LangString("order.system.6b62bc9177ba15a77f7010d268486916"), "error"); // 🈶 "You don`t have a rental car"
+                if (user.deliverJobLoaded) return player.notify(player.user.LangString("order.system.ad101cf57dca5410ed213b344f80472e"), "error"); // 🈶 "Before you return the transport, take the previously picked up order"
+                user.addBankMoney(ORDER_CONFIG.VEHICLE_RENT_RETURN, true, user.LangString("order.system.69b49d433745e983442bed636c85cc8d"), user.LangString("order.system.deae59263487311327b4480caa64b7d1")) // 🈶 "Refunds for leased vehicles"
                 if (user.deliverJobCar && mp.vehicles.exists(user.deliverJobCar)) user.deliverJobCar.destroy();
                 user.deliverJobCar = null
                 user.deliverJobLoaded = false
@@ -82,18 +82,18 @@ colshapes.new(ORDER_CAR_POS, player => player?.user?.LangString("order.system.63
             }
         })
     } else {
-        ORDER_CAR_MODELS.map(([model, cost, level]) => {
+        ORDER_CAR_MODELS.map(([model, cost, level]) => { // 🈶 "You already have a leased vehicle"
             const name = Vehicle.getName(model);
-            m.newItem({
+            m.newItem({ // 🈶 "You already have a leased vehicle"
                 name,
                 more: `$${system.numberFormat(cost)}`,
                 desc: langStringDefault("order.system.0098fdd290eedfcfbca8696b8bf42f16", level),
                 onpress: () => {
                     //if (user.fraction) return player.notify("Нельзя работать в службе доставки работая в организации", 'error')
-                    if (user.deliverJobCar) return player.notify(player.user.LangString("order.system.386d3587f4c6c38b1fd364fce3148e7c"), "error");
-                    if (!user.bank_have) return player.notify(player.user.LangString("order.system.29a5ef53bce22e1460abc941b3c78fa7"), "error");
-                    if(level && player.user.entity.deliver_level < level) return player.notify(player.user.LangString("order.system.6bb5711859f171d01b99a36b244cf730"), "error");
-                    if (!user.tryRemoveBankMoney(cost, true, user.LangString("order.system.f72fde050307774506d0470f20e8411c"), user.LangString("order.system.fa26248c5fcfaa87e7389cced8457957"))) return;
+                    if (user.deliverJobCar) return player.notify(player.user.LangString("order.system.386d3587f4c6c38b1fd364fce3148e7c"), "error"); // 🈶 "You already have a leased vehicle"
+                    if (!user.bank_have) return player.notify(player.user.LangString("order.system.29a5ef53bce22e1460abc941b3c78fa7"), "error"); // 🈶 "You must have a bank account to rent"
+                    if(level && player.user.entity.deliver_level < level) return player.notify(player.user.LangString("order.system.6bb5711859f171d01b99a36b244cf730"), "error"); // 🈶 "This vehicle is not available to you"
+                    if (!user.tryRemoveBankMoney(cost, true, user.LangString("order.system.f72fde050307774506d0470f20e8411c"), user.LangString("order.system.fa26248c5fcfaa87e7389cced8457957"))) return; // 🈶 "Rental of company vehicles"
 
                     menu.close(player);
                     user.deliverJobCar = Vehicle.spawn(model, new mp.Vector3(ORDER_CAR_POS[index].x, ORDER_CAR_POS[index].y, ORDER_CAR_POS[index].z + 1), ORDER_CAR_HEADING, 0, true, false);
@@ -129,11 +129,11 @@ export const deliverSet = (player: PlayerMp) => {
     const user = player.user;
     if (!user) return;
     if (user.deliverJobCar && !mp.vehicles.exists(user.deliverJobCar)) user.deliverJobCar = null, user.deliverJobLoaded = false;
-    if (!user.deliverJobCar) return player.notify(player.user.LangString("order.system.4abeed9c76805032fa78829ac3a2f02c"), "error", player.user.LangString("order.system.4c19f55d1bfe700c7c4bb9cb5a962d85"));
-    if (!user.deliverJobLoaded) return player.notify(player.user.LangString("order.system.fab5827737745609f1a54c2359306d6f"), "error", player.user.LangString("order.system.ae73270da815fab6e3a386c74389a2fb"));
-    if(player.dimension == 0 && system.distanceToPos(user.deliverJobCar.position, player.position) > 60) return player.notify(player.user.LangString("order.system.17be9edd2fcd283d716f16fd3ea27fd7"), "error");
+    if (!user.deliverJobCar) return player.notify(player.user.LangString("order.system.4abeed9c76805032fa78829ac3a2f02c"), "error", player.user.LangString("order.system.4c19f55d1bfe700c7c4bb9cb5a962d85")); // 🈶 "The transport is gone."
+    if (!user.deliverJobLoaded) return player.notify(player.user.LangString("order.system.fab5827737745609f1a54c2359306d6f"), "error", player.user.LangString("order.system.ae73270da815fab6e3a386c74389a2fb")); // 🈶 "To deliver the order - you must first load the order into the vehicle"
+    if(player.dimension == 0 && system.distanceToPos(user.deliverJobCar.position, player.position) > 60) return player.notify(player.user.LangString("order.system.17be9edd2fcd283d716f16fd3ea27fd7"), "error"); // 🈶 "The transport is too far away"
     let item = order_list.find(q => q.deliver === user.id);
-    if (!item) return player.notify(player.user.LangString("order.system.96b1bb3fdc8a313ea396b0447076aa36"), "error", player.user.LangString("order.system.802511e38a8d0766666da35172a5e3e6"));
+    if (!item) return player.notify(player.user.LangString("order.system.96b1bb3fdc8a313ea396b0447076aa36"), "error", player.user.LangString("order.system.802511e38a8d0766666da35172a5e3e6")); // 🈶 "You don`t have an active order"
     const biz = business.get(item.biz);
     if (!biz) return;
     if(!item.fake){
@@ -146,7 +146,7 @@ export const deliverSet = (player: PlayerMp) => {
         biz.catalog = catalog;
         if (biz.userId){
             const owner = User.get(biz.userId);
-            if (owner) owner.notify(owner.user.LangString("order.system.9dc02a229fb1befb20e83b2f49475a03"), "success", owner.user.LangString("order.system.82e36c714f45d411241ecc454a7a054b"));
+            if (owner) owner.notify(owner.user.LangString("order.system.9dc02a229fb1befb20e83b2f49475a03"), "success", owner.user.LangString("order.system.82e36c714f45d411241ecc454a7a054b")); // 🈶 "The order for your company was successfully delivered"
         }
         biz.save();
     }
@@ -163,36 +163,36 @@ export const deliverSet = (player: PlayerMp) => {
     player.user.achiev.achievTickByType("deliverCount")
     player.user.achiev.achievTickByType("deliverSum", comission)
     mp.events.call(JOB_TASK_MANAGER_EVENT, player, "trucker")
-    user.addBankMoney(comission, true, user.LangString("order.system.acc6b60d7853b619bd48b8729adaf835"), user.LangString("order.system.5b0448528bca968bb1a5d3067298c9b6"))
-    setTimeout(() => {
+    user.addBankMoney(comission, true, user.LangString("order.system.acc6b60d7853b619bd48b8729adaf835"), user.LangString("order.system.5b0448528bca968bb1a5d3067298c9b6")) // 🈶 "Payment for delivery"
+    setTimeout(() => { // 🈶 "Level allowance"
         if(multiple){
-            user.addBankMoney(multiple, true, user.LangString("order.system.fe6bb1c49eb9597f4dd35e00631cb5b1"), user.LangString("order.system.6176cffa25df8fafe49dd97c1d06f2a7"))
+            user.addBankMoney(multiple, true, user.LangString("order.system.fe6bb1c49eb9597f4dd35e00631cb5b1"), user.LangString("order.system.6176cffa25df8fafe49dd97c1d06f2a7")) // 🈶 "Level allowance"
         }
-        user.addBankMoney(zalog, true, user.LangString("order.system.ab3641519a682c5d33510b72d64115be"), user.LangString("order.system.b7319a648e89b085f43ad5945df75caa"))
+        user.addBankMoney(zalog, true, user.LangString("order.system.ab3641519a682c5d33510b72d64115be"), user.LangString("order.system.b7319a648e89b085f43ad5945df75caa")) // 🈶 "Refund of deposit"
     }, 3000)
     user.deliverJobLoaded = false
     if(order_list.findIndex(q => q.id === item.id) > -1)order_list.splice(order_list.findIndex(q => q.id === item.id), 1);
 }
 
 
-colshapes.new(ORDER_MENU_POS, langStringDefault("order.system.0bf9d23c1e27ca0a299563ef5e72db42"), player => {
+colshapes.new(ORDER_MENU_POS, langStringDefault("order.system.0bf9d23c1e27ca0a299563ef5e72db42"), player => { // 🈶 "Product delivery"
     const user = player.user;
     if (!user) return;
     if (user.deliverJobCar && !mp.vehicles.exists(user.deliverJobCar)) user.deliverJobCar = null, user.deliverJobLoaded = false;
-    const m = menu.new(player, player.user.LangString("order.system.30f825fa89e9c32465d9d5b3d02d0f20"), player.user.LangString("order.system.feb6670da671c1d263a0795ed3eba785"));
-    m.newItem({
-        name: langStringDefault("order.system.9b33f5db7bd9cefdcd7bf81d7f027f34"),
+    const m = menu.new(player, player.user.LangString("order.system.30f825fa89e9c32465d9d5b3d02d0f20"), player.user.LangString("order.system.feb6670da671c1d263a0795ed3eba785")); // 🈶 "Order selection"
+    m.newItem({ // 🈶 "Your trucker level"
+        name: langStringDefault("order.system.9b33f5db7bd9cefdcd7bf81d7f027f34"), // 🈶 "Your trucker level"
         more: langStringDefault("order.system.63d627ff5db6cc70fde2f7e65274bbca", user.entity.deliver_level, player.user.entity.deliver_current, ORDER_CONFIG.LEVEL_STEP)
     })
-    m.newItem({
-        name: langStringDefault("order.system.2ea69b4e3d3d4bfa4d3ad405c5b76107"),
+    m.newItem({ // 🈶 "Take a random order"
+        name: langStringDefault("order.system.2ea69b4e3d3d4bfa4d3ad405c5b76107"), // 🈶 "Take a random order"
         desc: langStringDefault("order.system.f832914836cacd2636d4baca34f15009", system.numberFormat((ORDER_CONFIG.NPC_DELIVER_COST_MIN)), system.numberFormat(ORDER_CONFIG.NPC_DELIVER_COST_MAX), ORDER_CONFIG.ZALOG),
         onpress: () => {
-            if (!user.deliverJobCar) return player.notify(player.user.LangString("order.system.257232e1259168d42154a22251c3ac88"), "error", player.user.LangString("order.system.47943ae4c2af38dd7732f1d39803f66f"));
+            if (!user.deliverJobCar) return player.notify(player.user.LangString("order.system.257232e1259168d42154a22251c3ac88"), "error", player.user.LangString("order.system.47943ae4c2af38dd7732f1d39803f66f")); // 🈶 "A service transport is required to accept the order"
             createFakeOrder(player)
         }
     })
-    order_list.map(item => {
+    order_list.map(item => { // 🈶 "A service transport is required to accept the order"
         if (item.deliver) return;
         if (item.fake) return;
         if ((item.time + (ORDER_CONFIG.AFK_TIME * 50)) < system.timestamp) return;
@@ -200,17 +200,17 @@ colshapes.new(ORDER_MENU_POS, langStringDefault("order.system.0bf9d23c1e27ca0a29
         const biz = business.get(item.biz);
         if (!biz) return;
         let zalog = ((item.comission / 100) * ORDER_CONFIG.ZALOG)
-        m.newItem({
+        m.newItem({ // 🈶 "A service transport is required to accept the order"
             name: `${BUSINESS_SUBTYPE_NAMES[biz.type][biz.sub_type]}`,
             more: langStringDefault("order.system.ab89a6a482dba9a59fa894141f69948c", system.numberFormat(item.comission)),
             desc: langStringDefault("order.system.9b910351a8ef91e7bd4630a037669cad", system.numberFormat(zalog)),
             onpress: () => {
-                if (!user.deliverJobCar) return player.notify(player.user.LangString("order.system.32b1d236aa228e6ef139e6fc8eb72ef0"), "error", player.user.LangString("order.system.8b1497c19361faf3aee3684689c04ce9"));
-                if (item.deliver) return player.notify(player.user.LangString("order.system.66657c5fac4290949d2b0db2f8a9aeb9"), "error", player.user.LangString("order.system.36a5c39f836099233faada8d4b9bcf58"));
-                if (order_list.find(q => q.deliver === user.id)) return player.notify(player.user.LangString("order.system.296976dac0f6513c5f77247711ce7096"), "error", player.user.LangString("order.system.9a448d322d87f91a1e29e23745b94446"));
-                if (!user.tryRemoveBankMoney(zalog, true, user.LangString("order.system.60f0e0a2a8d62f2de70d3c05e605677d"), user.LangString("order.system.11701a23344d63b838e3213d955c7eae"))) return;
+                if (!user.deliverJobCar) return player.notify(player.user.LangString("order.system.32b1d236aa228e6ef139e6fc8eb72ef0"), "error", player.user.LangString("order.system.8b1497c19361faf3aee3684689c04ce9")); // 🈶 "A service transport is required to accept the order"
+                if (item.deliver) return player.notify(player.user.LangString("order.system.66657c5fac4290949d2b0db2f8a9aeb9"), "error", player.user.LangString("order.system.36a5c39f836099233faada8d4b9bcf58")); // 🈶 "Someone else has already accepted this order"
+                if (order_list.find(q => q.deliver === user.id)) return player.notify(player.user.LangString("order.system.296976dac0f6513c5f77247711ce7096"), "error", player.user.LangString("order.system.9a448d322d87f91a1e29e23745b94446")); // 🈶 "You already have an active order"
+                if (!user.tryRemoveBankMoney(zalog, true, user.LangString("order.system.60f0e0a2a8d62f2de70d3c05e605677d"), user.LangString("order.system.11701a23344d63b838e3213d955c7eae"))) return; // 🈶 "Securities for the execution of the order"
                 item.deliver = user.id;
-                player.notify(player.user.LangString("order.system.cd0107fdf37675c2957a4d95b237bceb"), "success", player.user.LangString("order.system.9fa9e8f84ff2035b1d9cc38e7da0a0a1"));
+                player.notify(player.user.LangString("order.system.cd0107fdf37675c2957a4d95b237bceb"), "success", player.user.LangString("order.system.9fa9e8f84ff2035b1d9cc38e7da0a0a1")); // 🈶 "You successfully picked up the order. Go to the free loading area to load the order"
                 menu.close(player);
             }
         })
@@ -223,42 +223,42 @@ colshapes.new(ORDER_MENU_POS, langStringDefault("order.system.0bf9d23c1e27ca0a29
     type: 27
 })
 
-colshapes.new(ORDER_LOAD_COORDS, langStringDefault("order.loadingArea"), (player, index) => {
+colshapes.new(ORDER_LOAD_COORDS, langStringDefault("order.loadingArea"), (player, index) => { // 🈶 "Loading area"
     const user = player.user;
     if (!user) return;
     if (user.deliverJobCar && !mp.vehicles.exists(user.deliverJobCar)) user.deliverJobCar = null, user.deliverJobLoaded = false;
-    if (!user.deliverJobCar) return player.notify(player.user.LangString("order.system.aeae4124dcb12a145176054efc7c1560"), "error", player.user.LangString("order.system.fdabaadc8aacdfb173a76b2c502070e9"));
+    if (!user.deliverJobCar) return player.notify(player.user.LangString("order.system.aeae4124dcb12a145176054efc7c1560"), "error", player.user.LangString("order.system.fdabaadc8aacdfb173a76b2c502070e9")); // 🈶 "A service transport is required to accept the order"
     const veh = user.deliverJobCar;
-    if(user.deliverJobLoaded) return player.notify(player.user.LangString("order.system.82e670a17c54ef804c7587dea54f0631"), "error")
-    if(mp.labels.toArray().find(q => q.deliver === index)) return player.notify(player.user.LangString("order.system.e5ea55bf392f5861fefa688364084cab"), "error")
+    if(user.deliverJobLoaded) return player.notify(player.user.LangString("order.system.82e670a17c54ef804c7587dea54f0631"), "error") // 🈶 "The order has already been loaded"
+    if(mp.labels.toArray().find(q => q.deliver === index)) return player.notify(player.user.LangString("order.system.e5ea55bf392f5861fefa688364084cab"), "error") // 🈶 "The loading area is occupied"
     const check = () => {
         if(!mp.players.exists(player)) return false;
         if (user.deliverJobCar && !mp.vehicles.exists(user.deliverJobCar)) user.deliverJobCar = null, user.deliverJobLoaded = false;
         if (!user.deliverJobCar){
-            player.notify(player.user.LangString("order.system.a57a966d59a63658809f0f65e9b4903f"), "error", player.user.LangString("order.system.01df83cfae87d96792427c4c5dea574b"));
+            player.notify(player.user.LangString("order.system.a57a966d59a63658809f0f65e9b4903f"), "error", player.user.LangString("order.system.01df83cfae87d96792427c4c5dea574b")); // 🈶 "A service transport is required to accept the order"
             return false
         }
         let item = order_list.find(q => q.deliver === user.id);
         if (!item) {
-            player.notify(player.user.LangString("order.system.ce3c5d94db1e06510b7bbc2cbdf05c5e"), "error", player.user.LangString("order.system.52c82882b69ef838c5d3bae11457e1a8"));
+            player.notify(player.user.LangString("order.system.ce3c5d94db1e06510b7bbc2cbdf05c5e"), "error", player.user.LangString("order.system.52c82882b69ef838c5d3bae11457e1a8")); // 🈶 "You don`t have an active order"
             return false;
         }
         if (user.deliverJobLoaded){
-            player.notify(player.user.LangString("order.system.734ddcafa19d77ce21f0a197d0cb59e7"), "error", player.user.LangString("order.system.6de85eeff7efeb695ca9185456d02c62"));
+            player.notify(player.user.LangString("order.system.734ddcafa19d77ce21f0a197d0cb59e7"), "error", player.user.LangString("order.system.6de85eeff7efeb695ca9185456d02c62")); // 🈶 "The order has already been loaded"
             return false;
         }
         if(!mp.vehicles.exists(veh)){
-            player.notify(player.user.LangString("order.system.2b3336ac3333ad8b1e9d660a4a494d42"), "error", player.user.LangString("order.system.10c98cb9a358553807d52ddac64bec79"));
+            player.notify(player.user.LangString("order.system.2b3336ac3333ad8b1e9d660a4a494d42"), "error", player.user.LangString("order.system.10c98cb9a358553807d52ddac64bec79")); // 🈶 "The transport is gone"
             return false;
         }
         if (system.distanceToPos2D(veh.position, ORDER_LOAD_COORDS[index]) > 5){
-            player.notify(player.user.LangString("order.system.bbd77ab72f664c6287944233d775b85b"), "error", player.user.LangString("order.system.db0024ddcd0aa8ffb4f2611329bc976a"));
+            player.notify(player.user.LangString("order.system.bbd77ab72f664c6287944233d775b85b"), "error", player.user.LangString("order.system.db0024ddcd0aa8ffb4f2611329bc976a")); // 🈶 "No transport in the loading area"
             return false;
         }
         return true;
     }
     if (!check()) return;
-    player.notify(player.user.LangString("order.system.ce20016eb2aeeb04a08dfe82695e4483"), "error");
+    player.notify(player.user.LangString("order.system.ce20016eb2aeeb04a08dfe82695e4483"), "error"); // 🈶 "Loading will take 30 seconds. Stand by"
     let t = 30;
     let text = mp.labels.new(langStringDefault("order.system.bd837ad2ff9b2386e874b6a32e1633fc", t), ORDER_LOAD_COORDS[index], {
         dimension: player.dimension,
@@ -266,7 +266,7 @@ colshapes.new(ORDER_LOAD_COORDS, langStringDefault("order.loadingArea"), (player
         los: false
     })
     text.deliver = index
-    let int = setInterval(() => {
+    let int = setInterval(() => { // 🈶 "There was an error finding the location"
         let q = check();
         t--;
         if (mp.labels.exists(text)) text.text = langStringDefault("order.system.f9f82d50a5f6a0a334b12e42f2fae843", t);
@@ -276,9 +276,9 @@ colshapes.new(ORDER_LOAD_COORDS, langStringDefault("order.loadingArea"), (player
             if(!t){
                 user.deliverJobLoaded = true;
                 const biz = business.get(order_list.find(q => q.deliver === user.id).biz);
-                if(!biz) return player.notify(player.user.LangString("order.system.41616aa175b13f69a16cd5cc920a58aa"), "error");
-                player.notify(player.user.LangString("order.system.3b0e43bd64fc8aabcff841d60ba84aca"), "success");
-                user.setWaypoint(biz.positions[0].x, biz.positions[0].y, biz.positions[0].z, user.LangString("order.system.0bf9d23c1e27ca0a299563ef5e72db42"), true);
+                if(!biz) return player.notify(player.user.LangString("order.system.41616aa175b13f69a16cd5cc920a58aa"), "error"); // 🈶 "There was an error finding the location"
+                player.notify(player.user.LangString("order.system.3b0e43bd64fc8aabcff841d60ba84aca"), "success"); // 🈶 "The route is in your navigator. Try to deliver the goods as quickly as possible."
+                user.setWaypoint(biz.positions[0].x, biz.positions[0].y, biz.positions[0].z, user.LangString("order.system.0bf9d23c1e27ca0a299563ef5e72db42"), true); // 🈶 "Product delivery"
             }
         }
     }, 1000)
@@ -349,15 +349,15 @@ function createFilterByCountOnStock(lessThenCount: number): BusinessCatalogFilte
 export const orderDeliverMenu = (player: PlayerMp, biz: BusinessEntity) => {
     const user = player.user;
     if (!user) return;
-    if (order_list.find(q => q.biz === biz.id && !q.fake)) return player.notify(player.user.LangString("order.system.b3e2c63221000a95205bc37f56176cdf"), "error")
+    if (order_list.find(q => q.biz === biz.id && !q.fake)) return player.notify(player.user.LangString("order.system.b3e2c63221000a95205bc37f56176cdf"), "error") // 🈶 "You already have an active order. Wait for it to be fulfilled"
     let order = new Map<number, number>();
     let catalogFilter: BusinessCatalogFilterFunc = null;
 
     const sm = () => {
-        const m = menu.new(player, player.user.LangString("order.system.6ddb1eea740ba551708b8c4299712dc6"), "");
+        const m = menu.new(player, player.user.LangString("order.system.6ddb1eea740ba551708b8c4299712dc6"), ""); // 🈶 "Ordering"
 
         const orderSumMenuItem: MenuItem = {
-            name: langStringDefault("order.system.44b4c70236fab68ee281ad0ce5e24042"),
+            name: langStringDefault("order.system.44b4c70236fab68ee281ad0ce5e24042"), // 🈶 "Order amount"
             more: `$${getOrderSum(biz, order)}`
         };
 
@@ -370,38 +370,38 @@ export const orderDeliverMenu = (player: PlayerMp, biz: BusinessEntity) => {
             ? biz.catalog
             : catalogFilter(biz, biz.catalog);
 
-        m.newItem({
-            name: langStringDefault("order.system.e8b4376cf2fb8548bcd31344c237668e"),
+        m.newItem({ // 🈶 "~o~Filter by stock quantity"
+            name: langStringDefault("order.system.e8b4376cf2fb8548bcd31344c237668e"), // 🈶 "~o~Filter by stock quantity"
             onpress: () => {
-                menu.input(player, player.user.LangString("order.system.15f82bf990cbd0f6c47938cb3e5c548c"), 0, 6, "int").then(count => {
+                menu.input(player, player.user.LangString("order.system.15f82bf990cbd0f6c47938cb3e5c548c"), 0, 6, "int").then(count => { // 🈶 "In stock for less than..."
                     catalogFilter = createFilterByCountOnStock(count);
                     sm();
                 });
             }
         });
 
-        m.newItem({
-            name: langStringDefault("order.system.f7c1152eeb4bf1a460cbb17d4dd1073c"),
+        m.newItem({ // 🈶 "~o~Filter by name"
+            name: langStringDefault("order.system.f7c1152eeb4bf1a460cbb17d4dd1073c"), // 🈶 "~o~Filter by name"
             onpress: () => {
-                menu.input(player, player.user.LangString("order.system.e67e64ba04551abef57ded6c85559cb8"), "", 20, "text").then(name => {
+                menu.input(player, player.user.LangString("order.system.e67e64ba04551abef57ded6c85559cb8"), "", 20, "text").then(name => { // 🈶 "Product name"
                     catalogFilter = createFilterByItemName(name);
                     sm();
                 });
             }
         });
 
-        m.newItem({
-            name: langStringDefault("order.system.4aa2075dfdba28c4bded21c64dfe4738"),
+        m.newItem({ // 🈶 "~r~Reset filter"
+            name: langStringDefault("order.system.4aa2075dfdba28c4bded21c64dfe4738"), // 🈶 "~r~Reset filter"
             onpress: () => {
                 catalogFilter = null;
                 sm();
             }
         });
 
-        catalog.map(item => {
+        catalog.map(item => { // 🈶 "Enter the quantity"
             const canMax = item.max_count - item.count
             let name = businessCatalogItemName(biz, item.item)
-            m.newItem({
+            m.newItem({ // 🈶 "Enter the quantity"
                 name,
                 type: "range",
                 desc: langStringDefault("order.system.a1066d0572b632bf1baa0751edd7a4b7", item.count, item.max_count),
@@ -414,7 +414,7 @@ export const orderDeliverMenu = (player: PlayerMp, biz: BusinessEntity) => {
                     updateOrderSum();
                 },
                 onpress: () => {
-                    menu.input(player, player.user.LangString("order.system.aa48126c3fc2c11227fc9beaa0ace5e7"), order.has(item.item) ? order.get(item.item) : 0, 6, "int").then(count => {
+                    menu.input(player, player.user.LangString("order.system.aa48126c3fc2c11227fc9beaa0ace5e7"), order.has(item.item) ? order.get(item.item) : 0, 6, "int").then(count => { // 🈶 "Enter the quantity"
                         if(typeof count !== "number") return;
                         if(!count && count !== 0) return;
                         if(count < 0) return;
@@ -429,26 +429,26 @@ export const orderDeliverMenu = (player: PlayerMp, biz: BusinessEntity) => {
 
         m.newItem(orderSumMenuItem);
 
-        m.newItem({
-            name: langStringDefault("order.system.bfe5448ceaa9a9a6f91e92bc21899556"),
-            desc: langStringDefault("order.system.b4dae2372e5cee62c8f633b5778f3a72"),
+        m.newItem({ // 🈶 "~g~Check out"
+            name: langStringDefault("order.system.bfe5448ceaa9a9a6f91e92bc21899556"), // 🈶 "~g~Check out"
+            desc: langStringDefault("order.system.b4dae2372e5cee62c8f633b5778f3a72"), // 🈶 "Payment must be made from the shop account. In case of non-delivery, the money will be refunded."
             onpress: () => {
                 const sum = getOrderSum(biz, order);
-                if (!sum) return player.notify(player.user.LangString("order.system.df8217f7b31922515db71b2c63bfb07c"), "error");
-                if (sum < 10000) return player.notify(player.user.LangString("order.system.2c35d00c30d72f665714b6101fdea143"), "error");
-                if (order_list.find(q => q.biz === biz.id)) return player.notify(player.user.LangString("order.system.20de05e99c4000beb48eec0c83b79afb"), "error"), menu.close(player);
-                const submenu = menu.new(player, player.user.LangString("order.system.cc5f4ad653cc49e8231dc0ccbadf61bd"), player.user.LangString("order.system.8801324b00078d16d33557892ffdd44f"));
+                if (!sum) return player.notify(player.user.LangString("order.system.df8217f7b31922515db71b2c63bfb07c"), "error"); // 🈶 "To place an order, please specify the items to be ordered"
+                if (sum < 10000) return player.notify(player.user.LangString("order.system.2c35d00c30d72f665714b6101fdea143"), "error"); // 🈶 "The order value cannot be less than $10000"
+                if (order_list.find(q => q.biz === biz.id)) return player.notify(player.user.LangString("order.system.20de05e99c4000beb48eec0c83b79afb"), "error"), menu.close(player); // 🈶 "You already have an active order. Wait for it to be fulfilled"
+                const submenu = menu.new(player, player.user.LangString("order.system.cc5f4ad653cc49e8231dc0ccbadf61bd"), player.user.LangString("order.system.8801324b00078d16d33557892ffdd44f")); // 🈶 "Ordering"
                 const comission = ((sum / 100) * ORDER_CONFIG.COMISSION)
-                submenu.newItem({
-                    name: langStringDefault("order.system.34b59216ea66bc718a7e747516a7c07e"),
+                submenu.newItem({ // 🈶 "Production quantity"
+                    name: langStringDefault("order.system.34b59216ea66bc718a7e747516a7c07e"), // 🈶 "Production quantity"
                     more: `$${system.numberFormat(sum)}`
                 })
-                submenu.newItem({
-                    name: langStringDefault("order.system.3b8ec88e1b5d87b29a966d5932b3ef69"),
+                submenu.newItem({ // 🈶 "Delivery services"
+                    name: langStringDefault("order.system.3b8ec88e1b5d87b29a966d5932b3ef69"), // 🈶 "Delivery services"
                     more: `$${system.numberFormat(comission)}`
                 })
-                submenu.newItem({
-                    name: langStringDefault("order.system.8cd61c581a5a096b4f60c7a635eccb97"),
+                submenu.newItem({ // 🈶 "Total amount"
+                    name: langStringDefault("order.system.8cd61c581a5a096b4f60c7a635eccb97"), // 🈶 "Total amount"
                     more: `$${system.numberFormat(sum + comission)}`
                 })
 
@@ -457,11 +457,11 @@ export const orderDeliverMenu = (player: PlayerMp, biz: BusinessEntity) => {
                     resItems.push([id, count])
                 });
 
-                submenu.newItem({
-                    name: langStringDefault("order.system.800c9d7a2460e69ac29e2be35e108c27"),
+                submenu.newItem({ // 🈶 "~g~Arrangement"
+                    name: langStringDefault("order.system.800c9d7a2460e69ac29e2be35e108c27"), // 🈶 "~g~Arrangement"
                     onpress: () => {
-                        if (order_list.find(q => q.biz === biz.id)) return player.notify(player.user.LangString("order.system.fd7b6101e37f2e15d508bade5d22a47e"), "error"), menu.close(player);
-                        if (biz.money < sum) return player.notify(player.user.LangString("order.system.085b5b5e0a1830a77623342e08de7fd2"), "error")
+                        if (order_list.find(q => q.biz === biz.id)) return player.notify(player.user.LangString("order.system.fd7b6101e37f2e15d508bade5d22a47e"), "error"), menu.close(player); // 🈶 "You already have an active order. Wait for it to be fulfilled"
+                        if (biz.money < sum) return player.notify(player.user.LangString("order.system.085b5b5e0a1830a77623342e08de7fd2"), "error") // 🈶 "The shop account does not have sufficient funds to pay for this order"
                         order_list.push({
                             sum: sum + comission,
                             comission,
@@ -471,9 +471,9 @@ export const orderDeliverMenu = (player: PlayerMp, biz: BusinessEntity) => {
                             time: system.timestamp,
                             deliver: 0
                         })
-                        business.removeMoney(biz, sum + comission, business.user.LangString("order.system.a1ec18e3f81fae72fcaacb6ed8d1978c"), true)
+                        business.removeMoney(biz, sum + comission, business.user.LangString("order.system.a1ec18e3f81fae72fcaacb6ed8d1978c"), true) // 🈶 "Payment for product order"
                         menu.close(player);
-                        player.notify(player.user.LangString("order.system.8515dd48b0522e9eec79943c36ff7776"), "success");
+                        player.notify(player.user.LangString("order.system.8515dd48b0522e9eec79943c36ff7776"), "success"); // 🈶 "The order was successfully placed"
                     }
                 })
 
@@ -488,9 +488,9 @@ export const orderDeliverMenu = (player: PlayerMp, biz: BusinessEntity) => {
 
 }
 
-setInterval(() => {
+setInterval(() => { // 🈶 "The order for your company was successfully delivered"
     const current = system.timestamp;
-    order_list.map((item, index) => {
+    order_list.map((item, index) => { // 🈶 "The order for your company was successfully delivered"
         if (item.deliver) return;
         if ((item.time + (ORDER_CONFIG.AFK_TIME * 60)) < current) {
             if(!item.fake){
@@ -505,7 +505,7 @@ setInterval(() => {
                 biz.catalog = catalog;
                 if (biz.userId) {
                     const owner = User.get(biz.userId);
-                    if (owner) owner.notify(owner.user.LangString("order.system.92a575a8abbe960c8abf997036c83b29"), "success", "CHAR_BARRY");
+                    if (owner) owner.notify(owner.user.LangString("order.system.92a575a8abbe960c8abf997036c83b29"), "success", "CHAR_BARRY"); // 🈶 "The order for your company was successfully delivered"
                 }
             }
             order_list.splice(index, 1)

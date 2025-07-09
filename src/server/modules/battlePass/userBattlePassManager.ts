@@ -36,7 +36,7 @@ export class UserBattlePassManager {
 
     buyBattlePass() {
         if (this.battlePassEntity)
-            return this._user.notify(langStringDefault("userBattlePassManager.0e3e24623104adeadd3ac15bcc239fb6"));
+            return this._user.notify(langStringDefault("userBattlePassManager.0e3e24623104adeadd3ac15bcc239fb6")); // 🈶 "You already have a battle pass"
 
         let cost: number;
 
@@ -47,14 +47,14 @@ export class UserBattlePassManager {
         }
 
         if (this._user.donate_money < cost)
-            return this._user.notify(langStringDefault("userBattlePassManager.cfe798837a7d3500908ad9322088505c"), "error");
+            return this._user.notify(langStringDefault("userBattlePassManager.cfe798837a7d3500908ad9322088505c"), "error"); // 🈶 "You don`t have enough coins"
 
         this._user.donate_money = this._user.donate_money - cost;
-        this._user.notify(langStringDefault("userBattlePassManager.6502fddc30f7c442fcdfa1b953eb4d66"), "success");
+        this._user.notify(langStringDefault("userBattlePassManager.6502fddc30f7c442fcdfa1b953eb4d66"), "success"); // 🈶 "You have successfully purchased a battle pass"
         this.createBattlePassEntity();
         this.loadGlobalTask();
         this.loadBasicTasks();
-        this._user.log("battlePass", langStringDefault("userBattlePassManager.bcaae1f36c2c3796e21153c6aa4bad1a"));
+        this._user.log("battlePass", langStringDefault("userBattlePassManager.bcaae1f36c2c3796e21153c6aa4bad1a")); // 🈶 "Purchased a battle pass"
         CustomEvent.trigger("battlePass:setRating", this._user.id, this._user.name, 0);
         CustomEvent.trigger("battlePass:openInterface", this._user.player);
     }
@@ -83,7 +83,7 @@ export class UserBattlePassManager {
 
     public isSpam() {
         if (system.timestampMS - this.antiSpam < 2000) {
-            this._user.player.notify(langStringDefault("userBattlePassManager.eda33e78b9d541f8c73dc78238e83874"), "error");
+            this._user.player.notify(langStringDefault("userBattlePassManager.eda33e78b9d541f8c73dc78238e83874"), "error"); // 🈶 "Too fast, try slower"
             return true;
         }else{
             this.antiSpam = system.timestampMS;
@@ -226,7 +226,7 @@ export class UserBattlePassManager {
     /** Выдача вознагрождение за уровень **/
     public giveReward(level: number): void {
         if (this.isRewardReceived(level))
-            return this._user.notify(langStringDefault("userBattlePassManager.b4b80ecc1de6919ade22b4c6b360a7d1"));
+            return this._user.notify(langStringDefault("userBattlePassManager.b4b80ecc1de6919ade22b4c6b360a7d1")); // 🈶 "You have already been rewarded for the current level."
 
         RewardManager.give(this._user, level);
     }
@@ -250,7 +250,7 @@ export class UserBattlePassManager {
         const cost = levels * this._season.levelPrice;
 
         if (this._user.donate_money < cost)
-            return this._user.notify(langStringDefault("userBattlePassManager.c5d5da39f95ad97701446c18a85a3bb5"));
+            return this._user.notify(langStringDefault("userBattlePassManager.c5d5da39f95ad97701446c18a85a3bb5")); // 🈶 "You don`t have enough coins"
 
         this._user.donate_money = this._user.donate_money - cost;
 

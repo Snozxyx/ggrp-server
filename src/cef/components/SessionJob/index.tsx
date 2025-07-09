@@ -46,9 +46,9 @@ export class JobSessions extends Component<{}, SessionMenuState> {
             ],
             selectSession: -1,
             mySession: [
-                { Id: 20, Name: LangString("components.SessionJob.index.17f278bc1f5212c1d22defd1b4e22692"), IsReady: true, IsOwner: true },
-                { Id: 21, Name: LangString("components.SessionJob.index.c20f58d5223fd24eb3052f27dd86bd0f"), IsReady: false },
-                { Id: 22, Name: LangString("components.SessionJob.index.f62635513ca691dc22cc3251e76c6d16"), IsReady: true },
+                { Id: 20, Name: LangString("components.SessionJob.index.17f278bc1f5212c1d22defd1b4e22692"), IsReady: true, IsOwner: true }, // 🈶 "Milt Devovich"
+                { Id: 21, Name: LangString("components.SessionJob.index.c20f58d5223fd24eb3052f27dd86bd0f"), IsReady: false }, // 🈶 "Vadim Devovich"
+                { Id: 22, Name: LangString("components.SessionJob.index.f62635513ca691dc22cc3251e76c6d16"), IsReady: true }, // 🈶 "Ruslan Configuratovich"
             ],
             config: null
         };
@@ -84,7 +84,7 @@ export class JobSessions extends Component<{}, SessionMenuState> {
                                     <button className="main-but" onClick={()=>{
                                         CustomEvent.triggerServer("sessions::create", this.state.createPass)
                                     }}>
-                                        <p>{LangString("components.SessionJob.index.b1f92de5154c0845128aa19bf27cec31")}</p>
+                                        <p>{LangString("components.SessionJob.index.b1f92de5154c0845128aa19bf27cec31")}</p> // 🈶 "Create a session"
                                     </button>
                                     <div className="switch-wrapper flex-line ml32">
                                         <div className="switch-wrap">
@@ -94,14 +94,14 @@ export class JobSessions extends Component<{}, SessionMenuState> {
                                             <label htmlFor="switch"/>
                                         </div>
                                         <p className="title ml16" style={{whiteSpace: "nowrap"}}>
-                                            {LangString("components.SessionJob.index.b323418a3d413b8b1a201ced6b8e86ec")}                                       
+                                            {LangString("components.SessionJob.index.b323418a3d413b8b1a201ced6b8e86ec")}                                        // 🈶 "With a password"
                                         </p>
                                     </div>
                                 </div>
                                 <button className="main-but grey" onClick={()=>{
                                     this.setState( {page: 1})
                                 }}>
-                                    <p>{LangString("components.SessionJob.index.cab4eb9701041149c93cac24453ed872")}</p>
+                                    <p>{LangString("components.SessionJob.index.cab4eb9701041149c93cac24453ed872")}</p> // 🈶 "Join the session"
                                 </button>
                             </div>
 
@@ -112,7 +112,7 @@ export class JobSessions extends Component<{}, SessionMenuState> {
                 return <>
                     <section className="session-create-wrapper">
                         <i className="fly-image"><img src={png[this.state.config.RightImage]} alt=""/></i>
-                        <h2 className="title-main large mb50">{LangString("components.SessionJob.index.47be8b7020fecc65f055869f3adf1dff")} <span className="thin">{LangString("components.SessionJob.index.22680c074068cf0367e7cea95ea6e7b5")}</span></h2>
+                        <h2 className="title-main large mb50">{LangString("components.SessionJob.index.47be8b7020fecc65f055869f3adf1dff")} <span className="thin">{LangString("components.SessionJob.index.22680c074068cf0367e7cea95ea6e7b5")}</span></h2> // 🈶 "Select"
                         <div className="session-list mb32">
                             {this.state.sessions.map( (data, id) => {
                                 if( data.IsProtected === true ) {
@@ -147,7 +147,7 @@ export class JobSessions extends Component<{}, SessionMenuState> {
                                     this.state.sessions[this.state.selectSession].inputPass
                                 );
                             }}>
-                                <p>{LangString("components.SessionJob.index.9134b461bfd4008ff86da55621adb34f")}</p>
+                                <p>{LangString("components.SessionJob.index.9134b461bfd4008ff86da55621adb34f")}</p> // 🈶 "Join"
                             </button>
                         </div>
 
@@ -159,10 +159,10 @@ export class JobSessions extends Component<{}, SessionMenuState> {
                 return <>
                     <section className="session-create-wrapper">
                         <i className="fly-image"><img src={png[this.state.config.RightImage]} alt=""/></i>
-                        <h2 className="title-main large mb50">{LangString("components.SessionJob.index.e5f29c3e857c69446599630ced122a0f")}
+                        <h2 className="title-main large mb50">{LangString("components.SessionJob.index.e5f29c3e857c69446599630ced122a0f")} // 🈶 "Your session"
                             {/*<span className="thin">#234</span>*/}
                         </h2>
-                        {this.state.mySessionPass ? <p className="desc-main">{LangString("components.SessionJob.index.0e5ba039c9c7edc51cfb6102d705b2d0")} {this.state.mySessionPass}</p> : ""}
+                        {this.state.mySessionPass ? <p className="desc-main">{LangString("components.SessionJob.index.0e5ba039c9c7edc51cfb6102d705b2d0")} {this.state.mySessionPass}</p> : ""} // 🈶 "Session password:"
                         <div className="session-list mb32">
                             {this.state.mySession.map((data)=> {
                                 return <button className=
@@ -180,7 +180,7 @@ export class JobSessions extends Component<{}, SessionMenuState> {
                                     this.setState({mySession});
                                     CustomEvent.triggerServer("sessions::setReady", true );
                                 }}>
-                                    <p>{LangString("components.SessionJob.index.b5ce543c676bc99b9a419dd50142d267")}</p>
+                                    <p>{LangString("components.SessionJob.index.b5ce543c676bc99b9a419dd50142d267")}</p> // 🈶 "Ready"
                                 </button> :
                                 <button className="main-but grey" onClick={ ()=> {
                                     let mySession = this.state.mySession;
@@ -188,7 +188,7 @@ export class JobSessions extends Component<{}, SessionMenuState> {
                                     this.setState({mySession});
                                     CustomEvent.triggerServer("sessions::setReady", false );
                                 }}>
-                                    <p>{LangString("components.SessionJob.index.69dc9ae55789e26949ab93cce556b259")}</p>
+                                    <p>{LangString("components.SessionJob.index.69dc9ae55789e26949ab93cce556b259")}</p> // 🈶 "Cancel readiness"
                                 </button>
                             }
                         </div>

@@ -26,7 +26,7 @@ class GetToPositionQuestStep extends QuestStep {
 
     get hudDto(): QuestStepDto {
         return {
-            name: langStringDefault("getToPositionQuestStep.bc18c233a00693191ea83d6a3cdd157e"),
+            name: langStringDefault("getToPositionQuestStep.bc18c233a00693191ea83d6a3cdd157e"), // 🈶 "Hit the mark"
             completed: this.isComplete,
             notShowIfCompleted: true
         }

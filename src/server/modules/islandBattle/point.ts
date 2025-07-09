@@ -54,14 +54,14 @@ export class Point {
 
     private shapeHandler = (player: PlayerMp) => {
         if (!player.user || !player.user.fraction) return;
-        if (this.owner === player.user.fraction) return player.notify(
-            player.user.LangString("point.adad768b1764880294f95b77f50ae04e"),
+        if (this.owner === player.user.fraction) return player.notify( // 🈶 "This point is already under the control of your organization"
+            player.user.LangString("point.adad768b1764880294f95b77f50ae04e"), // 🈶 "This point is already under the control of your organization"
             "error",
             ISLAND_BATTLE_NOTIFY_IMAGE
         );
 
         if (this.busy !== null)
-            return player.notify(player.user.LangString("point.ff3d6351c17f8abb50abce6b94ca9355"), "error",
+            return player.notify(player.user.LangString("point.ff3d6351c17f8abb50abce6b94ca9355"), "error", // 🈶 "This point is already being captured by someone else"
                 ISLAND_BATTLE_NOTIFY_IMAGE);
 
         this.busy = player.user.id;

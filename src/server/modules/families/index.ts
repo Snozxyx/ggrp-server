@@ -78,17 +78,17 @@ CustomEvent.register("newHour", (hour: number) => {
 const CASH_TYPE_MONEY = 1, CASH_TYPE_COINS = 0
 
 
-CustomEvent.registerCef("family:saveBio", async (player: PlayerMp, text: string) => {
+CustomEvent.registerCef("family:saveBio", async (player: PlayerMp, text: string) => { // 🈶 "You successfully changed your biography"
     if (!mp.players.exists(player) || !player.user || !player.user.family) return;
     if (player.user.isFamilySubLeader || player.user.isFamilyLeader) {
         player.user.family.biography = text;
-        player.user.notify(player.user.LangString("index.1cebc5c33a8a6935734d7bdd31a5c5c4"))
+        player.user.notify(player.user.LangString("index.1cebc5c33a8a6935734d7bdd31a5c5c4")) // 🈶 "You successfully changed your biography"
         await tablet.updateFamilyData(player.user.family)
     }
-    else player.user.notify(player.user.LangString("index.9ea9de5d59a713bb37edcb8a38f5c065"), "error")
+    else player.user.notify(player.user.LangString("index.9ea9de5d59a713bb37edcb8a38f5c065"), "error") // 🈶 "You do not have access to edit your bio"
 })
 
-CustomEvent.registerCef("family:upgrade",(player:PlayerMp, id:number, cashType:number) => {
+CustomEvent.registerCef("family:upgrade",(player:PlayerMp, id:number, cashType:number) => { // 🈶 "Only the owner of the family is allowed to purchase upgrades"
     if(!mp.players.exists(player) || !player.user) return;
     const updateInfo = FamilyUpgrade.find(fu => fu.id == id)
     if(!updateInfo) return;
@@ -99,23 +99,23 @@ CustomEvent.registerCef("family:upgrade",(player:PlayerMp, id:number, cashType:n
         getFamilyUpgradeLevelPrice(id, (family.upgrades[id] || 0) + 1, "money")
     ]
 
-    if(!player.user.isFamilyLeader) return player.notify(player.user.LangString("index.56b619d9b342ec69713986b11a70449b"), "error")
-    if(((family.upgrades[id] || 0)+1)*updateInfo.amount > updateInfo.max) return player.notify(player.user.LangString("index.f7f549c143c03de0823165f61d85c6bc"), "error")
+    if(!player.user.isFamilyLeader) return player.notify(player.user.LangString("index.56b619d9b342ec69713986b11a70449b"), "error") // 🈶 "Only the owner of the family is allowed to purchase upgrades"
+    if(((family.upgrades[id] || 0)+1)*updateInfo.amount > updateInfo.max) return player.notify(player.user.LangString("index.f7f549c143c03de0823165f61d85c6bc"), "error") // 🈶 "You have already reached the maximum value for this upgrade"
 
     if(id == 4) {
         if(cashType != CASH_TYPE_COINS) return;
-        menu.input(player, player.user.LangString("index.237a1748229349bd9461657ed7ba63fd"), "", 15).then(name => {
+        menu.input(player, player.user.LangString("index.237a1748229349bd9461657ed7ba63fd"), "", 15).then(name => { // 🈶 "Enter a new family name:"
             if (!name) return;
             if (!name || ! /^[a-zA-Z_-]{0,15}$/i.test(name)) {
-                player.notify(player.user.LangString("index.d86ad53d25f5760e4fbf44d002198be2"), "error")
+                player.notify(player.user.LangString("index.d86ad53d25f5760e4fbf44d002198be2"), "error") // 🈶 "Family name change failed. Invalid characters found."
                 return false
             }
             if (Family.getAll().find(f => f.name == name)) {
-                player.notify(player.user.LangString("index.a005b4b98d66ac8ccd6abc1326fac494"), "error")
+                player.notify(player.user.LangString("index.a005b4b98d66ac8ccd6abc1326fac494"), "error") // 🈶 "There is already a family with this name"
                 return false;
             }
-            if(family.donate < cost[cashType]) return player.notify(player.user.LangString("index.76a3b8fa8cdb8dde1099c3d5c122a7ed"), "error")
-            family.removeDonateMoney(cost[cashType], player, family.user.LangString("index.ad4a218d78a7ec23b1358b8d5d1dd7fb"))
+            if(family.donate < cost[cashType]) return player.notify(player.user.LangString("index.76a3b8fa8cdb8dde1099c3d5c122a7ed"), "error") // 🈶 "The family account does not have enough coins to change the name"
+            family.removeDonateMoney(cost[cashType], player, family.user.LangString("index.ad4a218d78a7ec23b1358b8d5d1dd7fb")) // 🈶 "Change family name"
             player.notify(player.user.LangString("index.eb5b48602a3d4a201fd0fc03fd041250", system.numberFormat(cost[cashType])))
             family.name = name
             tablet.updateFamilyData(family)
@@ -124,13 +124,13 @@ CustomEvent.registerCef("family:upgrade",(player:PlayerMp, id:number, cashType:n
     }
 
     if(cashType == CASH_TYPE_MONEY) {
-        if(family.money < cost[cashType]) return player.notify(player.user.LangString("index.6a157be517c4d6fa9d3a11193f3ec921"), "error")
-        family.removeMoney(cost[cashType], player, family.user.LangString("index.f2e76402f5c4f98ab8524bb9e451823d"))
+        if(family.money < cost[cashType]) return player.notify(player.user.LangString("index.6a157be517c4d6fa9d3a11193f3ec921"), "error") // 🈶 "There is not enough money in the family account to purchase the upgrade"
+        family.removeMoney(cost[cashType], player, family.user.LangString("index.f2e76402f5c4f98ab8524bb9e451823d")) // 🈶 "Buy an extension"
         player.notify(player.user.LangString("index.bf3ff8f785eec8bedc184cdad732e3c9", system.numberFormat(cost[cashType])))
     }
     else {
-        if(family.donate < cost[cashType]) return player.notify(player.user.LangString("index.c2f820431ca6f38f6e4686e6e1848dba"), "error")
-        family.removeDonateMoney(cost[cashType], player, family.user.LangString("index.f28f51e6d4bd66baccaa7ccccaae9f14"))
+        if(family.donate < cost[cashType]) return player.notify(player.user.LangString("index.c2f820431ca6f38f6e4686e6e1848dba"), "error") // 🈶 "The family account does not have enough coins to purchase the upgrade"
+        family.removeDonateMoney(cost[cashType], player, family.user.LangString("index.f28f51e6d4bd66baccaa7ccccaae9f14")) // 🈶 "Buy an extension"
         player.notify(player.user.LangString("index.11d8974a4b5cbd1624263c821ab411df", system.numberFormat(cost[cashType])))
     }
     family.setUpgrade(id, (family.upgrades[id]||0)+1)
@@ -216,7 +216,7 @@ CustomEvent.registerCef("family:deleterank", async (player, rankID: number) => {
     return true;
 })
 
-CustomEvent.registerCef("family:editrank", async (player, rankID: number, name: string, rankRules: number[]) => {
+CustomEvent.registerCef("family:editrank", async (player, rankID: number, name: string, rankRules: number[]) => { // 🈶 "The rank name contains invalid characters"
     if(!player.user || !player.user.family || !player.user.isFamilyLeader) return false;
     const family = player.user.family
     const currentRanks = family.ranks
@@ -225,12 +225,12 @@ CustomEvent.registerCef("family:editrank", async (player, rankID: number, name: 
     if(rankIndex === -1) return false;
 
     if (!name || ! /^(?!.*([\s])\1)[а-яА-ЯA-Za-z_\s-]{0,20}$/i.test(name)) {
-        player.notify(player.user.LangString("index.22a51ca64bfd071546630b77e8531ff6"), "error")
+        player.notify(player.user.LangString("index.22a51ca64bfd071546630b77e8531ff6"), "error") // 🈶 "The rank name contains invalid characters"
         tablet.updateFamilyData(family)
         return false
     }
     if (currentRanks.find(f => f.id != rankID && f.name == name)) {
-        player.notify(player.user.LangString("index.217ed8d96242a204b35269f69c086b2e"), "error")
+        player.notify(player.user.LangString("index.217ed8d96242a204b35269f69c086b2e"), "error") // 🈶 "A rank with this name already exists"
         tablet.updateFamilyData(family)
         return false;
     }
@@ -241,14 +241,14 @@ CustomEvent.registerCef("family:editrank", async (player, rankID: number, name: 
     tablet.updateFamilyData(family)
     return true;
 })
-CustomEvent.registerCef("family:addrank", async(player:PlayerMp) => {
+CustomEvent.registerCef("family:addrank", async(player:PlayerMp) => { // 🈶 "New rank"
     if(!player.user || !player.user.family || !player.user.isFamilyLeader) return false;
     const rankID = system.timestamp
     const family = player.user.family
 
     const currentRanks = family.ranks
     if(currentRanks.find(r => r.id == rankID)) return false;
-    currentRanks.splice(1, 0, {id: rankID, name: langStringDefault("index.f426f639ae74a3492df6be832e071ed6"), rules: []})
+    currentRanks.splice(1, 0, {id: rankID, name: langStringDefault("index.f426f639ae74a3492df6be832e071ed6"), rules: []}) // 🈶 "New rank"
 
     family.ranks = currentRanks
 
@@ -268,14 +268,14 @@ CustomEvent.registerCef("family:contract:get", async(player:PlayerMp, id: number
 })
 
 
-CustomEvent.registerCef("family:contract:drop", async(player:PlayerMp, id: number) => {
+CustomEvent.registerCef("family:contract:drop", async(player:PlayerMp, id: number) => { // 🈶 "You canceled your contract. New contracts may not be available immediately"
     if(!player.user || !player.user.family || (!player.user.isFamilyLeader && !player.user.isFamilySubLeader)) return false;
     const family = player.user.family
 
-    menu.accept(player).then(status => {
+    menu.accept(player).then(status => { // 🈶 "You canceled your contract. New contracts may not be available immediately"
         if (!status) return
         family.resetContracts()
-        player.notify(player.user.LangString("index.d591445604443c877318bd8ee72b8fce"))
+        player.notify(player.user.LangString("index.d591445604443c877318bd8ee72b8fce")) // 🈶 "You canceled your contract. New contracts may not be available immediately"
     })
 
     tablet.updateFamilyData(family)

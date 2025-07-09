@@ -75,7 +75,7 @@ export class SettingsPage extends Component<
       <div className="np-settings">
         {this.state.page === SettingsPages.SETTINGS ? (
           <>
-            <div className="np-settings-title">{LangString("components.new-phone.components.settings.settings.187d7616bc515392b21a92e11f674825")}</div>
+            <div className="np-settings-title">{LangString("components.new-phone.components.settings.settings.187d7616bc515392b21a92e11f674825")}</div> // 🈶 "Settings"
             <div className="np-settings-user-info-wrap">
               <div className="np-settings-user-icon">
                 <img src={png["user-without-photo"]} alt="" />
@@ -95,7 +95,7 @@ export class SettingsPage extends Component<
                   <img src={png["do-not-distrub"]} alt="" />
                 </div>
                 <div className="np-settings-customization-wrap">
-                  <div className="np-settings-name">{LangString("components.new-phone.components.settings.settings.16d0bc9aaf14d36080c54a20d1428f75")}</div>
+                  <div className="np-settings-name">{LangString("components.new-phone.components.settings.settings.16d0bc9aaf14d36080c54a20d1428f75")}</div> // 🈶 "Don`t bother"
                   <div
                     className={
                       this.state.isDoNotDistrub === true
@@ -117,7 +117,7 @@ export class SettingsPage extends Component<
                   <img src={png["sound"]} alt="" />
                 </div>
                 <div className="np-settings-customization-wrap">
-                  <div className="np-settings-name">{LangString("components.new-phone.components.settings.settings.33abb43ed9f066520c086b77a060d509")}</div>
+                  <div className="np-settings-name">{LangString("components.new-phone.components.settings.settings.33abb43ed9f066520c086b77a060d509")}</div> // 🈶 "Notification sounds"
                   <div
                     className={
                       this.state.isMuted === true
@@ -147,7 +147,7 @@ export class SettingsPage extends Component<
                     })
                   }
                 >
-                  <div className="np-settings-name">{LangString("components.new-phone.components.settings.settings.730ea8bbad155ccb51139bdc5a33fdca")}</div>
+                  <div className="np-settings-name">{LangString("components.new-phone.components.settings.settings.730ea8bbad155ccb51139bdc5a33fdca")}</div> // 🈶 "Wallpapers"
                   <div className="np-settings-icon">
                     <svg
                       width="20"
@@ -169,7 +169,7 @@ export class SettingsPage extends Component<
                 </div>
               </div>
             </div>
-            <button onClick={this.takeSim} className="np-settings-btn">{LangString("components.new-phone.components.settings.settings.130dcb312f07e2c75bdf13b5c884651f")}</button>
+            <button onClick={this.takeSim} className="np-settings-btn">{LangString("components.new-phone.components.settings.settings.130dcb312f07e2c75bdf13b5c884651f")}</button> // 🈶 "Remove the SIM card"
           </>
         ) : this.state.page === SettingsPages.WALLPAPERS ? (
           <Wallpapers setSettings={this.setSettings} onBack={this.onBack} onBgChange={this.props.onBgChange} bg={this.props.bg}></Wallpapers>

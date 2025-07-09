@@ -3,13 +3,13 @@ import {colshapes} from "../checkpoints";
 import {PRISON_KITCHEN_DRINK, PRISON_KITCHEN_EAT, PRISON_KITCHEN_EATING} from "../../../shared/prison/config";
 import {system} from "../system";
 
-colshapes.new(PRISON_KITCHEN_EAT, player => player?.user?.LangString("kitchen.51ecde09b164c309d6b7ae028bc53b9f") ?? langStringDefault("kitchen.51ecde09b164c309d6b7ae028bc53b9f"), (player) => {
+colshapes.new(PRISON_KITCHEN_EAT, player => player?.user?.LangString("kitchen.51ecde09b164c309d6b7ae028bc53b9f") ?? langStringDefault("kitchen.51ecde09b164c309d6b7ae028bc53b9f"), (player) => { // 🈶 "Burgers"
     if (!player.user) return;
     if (!player.user.prison)
-        return player.notify(player.user.LangString("kitchen.eb4acfffc8d8501507bea85d2622c1b9"), "error");
+        return player.notify(player.user.LangString("kitchen.eb4acfffc8d8501507bea85d2622c1b9"), "error"); // 🈶 "The kitchen is for prisoners only"
 
     if (system.timestamp - player.user.prisonLastEat < PRISON_KITCHEN_EATING * 60)
-        return player.notify(player.user.LangString("kitchen.7ae4174641a49451c93826df55b574db"), "error");
+        return player.notify(player.user.LangString("kitchen.7ae4174641a49451c93826df55b574db"), "error"); // 🈶 "You recently ate a burger"
 
     player.user.prisonLastEat = system.timestamp;
     player.user.food += 200;
@@ -21,13 +21,13 @@ colshapes.new(PRISON_KITCHEN_EAT, player => player?.user?.LangString("kitchen.51
     }, 4000)
 });
 
-colshapes.new(PRISON_KITCHEN_DRINK, player => player?.user?.LangString("kitchen.e6f56602f52be5864692a8b755b83d80") ?? langStringDefault("kitchen.e6f56602f52be5864692a8b755b83d80"), (player) => {
+colshapes.new(PRISON_KITCHEN_DRINK, player => player?.user?.LangString("kitchen.e6f56602f52be5864692a8b755b83d80") ?? langStringDefault("kitchen.e6f56602f52be5864692a8b755b83d80"), (player) => { // 🈶 "Water"
     if (!player.user) return;
     if (!player.user.prison)
-        return player.notify(player.user.LangString("kitchen.1cda3c7741bc92c3bb07801c52519545"), "error");
+        return player.notify(player.user.LangString("kitchen.1cda3c7741bc92c3bb07801c52519545"), "error"); // 🈶 "The kitchen is for prisoners only"
 
     if (system.timestamp - player.user.prisonLastDrink < PRISON_KITCHEN_EATING * 60)
-        return player.notify(player.user.LangString("kitchen.736bd844a8a9b0b7d28accaadc7b4883"), "error");
+        return player.notify(player.user.LangString("kitchen.736bd844a8a9b0b7d28accaadc7b4883"), "error"); // 🈶 "You recently already took water"
 
     player.user.prisonLastDrink = system.timestamp;
     player.user.water += 500;

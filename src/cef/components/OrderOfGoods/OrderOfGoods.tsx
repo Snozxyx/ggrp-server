@@ -128,40 +128,40 @@ export class OrderOfGoods extends Component<{}, {
 
             <div className="exit" onClick={() => this.close()}>
                 <div className="exit__icon"><img src={closeIcon} alt="#"/></div>
-                <div className="exit__title">{LangString("components.OrderOfGoods.OrderOfGoods.b2bc22088c86d34eebe865233d9eb178")}</div>
+                <div className="exit__title">{LangString("components.OrderOfGoods.OrderOfGoods.b2bc22088c86d34eebe865233d9eb178")}</div> // 🈶 "Close"
             </div>
 
             {this.state.style === "mafia" && <div className={"OrderOfGoods-mafia"}>
                 <img src={revolver} className="OrderOfGoods__weaponImage" alt=""/>
-                <div className="OrderOfGoods__title">{LangString("components.OrderOfGoods.OrderOfGoods.b158badc3e33cd71e95f69411430f220")} <span>{LangString("components.OrderOfGoods.OrderOfGoods.c0ce77abf2107e3d538b0216eda9f769")}</span></div>
+                <div className="OrderOfGoods__title">{LangString("components.OrderOfGoods.OrderOfGoods.b158badc3e33cd71e95f69411430f220")} <span>{LangString("components.OrderOfGoods.OrderOfGoods.c0ce77abf2107e3d538b0216eda9f769")}</span></div> // 🈶 "GOODS"
                 <img src={mafiaImage} className="OrderOfGoods__personImage" alt=""/>
             </div>}
 
             {this.state.style === "PSC" && <div className={"OrderOfGoods-swat"}>
                 <img src={baton} className="OrderOfGoods__weaponImage" alt=""/>
-                <div className="OrderOfGoods__title">{LangString("components.OrderOfGoods.OrderOfGoods.8d06d1f10a77630b26a7c4d4f876bab7")} <span>{LangString("components.OrderOfGoods.OrderOfGoods.1496382069d5dbf6eb7aa98a2163354c")}</span></div>
+                <div className="OrderOfGoods__title">{LangString("components.OrderOfGoods.OrderOfGoods.8d06d1f10a77630b26a7c4d4f876bab7")} <span>{LangString("components.OrderOfGoods.OrderOfGoods.1496382069d5dbf6eb7aa98a2163354c")}</span></div> // 🈶 "GOODS"
                 <img src={swatImage} className="OrderOfGoods__personImage" alt=""/>
             </div>}
 
             {this.state.style === "gov" && <div className={"OrderOfGoods-state"}>
                 <img src={baton} className="OrderOfGoods__weaponImage" alt=""/>
-                <div className="OrderOfGoods__title">{LangString("components.OrderOfGoods.OrderOfGoods.7c94d375b518eb3582a15df4603d9e22")} <img src={stateText} alt=""/></div>
+                <div className="OrderOfGoods__title">{LangString("components.OrderOfGoods.OrderOfGoods.7c94d375b518eb3582a15df4603d9e22")} <img src={stateText} alt=""/></div> // 🈶 "GOODS"
                 <img src={stateImage} className="OrderOfGoods__personImage" alt=""/>
             </div>}
 
             {this.state.style === "gang" && <div className={"OrderOfGoods-gang "}>
                     <img src={revolver} className="OrderOfGoods__weaponImage" alt=""/>
-                    <div className="OrderOfGoods__title">{LangString("components.OrderOfGoods.OrderOfGoods.b4c767f0f51cbbcf39f8e47cf00df4df")} <span>{LangString("components.OrderOfGoods.OrderOfGoods.543868673dd2ca2fc3c55791fa6766a9")}</span></div>
+                    <div className="OrderOfGoods__title">{LangString("components.OrderOfGoods.OrderOfGoods.b4c767f0f51cbbcf39f8e47cf00df4df")} <span>{LangString("components.OrderOfGoods.OrderOfGoods.543868673dd2ca2fc3c55791fa6766a9")}</span></div> // 🈶 "GOODS"
                     <img src={gangImage} className="OrderOfGoods__personImage" alt=""/>
                 </div>}
 
             <div className="OrderOfGoods-content">
 
                 <div className="OrderOfGoods-content__head">
-                    <div className="OrderOfGoods-content__head__title">{LangString("components.OrderOfGoods.OrderOfGoods.b6b2cee8459be9a15bcb3df90698465f")}</div>
+                    <div className="OrderOfGoods-content__head__title">{LangString("components.OrderOfGoods.OrderOfGoods.b6b2cee8459be9a15bcb3df90698465f")}</div> // 🈶 "CATALOG"
                     <div className="OrderOfGoods-content__head__hr"/>
                     <div className="OrderOfGoods-content__head__balance">
-                        <span>{LangString("components.OrderOfGoods.OrderOfGoods.9e0f1f2323b98589c9a35cafc890a060")}</span>
+                        <span>{LangString("components.OrderOfGoods.OrderOfGoods.9e0f1f2323b98589c9a35cafc890a060")}</span> // 🈶 "BALANCE:"
                         <div>${`${this.state.cashBalance}`.replace(/\B(?<!\.\d*)(?=(\d{3})+(?!\d))/g, " ")}</div>
                         <p>${`${this.state.bankBalance}`.replace(/\B(?<!\.\d*)(?=(\d{3})+(?!\d))/g, " ")}</p>
                     </div>
@@ -170,7 +170,7 @@ export class OrderOfGoods extends Component<{}, {
                 <div className="OrderOfGoods-content-scroll">
 
                     {
-                        this.state.items.map((el, key) => {
+                        this.state.items.map((el, key) => { // 🈶 "Piece"
                             const item = this.getInventoryItem(el.ItemId);
 
                             if (item === null) return null;
@@ -196,7 +196,7 @@ export class OrderOfGoods extends Component<{}, {
 
                                 <div className="OrderOfGoods-content-scroll-block__buttons">
                                     <img src={minus} alt="" onClick={() => this.changeCountItem(key, false)}/>
-                                    <span>{el.count} {LangString("components.OrderOfGoods.OrderOfGoods.01e8ee564a17eb589d0333d6ddcb7b57")}</span>
+                                    <span>{el.count} {LangString("components.OrderOfGoods.OrderOfGoods.01e8ee564a17eb589d0333d6ddcb7b57")}</span> // 🈶 "Piece"
                                     <img src={plus} alt="" onClick={() => this.changeCountItem(key, true)}/>
                                 </div>
 
@@ -209,11 +209,11 @@ export class OrderOfGoods extends Component<{}, {
             </div>
 
             <div className="OrderOfGoods-basket">
-                <span>{LangString("components.OrderOfGoods.OrderOfGoods.378d1cd735ed0c01165151d376c46464")}</span>
+                <span>{LangString("components.OrderOfGoods.OrderOfGoods.378d1cd735ed0c01165151d376c46464")}</span> // 🈶 "TOTAL:"
                 <p>${`${this.getTotalPrice()}`.replace(/\B(?<!\.\d*)(?=(\d{3})+(?!\d))/g, " ")}</p>
                 <div onClick={() => this.buy()}>
                     <img src={check} alt=""/>
-                    {LangString("components.OrderOfGoods.OrderOfGoods.04ca56112a33dd2038b40e476cdc9521")}
+                    {LangString("components.OrderOfGoods.OrderOfGoods.04ca56112a33dd2038b40e476cdc9521")} // 🈶 "BUY"
                 </div>
             </div>
 

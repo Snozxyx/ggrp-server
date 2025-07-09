@@ -48,7 +48,7 @@ export class LevelGiftBlock extends Component<{
             <div className="giftBlock-body">
 
                 <div className="giftBlock-body__balance">
-                    {LangString("components.BattlePass.components.LevelGiftBlock.LevelGiftBlock.7b0516ee76e0094e446a3d6f6fd73357")}
+                    {LangString("components.BattlePass.components.LevelGiftBlock.LevelGiftBlock.7b0516ee76e0094e446a3d6f6fd73357")} // 🈶 "Your Balance"
                     <img src={svg["coin"]} alt=""/>
                     <span> {this.props.coins}</span>
                 </div>
@@ -62,14 +62,14 @@ export class LevelGiftBlock extends Component<{
                     </div>
 
                     <div className="giftBlock-body-block__title">
-                        {LangString("components.BattlePass.components.LevelGiftBlock.LevelGiftBlock.c24c4e3505f88b2ed19c1f017ef8d892")}
+                        {LangString("components.BattlePass.components.LevelGiftBlock.LevelGiftBlock.c24c4e3505f88b2ed19c1f017ef8d892")} // 🈶 "Give a Chance!"
                     </div>
 
                     <div className="giftBlock-body-block__text">
-                        {LangString("components.BattlePass.components.LevelGiftBlock.LevelGiftBlock.3a31d8a3be8faf3b988d20fe6bc75abe")}
+                        {LangString("components.BattlePass.components.LevelGiftBlock.LevelGiftBlock.3a31d8a3be8faf3b988d20fe6bc75abe")} // 🈶 "Select Number of Levels to Gift"
                     </div>
 
-                     <input type="number" placeholder={LangString("components.BattlePass.components.LevelGiftBlock.LevelGiftBlock.a7ced7244c276ee4ae4a9232347f5e84")} ref={this.ref}/>
+                     <input type="number" placeholder={LangString("components.BattlePass.components.LevelGiftBlock.LevelGiftBlock.a7ced7244c276ee4ae4a9232347f5e84")} ref={this.ref}/> // 🈶 "Enter Friend`s ID"
 
                     <div className="giftBlock-body-block-level">
 
@@ -81,14 +81,14 @@ export class LevelGiftBlock extends Component<{
                             <div className="giftBlock-body-block-level__button" onClick={() => this.changeLevels(false, 1)}>
                                 -
                             </div>
-                            <span>{this.state.levels} {LangString("components.BattlePass.components.LevelGiftBlock.LevelGiftBlock.2b3b59f04d8ed6accad90bdc325a4164")}</span>
+                            <span>{this.state.levels} {LangString("components.BattlePass.components.LevelGiftBlock.LevelGiftBlock.2b3b59f04d8ed6accad90bdc325a4164")}</span> // 🈶 "levels"
                             <div className="giftBlock-body-block-level__button" onClick={() => this.changeLevels(true, 1)}>
                                 +
                             </div>
                         </div>
 
                         <div className="giftBlock-body-block-level__button" onClick={() => this.changeLevels(true, 10)}>
-                            {LangString("components.BattlePass.components.LevelGiftBlock.LevelGiftBlock.829b7889072ee3de91864b35b8cd093b")}
+                            {LangString("components.BattlePass.components.LevelGiftBlock.LevelGiftBlock.829b7889072ee3de91864b35b8cd093b")} // 🈶 "+10"
                         </div>
 
                     </div>
@@ -104,7 +104,7 @@ export class LevelGiftBlock extends Component<{
 
                     <div className="giftBlock-body-block__button" onClick={() => this.send()}>
                         <img src={svg["gift"]} alt=""/>
-                        {LangString("components.BattlePass.components.LevelGiftBlock.LevelGiftBlock.3330df1f7242fcf143f398c7feef783c")}
+                        {LangString("components.BattlePass.components.LevelGiftBlock.LevelGiftBlock.3330df1f7242fcf143f398c7feef783c")} // 🈶 "GIFT"
                     </div>
 
                 </div>

@@ -71,13 +71,13 @@ export class Field extends BaseActivity {
     private startNextStage(): void {
         switch (this.currentStage.type) {
             case FieldStage.Cultivation:
-                this.startStage(FieldStage.Landing, langStringDefault("field.64d10283e19f031211889050c93c306a"))
+                this.startStage(FieldStage.Landing, langStringDefault("field.64d10283e19f031211889050c93c306a")) // 🈶 "The field is ready for planting"
                 break;
             case FieldStage.Landing:
-                this.startStage(FieldStage.Collection, langStringDefault("field.7de4f029be42cd401f0b3b914a9ff44e"))
+                this.startStage(FieldStage.Collection, langStringDefault("field.7de4f029be42cd401f0b3b914a9ff44e")) // 🈶 "Collect the plants"
                 break;
             case FieldStage.Collection:
-                this.startStage(FieldStage.Cultivation, langStringDefault("field.8566a8eb3505d4d2ef694a7f8229e6c9"))
+                this.startStage(FieldStage.Cultivation, langStringDefault("field.8566a8eb3505d4d2ef694a7f8229e6c9")) // 🈶 "The field needs to be cultivated"
                 break;
         }
         this.points.forEach(p => p.processed = false)

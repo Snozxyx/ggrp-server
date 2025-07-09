@@ -74,7 +74,7 @@ export const gui = {
         sendTryCommand: function (player: PlayerMp, text: string) {
             if (!player.user) return;
             if (player.user.chatMuted) return player.outputChatBox(player.user.LangString("gui.60420d0a3812e056f3ff08b647ca8f4f", gui.chat.getTime(), system.timeStampString(player.user.chatMuted)));
-            let lucky = system.getRandomInt(1, 10) <= 5 ? langStringDefault("gui.0740571497cd34790921233365677e01") : langStringDefault("gui.375e2e928b6d3d23701996dc9f0a9ae3")
+            let lucky = system.getRandomInt(1, 10) <= 5 ? langStringDefault("gui.0740571497cd34790921233365677e01") : langStringDefault("gui.375e2e928b6d3d23701996dc9f0a9ae3") // 🈶 "!{FF0000}Failed"
             mp.players.forEach((nplayer) => {
                 if (nplayer.dist(player.position) < gui.chat.chatRange && nplayer.dimension == player.dimension)
                     nplayer.outputChatBox(`[${gui.chat.getTime()}] ${lucky} !{C2A2DA} ${nplayer.user.getChatNameString(player)}  ${escape(text)}`)

@@ -15,7 +15,7 @@ export class VehicleDrop extends DropBase {
         const vehConf = Vehicle.getVehicleConfig(this.data.vehicleModel);
         
         if (!vehConf) {
-            player.notify(player.user.LangString("vehicleDrop.11a5bcc1a2305c34a45c814c76cb762f"), "error");
+            player.notify(player.user.LangString("vehicleDrop.11a5bcc1a2305c34a45c814c76cb762f"), "error"); // 🈶 "This car cannot be activated. Please contact the administration"
             return false;
         }
         if (vehConf.license && !user.haveActiveLicense(vehConf.license)) {

@@ -24452,327 +24452,6 @@ module.exports = {
   "mining.97a1940b070cb3f20797387fa6ba09bf": "Exchange",
   "mining.80bd33fadb6e8236f770868b75679e5f": "Your current balance",
   "mining.d08213a0519d9e7bd14127eb5fc66717": "Purchase rate",
-  "scaleform.mp.a0cba296d8f77bea4055b647e1c40294": "You do not have access",
-  "scaleform.mp.b75676659267efcd4e27e8f4c5212d47": "Text rendering",
-  "scaleform.mp.d1c6fdaeec714fb0012b6a72562ae9ad": "Delete?",
-  "scaleform.mp.8297212b7a82be56c1ed6fc45ef09a73": "New rendering",
-  "scaleform.mp.53ae81a9c0f4c3ab204ecac652603f51": "You do not have access",
-  "scaleform.mp.592e72d68a4f25a916a539d2b896dee1": "You do not have access",
-  "scaleform.mp.dccf45799261272614965020e10ae124": "Text rendering",
-  "scaleform.mp.8c4ee6086544f88ffd1ebaf7a8479ae2": "Text type",
-  "scaleform.mp.ee409df62e64bd7ee54f9061d3e21c46": "Plain text",
-  "scaleform.mp.061ed3451583b764384e7cc5b6b7a03e": "Scaleform directional",
-  "scaleform.mp.6023e6f86b564f0184cb0ea84c79581a": "Scaleform static",
-  "scaleform.mp.0e9b6c2c0491b5d4b6fb1dd60b867a11": "Scaleform with board",
-  "scaleform.mp.a6b7c02b15f07e37293a6997f6b020a6": "Enter text",
-  "scaleform.mp.ecbc1d211b1cf3895e8a6010668859c2": "Location",
-  "scaleform.mp.e056f62b3e7769e0a93a77fad49d6b75": "The text has been moved to a new location",
-  "scaleform.mp.e5c8c3572f9a52f7c6b3413a7a457a0a": "Enter a value",
-  "scaleform.mp.69921b895392c93e9a3c1db6385c5ae7": "Enter a value",
-  "scaleform.mp.2a208c74bef2013e1ba0e489e5edbf4d": "Enter a value",
-  "scaleform.mp.7b3c388fd00128acfab3c00e65779e81": "Angle of rotation",
-  "scaleform.mp.ff73efda07d3bfc920db36102091eabb": "Enter the angle (0-360)",
-  "scaleform.mp.5734dcf898131289d15086acac076570": "Publish",
-  "safezone.e956c61b2288d0ad6eb58ad8ce67119a": "You are not in the green zone",
-  "radio.7538869b84a083d677f1e80a5f1baf3b": "The frequency is incorrect",
-  "radio.4f4f44693a7490d15fbfc38f2c794977": "The range of 2000-3000 is reserved for government agencies.",
-  "race.5514cbe0b9c9c077f9f0be12444d91e4": "Registration center",
-  "race.42c52893e3e7c157a47ac9577a1780ef": "Withdraw",
-  "race.cf41e2483d433e3a8b35b252b407e55e": "Registration is closed",
-  "race.e27ce4fde5ea964374140aea84d839f5": "You have successfully withdrawn",
-  "race.68ee748993a63e3e7335e818219f768d": "Join",
-  "race.457ac3b64fb92b4d43dbe2f7cc22ed71": "Registration is closed",
-  "race.25a5bef70b2df9934d6cb2bed0eff432": "Without a bank account, you cannot participate in sweepstakes. The payout for the win will be credited to your bank account",
-  "race.851b66578cc125f7072fd86fb0001ae7": "You cannot participate in the event",
-  "race.4257e448eda6ceb954580c4330bc2e76": "The participant limit has been exceeded",
-  "race.55fcd4172fe7420e3b8b56281e40e670": "You have successfully registered",
-  "race.5e65fc7469d6f0beebe76ccc79d626ae": "Registration is closed",
-  "race.4bac7ff159f336e79c5e8db7a1480b27": "Run a random track",
-  "race.1968711cedf4bde9550a58aeb9ff01a9": "My tracks",
-  "race.a33987f5dff54baf9214c0c98be709c9": "You cannot edit tracks",
-  "race.baaf818b380d7439e9acd71048c3bc8e": "Moderation track",
-  "race.1b405fcbf3b9f29f32f1c0c901395af2": "Vehicle categories",
-  "race.2426f3ea3c9e14dfdb208f1379d62902": "Vehicle categories for races",
-  "race.00e4f00efa2fb6de915477518d0e75ab": "New category",
-  "race.f07004f442f61260dfee6db78d7283fb": "Enter name",
-  "race.183259b80ae17facc28c37f8ac9174a3": "Parameters",
-  "race.cb121a185778a3aadafdf662984951f5": "Title",
-  "race.32a7010aa6196a580245a186e2059c2a": "Enter a new name",
-  "race.498bb07ca33fd3043b90c964457f995b": "Add vehicle",
-  "race.cb6e6550aaaf5c82fe3bfe6a6d9f7d0d": "Enter model",
-  "race.4c44961629d7cabb250d8e14e55050b2": "This model is already listed",
-  "race.a2c16ddc2d158f18530161707b2c1359": "There is no configuration for this TC, so add this model to the TC catalog first",
-  "race.fbfa1fe28c6ea6d42ae02fd1893a9270": "Delete?",
-  "race.35404d5b6570dba914299b82a40465e4": "Race (registration opening)",
-  "race.5bb659aecb6f82459e0899c4fcd9ff8e": "Registration starts in %1% min.",
-  "race.725ee8fa088ef2be9ec78a37addd1c09": "Race event (registration open)",
-  "race.d7f5fea922dca85af19f91cb70686710": "Select transport",
-  "race.aa11edf9c064a1c279132f046de91fb8": "The number of participants is not sufficient to start the race",
-  "race.fb57fe14c84d51a9e92ea62b53b45b82": "The number of participants is not sufficient to start the race, but the server is in test mode, so we will start the race",
-  "race.13832c17346c737e0e90a8927d7d3394": "Waiting for the next race",
-  "race.201f0d0f4d710cd7e29f4d649411dc3a": "The race is active",
-  "race.4c6616ea858ebdb3b38db4a9057abccc": "You didn`t have time to select a TC, so you get a random one.",
-  "race.7f3fe4a570e0aa0d72a551a2832f41c4": "error",
-  "race.99a392edb5d1227a149774a93177c98c": "Award for %1% place",
-  "race.92eda1da182989f55e1ea2e78dcfe7f4": "The lucky winner of the extra prize",
-  "race.6af68b76c6abaccb202e031b0caed8c5": "ends at %1% positions",
-  "race.cd491e32ca4b1f15d20e025697e5df56": "falls off",
-  "race.261acf1dbd7dfd5eb08e2c0ae11f177b": "racer %1% %2%",
-  "race.22585e585713a63aadf8c40e0850cd51": "The race will be over in 60 seconds.",
-  "race.bf1a650c90ebec1c79a704102ea583c4": "The race will be over in 30 seconds.",
-  "race.be25b4d47820bd023c97464f5491d72e": "The race is over",
-  "race.8cf6195be5623d9b20d628783a4b0ee3": "Waiting for the next race",
-  "race.596eeac6e085b1780c76e7c104860d3b": "In development or rejected",
-  "race.a688cbb4092ab6d29d26ba529eb06497": "To moderation",
-  "race.3338c0368a84fda96b8b7c4dec6c1d3c": "Approved",
-  "race.fc7a5dbf24e9c9b5c732912f1de838d1": "Race track catalog management",
-  "race.4e54c6efed7e244240fc414462ee3ba0": "New track",
-  "race.0ceb35076283f233d87a18ab21bc71da": "You cannot create more tracks.",
-  "race.612d20e0ed1694373c591deb23bf99e2": "Enter name",
-  "race.26505a1f135e7b795594a9db3c23ab3c": "A title with this name has already been registered",
-  "race.5b7d844f656a399d6ed4b9862396847c": "The blank template has been successfully created",
-  "race.5ed9269538c24dd73d2df77a67f091cd": "Actions",
-  "race.82fca9ce5cfedd1f645ef74fa288466f": "Delete",
-  "race.3de8949adf34142f9777d8825d52fc98": "Track in moderation or already approved",
-  "race.0475903f6daf87718fa21e17d774775c": "Track in moderation or already approved",
-  "race.a0637d8710be7d734480cc67a671b19e": "The track has been successfully deleted",
-  "race.2c52b417007965321f75f9c768a806a5": "Create a copy of the track",
-  "race.2f226b4755e4e148c6974e4a40383138": "You cannot create more tracks.",
-  "race.88b23f90e4c66b57a15ea39a9864cbff": "Enter name",
-  "race.f5d06320c43aba13805c3f1ea3f0cdcb": "A title with this name has already been registered",
-  "race.afb8ff465a31ab431d3aa78aaee040e8": "A copy of the track has been successfully created",
-  "race.786880bbf92fc390765c3f1760d34156": "Number of checkpoints",
-  "race.87e1082970e94a67ea62d06bd3be1023": "Number of starts",
-  "race.41bcf14c8d03e95c9cb27b44559b7c67": "Transport category",
-  "race.cab826ab50f31d9a49d5fa1f047135db": "You must choose",
-  "race.b4caa3fa856f2c86197ed2c9cc589a43": "Track in moderation or already approved",
-  "race.7b575eca78eeddcf47143e3d7c5601ce": "Select a category",
-  "race.d63d6895c11bd66e7306ad5d7bc00243": "Send to moderation",
-  "race.856607ce9b2fcd397fcd0a6886b85d2b": "Track in moderation or already approved",
-  "race.185da798375874167c48c18b6da91b05": "Specify the transport category",
-  "race.dfedff2c57f35b0b31b6eec2e465b6c8": "Races with a minimum number of starting points are allowed %1%",
-  "race.6a144f3c5b06eecec468bebe77ce5758": "Races with a maximum number of starting points are allowed %1%",
-  "race.38af5eebe3306dc845dd42960f652cd8": "Races with a maximum number of checkpoints are allowed %1%",
-  "race.4afae3b31c00a58a9a9a9212f8173270": "Races with a minimum number of checkpoints are allowed %1%",
-  "race.99ce229f3390efafcc6371a827369fee": "The map has been successfully submitted for moderation",
-  "race.30fa24504dab97c2ae17434e9da8df25": "Track status",
-  "race.558d1509a5a26c56300e10c18a6fadd8": "Track redirect",
-  "race.863a7a6a97aaf7d9844bfa1426172125": "Send track to moderation",
-  "race.81b041d922324aa99254444b79659396": "Approve the track",
-  "race.7fb2bcd31fb9d88a572cbfa8ee4409b3": "Create a race on this track",
-  "race.8b2473938619d64727304c86c7618afa": "Test run",
-  "race.7ddd4a26b1941765f043bb77a9b0f67c": "Select transport",
-  "race.bde37ed2a46fa6c5099ad18b8ead7778": "Open editor",
-  "race.f620e0f7d2479795276c80e9c3f6cdbd": "Track in moderation or already approved",
-  "race.43b500714984cf6fda8c4226ff78d22c": "Map not found",
-  "race.c304ee8e8b9a8846eee6f1879855ee70": "The map does not belong to you",
-  "race.2f507c38cb73ae676ae35bce586d4d8a": "Track in moderation or already approved",
-  "race.d22a9899625d2aa048a11ee298428f71": "Attempts to falsify positions in the race",
-  "race.a09a0a254b624ac701e4ad50e893c82b": "The data is incorrect",
-  "race.8bd63068506b60621a08ea1b70e57ab4": "codeInjection",
-  "race.b795f705c5f68610eca4cbad34a92b76": "Attempts to falsify the race start points",
-  "race.424bdf3016b2169a861c9a663c725c67": "The data is incorrect",
-  "race.78ce3a9a008df938529a15b92a367a6b": "Attempts to falsify a race type",
-  "race.02ce8cda7e657a3e80820479d7e01d66": "Trace type is incorrect",
-  "race.44b4f3282742f96d3f1133b905b3388e": "The track is retained",
-  "race.18adecb76a117d54f0a49f41ac4dd79a": "An error occurred",
-  "phone.727b4833931960147cc2d1c316d2bf17": "You cannot use the phone during a call",
-  "phone.267684999e741f0e3752d99457526543": "You cannot use a phone that is not in your inventory",
-  "phone.9e63113fda14e54cdc40414eddac3675": "There is no SIM card in the phone",
-  "phone.04b136e9506dc2fa301b924813fc91da": "You cannot use a phone that is not in your inventory",
-  "phone.c8980b606a91a65539f7fdbf609b590c": "There is no SIM card in the phone",
-  "phone.234c67ce13ac9ad16d9d986b355a3226": "You cannot use a phone that is not in your inventory",
-  "phone.b668f4ec95bbf6f5784cf7eafae890be": "There is no SIM card in the phone",
-  "phone.efd95ddc7061deac73f3efc8e8dea1d1": "You cannot use a phone that is not in your inventory",
-  "phone.d3c45298cd0da3be421db69ae3cfc38c": "There is no SIM card in the phone",
-  "phone.30305a132136c48ef8c85ee9945786f1": "House %1% #%2%",
-  "phone.ee7cd16ee0d2434901601396e7645666": "Family house %1% #%2%",
-  "phone.c79eba0be5ad9148c583118b25fb05b5": "Warehouse #%1%",
-  "phone.5377c5e63bc9f8b44fdfab5edfdd7054": "My bank %1% #%2%",
-  "phone.2c2bed066ff88bafdeedeea52b99f996": "My business %1% #%2%",
-  "phone.994fa6f1cd7461d77f94472cff219238": "Personal",
-  "phone.40796dc6c8d1a9d6dd661eceadeceebf": "Real estate",
-  "phone.914eb1bca8595c6f7c26bc20e6cbb709": "Business and services",
-  "phone.92337c6a533542e6b1a14c79fce9fd0a": "Transport",
-  "phone.5010efe88192e662d552feb2bc73ea21": "Tag GPS",
-  "phone.da944c39083be73775637a1b091a9621": "You do not have a bank",
-  "phone.76ae65b7e6d5a2860a9e20bb5bc71a1a": "Tag GPS",
-  "phone.2cc41699ca45ebad612e2998613597df": "The business was profitable",
-  "phone.a59f9dc6a61d8e1aa975b93abafae060": "Payment of business tax #%1%",
-  "phone.80cf72aee45fce1ea87f2d500a8ca5a7": "Tax service",
-  "phone.2a55a89d21cf15634adee869769f2f78": "Insufficient funds on the bank account",
-  "phone.1a7e92fe8eaa70bff1110a5ae9b9a188": "Highest paid warehouse",
-  "phone.8bb04a160cb6cccc1605040ef60b685d": "Payment of warehouse tax #%1%",
-  "phone.dc9550e853d191875c9386da03d5d35f": "Tax service",
-  "phone.33cc73916a29f3b71c40ebc035f32fd5": "Insufficient funds on the bank account",
-  "phone.b50e3e13fc48e1cc34a2d12b2f945809": "The house is fully occupied",
-  "phone.68880a99ffeb83003b6d110a42f28938": "Payment of house tax #%1%",
-  "phone.4065ea11a4ff0c9fae54fc4775183a96": "Tax service",
-  "phone.186b08d42a21c442aff729f51c9c995a": "Insufficient funds on the bank account",
-  "phone.320b711c016c92039701578abbe0c97d": "Taxes were successfully paid",
-  "phone.5aecf527bbb7665b29d360e596702ad0": "You cannot use a phone that is not in your inventory",
-  "phone.fc0081e954cb8779089b3bbc5cda042d": "There is no SIM card in the phone",
-  "phone.7b4e098659a88be393f791385326588a": "The number is incorrect or not activated",
-  "phone.ecea78b1ca29decc12305bfc45a77afd": "Phone out of range",
-  "phone.8e1a4b9baf786dec1ba0b3bea051992f": "Phone out of range",
-  "phone.f1047def5ef24753fc811c8a221cf41d": "The caller is now on the phone",
-  "phone.1202e599c9689e05fde91e9caf572bca": "The caller has declined the call",
-  "phone.227cf7543cfbe726313c72ceb2dab74c": "Operator",
-  "phone.414f32481a69b09708a9214a511ac2fa": "Error recharging the account",
-  "phone.d420a5a2e40ac9163f325f2c7cae170a": "We could not recharge your balance. You do not have a bank account registered in your name",
-  "phone.d404e3bfb992cff9b5d6630c28cff2b8": "Operator",
-  "phone.3a6ed3e1490db46384ec9be86cf9a6ee": "Error recharging the account",
-  "phone.44c9ba81b50fea142436f2cd24dbfec2": "We were unable to recharge your balance. There is not enough money in your bank account for the payment",
-  "phone.25251705ecc6805a5e90fb8707f6a481": "Recharge mobile account %1% in the amount of $%2%",
-  "phone.9ef0e48c65a614150d626acf0cbb2304": "Vodafone",
-  "phone.7c22bb93f03fcacb2b8004cab4b846cf": "Error sending data",
-  "phone.3380532cbc61425c3f35c83435b52fca": "Active phones nearby were not detected",
-  "phone.02302f36900e690d15d2d62be67dc45d": "You cannot use a phone that is not in your inventory",
-  "phone.3ea2bf630b93768c018aeea77847c78d": "There is no SIM card in the phone",
-  "phone.e01d424650c193e95b694bb74b85babf": "Operator change",
-  "phone.830942931ea3b928cfe9483dbed44cec": "The SIM card was removed from the phone",
-  "phone.messenger.a5d7ebb58e772cd341ade11410634541": "Message",
-  "phone.messenger.65b26c347d28798fd188e32f164cf2ba": "Error sending the message",
-  "phone.messenger.1285a570f1778401d2d882b11ce0f9ea": "The message was not delivered. The specified number is not in operation",
-  "phone.messenger.8a2161ad4fc21b20c49678eb0bcc4158": "Message",
-  "phone.messenger.ca1dab43059480ec166e73c43c819ea3": "Unknown",
-  "phone.messenger.19ae99b7a47c6a15f88d92a786d2f2a2": "Location change",
-  "npc.seller.fa832afb7736c447e85bb8fe640dff98": "You do not have access",
-  "npc.seller.15ad3d359c095c4e9fa4c056ab010a56": "You must be a member of the family",
-  "npc.seller.8d8f2c2d9a8394a84ec9933a02b3e536": "A license is required for access %1%",
-  "npc.seller.3d9a741527959696b567660310a1ca98": "Continuation follows: %1% / %2%",
-  "npc.seller.2afc83f01e25f0c16938bdb37c461e99": "We are out",
-  "npc.seller.f58a559fcd7bce36fcdfffc4d78a9ac9": "Insufficient funds",
-  "npc.seller.9f48a208b85ba4f2391813fbadb00a4f": "Buy %1%",
-  "npc.customer.a302644448d00e1b841345fc3d033b70": "You do not have access",
-  "npc.customer.7c727325c89e769b8eedc26d3f576fa1": "You must be a member of the family",
-  "npc.customer.367fb779abde08a9475ddddfbe5295d4": "Some of your items have not been sold yet.",
-  "npc.customer.30f50e91bab0e84214974cb67a2145e2": "The seller does not buy this item yet",
-  "npc.customer.05d81dfdd82c91ac955717ec25670cfd": "A license is required for sale %1%",
-  "npc.customer.2221d327659f60e658a2748046c2b47c": "You do not have that many items",
-  "npc.customer.921fe7325e785f595995a280b7816239": "Sell %1% x%2%",
-  "news.e68f4f55b1fe3a1f7fa581d9d6cbd3da": "To place an ad, you must select the correct category",
-  "news.4350b46620c0f634c139034e71d6f275": "You do not have access to this category of ads",
-  "news.fb280e529237f4da54a7285238333968": "The minimum length of the message when sending is 5 characters",
-  "news.b09ca75ac126f8268058a5d1c4788a4c": "The maximum length of the ad text is 100 characters",
-  "news.6e62d12495775e437c9dd893a6364671": "You must have a bank account to place an ad",
-  "news.39de62738702eb601f09812a9abdbd7d": "You do not have a phone with the specified number",
-  "news.2105a129956fc7c4e7464ef30d3973f6": "Place an ad",
-  "news.b41d4c66dafdb3a95fd61a82856a832d": "There was a refusal from the bank",
-  "news.74a9fe8d7830a15aa3df4940bd4343fc": "Place an ad",
-  "news.7bfc2743201230d332d4877c2d99b387": "New ad in the news for moderation",
-  "news.36099a112937696fee30f8bedb30d332": "You cannot edit your own ad",
-  "news.c068dfeb102001ad46c73b721b67f155": "Rejected %1% (%2%) %3%",
-  "news.d6d94f41158f29bf322f0d8e62d12616": "Refund for placing an ad",
-  "news.292b463163afa018b8df45d8ccc789b5": "#%1%, Author: %2% (%3%), Category: %4%, Text: %5%, Status: %6%",
-  "news.f78ac5380e9564b0c89009bcb8f2e45b": "Editing ads",
-  "news.78d2c4f23449602cfda7609865c5f794": "The minimum length of the message when sending is 5 characters",
-  "news.1f5593281f82e5ce17ced728877e3163": "The maximum length of the ad text is 100 characters",
-  "news.f2c8907b81c6988ad76c6ddba0f5d252": "You cannot edit your own ad",
-  "news.b0afcff7540ac3196fc2c88178ee4a18": "Edited %1% (%2%) It was: %3%",
-  "news.462de18cef89fac237a7861c2b428f72": "#%1%, Author: %2% (%3%), Category: %4%, Text: %5%, Status: %6%",
-  "news.7f97fff354833d25c8ef07297347740d": "Editing ads",
-  "news.b773d9a47eb29f77ec4cbdd05378bcc9": "Author: %1% (%2%)",
-  "news.ee4001a2d1bfaaab98a63ff594541561": "Approved %1% (%2%)",
-  "news.80ad2944aa54f1e4e772ea35f4a0e353": "Approved by the system",
-  "news.0d1a4dadc3b7a91785c654117a63f4c7": "Announcement",
-  "news.70511ef694c9642fc1726c870b09c077": "Weazel News",
-  "musicPlayer.740d1c2911ca5a68144d11e3fe67af3b": "The song was removed from the block",
-  "musicPlayer.7b6dbe24295551ebb55e49c7883ad3d0": "Song not found in the block list",
-  "musicPlayer.a0b07e8164027bd419c970300d6bc6f9": "The player was already taken",
-  "musicPlayer.98de4eabcf98aec1f86112a0514f1dd7": "You do not have access to the private player",
-  "musicPlayer.f24d67d9f7c341cc4b03ab20b19211d3": "Wait a few minutes before downloading a new song",
-  "musicPlayer.a326fc62db535edf29c115861b79f3f6": "There are too many players adding new songs right now, just wait a few minutes",
-  "musicPlayer.9d5c254741820705d8d1137c4b890642": "You do not have access to the private player",
-  "musicPlayer.49e76fd04f68fcf82937520dce04d77c": "Music center",
-  "musicPlayer.275e577d38e744f85f15da7b6e25fd3c": "Playlist is empty",
-  "musicPlayer.232ee2f0430ec7889c1c253cac3ec111": "Waiting for a song",
-  "musicPlayer.0a706c3c4b6aab5d7685f0cb1ba7cdb5": "Now playing:\n%1%",
-  "musicPlayer.6ada2d82b4f43bb9a8a072f9e5fc1e4f": "You cannot pick up the player",
-  "money.chest.ff655da93f0453bbb05faf0e971cd6ba": "The safe with the money",
-  "money.chest.34a6b33eb7ca27a01ed61f423b47b1f5": "Safe",
-  "money.chest.09b3e4d0cd736ebe9b10549f7ba1870d": "You do not have that much money",
-  "money.chest.7e7c46ece951fab0f8cab90995117478": "[%1%] I refilled the safe $%2%%3%",
-  "money.chest.759ab28105241d20770efeeff4c8d0b3": "from your own pocket",
-  "money.chest.7a55a947ce9d7ffc5fbe5e14247b2f89": "Refilled the safe %1%",
-  "money.chest.09d8354df63ac2e3653260ff959163f9": "There is not enough money in the safe",
-  "money.chest.de50c9a66ff31fa3ecbe4cfca1bd5dbe": "Daily limit for withdrawing funds - $%1%. You have already taken $%2% today",
-  "money.chest.9bad9118731865ac798eaf4ca44512e7": "[%1%] Took it out of the safe $%2%",
-  "money.chest.5e2fe1988887730c0390b49a9bdf44b4": "Took money out of the safe %1%",
-  "money.chest.e36dd7cf74d9b3dbbd1a788b1ef85c51": "You do not have access to this safe",
-  "money.chest.b2ae21dbd58e4f3a7ce2854f82674c63": "%1% #%2%",
-  "money.chest.354cc4be38fbe6bd9527892f7d5769d8": "Balance",
-  "money.chest.332acb584530de1adc84f85992b300c5": "Enter amount",
-  "money.chest.5e0bb05e20f05eef0b9a39b3805426c6": "Deliver cash",
-  "money.chest.fc49ab726deae614d7f3c99b8189a442": "Enter amount",
-  "money.chest.926d642f8b8e410c4eb2ca08cbda9d4d": "Unload the bag of money",
-  "money.chest.276c3f3f5079e8f020d146e44188d17a": "You have successfully unloaded a bag of money",
-  "money.chest.ed44b7e5b8bd8bf39bfbcbcf2a137284": "Logs",
-  "money.chest.6bedfe09b5542e482e97b93f364ab846": "Withdraw cash",
-  "money.chest.f08e0e164d81bd3f666870d7267192ea": "Enter amount",
-  "money.chest.7f719e4b392764b05db4f2a16bf60cf0": "Limit used",
-  "money.chest.d97e2ea64be48a1599002fb1afdcc203": "If the limit is exceeded, you will not be able to withdraw any more money from the safe. The limit is valid until the server restarts",
-  "money.chest.fdbaaebfb0bff678f0a0b55ca3b4124b": "Deposit",
-  "money.chest.5831b479ce093233fdded11731895dd1": "Enter balance",
-  "money.chest.1480d60d538fdadb7f293922e6d32612": "The new balance is here",
-  "money.chest.5c46af2e1ee168a88703ec5b22c1c2b8": "Set a daily limit",
-  "money.chest.b3e6134b1f97ff3dd474d6fbed1a9f35": "This parameter is responsible for how much money a leader can withdraw in one day. At 0, there is no limit",
-  "money.chest.1bfc891e19c722df33278fa69d430bb8": "Enter a new limit",
-  "money.chest.360c955978f4cada3bbac633d1c9712f": "The new limit has been set",
-  "money.chest.8b7afcdf2ad3b5eec1e6634641cdb75d": "TP instead of safe",
-  "money.chest.568353146a2b08c8b8407cf92035e2ce": "Bring it to my house",
-  "money.chest.96ef9708c74e885ccdcf782e134103ca": "The safe has been successfully relocated",
-  "money.chest.1baf27bd06fc8b3557b848d116d106ce": "Remove the safe",
-  "money.chest.fffab00149444df9908c77a416161061": "The safe has been successfully removed",
-  "money.chest.7f346294e2fd8941715f9eac1fb898b8": "Safes",
-  "money.chest.d6e6d6f523ee4ef8ee5e9b9cccb37997": "List",
-  "money.chest.a6a007b229a0ec0d72d78d2aa3aeb91f": "New safe",
-  "money.chest.d3dedd92ead08dd5dd57b0199af02baa": "A safe has already been created for this faction",
-  "money.chest.67dc3033cf203d5ccabb8f41ac397667": "The safe has been successfully created",
-  "mining.8b468f709665e520cb8c028cc6cd6484": "Crypto farm",
-  "mining.22f806f5d84b7c50dae3319d89e8a28d": "Remove the old component before installing the new one",
-  "mining.c9417d8a3841fe4e96acff80f75022fe": "Remove the old component before installing the new one",
-  "mining.954968e567588bfc4388800e40f506b7": "All slots are occupied",
-  "mining.b76efd294041925f552d1333f880237b": "All slots are occupied",
-  "mining.31fe5e64205f43686d73446bf31907c7": "All slots are occupied",
-  "mining.c15b5505cc0f0f89e813d8afd1f15f7e": "The selected item is not in your inventory",
-  "mining.f9c49beb586d37ad1cee78fd1c2f6c41": "The selected item is not suitable for installation",
-  "mining.c9c3c53024f092216572722c3f83ee06": "The slot is empty",
-  "mining.66e5735774e4999b76f3784c7982137a": "The slot is empty",
-  "mining.b87018bb7e0a2c98e05c19c5eaa53722": "The slot is empty",
-  "mining.9a6dec2dc3e3cb3bf3f434b8a6939efa": "The slot is empty",
-  "mining.e39ec9e741c9fe96eada55e24285f41d": "The slot is empty",
-  "mining.e386719f0df4421f2f8f3064eddfd937": "Not enough space in the inventory for %1%",
-  "mining.9c7c7d557c19526579637d0efa90444d": "Empty balance",
-  "mining.80aefc75c5c7399fd5f47343b745406f": " (after deducting the electricity bill %1%)",
-  "mining.2bd94ffe1adbd66fddf6b73136f0d1a9": "Do you really want to deposit %1%%2% cryptocurrencies into your crypto account?",
-  "mining.ac4983eb65b7ba1fc37792150b85a2af": "Withdraw from the mining operation",
-  "mining.51a3b1293d297b293c967258c6eb767b": "You have successfully withdrawn cryptocurrency from the farm",
-  "mining.acc0f0e048e6019654688acac2b3cd3e": "The mining farm is not yet installed",
-  "mining.96a949ab42feff46219ff96c20a76e9d": "You cannot install a mining farm",
-  "mining.2599fb3f963f6ea5f9491c8828a73ba5": "There is no further improvement",
-  "mining.8e28f0923b7f2e2b5024a7619aae8d6e": "Required $%1%",
-  "mining.fb05147d936ed73bbed3d9f17849b764": "Required %1%",
-  "mining.17972a53384f0943b86d1a186fec01f9": "Improvement of the mining operation",
-  "mining.6f7e482baf7b492e608dd77b3a92db24": "The farm has been improved",
-  "mining.1b3f1cebad23745e35d3907b49c1e543": "Information about the mining operation is not available",
-  "mining.3c3aadb7e71a2b319b50e444ae602828": "Mining farm",
-  "mining.e35a59fa51101aa56ed1aad84470d275": "Build a mining farm",
-  "mining.92fa4dafdac1bfdbf6a604e9ad53ff6f": "The mining farm is already installed",
-  "mining.b44207eb0345e623ac7a6c678b374c5d": "You cannot install a mining farm",
-  "mining.ada5b4acb74e864c3ea532d77236571b": "You already have a mining farm on another character",
-  "mining.b1028affe503095a0e4eb74c19e9e4de": "Required %1% in stock",
-  "mining.117866067a3dbc7847877772d21d116d": "The mining farm is installed",
-  "mining.076cba8f62d1527e9b7d28e8c638357c": "You do not have enough cryptocurrency",
-  "mining.e27eaa9f6d9d871b8faec02e22b9c8c9": "Sell cryptocurrency",
-  "mining.0f491bee2556cea914f224e77423e779": "Sell cryptocurrency",
-  "mining.fe245bd74bd36492a13dd8c7c5aa67d3": "Buy cryptocurrency",
-  "mining.8b2e6d67c1a5256ed1382b07ab3fddfb": "Exchange",
-  "mining.485044e9d72b728c6c4f23f2ac5c6ad8": "Buy cryptocurrency",
-  "mining.cf6d1e412d42e448a46626ee60ea3541": "Cryptocurrency exchange",
-  "mining.97a1940b070cb3f20797387fa6ba09bf": "Exchange",
-  "mining.80bd33fadb6e8236f770868b75679e5f": "Your current balance",
-  "mining.d08213a0519d9e7bd14127eb5fc66717": "Purchase rate",
   "mining.3f60a7edc9b20f68e178112822dc9095": "$%1% per unit",
   "mining.ed20b3e53fbf666ad8e7f4352a4cec11": "Selling rate",
   "mining.2f75468fc208f3a4cedab9b58799395a": "%1% per unit",
@@ -25029,7 +24708,6 @@ module.exports = {
   "inventory.bf5e6d0d784038c4c9e3c0bc403024c2": "This item cannot be discarded",
   "inventory.2926bf0a7b62ea9c33fb234aeff34738": "This item cannot be discarded",
   "inventory.820e48e644ebbfaa7e4f3397e9ac7e50": "This item cannot be discarded",
-  "inventory.f261ac1c6e8bc7502d099ec9c2343a63": "The bag contains an item from the battle pass, you must remove it first",
   "inventory.f261ac1c6e8bc7502d099ec9c2343a63": "The bag contains an item from the battle pass, you must remove it first",
   "inventory.76db246eb7946feb8fd0929b2d76d9b3": "The bag contains a donated item, you must remove it first",
   "inventory.2ba5a5cbcb053005da5ded9852ba3a12": "The item is already on the ground",
@@ -28198,463 +27876,6 @@ module.exports = {
   "interaction.dd3a8e0759d3e75475136d009ba88a82": "Get to know each other again",
   "interaction.57a434b3fe47bd37d3da9145d8cab15d": "Meet",
   "index.ae34c788d3577bbdfdda3324095d3c0f": "You must be in your own home",
-  "index.8fec577336024320178cfac7d7abdcab": "You do not have enough coins",
-  "index.7865aeb389d5a5b09ab240efe72ba90b": "You do not have enough money",
-  "index.27898533db4211c7fd03d77a1cb6eb82": "houses",
-  "index.8651e23ede4cfb326667c5911c08dbb4": "Bought the furniture - %1% in favor of %2% %3%",
-  "index.619c9ce8df8f96915a5d1e5efa0b02cb": "donate",
-  "index.7c1114aabd495c16f30df400087fea03": "gaming",
-  "index.90d3334bed582fe9bf1155fa25cce869": "You have successfully purchased new house furniture",
-  "index.a9834ed93c38e83aa733c856c453abc5": "Your interior does not support the furniture",
-  "index.e11356cbb2db74bf63f28aaa2acf5164": "You do not have a home",
-  "index.12df6ba974791aa511a074ddc984f99f": "The interior of your house does not support the furniture",
-  "index.37a3dbfb32d550068a2dec8e9a53bb17": "You do not have enough money",
-  "index.cd14a301e19e249a9a8bf675ae558734": "Furniture purchase %1%",
-  "index.419f290c549b14c711a5349c5cdbb28a": "houses",
-  "index.4bf18058349a8eebd31dbf0d128a6968": "Bought the furniture - %1% for %2%",
-  "index.b4f0d45d0229a9e6b59d557f9a042c89": "You have successfully acquired %1%",
-  "index.168c129a49244bf844fe4065b0aead35": "We must first clear the furniture out of the way",
-  "index.f7815f91a5e68a9706e48b85c1efdd0d": "Sell furniture %1%",
-  "shop.06b1526a5b20a22235c338bc4cbdf29b": "Furniture store",
-  "shop.e54dfbd645e3b328edadff8688497b3d": "Furniture store",
-  "index.162459397bbd39c6bb2fc706b4293c23": "Real estate agency",
-  "index.1dce53971c264e2b9796c7a80ec3e4af": "You do not have enough money",
-  "index.2c09122c7b18840d75511523ea8c5257": "houses",
-  "index.b698f445c6c3e62150d9a25500d7d0b4": "Bought a trailer for the house - %1%",
-  "index.cfa9f6a35eb8129d231295710486f1c3": "Free house",
-  "index.073566d7336f48289208a46ea21444e0": "Apartment block",
-  "jobSessions.782516a9cebd82755ef4377062954b64": "No seats in the session",
-  "jobSessions.e0233ac7dbcd19ba29898b4e3bfd4aee": "Wrong password",
-  "jobSessions.0999e3cf822366b56a82e998880e1cb9": "You cannot create a session at the moment",
-  "lifeInvader.47d2d35a1131f261a34d062b31644e4e": "No access",
-  "lifeInvader.fe87cb49614a573a7bd0ba5460d26bb0": "!{FC5A03}Weazel News %1% [%2%]: %3%",
-  "main.8212a0efd260f8bfe85f8cc786e0c0a2": "Uploaded by %1% fractions",
-  "main.56a4bbc9e09080d1735ee5cf221ad06b": "Changes have been saved successfully",
-  "main.b8690b141bacd160fa5b56aee8170942": "tabletFraction",
-  "main.4826e6fa3076fc778546199b94db6e98": "Changing ranks in the faction %1%",
-  "main.ed5b102af3d66366ef4f1e5befdf5777": "Too often! Can only be saved every 5 minutes",
-  "fraction.task.e3c4e43bd6f1bcbafdbd24a28450edef": "You do not have access",
-  "fraction.task.43c9147015651fbaf7f680d0c29d0990": "List of tasks",
-  "fraction.task.1ffecc4ff9439abe644754bb788a51a2": "This task is no longer available",
-  "fraction.task.eebc5ebc046b91c3cb9d0533e888fc0d": "This has already been taken by someone else",
-  "events.1d129a92b8db2d3fa205765ec2e545a5": "Unexpected error!",
-  "events.9fc022f6c702aa6c3a83375c3f535ef1": "Incorrectly entered amount",
-  "events.07578e7b705b6a076fb184bc704c9875": "Yard rent",
-  "events.645f31d6c6a18c5e07c6c3568603d1df": "Insufficient funds for rent",
-  "activityBuilder.33a7049b24143a64553084c981e8e5f7": "Find a job",
-  "activityBuilder.40d7642b17657ebd40224d4df9750acf": "Warehouse",
-  "farm.6e89a51f81717486cae389e387913c6a": "Best farmers",
-  "stats.4fedce6498420052707f0399eea93896": "user_entity_rp_name",
-  "stats.3acda877b0c5267ce04c0417310b579e": "user_entity_rp_name",
-  "stats.f7112cf4058c9036f821809dffa432b4": "user_entity_rp_name",
-  "worker.73fc4fc6ac2e6e1ba5fabf7e9262fd98": "The company does not have the money to pay your wages.",
-  "animal.05abfc6ac50c862d16a699b866d98deb": "Choose a feed",
-  "animal.18aa69220f10f97c93d59a2762983b86": "%1% (%2% pcs.)",
-  "animal.299b0163104d439f5b38695b73a020dd": "The animal is not ready",
-  "animal.e8a5296c9993dc13fc645d288e1ec13f": "Let`s use %1%",
-  "baseActivity.a70a97c173c4d647a57979b09e909c0e": "You are already working on another farm",
-  "baseActivity.f5dbe04e77668ad545dcc70b0998b901": "There are too many people working here",
-  "baseActivity.996e0ed0912854447db19e045be2e776": "You are already working on another farm",
-  "baseActivity.f6a6673b224e91962ceb925c08738748": "Yard rent",
-  "baseActivity.180d794a8215acdd762a0856b7977c97": "Insufficient funds for rent",
-  "baseActivity.bee7797baa507548f2cc6b9e9864f79f": "Worked on the farm",
-  "baseActivity.1aaa48c20f07b62d623ccb7cf5995e4a": "The yard lease has expired, your workday is over",
-  "field.64d10283e19f031211889050c93c306a": "The field is ready for planting",
-  "field.7de4f029be42cd401f0b3b914a9ff44e": "Harvest the plants",
-  "field.8566a8eb3505d4d2ef694a7f8229e6c9": "The field needs to be cultivated",
-  "greenhouse.f436d474b489b063dc8a7b6eb5c8db78": "Water the seedlings now",
-  "greenhouse.644ab4a5e8c20d5b088526326eb63960": "Harvest the plants",
-  "greenhouse.7fdac48f691d1b8e518c82f0a4d5e511": "The greenhouse is ready for planting",
-  "ui.bce51614a01996779355d66016a2d8a3": "State",
-  "ui.e6f38cdcad73c51f1ae2ebaab3f96d25": "State",
-  "field.4af12d943a3c26c4b03e7be748b02981": "Select seeds for sowing",
-  "field.07f03debd83dfe763de32b4c38d4d97c": "%1% (%2% pcs.)",
-  "field.a24c74508122468ab23a08f7c57d21b6": "Planting %1%",
-  "greenhouse.1269859f71620edf5107574105c7a81e": "Select seeds for sowing",
-  "greenhouse.5aef79622abcd0629f2714f8efc7cd1c": "%1% (%2% pcs.)",
-  "greenhouse.797132b322d514d1dcc2edfdc75eb73d": "Planting %1%",
-  "admin_menu.5c67face151977f22be49bdbe4a3f3d8": "Family system",
-  "admin_menu.6640845a7ff43624ac8d6673b5cbacce": "Select a vehicle for the cargo (if available)",
-  "admin_menu.e696217530967e3fb91759e049e0af2e": "Receive the shipment personally (if possible)",
-  "admin_menu.fd74f2b1d6ee284fe9b548f170342136": "Create family GUI",
-  "admin_menu.667ac1c81d8dfd1328af320c8a6ae7f7": "Forced to take up the fight for the cargo",
-  "admin_menu.0acbc077ab838c2b7339de60d667e051": "Forced to start preparations for the Battle of the Bulge",
-  "admin_menu.304d2ebe582ca5f2b180492b2b50564c": "Started",
-  "admin_menu.043116668860f7c6463bc50ced71436b": "Failed to start: %1%",
-  "admin_menu.e5f90ea3ad3a53c5f4f325d4adc183b3": "End all cargo fights forcibly",
-  "admin_menu.c13dea4bba8c367b6f42cdbeaaf6aeec": "Done",
-  "admin_menu.aebb98950c3befec8a0eed4db62c00f7": "Change your family",
-  "admin_menu.a65aebbe22dc2413b6f326c0336b2b64": "Select a family",
-  "admin_menu.df4e67d3c1214dea8b618f05cc85f2ce": "You have left your family",
-  "admin_menu.a684c91253e0d7ccf4f142f939135c8c": "You have changed your family: %1%",
-  "admin_menu.ba9657bb2b467925c9820ea077bd9a53": "Change your rank in the family (if possible)",
-  "admin_menu.d10efe8a65503beee8d43e48404e8875": "Select a rank",
-  "admin_menu.657d236e0717efb5307469b2697f54f4": "You have changed your rank in the family: %1%",
-  "admin_menu.9c36b4308ba4d6291afdd69bfbe16c9b": "View/change information about your family",
-  "admin_menu.da2783b1f50f601823addf9fe9516241": "Family system",
-  "admin_menu.03be20efb161809e682bc321591f3c44": "Family ID",
-  "admin_menu.21964bf41c6eca7414c691cb181df3da": "Number of family members",
-  "admin_menu.6d1731c0d64d062571ac9a346621f5f6": "Total: %1%",
-  "admin_menu.3388407b7937de509150931bafebfb5f": "Online: %1%",
-  "admin_menu.eb828c9dd87b43d136547e95a2e3e27e": "Title",
-  "admin_menu.0174b37a9a462d15920e3eb2f82d8a87": "Enter a new name",
-  "admin_menu.c7306576cdfb9a634c1aac1056b237a9": "The name must contain at least 3 characters",
-  "admin_menu.f2338f6dc91f5017e60890044ffa864b": "The name contains unnecessary characters",
-  "admin_menu.59290e3046405ce8e8132e65d78f3ac3": "There is already a family with this name",
-  "admin_menu.21592652a287167540b478d050176648": "Number of points",
-  "admin_menu.783a3992f90328ad23475f7320cc5f3b": "Enter the number of points",
-  "admin_menu.99a9b94d61dd1c5e8114a55833f30fc2": "The amount cannot be less than 0",
-  "admin_menu.49f5eb9358816096a5b74e5d1ca42e55": "Set the number of points %1% family %2%",
-  "admin_menu.900d9e70dea2ba9115ea6d1f16a2f890": "Number of points in the season",
-  "admin_menu.2e667f4285df7feacb20ec1395f6542d": "Enter the number of points",
-  "admin_menu.d7e778fd387be8ab3cbb4d5345e7f130": "The amount cannot be less than 0",
-  "admin_menu.4d4cc5cd49a7976cdb687c605dbf0a34": "Set the number of season points %1% family %2%",
-  "admin_menu.15ca6b5c4be7ef534b8dac8774abe5e3": "Amount of cargo",
-  "admin_menu.ca76a877c6746b3b192f3ef44c806b11": "Enter the amount of cargo",
-  "admin_menu.dae0fec99ecc5d2bc2fd325cc6b4825e": "The amount cannot be less than 0",
-  "admin_menu.c95f9808c401e43a2f20d3b87b764228": "Changed the amount of cargo from %1% to %2% | %3%",
-  "admin_menu.d68adb9cce1a8d218175de88777cf7e0": "Family level",
-  "admin_menu.47768fa3de5044c8f5e5bb19300e7e6a": "Enter the family level",
-  "admin_menu.312eaf85f2456806298977c9291c8ab2": "The amount cannot be less than 0",
-  "admin_menu.27c0dd09fd6e10729bdf268068d50133": "Changed the level of the family from %1% to %2% | %3%",
-  "admin_menu.520299beb4426c4c63c3a9fba9d9ce1d": "Competition wins",
-  "admin_menu.70224eaf4eb11a1b1a1a91f621582814": "Enter the number of competition wins",
-  "admin_menu.f6bbeca9a48a93ae14d7b74c5f72ed82": "The amount cannot be less than 0",
-  "admin_menu.deb3a68419e2a1e4fd9f5f1756112819": "~r~Replace available contracts",
-  "admin_menu.d653eeeae7004660d21e226277506ec7": "Successful",
-  "admin_menu.fce8b98359195583be8a6354e222b8c6": "Amount of money",
-  "admin_menu.57ae2cbe204961790954a1e4fd9de7dd": "Enter the amount of money",
-  "admin_menu.4451c8b9858a03fd2816effe80da5791": "The amount cannot be less than 0",
-  "admin_menu.e929cc900e4dd26db63c7d166ff0f3a7": "Changed the amount of family money from %1% to %2%  | %3%",
-  "admin_menu.82886dc8b2dff24c0f82db5b0876ef20": "Donation amount",
-  "admin_menu.5a1d516fe6b9123dd1304b84acc4a806": "Enter the donation amount",
-  "admin_menu.d33abdaf69e3463bcfb3137b9da0f0c6": "The amount cannot be less than 0",
-  "admin_menu.2ca3f486e55e2124de27cffee90236b6": "Changed the amount of family donation from %1% to %2%  | %3%",
-  "admin_menu.4014fffdab1ce2fed2ce0ce4b67b1dc0": "House",
-  "admin_menu.ba7228ceb5f441dc24f214a806b8ca80": "Absent",
-  "admin_menu.4e98cbb4e0de5fdbd73a9242bfd41a69": "~r~Family cars",
-  "admin_menu.b850fb29b4569be2b1ac3a48b9710a01": "~r~The family has no cars",
-  "admin_menu.0dd3e8e16b282661005627aba3ca7a7b": "Family vehicles",
-  "admin_menu.59ac8e9a256a383131bb142eb75c8460": "Family vehicles %1%",
-  "admin_menu.271318ba3873464c93951eed1793c8b8": "Yes",
-  "admin_menu.34decba36d80b2bb1d43506240569e36": "No",
-  "admin_menu.e6a7685b77e4fadbda485c493c33d757": "Actions via TC",
-  "admin_menu.d24f308a42259289025793c746219977": "Respawn",
-  "admin_menu.370e90bb6cea4aec4c8e0b6636750507": "Teleport the TC to me",
-  "admin_menu.034710c1f5877dee42551024fdcdddef": "Teleport to TC",
-  "admin_menu.2dfb38b0b0d7ce3905f4e15f90128a8e": "Teleport to a parking lot",
-  "admin_menu.14f17b970b97e68dc95aab850f96be8f": "~r~Delete car",
-  "admin_menu.b55573ee56344267f4bc41c7a3183615": "It is done",
-  "admin_menu.5b74dde0f2fb1d9df30d84d120676578": "Join the family",
-  "admin_menu.8ef1abe5747f83bfe6b325df17a540ba": "You changed your family: %1%",
-  "admin_menu.3f59f57820b92dbbadf7ffa32673dca7": "Leave the family",
-  "create.183b82ada1e8a1df8d9bb808aa697454": "Create a family",
-  "create.0780b8acb500e9ecbe7b6e27d36e2193": "You cannot create a family because you are in another family.",
-  "create.016b20fcf611bc2c5bf3365ce9c81842": "Could not create a family with the chosen name.",
-  "create.d472f4e8087c2cee57645f2ba8704e2d": "There is already a family with this name",
-  "create.7f6951a86177f2e2ba47646bcaed062e": "You do not have enough money",
-  "create.5acf928ca06bfb536148816846034097": "Create a family",
-  "create.bcd0b0e71b5a5f56bc2d9ea61bab1616": "Either you entered the wrong PIN code or you do not have your bank card with you",
-  "create.33d15a1ac795503dd919e5b8af40bc25": "[Families] Attempt to use a non-existent payment method",
-  "create.9c16f6ee14ab6cd21edfe4a980628533": "Congratulations! You have created a family",
-  "create.3790d707bd228caa20d3ff7946dbe1d2": "[ERROR] Family creation error: %1%",
-  "create.7a8f29f922ff320384ff61c2a6d06a76": "Could not create a family. Contact the server administration.",
-  "create.0b4678b6207ea7b8b94c5c09c5c712ca": "Create a family",
-  "create.bbc49cd3e13c60015aa44d5ccd1239cf": "Create a family",
-  "family.27dda7d8b4ec6c9a496e2a92f4891c8c": "Uploaded by %1% families",
-  "family.05698ecf5ce30f8f2d551a6fa667ed5c": "Family contract fulfillment",
-  "family.9cc145df2d93a8a280c5092db8456cb5": "Family contract fulfillment",
-  "family.dcc9160dd6aded33f64de3692e43081d": "Only a player who has reached level 2 can replenish the family account",
-  "family.7ebe8a7ced5915eac55656b8a82ac8d3": "Funds for the family account",
-  "family.b606a0f95e6fbb5ed73da22d4edd0203": "Family #%1%",
-  "family.793e7f5c29bf5e4f0f5bdf5f466939fb": "You have replenished %1% family on ${\n type ? `$${count}` : `${count} coins`\n }",
-  "family.e0203f8b0b44891f9e0506c42d1458c2": "Account replenishment",
-  "family.bd90dd99cbefdeca11ff159fecae4d11": "Coin replenishment",
-  "family.90753f5c58ebc9f06207342c1171bb42": "You do not have the authority to exclude a family member",
-  "family.207b4d2cedb34a207c823ec235604957": "You excluded a player from the family %1%",
-  "family.96ec37c603dfe63bcff09cb0d356b31b": "The selected player is not in the family",
-  "family.20f7fe615d424d6c80ae5c3a245d53fc": "The selected player is not in the family",
-  "family.f8145d4317c831fefb2daa292159ebae": "The family must not have any properties (vehicles, real estate) that need to be removed",
-  "family.af4af61309bbd823d3ec87bae33c60ab": "To remove a family, there must be no other members in the family besides you",
-  "family.f5b6a8991d2b6a3885de94e31c850e66": "Remaining balance on the family account upon exit",
-  "family.02d20d5b858eddea6a676f1ebdd7e723": "You have removed the family %1%",
-  "family.e8c1cc7bd5fc3bb3788e0ac45de3e372": "You have left your family",
-  "family.53c78bc6f0a766d69eb0f8515ae4fa15": "You do not have the authority to change a family member`s rank",
-  "family.d227454ff04230ac4e1a2517fa4a7071": "You have changed a family member`s rank %1% to %2%",
-  "family.e421a8c1379dc126d2e7886a2440928f": "The selected player is not in the family",
-  "family.9099c02f6e1610c3e67d9311f59d7e2b": "The selected player is not in the family",
-  "family.4342bcc4214724ccf41b7fa26265d4d1": "You do not have the authority to upgrade your family",
-  "family.d315e1350b26d6372903946fa5c9ec7d": "Your family is at the maximum level",
-  "family.1332ea19169cac50380909d84c3da6ae": "Your family has not met the requirements for an upgrade",
-  "family.52a64d3005b41813eac4f17c4d37ea90": "Raising the level of the family",
-  "family.549d136e3211a20ccdbe93e7affdac95": "The family level has been raised",
-  "family.1dc79cf5c35fceac4be4fff46734295e": "Family chat %1%",
-  "family.4cde7eb77266fb555a2393fa323ed0d8": "addPoints (withSeason = %1%)",
-  "family.a2c6b4f47af634245b8223f957b756f7": "The family`s seasonal points have been reset by the administrator",
-  "family.e85cfa30e19d0be9dbe5423c70c0f564": "The family`s season points have been reset and a new season has begun",
-  "family.985e7d6257dedc4f266ee1eeec47a5a1": "Withdrawal of funds",
-  "family.0fea5f25d1c90242ae1504356c961899": "Rebalancing",
-  "family.aed2ce0257e9c458447ae317576716b4": "Withdrawing coins",
-  "family.2245ac042a9f4afb98a9cfe6a734c0c0": "Coin replenishment",
-  "family.c4cad64240c411384e9bc249f0083b97": "Invoice",
-  "family.2cf1be0743eaaddde028ab9c9d66af65": "Donation account",
-  "family.18e63335d61dd790934a520ad6eea757": "%1% coins",
-  "family.babfb97add54bf6c2d76566432e2aa24": "%1% removed you from the family",
-  "family.dbf2c9a9db0d0d4252f1212ba053b691": "%1% changed your rank in the family to %2%",
-  "index.b2757a6e8f0121f1b39992e7f7e64d1b": "!{00FF00} %1% %2%: %3%",
-  "index.ea10683713bbdfed086a97808e39a3d0": "!{00FF00} %1% %2%: (( %3% ))",
-  "index.1cebc5c33a8a6935734d7bdd31a5c5c4": "You have successfully changed your biography",
-  "index.9ea9de5d59a713bb37edcb8a38f5c065": "You do not have access to edit your bio",
-  "index.56b619d9b342ec69713986b11a70449b": "Only the owner of the family can purchase improvements",
-  "index.f7f549c143c03de0823165f61d85c6bc": "You have already reached the maximum value for this improvement",
-  "index.237a1748229349bd9461657ed7ba63fd": "Enter a new family name:",
-  "index.d86ad53d25f5760e4fbf44d002198be2": "Failed to change the family name. Invalid characters found.",
-  "index.a005b4b98d66ac8ccd6abc1326fac494": "There is already a family with this name",
-  "index.76a3b8fa8cdb8dde1099c3d5c122a7ed": "The family account does not have enough coins to change the name",
-  "index.ad4a218d78a7ec23b1358b8d5d1dd7fb": "Change family name",
-  "index.eb5b48602a3d4a201fd0fc03fd041250": "You have changed your family name. The family account was charged %1% coins",
-  "index.6a157be517c4d6fa9d3a11193f3ec921": "There is not enough money in the family account to purchase the upgrade",
-  "index.f2e76402f5c4f98ab8524bb9e451823d": "Purchase an upgrade",
-  "index.bf3ff8f785eec8bedc184cdad732e3c9": "You have purchased an improvement for your family. The family account was charged $%1%",
-  "index.c2f820431ca6f38f6e4686e6e1848dba": "The family account does not have enough coins to purchase the upgrade",
-  "index.f28f51e6d4bd66baccaa7ccccaae9f14": "Purchase an upgrade",
-  "index.11d8974a4b5cbd1624263c821ab411df": "You have purchased an improvement for your family. The family account was charged %1% coins",
-  "index.22a51ca64bfd071546630b77e8531ff6": "The rank name contains invalid characters",
-  "index.217ed8d96242a204b35269f69c086b2e": "A rank with this name already exists",
-  "index.f426f639ae74a3492df6be832e071ed6": "New rank",
-  "index.d591445604443c877318bd8ee72b8fce": "You have terminated your contract. New contracts may not be immediately available",
-  "index.1a0c3ec16964e4cf23e9f9a914958413": "You have changed the minimum rank for vehicle use from %1% to %2%",
-  "areaLeaving.74707ea221d0bc5b126cd2cf6a728264": "The mission was successfully completed: You left the area. All loot is in your inventory, you can sell it on the black market.",
-  "areaLeaving.0b2e14f33bfaa9fbea835161cf5cd2ac": "Robbery mission failed.",
-  "config.ad61d385a70ad8fa8d89f26b27f560a7": "Searching the clothes",
-  "config.75ac9ae00463a5711b076d1ace047cc9": "Checking the closet",
-  "config.24d33c208413fbbcbfe5af3b65b62686": "Looking for weed",
-  "config.fe39c81ed55e91a2228e56e2677af427": "Shaking out the bags",
-  "config.0f93de486b7632a55c9e7716536475bc": "A thief with a track record",
-  "cracking.d0f2533c5ff40843e15d30a463840108": "You do not have the necessary lockpicks to break this door.",
-  "cracking.c808ed47df46d10e5dec6387ff0cf2bd": "Hacking failed, you can try again",
-  "cracking.d99eaae59a8c50009dfc378a7274ab2a": "You successfully picked the lock, but while you got the lockpick, the lock was broken",
-  "cracking.22634d338f054129aa44f4500c163725": "We received a report of a house break-in. We have it on the map",
-  "cracking.3d0ce83486b4aef519656e47651279b8": "Trespassing",
-  "robbering.6685d187b1f5b777eb4b05340522e346": "An unexpected error occurred. Contact the administration",
-  "robbering.b4ccdd45d989eed6b8f165b1a4130241": "Everything has been searched, let`s get out of here.",
-  "robbering.254cd6289c9a0f8e9e7118e7ac5e4503": "You found %1% pcs. %2%",
-  "starting.a30237804ca046a3f08af3f57a5991fa": "An experienced thief",
-  "starting.21a3951de4498fc7f3ad0972b76efa3b": "Not available for you",
-  "starting.dc2b9014bc59a0e198b6e504e7a98c9b": "Breaking into a house",
-  "starting.65095a2dda628a345848cf12e8c8d700": "Let`s go",
-  "starting.040bd59c366cfb6401d9d997af82282e": "You have not yet robbed the last house",
-  "starting.d13407332a6139efade93fa9d49a6497": "You can take on a new task in %1% minutes",
-  "starting.2e5dc3690cac1c5e30f14b8f80309700": "You need a bag to start the robbery",
-  "starting.373a875636ae8a68450f8e9060b8328b": "Go to the house marked on the map",
-  "adminPanel.2d59fcb1e27cd2aa69cd30946d46cfd4": "New Year`s Eve Management",
-  "adminPanel.cd789939fc885c6c46c4fe978f204b25": "Enable/Disable gift distribution",
-  "adminPanel.3821dfa38c1d1404699e2ffa426d1de2": "~g~On.",
-  "adminPanel.adc7fa9951f870c084941db3a45585ab": "~r~Off.",
-  "greeting.aa5b266c1158842dccaa515171ab0cb9": "!{%1%} We wish you a Happy New Year %2%! With love, ONYX RolePlay Team.",
-  "greeting.fdbda2b8c9dc1a21973652558ed84b26": "!{%1%} We wish you a Happy New Year %2%! Best regards, ONYX RolePlay Team.",
-  "greeting.4ed4420eb02ca60592d29c6dcb9711f6": "!{%1%} We wish you a Happy New Year %2%! With love, ONYX RolePlay Team.",
-  "index.a7c878b3d0aqsdwbaf84f8c8d148d54f": "Unfortunately, there are no gifts left for you",
-  "index.a7c878b3d0a6e2ebaf84f8c8d148d54f": "Get a gift",
-  "index.a805e40b6875c116c2cb66b0112b32b3": "Item not in your inventory",
-  "index.811a141ee886fd24fec52fed30307203": "Input error",
-  "index.a133427c0019a08f6b829bd3d58fc60e": "Cannot send gift to yourself",
-  "index.cd3969916089bcd07a2cdc628b887697": "The gift has been sent and will be delivered on January 1",
-  "index.5cba9f9084763c9a007ec72f09214862": "Gift from %1%",
-  "index.49854bec56c835936ff884aceb69ce6d": "[NEW-YEAR-QUESTS]:: Error on NPC_INTERACT_HOOK %1% %2%: %3%",
-  "lollipopsReward.fe4a24e59723f803726c7ace3799609f": "Received lollipops for the quest in the amount of - %1%",
-  "third.quest.dialogs.f834eda3dd3e403c4ca463df2e675242": "I eat all this, I have no choice.",
-  "third.quest.dialogs.60c388e484ff8f6e2c79d3400dd7d121": "Hey, are you some kind of rapper?",
-  "third.quest.dialogs.be33973a56f52f3ef52f63a501b25eea": "Well, kind of. Oh, okay. I`m tired of this rap game. I`m going to hibernate for 6 years.",
-  "third.quest.dialogs.d3018b6439d1c93f7f5cff56b725af60": "Hey, what about my lollipops?",
-  "third.quest.dialogs.454fa43fb894ef1c68eef07656d802c7": "Do you like sweets, don`t you?",
-  "third.quest.dialogs.f24f2357dd8788fbd01944522eb5862d": "Maybe that`s enough, I understand that you most likely opened that package. But maybe it`s worth coming up with something adequate here. Yes, yes, right in this dialogue.",
-  "third.quest.dialogs.b50aa04a0d3b02ad9985cd10748884e3": "Okay, listen up. When something is said behind your back, it means you are ahead.",
-  "third.quest.dialogs.ee7b7c72f98c14fe92ce3682b553c3f2": "In fact, listen.",
-  "third.quest.dialogs.5aa318880f886021ba20d07bf67aa513": "Okay, it`s time to give you a task.",
-  "third.quest.dialogs.ecd8843ff33b190c044a2c53a4b41c40": "So, you need to understand what word I came up with.",
-  "third.quest.dialogs.b5e8daa4ccb47ab974f3ecc562fd3613": "Are you kidding?",
-  "third.quest.dialogs.63cf3551061d87d929aef7b6819a6bab": "Listen carefully.",
-  "third.quest.dialogs.d73ab9f5733b4399089a7bddf82662d8": "I`m not a director, bro, I`m a boss.",
-  "third.quest.dialogs.43e2f2776f132b92af1b3944973a688e": "They said this word, but after the opening of the center, the demand only grew.",
-  "third.quest.dialogs.e831d2299dcc9f4d189748301dab5497": "I can read endlessly - the inverted eight.",
-  "third.quest.dialogs.d962b5d0a59bfabc66baff4c40e40a55": "But a long dachshund on the banner is kind of a spoiler.",
-  "third.quest.dialogs.b4aecc493c8bc4a5488a88e1fb1f7460": "A spoiler is kind of a hint?",
-  "third.quest.dialogs.0353a103c729b91fbb39f7085f619711": "Well yes. What did you think?",
-  "third.quest.dialogs.5f6ff7767aca0e3105ddc119c7281cd3": "Okay, I`ll go look.",
-  "third.quest.dialogs.9ed20f0e88ff761988a844c7a1c0af95": "Wait! You need to say this word to my friend at the post office.",
-  "third.quest.dialogs.343feb1353baf6f3103642fbf3001ca4": "I understand, I will go and search.",
-  "third.quest.dialogs.e44ad83530962111492aa301122fa83d": "Well, how is it?",
-  "third.quest.dialogs.ee887b85fa0955e812a575df37c18d38": "The one who came up with such a task is either obsessed with music or just decided to mock.",
-  "third.quest.dialogs.fe3f2ebfa94326fd3e4d5d2c8f9c86b8": "I`m sure you got the answer.",
-  "third.quest.dialogs.d2a7fc5da3cf42a17d0a5a17d29b2971": "Well, maybe, everything is possible.",
-  "third.quest.dialogs.ecfee8d456e9bff102b73bcf732a64d4": "Okay, enough of logical puzzles.",
-  "third.quest.dialogs.c74b72534e200b613fdd669aefcd4a66": "See you later",
-  "sixth.quest.dialogs.457f5a8b3afd75d16b723ce223f87e82": "Hey, New Year is coming soon. Hooray! Hooray!",
-  "sixth.quest.dialogs.85e3f3cb7499609dd52d60ef206c96f7": "Yes, very soon I will be sleeping in a salad.",
-  "sixth.quest.dialogs.2e47da307a310b7ea007250cba36b77e": "Don`t make things up, a maximum of a glass of children`s champagne for the New Year.",
-  "sixth.quest.dialogs.5fd41b14430ea6d1065fe86e967de3ce": "Okay, agreed. Sounds bad.",
-  "sixth.quest.dialogs.f03d855f9ab64dddf1055ee89b0c6888": "Listen, you`ve probably never seen real beauty.",
-  "sixth.quest.dialogs.b77f58f9d36060b30e2ef111eb41ca0b": "Well, sometimes. Sometimes there are sad moments before the holidays.",
-  "sixth.quest.dialogs.c100e7ff9efbb29e0fc741711879b541": "There is nothing wrong with that. We all sometimes catch such sad moments in our lives.",
-  "sixth.quest.dialogs.2df10b113485168a7cd9e8517075f0ce": "So what? Now what?",
-  "sixth.quest.dialogs.acbbd2abbc329499c75c4e5917462eaa": "Nothing, exactly nothing. New Year should be spent in a good and cozy environment. It can be friends or family. Then no problems can reach you.",
-  "sixth.quest.dialogs.d67c24b130b3327bc1e9bc0ea37d39d6": "Okay, maybe you`re right.",
-  "sixth.quest.dialogs.9e75ac488655d75b16a7fa1b36ee0ab2": "Of course I am right. Understand, millions come and go, happiness is not in them. The most important thing in the world will always be your loved ones, no matter if they are near or far.",
-  "sixth.quest.dialogs.f1a2d35cd33ea0e5f9ee316e0bc792ba": "You can never turn away from family, even if they have turned away from you.",
-  "sixth.quest.dialogs.c2a4ea7cb7cb451edd986eeceda26d2e": "Okay, let me help you understand what real beauty is. Go to my friend, she loves to meditate.",
-  "sixth.quest.dialogs.6f55967dee2a7a1619f8f3b6fb0c4de9": "Okay.",
-  "sixth.quest.dialogs.b53e77543ef711485a8986079196be9d": "*Closes eyes, makes strange noises*",
-  "sixth.quest.dialogs.9d2ea683f2680dd1bc9c43dfe33e824b": "Where did you come from?",
-  "sixth.quest.dialogs.4c50ca54b99ba723b4558658e7e8f3d6": "Cool shorts, former Levis jeans. Simple makeup.",
-  "sixth.quest.dialogs.ab76daa2f4cb659ae755636e04603e3c": "The flakes fly up, there is magic and light everywhere.",
-  "sixth.quest.dialogs.a620fee2de9f5778667b29d45945f715": "What`s up, are you alone here? Hi, let`s go to the Planet Parade. I will give you a warm scarf, it`s cold there in space.",
-  "sixth.quest.dialogs.d2c0bb829b004f20494f882e8fb17f09": "And we meet the dawn, wrapped in clouds.",
-  "sixth.quest.dialogs.e41e73be6b735bd4cb5ffe664e1ed8d2": "Cool track, right?",
-  "sixth.quest.dialogs.7dc4e0825cdff9486cdcb0bd26db3fe4": "I agree with you, what brings you here?",
-  "sixth.quest.dialogs.d2e54b142027f2bf6b962c14a362d24d": "I`m here from Santa, he wanted to show me what beauty means.",
-  "sixth.quest.dialogs.437b052c6c78713d73d741252b5434f7": "Beauty is not what surrounds us, but what is inside us.",
-  "sixth.quest.dialogs.ac2ba6ee083c583104e35be8c384ded5": "In fact, it is.",
-  "sixth.quest.dialogs.e4c12a8e48ba4862af8e38edd71f2937": "Many people do not know how to appreciate a person for their actions or for their inner world.",
-  "sixth.quest.dialogs.d3059bdc7227da5b203089b8daf0cdc6": "Most often, everyone looks at appearance, but this is only an addition to true beauty.",
-  "sixth.quest.dialogs.54b4a49c5e34f0ff422ab805fe09b3e0": "Yes, you know everything, there is one way to consolidate your thoughts in your mind. Go to the ledge and try to reconnect with nature.",
-  "sixth.quest.dialogs.177f34254c3f9f49960cd2776ef0c587": "I will try.",
-  "sixth.quest.dialogs.6ae66e00c87083c58c05b1dd2dfd312e": "Well, how is it? Did it work out?",
-  "sixth.quest.dialogs.7131f1db140c3dba487a260ed7978804": "Yes, maybe something has changed in me. I still don`t know what exactly.",
-  "sixth.quest.dialogs.45c20bc5656b54172687b17784bd2983": "It`s okay, now it`s time for you to do some real work.",
-  "sixth.quest.dialogs.6031ed16d737fc3730a05b0cb3dc96c3": "And what?",
-  "sixth.quest.dialogs.2f693dddc837fb7ebb1836bf47c641cf": "You need to hunt boars.",
-  "sixth.quest.dialogs.30d9570f43398bb9b4bb650b89a2898c": "These boars again.",
-  "sixth.quest.dialogs.9e881b779d71d557c55e26dbb1ff0e6d": "Ahem.. Yes, I had to come up with something new, so Ariel gives this task.",
-  "sixth.quest.dialogs.835d389d81cd8eedda3f21e87e0020bb": "Okay, I`ll go.",
-  "sixth.quest.dialogs.d540a061a14c14d8f94f1872ef3a7f3e": "Well, how did it go?",
-  "sixth.quest.dialogs.6be40b5e38efb32a9d8d70cb647473ed": "Of course, the boars could not escape from me.",
-  "sixth.quest.dialogs.8b7e5735ace44adf6aa51e71ac13245e": "Great, that`s all in general. Return to Santa, he has a task for you.",
-  "sixth.quest.dialogs.2981a714b2298da0cf4ac2c9f1589975": "Okay.",
-  "sixth.quest.dialogs.8ed7b36fde731b204678d13fe5d92151": "*Pretends to be busy*",
-  "sixth.quest.dialogs.a29b8678c201763dc6c3bdf0927383a8": "Hi, how are you?",
-  "sixth.quest.dialogs.fc8abb0dbd2d654f6d9703e27ae00115": "Ho-ho, I`ve been waiting for you. Tell me, how is Ariel?",
-  "sixth.quest.dialogs.fe494f5cc4359a11a4be0d6ab1d27b10": "She`s fine, she helped me a little. I looked at the beautiful views of our state.",
-  "sixth.quest.dialogs.d118d0e7c39306207645713aad804498": "That`s very good, you need to do something for me. Soon they will exchange sweets for cool prizes, we need to prepare.",
-  "sixth.quest.dialogs.37dfe70682d4c8b7c9819c820d8f17b2": "What do I need to do?",
-  "sixth.quest.dialogs.958a40cc2f0f36c5997f66e2ea6488b3": "You need to establish transport routes in the city.",
-  "sixth.quest.dialogs.b8eb1bdc156b0fc126c8ca89bf3cb48b": "Bus driver?",
-  "sixth.quest.dialogs.81519774fad4eedf5b98a5df46f4c8ee": "Exactly",
-  "sixth.quest.dialogs.50d29c229d51457a5fe4e8e26b6e731b": "Okay, I got it.",
-  "sixth.quest.dialogs.fb11728d31dac718dcb54bab9a6585ae": "*Draws a picture on a small piece of paper*",
-  "sixth.quest.dialogs.121ee86359eb724dcf24512b8e04e1b0": "Phew... it was difficult.",
-  "sixth.quest.dialogs.c158825b655e743d3c8f6098e0cf08d7": "Well, listen, I don`t think it was ever easy to work.",
-  "sixth.quest.dialogs.10078b0c7e510ce03132863eb13083c0": "In fact.",
-  "sixth.quest.dialogs.b4069b463097af2148daa85fde44b3e7": "Now there is one last task for you. You will need to guess the last word.",
-  "sixth.quest.dialogs.a0b84253f9c1836975ab5651459439ac": "Again your riddles.",
-  "sixth.quest.dialogs.e8acbc277ce2af6a02a0401d46d02715": "Listen carefully. There is a park opposite this building, almost no one walks there. There is also a large parking lot.",
-  "sixth.quest.dialogs.5bd036aca9940f89b80aecbdfd06eb41": "In winter, on bare rubber, you can drift. You have already been there in the last quest.",
-  "sixth.quest.dialogs.19cd4ac4d58d1e3648bb28f3d9e95f3c": "The building is used for observing and monitoring various objects and phenomena on Earth and in space.",
-  "sixth.quest.dialogs.f5f0aea8bbcfd774335d1b2914964752": "Your task is to tell my friend the first word in the name of this building.",
-  "sixth.quest.dialogs.dc96f144ea61ad460b0e732c7b35fb00": "Okay, I got it.",
-  "sixth.quest.dialogs.2cc3e405754700ff70a2b1878b872114": "Well, how did it go?",
-  "sixth.quest.dialogs.83d19a04a8f9c5a60b901acc3a14fd01": "What do you think?",
-  "sixth.quest.dialogs.d77ada32ca9d49c371156a95a43fa121": "Of course it worked out.",
-  "sixth.quest.dialogs.cd91ffa8076f9c64cb9cb6a505515fa1": "Okay, is there anything else for me?",
-  "sixth.quest.dialogs.0486ad9574be1a503553b2df368da60f": "No, that`s all.",
-  "sixth.quest.dialogs.72eea6fec18fc07711f89caee6ffbd5f": "The story ends?",
-  "sixth.quest.dialogs.d9cf9a8bb44c2a2ba2b292de9a9fa2ef": "Everything ends sometime. From the whole Onyx RolePlay team, I would like to congratulate you on the upcoming New Year. Thank you for going through all this.",
-  "sixth.quest.dialogs.5d04e896300bb2c633e3980783d3faee": "May the Year of the Tiger 2022 bring you everything you`ve been dreaming of for a long time! We wish you a fabulous happy life and success in all your endeavors and endeavors!",
-  "sixth.quest.dialogs.007ae861b5ad596eb1b30512ba87e665": "May the New Year`s miracle knock on your door and bring you a sea of ​​joy, positivity, and kindness! Surround yourself only with good people, appreciate every moment of life and fill it with everything that gives you pleasure!",
-  "sixth.quest.dialogs.16de114e9c72fd81405a5fe1c9f53aa8": "Thanks for these quests.",
-  "sixth.quest.dialogs.5f9b746e710cd7db3ac92090aceaa1c1": "Quests are not very good, but everything is top-notch.",
-  "sixth.quest.dialogs.9b9c6425448fdd39d52da8c8fd085796": "And we would also like to congratulate you on the New Year. Thank you!",
-  "sixth.quest.af9c16a75204ef36624bfcfe12d44695": "Reunite with nature",
-  "second.quest.dialogs.40a6a48e558f7fd4912bcb525674cb30": "*With a magazine in hand*",
-  "second.quest.dialogs.461025e60ab350eff06a68ca84e74762": "Damn, Playboy magazine. All naked, makes me sick to watch.",
-  "second.quest.dialogs.837e49ff739be308deb6a30deded6318": "Stop looking at girls, you told me to come up.",
-  "second.quest.dialogs.60d2aa704862f329f14078a9cdbc3fe7": "It seems like I should give you a cool task, but...",
-  "second.quest.dialogs.bec3b2e275bca39a02c3f1bd727b8357": "But?",
-  "second.quest.dialogs.1d2dbb4f9209d05920bc37917f4644fe": "New Year exists to get away from all this toxicity.",
-  "second.quest.dialogs.b6d124b3f5a76f84f670e9f7c87dc57e": "New Year is the time when the most cherished dreams come true.",
-  "second.quest.dialogs.09580ef76b803b1474a4a672a2bd59d9": "What are you getting at, man.",
-  "second.quest.dialogs.72031ef87a68d39c36162ab0edfa0ea0": "To the fact that you need to learn to communicate with people.",
-  "second.quest.dialogs.898d82e75e8955ac1fff82a29c4f5dca": "I interact every day, in revs in the ghetto.",
-  "second.quest.dialogs.473b667a468b2045898584d738a1ac2b": "No, you didn`t understand. Do you know such a herbaceous plant as a banana?",
-  "second.quest.dialogs.a451c948107ed4ac31a84bb9a7c4cc9f": "Well, yes, of course.",
-  "second.quest.dialogs.2f0444c18775bea54e1fcb979d548a75": "Let the banana be your assistant in the first contact with people.",
-  "second.quest.dialogs.cf64a4c8d3f4ee1de8db7c1cfbf72d83": "Okay, what should I do with it?",
-  "second.quest.dialogs.dc314d28768f95474243be8601433c6e": "Well, listen, you need to make an exchange with any inhabitant of this planet.",
-  "second.quest.dialogs.3a9754b6090762c42dc543e5802b91c8": "Just give him a banana without taking anything in return and of course, say nice words.",
-  "second.quest.dialogs.37e24bacab7ee0b6001378cb47fa2853": "This is, of course, a strange task, but okay.",
-  "second.quest.dialogs.3312486356ea45060476769b2c632079": "Grrh… *shivering from the cold*",
-  "second.quest.dialogs.31ee8ef3894a120f21cda8f645fcf92c": "Phew… it was difficult, finding a common language turned out to be more difficult than I thought.",
-  "second.quest.dialogs.24164ea28eae3ba0ed6bc8bd15cdf67b": "Hey, why are you freezing here, I did what you asked. It turned out to be quite simple.",
-  "second.quest.dialogs.67ada53688b8434d20de6416b4479e8e": "N-n-no and y-y-you w-w-what did you think.",
-  "second.quest.dialogs.ac676059b384ba043e24fa3d6d79b8fb": "Not everything is so simple in our l-life.",
-  "second.quest.dialogs.c37f5d4d3aa67930ee0dba5271178e50": "Listen, we need to do something for me. I`m very cold.",
-  "second.quest.dialogs.9bdf55cb4579b64745b1220afdfef291": "There my friend grows feijoa, but I have never tried it. Can you bring it to me?",
-  "second.quest.dialogs.4bda138e706b663b6608f5dc439ea576": "Okay, no problem.",
-  "second.quest.dialogs.199d60a64cc6ecc52e703114c2654572": "Feijoa, it sounds really interesting..",
-  "second.quest.dialogs.119c6e68dc5ec5edbacabd79a1414d66": "I am happy that everything worked out for you.",
-  "second.quest.dialogs.38cc7575da472c1c8a0e48e726534082": "Cold however, listen.",
-  "second.quest.dialogs.b2323fa148ce3e1c154e9d18b48bba59": "You can go to my friend. He grows medicinal herbs.",
-  "second.quest.dialogs.d523a87f68be4ab0eb7056edecce2976": "Just make tea and warm up.",
-  "second.quest.dialogs.a1a19d30406f9a699d54a8387b2cd34f": "Okay, no problem.",
-  "second.quest.dialogs.1f1622770e670731b467efc9492b0b7d": "Feijoa, it sounds really interesting..",
-  "second.quest.dialogs.ac9a802a6187a28969fa5e681ea44fad": "Damn! How can you fine Santa Claus before Christmas, where are we going!",
-  "second.quest.dialogs.18599233d3e5104ea3b9d8cab3159fd9": "All that remains is for the Easter Bunny to be vaccinated against rabies...",
-  "second.quest.dialogs.d683ae5bc2ea5a58d56cad2289aca83e": "Listen, I was told you have some medicinal herbs. They asked me to take it.",
-  "second.quest.dialogs.bb273697af8b87d0d350c680f493ac76": "Hi, I`m looking for feijoa. Do you have anything like this?",
-  "second.quest.dialogs.0ca1aed4f2e1737995e25d5c40787e71": "Medicinal herbs, I understand you.",
-  "second.quest.dialogs.a3b94f2834ecc1bfa9fe2b00769f1c96": "Listen, I have one last bag left.",
-  "second.quest.dialogs.b7511bbd8d3fb8c3bebab2bc353c5074": "You can go to my farm and pick one bush.",
-  "second.quest.dialogs.54bb3d607dd89ebef458656b8d15dd40": "Okay, everything will be ready now..",
-  "second.quest.dialogs.e2500f44aac438e9210bb4e4ea4756e2": "Ha-ha-ha, listen don`t take me for a fool.",
-  "second.quest.dialogs.8c2633f2b9d572c2e0c5b31886711f61": "I have one bag left.",
-  "second.quest.dialogs.aca6c8dce3d3958d872cb8fa076bb302": "But I won`t give it away for free.",
-  "second.quest.dialogs.70af6c3c7897736ef6824f3b5b8d7aaf": "Go and collect some for my supplies.",
-  "second.quest.dialogs.ec35816aef3bd8061147fb4163a677e5": "And I`ll give you this feijoa bag.",
-  "second.quest.dialogs.17e2c90660bfc5fa8a2439a11515762e": "Okay, everything will be ready now..",
-  "second.quest.dialogs.d49208c137859bc8d0eb463f25beee76": "*Looking*",
-  "second.quest.dialogs.360efa1085f5ef7369cb250b083cba58": "Are you sure this is medicinal herb?",
-  "second.quest.dialogs.6ce2d6ea79441ebce37619d3bc90cd6b": "Are you sure this is feijoa, this is usually used to kill all sorts of bad people",
-  "second.quest.dialogs.968b4b53ce4be8db857c6c727e769598": "Do you think I`m joking, of course, I`m sure. I feel this stuff.",
-  "second.quest.dialogs.f1092a315a6e58087dea25d959859f21": "Here is your bag, now get out.",
-  "second.quest.dialogs.cd216e7c39c22c5554d9463fba2c8668": "Okay.",
-  "second.quest.dialogs.a7cd4cbf80dc3baaf4b98fc96d8dfa0e": "*Looking*",
-  "second.quest.dialogs.cca8fcdf40952cfc61764f9116efa2fc": "Who were you trying to fool?",
-  "second.quest.dialogs.728d66df65fce2517c03378d17d5819e": "*high voice* ahaha what?",
-  "second.quest.dialogs.96f8d2264fed5e6b4f1d21cdb4067e4a": "Why did you ask to get this crap for me? You could have said directly",
-  "second.quest.dialogs.67692be6fcf7f926ca7acacd2799680d": "Ha, well, yes. New Year and all that.",
-  "second.quest.dialogs.9dd5f7345ee957adfc40bb6e0a511cfc": "Dude, I`m against it, of course, but I got what you need. What`s next?",
-  "second.quest.dialogs.1e63349b5b55d65b4d7b3e71047099ff": "Ghaaa do you see reindeer?",
-  "second.quest.dialogs.5b98d384334914e74dba52aa1835153b": "No.",
-  "second.quest.dialogs.3a50266d819ba63d8c712c81454cc316": "But they exist…",
-  "second.quest.dialogs.15d8bfda83249a885f5843e15cf5252e": "Are you kidding again?",
-  "second.quest.dialogs.a77370dea4c3ab509f8a536550b3b5e4": "No, seriously, give people the New Year`s mood.",
-  "second.quest.dialogs.63485184f763045363b691899dea56ce": "So what should I do, you said something about reindeer.",
-  "second.quest.dialogs.61c35aeed5601025fb292100e52af648": "Think for yourself…",
-  "second.quest.dialogs.252cb14e3b90246b994e2c8dc6218240": "Okay",
-  "second.quest.dialogs.f1acb156a2df53647a1b29f8c1165bca": "Well, how did it go?",
-  "second.quest.dialogs.2a7ae36f5109679f663c32dffacc0cac": "Yes, it was easy.",
-  "second.quest.dialogs.651bc7330c670744039a2c02833227f2": "Okay, that`s all for now. There will be more later..",
-  "second.quest.dialogs.6763013b69f7eaaa8812299e9fb53948": "See you later",
-  "fourth.quest.dialogs.f0baf46a5fc1e74a3344e49bad5f075f": "Roll, sell...",
-  "fourth.quest.dialogs.0eb2240c8d8a71c1bdf67754f3f2df45": "Roll some up.",
-  "fourth.quest.dialogs.9721ff59f779231388a48449b3c62bee": "Cool movie, but what`s the point of this reference here.",
-  "fourth.quest.dialogs.38720c8ac75f943c7e4276baa98dc23d": "Fifteen bucks, dude. Give me five. If there`s no money, I`ll give you a loan, loan, loan.",
-  "fourth.quest.dialogs.5573c68b778978f24da20c54a2e8b8b8": "Okay, let`s be reasonable now.",
-  "fourth.quest.dialogs.9301d2e3714456493aa71fc9c0fa1051": "I`m all for it.",
-  "fourth.quest.dialogs.8c4aa60672fa477cf373e496000fbb08": "I don`t know, dude. It`s just that when someone came up with this, they saw the video in the recommendations.",
-  "fourth.quest.dialogs.9677222bccf9f24a3882e5a87ebea84a": "Okay, let`s be reasonable now.",
-  "fourth.quest.dialogs.0267a211c0bd947b6035377688986818": "I`m all for it.",
-  "fourth.quest.dialogs.542bb1450ac49fd5f950823084c85c62": "Listen, man, man, man, young man.",
-  "fourth.quest.dialogs.d6070c32961c42aeb5625d54c5685eec": "Are you an idiot?",
-  "fourth.quest.dialogs.143299c60d1376a3e2d0734ded361199": "Can`t I dance?",
-  "fourth.quest.dialogs.1a4dab02a73d48517647047bce14bdd3": "Yes, you can, let`s get to the point.",
-  "fourth.quest.dialogs.650792ff9d40c83f6ae2d741ea01471a": "Okay, look. There is a rumor in the city that someone wants to steal the New Year.",
-  "fourth.quest.dialogs.a883547bb8ade3626e3f2bf4dfafcf00": "It`s such a touching story.",
-  "fourth.quest.dialogs.60cffbd7bdff965eaae94fc2b0f55188": "Tell me.",
-  "fourth.quest.dialogs.1a09e4ec14122f13f001f51e5f09d97f": "Well, in short, one guy had a troubled childhood. He was all green. Other children always called him names, laughed at his appearance. It offended him very much, but he showed no emotions.",
-  "fourth.quest.dialogs.62b910e744a9152521c970317f06d66d": "Did I sign up to be a psychologist?",
-  "fourth.quest.dialogs.39b976fc725f48903f69ec41c8aa65cf": "No, listen to the end. Once for the New Year, the teacher at the school gave them the task of making a Christmas tree toy. But since he was an unusual child, regardless of his efforts, he was laughed at.",
-  "index.ae34c788d3577bbdfdda3324095d3c0f": "You must be in your own home",
   "index.8fec577336024320178cfac7d7abdcab": "You don`t have enough Koins",
   "index.7865aeb389d5a5b09ab240efe72ba90b": "You don`t have enough money",
   "index.27898533db4211c7fd03d77a1cb6eb82": "houses",
@@ -28800,7 +28021,7 @@ module.exports = {
   "admin_menu.370e90bb6cea4aec4c8e0b6636750507": "Teleport the TC to me",
   "admin_menu.034710c1f5877dee42551024fdcdddef": "Teleport to TC",
   "admin_menu.2dfb38b0b0d7ce3905f4e15f90128a8e": "Teleport to a parking lot",
-  "admin_menu.14f17b970b97e68dc95aab850f96be8e": "~r~Delete car",
+  "admin_menu.14f17b970b97e68dc95aab850f96be8f": "~r~Delete car",
   "admin_menu.b55573ee56344267f4bc41c7a3183615": "It`s done",
   "admin_menu.5b74dde0f2fb1d9df30d84d120676578": "Join a family",
   "admin_menu.8ef1abe5747f83bfe6b325df17a540ba": "You have changed your family: %1%",
@@ -28911,8 +28132,6 @@ module.exports = {
   "greeting.aa5b266c1158842dccaa515171ab0cb9": "!{%1%} We wish you a Happy New Year %2%! With love, ONYX RolePlay Team.",
   "greeting.fdbda2b8c9dc1a21973652558ed84b26": "!{%1%} We wish you a Happy New Year %2%! Best regards, ONYX RolePlay Team.",
   "greeting.4ed4420eb02ca60592d29c6dcb9711f6": "!{%1%} We wish you a Happy New Year %2%! With love, ONYX RolePlay Team.",
-  "index.a7c878b3d0a6e2ebaf84f8c8d148d54f": "Unfortunately, there are no gifts left for you",
-  "index.a805e40b6875c116c2cb66b0112b32b3": "Get a gift",
   "index.a7c878b3d0aqsdwbaf84f8c8d148d54f": "Unfortunately, there are no gifts left for you",
   "index.a7c878b3d0a6e2ebaf84f8c8d148d54f": "Get a gift",
   "index.a805e40b6875c116c2cb66b0112b32b3": "The item is not in your inventory",
@@ -29113,6 +28332,7 @@ module.exports = {
   "fourth.quest.dialogs.1a09e4ec14122f13f001f51e5f09d97f": "Well, in short, one kid had a troubled childhood. He was all green. Other kids always teased him, laughed at his appearance. It really hurt him, but he didn`t show any emotion.",
   "fourth.quest.dialogs.62b910e744a9152521c970317f06d66d": "Did I sign up for psychology?",
   "fourth.quest.dialogs.39b976fc725f48903f69ec41c8aa65cf": "No, listen to the end. Once for the New Year, the teacher at school gave them the task of making a Christmas tree toy. But since he was an unusual child, regardless of his efforts, he was laughed at.",
+  "admin_menu.14f17b970b97e68dc95aab850f96be8e": "~r~Delete car",
   "fourth.quest.dialogs.c8ef472844c50a740d71b6229724d883": "And why do I need this?",
   "fourth.quest.dialogs.f0861671d7268505dda2bfd7670a58bf": "So, now he plans to steal all the gifts in the city. Your task is to save the holiday.",
   "fourth.quest.dialogs.ef9e461c8f8655c1f67d24ac8958f053": "Okay, where is he now?",
@@ -32285,7 +31505,7 @@ module.exports = {
   "components.License.index.934e5ecbf3011fa4af76db2c8cb194b4": "Not and",
   "components.LoadScreen.index.510edaaf8e7ddcbba063077d66e6428d": "Press",
   "components.LoadScreen.index.aece48faa69c5ace26d0dbfe8768762e": "to continue!",
-  "components.LoadScreen.index.f420b0a002087b44d448a310826527da": "ONYX is not affiliated with or endorsed by Take-Two, Rockstar North Interactive, or any other rights holder. All trademarks used belong to their respective owners and are not affiliated with or endorsed by Take-Two, Rockstar North Interactive.",
+  "components.LoadScreen.index.f420b0a002087b44d448a310826527da": "Astro is not affiliated with or endorsed by Take-Two, Rockstar North Interactive, or any other rights holder. All trademarks used belong to their respective owners and are not affiliated with or endorsed by Take-Two, Rockstar North Interactive.",
   "components.Logs.index.de49ce38f04b344963022aa6f24e3ae4": "Time",
   "components.Logs.index.a8fee3defcbc167911c9d6c5038280ec": "Action",
   "components.LollipopsExchanger.LollipopsExchanger.ed4899b3a40966541ce6a0587414e01f": "Choose gifts!",
@@ -34648,42 +33868,6 @@ module.exports = {
   "quests.8c64e8cdebe3f0f35f31836c6af74956": "Money laundering is cool, I`ll be right back.",
   "quests.a24448750a346e603f29b537cfca991e": "Did you get the card?",
   "quests.922b49a6bd5c89ef0d9d3154ca08287d": "Yes, it went well.",
-  "quests.4412470f1c98d08bf972372b26634a34": "Issue a bank card",
-  "quests.06ca8536e686d9e7a89770c59e1a6c4f": "Off to the bank",
-  "quests.b055dba0ba73396a236dc541238266fc": "Bank",
-  "quests.9ded420d57215de0f7fa44d26100d6d4": "Back to Stanley",
-  "quests.4838f7fcdd59d931c7bf69d8ada0ddaa": "Complete the quest and collect your reward",
-  "quests.594cfc57f49e72af7e994a2fb9cf28ac": "I said it`s not a safe place. No one goes in here without a weapon. You have some connections, but there have always been a lot of stragglers. To keep the same cops off your back, you should get a gun license. That way, you`re almost always clean. I`ve already asked Ross to get you a gun license, he left it under the trash can.",
-  "quests.404f7e7891d8c78ae86c09e831eefb1a": "I`ll be right back.",
-  "quests.e318b93e90a9a29e282188173f4e52ff": "Have you opened the envelope yet?",
-  "quests.5ab961fdd55cca3723fabc7dcf1cfb81": "Yes, that`s cool.",
-  "quests.bf0540f2aa057c3aad9c9461ca653216": "Take the gun license away",
-  "quests.28aa12a5bc67b8e705e14bb18190d336": "Stanley asked Ross to make you a license, take it away",
-  "quests.243cc26d3691fefa1cde367b91e3ae24": "Some sort of envelope",
-  "quests.90d79c829811174a3c8c08f39b3f1766": "Envelope for the license",
-  "quests.3baff17c556539fc3a1baf62ceae96b1": "Back to Stanley",
-  "quests.4ab10ce2acbd68e7bd13bad80f03678d": "Complete the quest and collect your reward",
-  "quests.a868a3e93a48d055fcff009aa10ae444": "I got a call from Lamar, he`s a car wrecker in our state. He needs a car now, so here are the lockpicks you need to open the car.",
-  "quests.88dba4e9ef76a0142636fad82960fbe2": "On the way to Lamar",
-  "quests.d7abf5cf23d7e6a94482da509450fed7": "Well done, you`re holding your tablet, which has all the important information about your property. After the case, you have to lay low, so there won`t be any more jobs for a while. Here`s a tenner for the first car.",
-  "quests.558cac4e9ec37afeeaa2b8cab3890f8a": "Thanks for the tablet, it was a tough job.",
-  "quests.d75afaaac374117ba54877141f1f3329": "Off to Lamar.",
-  "quests.b256d91b25a48310c20162b34b5d7dd1": "Find out which car you can steal and bring it to him.",
-  "quests.f2fcd0f96b429d48c46c939801c87a57": "Lamar",
-  "quests.2f854f8465370a1520e67da6c9981189": "Back to Stanley",
-  "quests.b832cdf3de57a6688137d1c47732a42b": "Complete the quest and collect your reward",
-  "quests.508fcae20be826a927cfb5e18d52f3b5": "Greetings. You`re walking around looking uncertain, maybe you need help?",
-  "quests.cedd2a672827dc4bf00ae9f88fe7ec76": "What can you do for me?",
-  "quests.486480495242ac2a594159c0c6cbbcfd": "I occasionally help people who are for honest work and want to achieve everything themselves. It`s easy to tell if you`re honest or not. Here`s an envelope with $500 in it, I owe it to my subordinate for his work, he`s waiting for it right now. If you`re an honest man, take it to Abraham, he`s just a few streets away. Or you can take it for yourself, but then I have nothing more to say to you. Borrow a bike around the corner.",
-  "quests.0ba815c6d18b8104c6f91bf3528aa4fd": "I hope it`s nearby.",
-  "quests.55a5044c02b5f2aeb2f6ca951a9d2a65": "You passed the test, and I need people like you. You and I will achieve a lot, although I have already achieved everything, and now I mainly help people. You`re good because you didn`t cheat me. I want to thank you, take $500 as a gift from me.",
-  "quests.7c433e601fdf00c4f418737c8589dcad": "Thank you for your work.",
-  "quests.19641b0e1fe648f04f247351ad03668f": "Find Jeffrey.",
-  "quests.982b739590c262557534fe7059e2f333": "Find a quest character",
-  "quests.45463ce8bb8c745deb2d469a8de6dccb": "Find Abraham",
-  "quests.a4d0ed35262ffe635c22b59ca41f7dc4": "Give Abraham the envelope",
-  "quests.1ad6ac668aabb92464b3f0e86c42278e": "Oh, my salary? Thank you very much. I mean, you could have just taken my money and run away. You see, there are still some decent people here. My boss says he wants to see you and help you, so come back to him.",
-  "quests.a87e693720c9090f3700a4892dd6eff3": "I hope everything is okay.",
   "quests.4412470f1c98d08bf972372b26634a34": "Issue a bank card",
   "quests.06ca8536e686d9e7a89770c59e1a6c4f": "Off to the bank",
   "quests.b055dba0ba73396a236dc541238266fc": "Bank",
@@ -42759,7 +41943,6 @@ module.exports = {
   "clothesData.4da7abad466078a23ea8adbb1cd36da6": "Flexbar Sports",
   "clothesData.d5d036799f6771643ab924b21f5f98dc": "Field Sports",
   "clothesData.888efd9cb2aaa456801ccfe77ab50a96": "Marsh Sports",
-  "clothesData.bc2fbbdbfa65efc70a82c1866c2934c5": "Sandy Sports",
   "clothesData.bc2fbbdbfa65efc70a82c1866c2934c5": "Blue Digital Denim",
   "clothesData.39a5e59dcc1d0c68ab7c78cb4ed3bfc8": "Brown Digital Denim",
   "clothesData.e5a7795a92669f7e7e7c6fa4de0ce7d2": "Green Digital Denim",
@@ -42775,7 +41958,6 @@ module.exports = {
   "clothesData.39a1abf48bf4a50cff4e4527eefb874c": "Contrast Denim",
   "clothesData.57268aef222e075bfc773dfde3b59e78": "Pebble Denim",
   "clothesData.7b62d1f96c06a612ee9b0c5ea1c1457a": "Beige Denim",
-  "clothesData.f34665ef81534c56bef4144bab9b91c5": "Stroke Denim",
   "clothesData.f34665ef81534c56bef4144bab9b91c5": "Flexbar Denim",
   "clothesData.78c41a9700d26e6528e53ae447a8a143": "Denim Flecktarn",
   "clothesData.02bec5314ffe8e748ade081eb7e3d0bf": "Field Denim",
@@ -47705,7 +46887,8 @@ module.exports = {
   "family.bringKiste": "Take the crate to the vehicle intended for the family",
   "family.wrongBox": "You can't bring this box here because it's for another job.",
   "family.beladungBox": "Loading the box",
-  "family.Zone": "Zone holding"
+  "family.Zone": "Zone holding",
+  "A": "a9a040ad28fbe34f57ce1a5dd257a587"
 };
 },{}],"bBpS":[function(require,module,exports) {
 module.exports = {
@@ -55200,7 +54383,7 @@ module.exports = {
   "components.Family.index.4bdf8e734782830f557bfebf6caced5a": "Misiones compartidas",
   "components.Family.index.d5dfb9980d584f538f0ad243ab0a7305": "Gestión",
   "components.Family.index.f6ca3c6376e46d61dfb2322a8645cd88": "de miembros",
-  "components.Family.index.c96dd17e1ad06cb28936f9b4814b5af9": "Onyx Coins",
+  "components.Family.index.c96dd17e1ad06cb28936f9b4814b5af9": "Astro Coins",
   "components.Family.index.30f31189d08f5fbfd447ce3e7eb1006a": "Dolares",
   "components.Family.index.797c8af2497b50aa7232de9aa4852dae": "Título",
   "components.Family.index.2298ce9266cb3a4c414a7d6a21e1826d": "Una familia",
@@ -78629,7 +77812,7 @@ module.exports = {
   "components.Family.index.4bdf8e734782830f557bfebf6caced5a": "rodzinne",
   "components.Family.index.d5dfb9980d584f538f0ad243ab0a7305": "Organizacja",
   "components.Family.index.f6ca3c6376e46d61dfb2322a8645cd88": "rodzinna",
-  "components.Family.index.c96dd17e1ad06cb28936f9b4814b5af9": "Za Onyx Coins",
+  "components.Family.index.c96dd17e1ad06cb28936f9b4814b5af9": "Za Astro Coins",
   "components.Family.index.30f31189d08f5fbfd447ce3e7eb1006a": "Za walutę w grze",
   "components.Family.index.797c8af2497b50aa7232de9aa4852dae": "Nazwa",
   "components.Family.index.2298ce9266cb3a4c414a7d6a21e1826d": "Rodzina",
@@ -120969,7 +120152,7 @@ module.exports = {
   "admin.e053e0c220ad88b8de88b7d31b0004b9": "Bankarski balans",
   "admin.5a472035dd5b72d1ab244ce21c701019": "Koliko novca možete potrošiti?",
   "admin.eba92b78e27334ac73646510eff76286": "Izdavanje valute preko test panela",
-  "admin.3a9890cf531036c6f38fd762b4ed35d3": "ONYX COINSE",
+  "admin.3a9890cf531036c6f38fd762b4ed35d3": "Astro CoinsE",
   "admin.be0530ce2b3e91364f39310b0f0e1d70": "Koliko novca za donacije možete da podelite?",
   "admin.e535c50322b1989d89734ceb378f3b90": "Izdavanje valute donacije putem test polja",
   "admin.fc4cda94e34135f2845142af462fb325": "Spawn vozilo",
@@ -121939,7 +121122,7 @@ module.exports = {
   "CoinsBonus.f9a3a35459e331ddebba90f17d6ade73": "Aktivacija promotivnog koda %1%",
   "CoinsBonus.cb2c7b695bf72b057fd085b3f91024ce": "Iznos",
   "CoinsBonus.1b03887c10b6af8562c0b1562659cc82": "Unesite iznos",
-  "index.beab92315586d6de2ec13aa55bac6e52": "OnyX Coinsi",
+  "index.beab92315586d6de2ec13aa55bac6e52": "Astro Coinsi",
   "index.c907db4e2a556ce2c1eb8a2166ecc4ff": "Novac",
   "MoneyBonus.6fd3e74db9b529266de80061227497fc": "Aktivacija promotivnog koda %1%",
   "MoneyBonus.53f2fbe5b016ebcffcb81553ea19cc66": "Kolicinu",
@@ -123805,7 +122988,7 @@ module.exports = {
   "rewardManager.f4401dcee9c3d6a38d2b2c0bb46c44d8": "Došlo je do greške tokom dodele",
   "rewardManager.a368bf3391f9d199717c3325c8a0ee06": "Došlo je do greške tokom dodele",
   "rewardManager.c29187ccd3bd7a4b9e6493095ef33580": "Nagrada je primljena - %1%",
-  "rewardManager.15445e8097e455ef3e87aaaaaf559557": "OnyX CoinsiIzBattlePass-a",
+  "rewardManager.15445e8097e455ef3e87aaaaaf559557": "Astro CoinsiIzBattlePass-a",
   "rewardManager.a43be97054e67389f59d19f49629aa0f": "novacIzBattlePass-a",
   "rewardManager.c6e8d501fcf284eb03696e17fa9a9ef7": "Već ste zavrteli točak",
   "rewardManager.9c17487f9fc153e06bb8992c2e157dc6": "Ova mašina se ne može aktivirati. Obratite se administraciji",
@@ -124735,7 +123918,7 @@ module.exports = {
   "components.Admin.index.d1ab9f820aeaefc8584ba83c7ee052aa": "Dajte ban karaktera",
   "components.Admin.index.20931f7de9c5e28a1e6d3160e2076f04": "Banujte nalog",
   "components.Admin.index.889948637b8cefa9f200a3e93b5aa8da": "pre",
-  "components.Admin.index.aeb574aa01ab0a9d5a872390988dd82a": "OnyX Coinsi",
+  "components.Admin.index.aeb574aa01ab0a9d5a872390988dd82a": "Astro Coinsi",
   "components.Admin.index.041b694fad2d848bfbcfd32040fbd917": "Novac",
   "components.Admin.index.795e2f8a403ca36918ac5b72c1efae3a": "Bankovni ",
   "components.Admin.index.5d81c8a156dacb12ca56bc0acfe773ac": "Rad",
@@ -125422,7 +124605,7 @@ module.exports = {
   "components.Family.index.4bdf8e734782830f557bfebf6caced5a": "Zadaci",
   "components.Family.index.d5dfb9980d584f538f0ad243ab0a7305": "Stvaranje",
   "components.Family.index.f6ca3c6376e46d61dfb2322a8645cd88": "Porodice",
-  "components.Family.index.c96dd17e1ad06cb28936f9b4814b5af9": "Za OnyX coinse",
+  "components.Family.index.c96dd17e1ad06cb28936f9b4814b5af9": "Za Astro Coinse",
   "components.Family.index.30f31189d08f5fbfd447ce3e7eb1006a": "Za valutu u igri",
   "components.Family.index.797c8af2497b50aa7232de9aa4852dae": "Naslov",
   "components.Family.index.2298ce9266cb3a4c414a7d6a21e1826d": "jedne porodice",
@@ -125774,7 +124957,7 @@ module.exports = {
   "components.HudBlock.DeathPopUp.index.8c9c3616bba451fa5488fad6fa49d653": "Hitna pomoć je na putu.",
   "components.HudBlock.action.d16c18413e0cf5238d29bef69cdc41a4": "IGRAJTE PONOVO",
   "components.HudBlock.action.637d66c862b69f19c41b711257df00d6": "SATI I DOBIJTE ",
-  "components.HudBlock.action.945e1ec09a4354a145e27ac99d155e3c": "ONYX COINSE",
+  "components.HudBlock.action.945e1ec09a4354a145e27ac99d155e3c": "Astro CoinsE",
   "components.HudBlock.action.ad3ce1aee78ed52d5435749f580a86f9": "Osvojite automobil klađenjem",
   "components.HudBlock.action.ab7ff89fb33a2fab3c1bd2792102b2bb": "Sati",
   "components.HudBlock.action.96e5b5ab8e73aa33ea371b261e079d0e": "Možete pratiti vreme u glavnom meniju:",
@@ -126941,14 +126124,14 @@ module.exports = {
   "components.Tablet.index.fab4d3ef16408e3065d0e1c37c3884ee": "GPS oznaka",
   "components.Tablet.index.8031ca9843732e9269e41a83a2ebaf47": "Nema porodične kuće",
   "components.Tablet.index.78b83a98a89c63eb4171e9d815a42519": "Porodična banka",
-  "components.Tablet.index.c79cdbcfded653a22be829cc341482b2": "Balans OnyX Coinsa",
+  "components.Tablet.index.c79cdbcfded653a22be829cc341482b2": "Balans Astro Coinsa",
   "components.Tablet.index.d244df3e99e840229e35bfdd457404d3": "Neophodno je da se",
   "components.Tablet.index.30d1e817f1210e116993415272de3b8b": "Kuća ili vila",
   "components.Tablet.index.6f35afa1238b2b5edb8e2a62085e6fc3": "Kupi",
   "components.Tablet.index.b4709b9a027c940d2bcc5794f19320f1": "Kupi",
   "components.Tablet.index.46f21905c6492b779f3c47ed4d3c67c6": "Stanje novca",
   "components.Tablet.index.a6fdab49f7cb77002850bd31c7a18922": "Dopuniti",
-  "components.Tablet.index.42434cab9638ae6200221d5d99cd74d5": "Balans OnyX Coinsa",
+  "components.Tablet.index.42434cab9638ae6200221d5d99cd74d5": "Balans Astro Coinsa",
   "components.Tablet.index.ae468c2b1a77bf5007130b52848cc3dc": "Dopuniti",
   "components.Tablet.index.2a83f952019b512a85ee90d3ec4131f9": "Biografija",
   "components.Tablet.index.eeeae64ded921dcbd5e16d1c556baf9d": "Sačuvaj",
@@ -127254,7 +126437,7 @@ module.exports = {
   "components.UserMenu.index.4754a21603e86ba9d7eabf3604ff7792": "Dopunjavanje računa",
   "components.UserMenu.index.35968acd1b111a0898922d6044cb2cc1": "Da biste dopunili svoj račun, posetite našu veb stranicu donate.gta5onyx.com",
   "components.UserMenu.index.9b82cddd25b98e0dc2e18d604d99a9cf": "1 € =",
-  "components.UserMenu.index.e0909f9a91b780b949be22970f020878": "OnyX Coinsi",
+  "components.UserMenu.index.e0909f9a91b780b949be22970f020878": "Astro Coinsi",
   "components.UserMenu.index.df5885fa637991897b0e847070ba7120": "Trgovina",
   "components.UserMenu.index.032935820f935c5a947bd8e3807553f7": "Balans",
   "components.UserMenu.index.2deebfbee446cfbb6f599dbe61405ee2": "Generalno",
@@ -127477,7 +126660,7 @@ module.exports = {
   "components.Wintask.index.da2ef6d74257c05eb67543ff06ef1d1a": "Nagrada",
   "components.Wintask.index.5e7522260b7dfdaef9dd22605c8b2a19": "odsutan",
   "components.Wintask.index.e8adc9277bdf10ad4d58ceb466db6c3b": "Novac",
-  "components.Wintask.index.ed6a4bc1b37ab9fc188049b43b662949": "OnyX Coinsi",
+  "components.Wintask.index.ed6a4bc1b37ab9fc188049b43b662949": "Astro Coinsi",
   "wedding.f130959c77c3d2ed4798a552584f9442": "Crkva",
   "vip.469677cca2c808ffecd9dfbb2a44a512": "Safir",
   "vip.44855f32f53d7b0e9883be70dd89c5d3": "Media Svetlo",
@@ -128206,7 +127389,7 @@ module.exports = {
   "rules.83b1ac4da196633f8314fd6fc3b30a05": "General",
   "rules.7c76b96a99abdd01c70f4915412d2589": "Sat u gornjem desnom uglu pokazuje vreme utakmice.\nAkcije dostupne na serveru:\n - Novčići, ako igrate 5 sati, dobićete 200 OnyX novčića na svoj račun. Akcija važi svaki dan. Akciju možete videti klikom na dugme M - Profil.\nServer ima sledeće sistemske događaje, kao što su: \n-  Porodična bitka za parašute (parašut sa ilegalnim stvarima stvori se na slučajnoj/random lokaciji na mapi i vi se kao porodica borite protiv drugih porodica za taj parašut, preživeli pobednik nosi sve iz tog parašuta) počinju u: 14:30, 15:30, 17:30, 18:30, 19:30, 21:30 \n- Događaj \"Battle Royale\" 16:00 i 20:00 \n- Događaj \"Uzmi torbu\" 14:00, 18:00, 22:00 \n- Događaj „Trka“ 00:00, 1:00, 10:00, 11:00, 12:00, 13:00, 15:00, 17:00, 19:00, 21:00, 23:00.",
   "rules.8678987077bb1211f4bca2a11d933214": "Donirajte",
-  "rules.3211a8c58c43135252890a6df98807e0": "Naš server ima sistem donacija, sa aktuelnim kursom i uslugama donacija, možete pronaći u odeljku Prodavnica.\n U meniju nema kupovine vozila i odeće za donacije, ali u odeljku „Prodavnice“ u uslugama donacija možete kliknuti na „U prodavnici“ i automatski ćete biti označeni na transport donacija auto kuće ili donaciju odeće prodavnica, gde možete kupiti automobil ili odeću direktno na serveru za valutu donacije.\n Automobili koje ste kupili za Onyx Coinse ne mogu se prodavati između igrača. Možete ih prodati i dobiti 100% vrednosti u obliku virtuelnih koji odgovara kursu Donat valute za virtuelne, ili 25% vrednosti vozila u obliku novčića.",
+  "rules.3211a8c58c43135252890a6df98807e0": "Naš server ima sistem donacija, sa aktuelnim kursom i uslugama donacija, možete pronaći u odeljku Prodavnica.\n U meniju nema kupovine vozila i odeće za donacije, ali u odeljku „Prodavnice“ u uslugama donacija možete kliknuti na „U prodavnici“ i automatski ćete biti označeni na transport donacija auto kuće ili donaciju odeće prodavnica, gde možete kupiti automobil ili odeću direktno na serveru za valutu donacije.\n Automobili koje ste kupili za Astro Coinse ne mogu se prodavati između igrača. Možete ih prodati i dobiti 100% vrednosti u obliku virtuelnih koji odgovara kursu Donat valute za virtuelne, ili 25% vrednosti vozila u obliku novčića.",
   "rules.63532f467301dcf87a4b07ca1b5b5857": "Licence",
   "rules.68464697fe58738f557bbac275bb0b6d": "Dozvole za razna vozila mogu se dobiti u centrima za licenciranje koji se nalaze na mapi.\nTroškovi licenci:\n - Motorna vozila 2000 god \n-Moto 1000$\n - Vodeni brod 4000$\n - Teretna vozila 5000$\n - Avion 37000$.\nZdravstveno osiguranje i potvrdu o mentalnom zdravlju mogu se dobiti od zaposlenih u EMC-u:\n - Potvrda o mentalnom zdravlju 5000$\n -Medicinsko osiguranje 15000$.\n Da biste dobili dozvolu za oružje, prvo morate dobiti potvrdu o uspešno završenom teorijskom delu osoblja PD, cena je 10000$, a zatim otići u licencirani oružni centar na strelištu i položiti praktični deo, a u u slučaju uspešnog polaganja, platiti njegovu cenu od 10000$. Dozvole za ribolov, zastupanje se mogu dobiti od vladinog osoblja: \n - Dozvola za prodaju ribe 5000$\n - Dozvola za ribolov 5000$\n - Dozvola za lov 5000$.",
   "rules.e1f65e736a2d32a41307e60215a57c35": "Transport",
@@ -129758,7 +128941,7 @@ module.exports = {
   "economy.7adb5846b9730d3b75e7343998e83204": "Povećava maksimalnu težinu inventara za 5 kg",
   "economy.21875f1d96d263ba40ba84d76cd2db7c": "Novčić",
   "economy.3eb600ea6f9e1852599bd8209acdd321": "Kovanice",
-  "economy.e32116aad685cdfa3ca125ad651744d2": "OnyX coins",
+  "economy.e32116aad685cdfa3ca125ad651744d2": "Astro Coins",
   "doors.457e8b23c0d33087037dc3352fb5334b": "Ured guvernera",
   "doors.3282246235495e0f3ab7867e0ae52c18": "Sala za sastanke",
   "doors.f9c28f04eb3e300c34ac6e08671773ec": "Stražarska soba",
@@ -140502,14 +139685,14 @@ module.exports = {
   "battlePass.seasons.february.e6609f42aca430c267aefc1c1070c156": "Februarska sezona",
   "battlePass.seasons.february.8401b5253b1abe27e2338c3facb9e73c": "Okretanje kotača",
   "battlePass.seasons.february.aee2e6b237329e0737c7e0f8a15ced0c": "Gold Camo",
-  "battlePass.seasons.february.f3a7424270ef18f1905cfa29089517d3": "OnyX Coinsi",
+  "battlePass.seasons.february.f3a7424270ef18f1905cfa29089517d3": "Astro Coinsi",
   "battlePass.seasons.february.7a0327108223a92624d74c183ab63ef2": "VIP Rubi",
   "battlePass.seasons.february.8b2cb49b6115e096f4fe9076e14b06ac": "Jakna Svetog Patrika",
   "battlePass.seasons.february.1f008608beb3ff0008e019fffa3911d6": "Jakna Svetog Patrika",
   "battlePass.seasons.february.ca2a9baf5b72f6baddd6f80e28d1edea": "Jakna Svetog Patrika F",
   "battlePass.seasons.february.6be673214ca4e853237f42ad9620b26d": "Zelena",
   "battlePass.seasons.february.8db1b9b1db30b9782b5610cec4b77044": "Zelena",
-  "battlePass.seasons.february.0974ee3bf7ead747940f10d248cc7ccf": "OnyX Coinsi",
+  "battlePass.seasons.february.0974ee3bf7ead747940f10d248cc7ccf": "Astro Coinsi",
   "battlePass.seasons.february.6344b52d3703d6cf8f7db4af347f1a1f": "Okretanje kotača",
   "battlePass.seasons.february.c890ca0484980c6b6e252eb61ac2ca3d": "Gold Camo",
   "battlePass.seasons.february.41ff366f2fb1c670134dede606445080": "VIP Diamond",
@@ -140519,7 +139702,7 @@ module.exports = {
   "battlePass.seasons.february.f22dca2ba6da003c763d683cfc74170b": "Pantalone Svetog Patrika F",
   "battlePass.seasons.february.ed4b441adf5cf6b26b2a460fc6739b3a": "Zelena",
   "battlePass.seasons.february.3b49c169c514fa60cadf40946f9e76b0": "Zelena",
-  "battlePass.seasons.february.e6fc93e33945f0f64bd9ec8ab47cdbc4": "OnyX Coinsi",
+  "battlePass.seasons.february.e6fc93e33945f0f64bd9ec8ab47cdbc4": "Astro Coinsi",
   "battlePass.seasons.february.1c28ad15769adddd1ecfda5080a01c9b": "Novac",
   "battlePass.seasons.february.02dd1217a028567d814c77888db91f8f": "VIP Sapphire",
   "battlePass.seasons.february.38733921005e911f3b41875f8dc45cd5": "Okretanje kotača",
@@ -140528,7 +139711,7 @@ module.exports = {
   "battlePass.seasons.february.f2270ff1e5a7e6182a8e6e99b495f83d": "Venac Svetog Patrika F",
   "battlePass.seasons.february.e29db5254a877087ce8acc0421412ecb": "Zelena",
   "battlePass.seasons.february.e0fea934352d3d87805f0fe584ae6655": "Zelena",
-  "battlePass.seasons.february.15bba1022a6c96d90ec2ee40768ee932": "OnyX Coinsi",
+  "battlePass.seasons.february.15bba1022a6c96d90ec2ee40768ee932": "Astro Coinsi",
   "battlePass.seasons.february.a12dc79188606b47a8cc2bb35239f3c2": "VIP Diamond",
   "battlePass.seasons.february.acb17468721ea900103f2cab135ff39a": "Novac",
   "battlePass.seasons.february.936f6049e40da398ab2728849ba8558c": "Novac",
@@ -140537,7 +139720,7 @@ module.exports = {
   "battlePass.seasons.february.974b7b888ccf8378f7111050930096a5": "Hulk Mask F",
   "battlePass.seasons.february.c0f1685c98c1f299d847febb0a97dbe3": "Zelena",
   "battlePass.seasons.february.877bf9cbcdc14501524953d9b39e9b7c": "Zelena",
-  "battlePass.seasons.february.dd5af4a395e3db50c630ac7baeba2e8f": "OnyX Coinsi",
+  "battlePass.seasons.february.dd5af4a395e3db50c630ac7baeba2e8f": "Astro Coinsi",
   "battlePass.seasons.february.9ec577f0b4af757d009d34e7727a655d": "VIP Sapphire",
   "battlePass.seasons.february.a1aabf32b21fc8c7bc6474da8a6bd047": "Novac",
   "battlePass.seasons.february.9c17fdee991963d17e8fe233e7bc6228": "Okretanje kotača",
@@ -140547,7 +139730,7 @@ module.exports = {
   "battlePass.seasons.february.e50ef92e3fe5e255e62c0e22d76dea6f": "Zelena",
   "battlePass.seasons.february.479c68c3eb01331e7c6eaa1c28e9631c": "Zelena",
   "battlePass.seasons.february.d7e6bfe756847911b411c2f71bdc13f5": "VIP Sapphire",
-  "battlePass.seasons.february.4fa58fc63b8123507496bb2bf6f20c7c": "OnyX Coinsi",
+  "battlePass.seasons.february.4fa58fc63b8123507496bb2bf6f20c7c": "Astro Coinsi",
   "battlePass.seasons.february.0578fe96b2ae74374d2c5e655b525091": "Novac",
   "battlePass.seasons.february.f970f948f6f8fc13475712bb595bc346": "Gold Camo",
   "battlePass.seasons.february.cda22c5d9f586d27e5423161bc3d129a": "Prolećni venac",
@@ -140555,8 +139738,8 @@ module.exports = {
   "battlePass.seasons.february.81e39164b99d8ed621576f7ea18cd9ba": "Prolećni venac F",
   "battlePass.seasons.february.a6c2a440f0edd521301144b1948cfea7": "Pink",
   "battlePass.seasons.february.f9c6e85834251d833eb805101721a572": "Pink",
-  "battlePass.seasons.february.63faeb92f12d4078bda86b6f8caf356a": "OnyX Coinsi",
-  "battlePass.seasons.february.1d676c962de49d494c58a13c9fba67cc": "OnyX Coinsi",
+  "battlePass.seasons.february.63faeb92f12d4078bda86b6f8caf356a": "Astro Coinsi",
+  "battlePass.seasons.february.1d676c962de49d494c58a13c9fba67cc": "Astro Coinsi",
   "battlePass.seasons.february.d03645a5735755c870e25d38ae26173d": "Okretanje kotača",
   "battlePass.seasons.february.b845da73d217d44e82b43f1730dfb7ae": "Novac",
   "battlePass.seasons.february.9e1f1097b64962c787b5b8082701b4e3": "Gucci Handbag",
@@ -140573,8 +139756,8 @@ module.exports = {
   "battlePass.seasons.february.d8724f6af5ed4f726ce8e1ada573439d": "Nike luksuzne patike F",
   "battlePass.seasons.february.c1fa42210c5bef79880b8604558fc545": "Ljubičasta",
   "battlePass.seasons.february.4e2dda9760177d10c6cd72533fa8ee87": "Ljubičasta",
-  "battlePass.seasons.february.ee7bdef5dfaafc020cfa4a3008f5091d": "OnyX Coinsi",
-  "battlePass.seasons.february.e903d3265a1ac00a6578423b4c75c301": "OnyX Coinsi",
+  "battlePass.seasons.february.ee7bdef5dfaafc020cfa4a3008f5091d": "Astro Coinsi",
+  "battlePass.seasons.february.e903d3265a1ac00a6578423b4c75c301": "Astro Coinsi",
   "battlePass.seasons.february.66493042b141879767dfe475f3c6fea1": "Novac",
   "battlePass.seasons.february.c30d75405cb115420d3f7140dedec57f": "Zavrti točak sreće",
   "battlePass.seasons.february.be67a677f229978d2e3754b914506243": "Nightmare Mask",
@@ -140582,17 +139765,17 @@ module.exports = {
   "battlePass.seasons.february.e2adf7630aa1c63473085212992007e9": "Maska noćne more F",
   "battlePass.seasons.february.417a2cf2feffb0972b58a27ef2e03224": "Grei",
   "battlePass.seasons.february.18261f6bafce43a7aa7f5d3061e98e29": "Grei",
-  "battlePass.seasons.february.d1eb07027536111aada2fb696e5ea2f1": "OnyX Coinsi",
+  "battlePass.seasons.february.d1eb07027536111aada2fb696e5ea2f1": "Astro Coinsi",
   "battlePass.seasons.february.c2062b86f930ff44fdc0df2dd9e62b3d": "Novac",
   "battlePass.seasons.february.5d4d33f1c50ab85e5fc83afcb3871d5e": "Novac",
-  "battlePass.seasons.february.1345569bb072223ff6ecb4ed7d7e3484": "OnyX Coinsi",
+  "battlePass.seasons.february.1345569bb072223ff6ecb4ed7d7e3484": "Astro Coinsi",
   "battlePass.seasons.february.66cde49733a6b99e865554bb6739e53c": "Bandit Bandana Back",
   "battlePass.seasons.february.eedf581311d791c8da79ba63dfb25749": "Bandit Bandana Back 1",
   "battlePass.seasons.february.edba5de106b5ae074d4cba24ca2b2617": "Bandit Bandana Back F",
   "battlePass.seasons.february.d75f4825f428c3da08c04be9fce6a54a": "Crno",
   "battlePass.seasons.february.321bdacc050bbbba756564666c464fb1": "Crno",
   "battlePass.seasons.february.4a921bc2598e7efa2154bdc4d66882f5": "Vip Rubi",
-  "battlePass.seasons.february.ca597ee150e0b7de2b1cd11c88a6c35d": "OnyX Coinsi",
+  "battlePass.seasons.february.ca597ee150e0b7de2b1cd11c88a6c35d": "Astro Coinsi",
   "battlePass.seasons.february.0f8297b92166516dab8ebc3fa4d19bbf": "Vip Rubi",
   "battlePass.seasons.february.ba2e87f0e5f3595270b7f1eac988f57f": "Novac",
   "battlePass.seasons.february.8d2e59393eb5e5fe626ff46c01bf2e22": "Zavrti točak sreće",
@@ -140601,7 +139784,7 @@ module.exports = {
   "battlePass.seasons.february.fc15798bb5a32b6534b253273879c415": "Odmetnik Bandana Napadač F",
   "battlePass.seasons.february.1874ef38131b9535e72cce5ba96feba8": "Bela",
   "battlePass.seasons.february.8d3f2e830f804fa14bd95d3339da509d": "Bela",
-  "battlePass.seasons.february.77215a0438dbe3f36dac1e170167bfde": "OnyX Coinsi",
+  "battlePass.seasons.february.77215a0438dbe3f36dac1e170167bfde": "Astro Coinsi",
   "battlePass.seasons.february.8f9caad4f89a5c0d923deaeb04be4ae7": "Vatromet",
   "battlePass.seasons.february.d7b498b284f0db55cb06cd1f792db194": "Novac",
   "battlePass.seasons.february.3d9cebad0778331cf64e4feecc550321": "Vatromet",
@@ -140612,7 +139795,7 @@ module.exports = {
   "battlePass.seasons.february.8df70a55134ea89e921e90ec7331db18": "Balenciaga Speed Trainers F",
   "battlePass.seasons.february.2f6512c747ebf339453f92bfd76f2bcc": "Novac",
   "battlePass.seasons.february.00ef8c56cc9966225bdc48b671d87b87": "Novac",
-  "battlePass.seasons.february.e89964fa4841e35e8bd627a57a690ddf": "OnyX Coinsi",
+  "battlePass.seasons.february.e89964fa4841e35e8bd627a57a690ddf": "Astro Coinsi",
   "battlePass.seasons.february.71645e5554dd40173d548bbf244b8856": "Zavrti točak sreće",
   "battlePass.seasons.february.34facc536e1a0ff5c59d91521d86ab95": "Papagaj na ramenu",
   "battlePass.seasons.february.53a9a388104aa60ff8d00c68906533a8": "Papagaj M",
@@ -140620,7 +139803,7 @@ module.exports = {
   "battlePass.seasons.february.3229e55b54d77252c4f186523a69b053": "Crna Iellov",
   "battlePass.seasons.february.5b4d0d6129fc8c5bbc264a87dc64b115": "Crna Iellov",
   "battlePass.seasons.february.b71444670dce00303314efe5f70f9a5d": "Napitak od bube nosoroga",
-  "battlePass.seasons.february.0649f714a6ba3d0c06c504d52b0304c5": "OnyX Coinsi",
+  "battlePass.seasons.february.0649f714a6ba3d0c06c504d52b0304c5": "Astro Coinsi",
   "battlePass.seasons.february.023c0e7dcffb54b7b8c397109c40a8af": "Napitak od bube nosoroga",
   "battlePass.seasons.february.77f008fbd6c3f85628ed9489a8ec16e9": "Napitak od bube nosoroga",
   "battlePass.seasons.february.5fba5adbcff6b4cad24e14df924734c7": "Bandit Bandana Back",
@@ -140629,7 +139812,7 @@ module.exports = {
   "battlePass.seasons.february.e9a180d3df025d05b039f58438283bfb": "Crno",
   "battlePass.seasons.february.4f6cea361b9077dd6618363a0fb13de2": "Crno",
   "battlePass.seasons.february.273003fcaecd06c3612d2a4a1d33ce3d": "Vip Diamond",
-  "battlePass.seasons.february.a995800c4965e0f7c7b76a9b75ac35a6": "OnyX Coinsi",
+  "battlePass.seasons.february.a995800c4965e0f7c7b76a9b75ac35a6": "Astro Coinsi",
   "battlePass.seasons.february.cc43b05326408632ff671b54b84070f2": "Zavrti točak sreće",
   "battlePass.seasons.february.970b62ad050a54b27f14b70acc9c52e3": "Doom Mask",
   "battlePass.seasons.february.d9bd450c4831d7c021b86332054a20a4": "Doom Mask M",
@@ -140762,14 +139945,14 @@ module.exports = {
   "battlePass.seasons.february.294392d4260ee507398403091f23167f": "Rad na gradilištu",
   "battlePass.seasons.july.d26bcd5b80c3f8acc678d57be0dc6aca": "julska sezona",
   "battlePass.seasons.july.825ea79fcbcd4cb128f0a790ed7e5ffe": "Spin Vheel of Fortune",
-  "battlePass.seasons.july.5efe69758316dfe8687e1fc9fabc75bd": "OnyX Coinsi",
+  "battlePass.seasons.july.5efe69758316dfe8687e1fc9fabc75bd": "Astro Coinsi",
   "battlePass.seasons.july.8ddc82e309e36ce32682be7cae55294a": "VIP Rubi",
   "battlePass.seasons.july.ad5c61b0fc8201828e2315455af021dc": "Nike bela dukserica",
   "battlePass.seasons.july.863071f75b20457e569c41ba6651e56e": "Nike bela dukserica M",
   "battlePass.seasons.july.178dafc760f9a5b8d690ff9f1462e119": "Nike bela dukserica",
   "battlePass.seasons.july.c575f29d56f1a9f7bf53fd8ef36f7716": "Bela",
   "battlePass.seasons.july.77ed52f5abeae854a6b4e009c46104bf": "Bela",
-  "battlePass.seasons.july.2c31b4540fa3f47434a008642082b717": "OnyX Coinsi",
+  "battlePass.seasons.july.2c31b4540fa3f47434a008642082b717": "Astro Coinsi",
   "battlePass.seasons.july.521ea5a49711d59116cf594fac954e68": "Spin Vheel of Fortune",
   "battlePass.seasons.july.b06f4d266a7748b80934900397062b0e": "VIP Diamond",
   "battlePass.seasons.july.544be3518e70131327186171a24ebfbc": "Novac",
@@ -140778,7 +139961,7 @@ module.exports = {
   "battlePass.seasons.july.9ad53320f718f1d54044f56246a61f47": "Nike bele pantalone",
   "battlePass.seasons.july.ecbe25e827991daade5a846179e022c7": "Bela",
   "battlePass.seasons.july.6e162658da98ba1dc29a9feabe17fcda": "Bela",
-  "battlePass.seasons.july.b4adc8cce3b95499df2a972a70234649": "OnyX Coinsi",
+  "battlePass.seasons.july.b4adc8cce3b95499df2a972a70234649": "Astro Coinsi",
   "battlePass.seasons.july.bc3253639c9d822aa364bf42b77af94f": "Novac",
   "battlePass.seasons.july.2e610d6c1d9e6bd2bea3fc63897be654": "Osveta Panamski šešir",
   "battlePass.seasons.july.86aa0311cc38462b76c0fbd922871ea7": "Osveta Panamski šešir M",
@@ -140791,7 +139974,7 @@ module.exports = {
   "battlePass.seasons.july.c653570a072902559a60262896335271": "Revenge Hoodie",
   "battlePass.seasons.july.dad29d9d5a6700119abe46fb9611d1d4": "Zelena",
   "battlePass.seasons.july.edcd559c5c7a315a7aba79f206dba410": "Zelena",
-  "battlePass.seasons.july.7fddfac1ba975255b90356e379e295d9": "OnyX Coinsi",
+  "battlePass.seasons.july.7fddfac1ba975255b90356e379e295d9": "Astro Coinsi",
   "battlePass.seasons.july.9031082694ab3afb147496fa1cb1dbe6": "VIP Diamond",
   "battlePass.seasons.july.49fa00afa20b5cfb1cc40f7010382362": "Revenge Shorts",
   "battlePass.seasons.july.c493c43294a8cc1b81c9cd12ccd18c64": "Revenge Shorts M",
@@ -140804,7 +139987,7 @@ module.exports = {
   "battlePass.seasons.july.e160841a650d02f32f803cd429e6b6f5": "Revenge patike",
   "battlePass.seasons.july.b5763896f151783907416b2053294f16": "Zelena",
   "battlePass.seasons.july.7bd6318c7d38418aaf1f3e6d8abed3f5": "Zelena",
-  "battlePass.seasons.july.0afdae8b3d065c29cc59937ff97fe049": "OnyX Coinsi",
+  "battlePass.seasons.july.0afdae8b3d065c29cc59937ff97fe049": "Astro Coinsi",
   "battlePass.seasons.july.55571518b5324e9bd6def983c59e7537": "VIP Sapfire",
   "battlePass.seasons.july.281bbc4b0046ba599a85251aaaa5b3dd": "Crni panamski šešir od oniksa",
   "battlePass.seasons.july.c6b5b4b9efd078e6dfb48d3e0f9a8538": "ONYX crni panamski šešir M",
@@ -140829,7 +140012,7 @@ module.exports = {
   "battlePass.seasons.july.05a050b97b538a34d3d65ca3a6bfe975": "Onek crne patike",
   "battlePass.seasons.july.fa758582a50636bb8928ef48a99d6c53": "Crno",
   "battlePass.seasons.july.0163197ba36a462edea7c6e139964704": "Crno",
-  "battlePass.seasons.july.ab72c8d0a384414cd7646f18622e94d0": "OnyX Coinsi",
+  "battlePass.seasons.july.ab72c8d0a384414cd7646f18622e94d0": "Astro Coinsi",
   "battlePass.seasons.july.3d4f3904e831a94cd29db5d883d4910d": "ZKSC Hoodie",
   "battlePass.seasons.july.2394dee14e8a8f56df1fd50866b48302": "ZKSC Hoodie M",
   "battlePass.seasons.july.f330b149c087143cb2bdce9471a5a2b1": "ZKSC Hoodie",
@@ -140866,7 +140049,7 @@ module.exports = {
   "battlePass.seasons.july.855c4ed08ae9dac990b1b8771a3df5ee": "Novčići",
   "battlePass.seasons.july.b588433ef6505c210c5ccc26cd8d120d": "Crni taktički ranac",
   "battlePass.seasons.july.6c6e796b4f7ac46b7d39050a364bedb5": "Novac",
-  "battlePass.seasons.july.ad5066dc8c5ccf735f9f20fb7649d535": "OnyX Coinsi",
+  "battlePass.seasons.july.ad5066dc8c5ccf735f9f20fb7649d535": "Astro Coinsi",
   "battlePass.seasons.july.eabf76b0ea0d79134d2612663a478089": "VIP Rubi",
   "battlePass.seasons.july.ede62a90a9de1308053e9335af6fee4c": "Novčići",
   "battlePass.seasons.july.d819c7ef7c90ae978ad833b176444588": "Beli taktički ranac",
@@ -140882,10 +140065,10 @@ module.exports = {
   "battlePass.seasons.july.7d180805f209d430322a0af4a6d2caf4": "Air Jordan Black",
   "battlePass.seasons.july.fab525b90f9e73c3522a3aa4bcb46136": "Crno",
   "battlePass.seasons.july.d00ca861c0a48efea16fd5c1085ff7e3": "Crno",
-  "battlePass.seasons.july.28f3dfb558923b002f79cc40e7e2ac5e": "OnyX Coinsi",
+  "battlePass.seasons.july.28f3dfb558923b002f79cc40e7e2ac5e": "Astro Coinsi",
   "battlePass.seasons.july.542fb0ffa2b381bed5fe51319f8e68b9": "Spin Vheel of Fortune",
   "battlePass.seasons.july.ae68e6615609dc27cbcc0c19ac2d64d7": "Buba oklopni napitak",
-  "battlePass.seasons.july.801960426f2791fa84bb3a2dc288ec9a": "OnyX Coinsi",
+  "battlePass.seasons.july.801960426f2791fa84bb3a2dc288ec9a": "Astro Coinsi",
   "battlePass.seasons.july.c1c47f26186bcb25e3eea5dbbec8c3d1": "Off Vhite Black",
   "battlePass.seasons.july.0f1120cd19ed723ab0333c213f7ccb12": "Beli crni M",
   "battlePass.seasons.july.aa66ca2dd0bfa621fa0e3ba67ff76f4a": "Off Vhite Black",
@@ -140893,7 +140076,7 @@ module.exports = {
   "battlePass.seasons.july.811d73ddec1d9f8524bd2549ee268c6b": "Crno",
   "battlePass.seasons.july.103fd43e03222dee50abb738b43ed19c": "Napitak za rezervoar buba",
   "battlePass.seasons.july.fe456882fc6ed5272c80196c81d5b641": "Vip Diamond",
-  "battlePass.seasons.july.307c382fbacb61b2efaa77afd6f58bea": "OnyX Coinsi",
+  "battlePass.seasons.july.307c382fbacb61b2efaa77afd6f58bea": "Astro Coinsi",
   "battlePass.seasons.july.9a3c57eeb487026a787845001cdd76a5": "Zavrti točak sreće",
   "battlePass.seasons.july.fc0a76943a7429c8c4559cacb6946b16": "Novac",
   "battlePass.seasons.july.d4f659f2e8006d0084cb151e60813630": "Novac",
@@ -141018,7 +140201,7 @@ module.exports = {
   "battlePass.seasons.may.ca2a9baf5b72f6baddd6f80e28d1edea": "Jakna Svetog Patrika F",
   "battlePass.seasons.may.6be673214ca4e853237f42ad9620b26d": "Zelena",
   "battlePass.seasons.may.8db1b9b1db30b9782b5610cec4b77044": "Zelena",
-  "battlePass.seasons.may.0974ee3bf7ead747940f10d248cc7ccf": "OnyX Coinsi",
+  "battlePass.seasons.may.0974ee3bf7ead747940f10d248cc7ccf": "Astro Coinsi",
   "battlePass.seasons.may.6344b52d3703d6cf8f7db4af347f1a1f": "Zavrti točak sreće",
   "battlePass.seasons.may.c890ca0484980c6b6e252eb61ac2ca3d": "Zlatna kamuflaža",
   "battlePass.seasons.may.41ff366f2fb1c670134dede606445080": "VIP Diamond",
@@ -141028,7 +140211,7 @@ module.exports = {
   "battlePass.seasons.may.f22dca2ba6da003c763d683cfc74170b": "St. Patrick`s Pants",
   "battlePass.seasons.may.ed4b441adf5cf6b26b2a460fc6739b3a": "Zelena",
   "battlePass.seasons.may.3b49c169c514fa60cadf40946f9e76b0": "Zelena",
-  "battlePass.seasons.may.e6fc93e33945f0f64bd9ec8ab47cdbc4": "OnyX Coinsi",
+  "battlePass.seasons.may.e6fc93e33945f0f64bd9ec8ab47cdbc4": "Astro Coinsi",
   "battlePass.seasons.may.1c28ad15769adddd1ecfda5080a01c9b": "Novac",
   "battlePass.seasons.may.02dd1217a028567d814c77888db91f8f": "Vip Sapfire",
   "battlePass.seasons.may.b5fc39411f951ff697f0754fc274f228": "Vrti točak sreće",
@@ -141037,7 +140220,7 @@ module.exports = {
   "battlePass.seasons.may.ef02bd7e08156406c92cb9d0b42dfc14": "Venac Svetog Patrika F",
   "battlePass.seasons.may.d5f43d3f37149ade775bf2033de6f13a": "Zelena",
   "battlePass.seasons.may.bef1b5906995bf9f798263bb706ab0b5": "Zelena",
-  "battlePass.seasons.may.834fb71e9de0c6f908eac5add41f7d0e": "OnyX Coinsi",
+  "battlePass.seasons.may.834fb71e9de0c6f908eac5add41f7d0e": "Astro Coinsi",
   "battlePass.seasons.may.98bbdac30c58d066dd3056439c826b99": "Vip Diamond",
   "battlePass.seasons.may.6ae19105a0ace0351002bf89dfab8c4e": "Novac",
   "battlePass.seasons.may.15547048db1067c09eb387e281f13d93": "Novac",
@@ -141046,7 +140229,7 @@ module.exports = {
   "battlePass.seasons.may.4c9549454fce44420fef624d36ccdec6": "Halk Mask F",
   "battlePass.seasons.may.ff42fd64dc6eac3373019bdcdb7220fd": "Zelena",
   "battlePass.seasons.may.5feff1a2a38b15e2529f2e0638b579c0": "Zelena",
-  "battlePass.seasons.may.68024bb71ce41d29fa04cbbb463e8c85": "OnyX Coinsi",
+  "battlePass.seasons.may.68024bb71ce41d29fa04cbbb463e8c85": "Astro Coinsi",
   "battlePass.seasons.may.025ac8b1675c291889c9ac529604cc7a": "Vip Sapfire",
   "battlePass.seasons.may.f2ad49cd0624afc8edec40c16ca9ede6": "Novac",
   "battlePass.seasons.may.9b8b93a3ea72e2cedd20cf1847652076": "Vrti točak sreće",
@@ -141056,7 +140239,7 @@ module.exports = {
   "battlePass.seasons.may.5876150cd5486a1de2b674de60cf26ed": "Zelena",
   "battlePass.seasons.may.d12750fe5410e5a518e43dc78176ae7f": "Zelena",
   "battlePass.seasons.may.e6b886700be687a8fe95ac0e23decbb2": "Vip Sapfire",
-  "battlePass.seasons.may.57072b5301dfeeb351e19e3ea50e2b31": "OnyX Coinsi",
+  "battlePass.seasons.may.57072b5301dfeeb351e19e3ea50e2b31": "Astro Coinsi",
   "battlePass.seasons.may.138b515afa91c9bdfa7c2f047fdcdea5": "Novac",
   "battlePass.seasons.may.a80e50b6ff650d7bc8377bef2c1e0b26": "Golden Camo",
   "battlePass.seasons.may.fe2f02fa24cdea0c1d61050053ee47c3": "Prolećni venac",
@@ -141064,8 +140247,8 @@ module.exports = {
   "battlePass.seasons.may.bdd5d2676e70ac1c35fb6c880d96f27f": "Prolećni venac F",
   "battlePass.seasons.may.91e893ea395bd5d9efe9e963fc66cbee": "Pink",
   "battlePass.seasons.may.97b7e46bdc30936d1dabb11f62b255ad": "Pink",
-  "battlePass.seasons.may.d0fd4d02774e2b14aa519a4bb83ad58f": "OnyX Coinsi",
-  "battlePass.seasons.may.736cb5dbb4622b120650d7968e1dc08c": "OnyX Coinsi",
+  "battlePass.seasons.may.d0fd4d02774e2b14aa519a4bb83ad58f": "Astro Coinsi",
+  "battlePass.seasons.may.736cb5dbb4622b120650d7968e1dc08c": "Astro Coinsi",
   "battlePass.seasons.may.4664553487677f0c12e59505bc45d52e": "Vrti točak sreće",
   "battlePass.seasons.may.eb815730b3776d4b1e255b70fb1db3b7": "Novac",
   "battlePass.seasons.may.02bdc2206d00860a4966a696e8d04292": "Gucci Purse",
@@ -141082,8 +140265,8 @@ module.exports = {
   "battlePass.seasons.may.888d277a9ac1ba9fa0802fd4da963b0e": "Nike luksuzne patike F",
   "battlePass.seasons.may.0391b9a19843134a42eedd7828994886": "Ljubičasta",
   "battlePass.seasons.may.abd9ec6d80164ebbf8dffb5905e1bd39": "Ljubičasta",
-  "battlePass.seasons.may.42f9d02dee0599a8cddc4fce8ee39991": "OnyX Coinsi",
-  "battlePass.seasons.may.f1a988df6b80a09c405d12dafc0b4747": "OnyX Coinsi",
+  "battlePass.seasons.may.42f9d02dee0599a8cddc4fce8ee39991": "Astro Coinsi",
+  "battlePass.seasons.may.f1a988df6b80a09c405d12dafc0b4747": "Astro Coinsi",
   "battlePass.seasons.may.e47f42ca35f6956b8cdf15203e98959c": "Novac",
   "battlePass.seasons.may.8e9a037ac80f1eb7d4ff76a8c4835f03": "Vrti točak sreće",
   "battlePass.seasons.may.37079da0872e0e9262dbfee7e3c979e0": "Nightmare Mask",
@@ -141091,17 +140274,17 @@ module.exports = {
   "battlePass.seasons.may.45fa377578b0ffc5cd5247aff9e09faa": "Maska noćne more F",
   "battlePass.seasons.may.ce7785a365350e68f444cc864dcea61c": "Grei",
   "battlePass.seasons.may.c32a20590d38d89b66fa1cbd6cca154e": "Grei",
-  "battlePass.seasons.may.7eadeedc7be8e8297c051b5d887a19bd": "OnyX Coinsi",
+  "battlePass.seasons.may.7eadeedc7be8e8297c051b5d887a19bd": "Astro Coinsi",
   "battlePass.seasons.may.b8e7f240c0db9984c2a91905dd569f33": "Novac",
   "battlePass.seasons.may.b60c724ec07707ab11fbf13acad78889": "Novac",
-  "battlePass.seasons.may.c70397c75b1d1e6c6de87417c9d0dadc": "OnyX Coinsi",
+  "battlePass.seasons.may.c70397c75b1d1e6c6de87417c9d0dadc": "Astro Coinsi",
   "battlePass.seasons.may.5e9c24ac086314c34e4e64e15331e18a": "Back Bandit Bandana",
   "battlePass.seasons.may.28052edc99e0eafa6c99757fcaeadacc": "Nazad Bandit Bandana 1",
   "battlePass.seasons.may.e47fa3a43321dc03c5a3c3c6f354a60b": "Nazad Bandit Bandana F",
   "battlePass.seasons.may.3c7a358a248ec96e495191ed08d390dc": "Crno",
   "battlePass.seasons.may.0314dc1f7a0d03fbdb6387ed9772d727": "Crno",
   "battlePass.seasons.may.0eddea3c7a509354a9698ae58d37d6b0": "Vip Rubi",
-  "battlePass.seasons.may.707688abe092062326a4da9559c08b02": "OnyX Coinsi",
+  "battlePass.seasons.may.707688abe092062326a4da9559c08b02": "Astro Coinsi",
   "battlePass.seasons.may.fbd5e449d9f6d000bb4e70d8ecc730bc": "Vip Rubi",
   "battlePass.seasons.may.2c0aa476501e3bf8c4572caa71ea6cb5": "Novac",
   "battlePass.seasons.may.3b6279492ebcdab9f7eb835a5cd17c2c": "Vrti točak sreće",
@@ -141110,7 +140293,7 @@ module.exports = {
   "battlePass.seasons.may.eb6c29c0ed2cc4bb1de69c254f4a1dcc": "Bandana Napadač F",
   "battlePass.seasons.may.d652e0b3ac003c17c20ad51b8758e389": "Bela",
   "battlePass.seasons.may.caa7281bff8eca7e9a48a23555265324": "Bela",
-  "battlePass.seasons.may.1bf3ce279086ada1c4f242d559ca1e41": "OnyX Coinsi",
+  "battlePass.seasons.may.1bf3ce279086ada1c4f242d559ca1e41": "Astro Coinsi",
   "battlePass.seasons.may.c5f2198439841b9da88dbef111512239": "Vatromet",
   "battlePass.seasons.may.dc46b8270f0371bd7d5a9dfd966f5592": "Novac",
   "battlePass.seasons.may.cda420c2fb028e6d46f35fea564f539d": "Vatromet",
@@ -141121,7 +140304,7 @@ module.exports = {
   "battlePass.seasons.may.3551de2d703fe96fbc22ea69b78d34de": "Crno",
   "battlePass.seasons.may.7db46d488630e0c863f292e19f8ce647": "Novac",
   "battlePass.seasons.may.f47d96b7387281b1ee7271037d6fb95d": "Novac",
-  "battlePass.seasons.may.79593094c7bd76da6a0cbc0d9e8bd1c3": "OnyX Coinsi",
+  "battlePass.seasons.may.79593094c7bd76da6a0cbc0d9e8bd1c3": "Astro Coinsi",
   "battlePass.seasons.may.fc424123b25430b5161f30ca6f4180b8": "Vrti točak sreće",
   "battlePass.seasons.may.676320c630ff219dbe5940e98ac25286": "Papagaj na ramenu",
   "battlePass.seasons.may.1a6d0fe985a578453f96e39d8868ca01": "Papagaj M",
@@ -141129,7 +140312,7 @@ module.exports = {
   "battlePass.seasons.may.a6c72edeebdb276d91953c455e3f4f75": "Crna Iellov",
   "battlePass.seasons.may.0e31f08ec3237dbcbeb5b8ba60fee7cd": "Crna Iellov",
   "battlePass.seasons.may.920c7f10122ed2fc2d0ae90f582c8f16": "Napitak od bube nosoroga",
-  "battlePass.seasons.may.07c3c308f53834562fcf5afe83e2ffa3": "OnyX Coinsi",
+  "battlePass.seasons.may.07c3c308f53834562fcf5afe83e2ffa3": "Astro Coinsi",
   "battlePass.seasons.may.2ae1399e4f7bee879170bdb9be45f3f2": "Napitak od bube nosoroga",
   "battlePass.seasons.may.7ebc365dc77cfc8b709cb2e4fe7936a4": "Napitak od bube nosoroga",
   "battlePass.seasons.may.708dcba24bdde231b3c3c943ccee79e1": "Bandana Back",
@@ -141138,7 +140321,7 @@ module.exports = {
   "battlePass.seasons.may.0e47196147b6c25f79411b064eb8b7d2": "Crno",
   "battlePass.seasons.may.a1f1141c78f3219e1b469e567770ddd9": "Crno",
   "battlePass.seasons.may.e171332a9c4f6faa55d2899fa7f64739": "Vip Diamond",
-  "battlePass.seasons.may.5879ebb55acf715ee01ede4297074499": "OnyX Coinsi",
+  "battlePass.seasons.may.5879ebb55acf715ee01ede4297074499": "Astro Coinsi",
   "battlePass.seasons.may.1a960a7bac58ea5e9e0f2daf26f1bbf4": "Vrti točak sreće",
   "battlePass.seasons.may.49f37f595f9a110b41eec56433bbf8bd": "Doom Mask",
   "battlePass.seasons.may.1323f919f0745c03738c86ada76afd73": "Doom Mask M",
@@ -141359,6 +140542,13 @@ module.exports = {
 };
 },{}],"vFr1":[function(require,module,exports) {
 module.exports = {
+  "battlePass": {
+    "seasons": {
+      "may": {
+        "1c79cc89f5fd9c692e6947866eb7afb1": "Hunt"
+      }
+    }
+  },
   "example": "Example"
 };
 },{}],"auFu":[function(require,module,exports) {
@@ -141399,14 +140589,20 @@ const langs = exports.langs = {
   ["de"]: _objectSpread(_objectSpread({}, langSharedData), _de.default),
   ["rs"]: _objectSpread(_objectSpread({}, langSharedData), _rs.default)
 };
-const langString = (lang, id, ...args) => {
+const langString = function (lang, id) {
   if (!lang) {
     lang = _default.DEFAULT_SELECTED_LANG;
+  }
+  for (var _len = arguments.length, args = new Array(_len > 2 ? _len - 2 : 0), _key = 2; _key < _len; _key++) {
+    args[_key - 2] = arguments[_key];
   }
   return langStringSystem(lang, id, true, ...args);
 };
 exports.langString = langString;
-const langStringDefault = (id, ...args) => {
+const langStringDefault = function (id) {
+  for (var _len2 = arguments.length, args = new Array(_len2 > 1 ? _len2 - 1 : 0), _key2 = 1; _key2 < _len2; _key2++) {
+    args[_key2 - 1] = arguments[_key2];
+  }
   return langString(_default.DEFAULT_SELECTED_LANG, id, ...args);
 };
 exports.langStringDefault = langStringDefault;
@@ -141414,7 +140610,10 @@ const langStringExist = key => {
   return !!langs[getAllLangs()[0]][key];
 };
 exports.langStringExist = langStringExist;
-const langStringSystem = (lang, id, deep, ...args) => {
+const langStringSystem = function (lang, id, deep) {
+  for (var _len3 = arguments.length, args = new Array(_len3 > 3 ? _len3 - 3 : 0), _key3 = 3; _key3 < _len3; _key3++) {
+    args[_key3 - 3] = arguments[_key3];
+  }
   if (!getAllLangs().includes(lang)) {
     lang = _default.DEFAULT_SELECTED_LANG;
   }
@@ -141429,7 +140628,7 @@ const langStringSystem = (lang, id, deep, ...args) => {
   });
   if (deep) {
     const test = string.match(new RegExp("%[a-zA-Z-_0-9]+%", "gi"));
-    test === null || test === void 0 || test.forEach((value, i) => {
+    test === null || test === void 0 ? void 0 : test.forEach((value, i) => {
       const res = langStringSystem(lang, value.replace(new RegExp("%", "gi"), ""), false, ...args);
       if (res) {
         string = string.replace(value, res);
@@ -141438,7 +140637,10 @@ const langStringSystem = (lang, id, deep, ...args) => {
   }
   return string;
 };
-const allLangStrings = (id, ...args) => {
+const allLangStrings = function (id) {
+  for (var _len4 = arguments.length, args = new Array(_len4 > 1 ? _len4 - 1 : 0), _key4 = 1; _key4 < _len4; _key4++) {
+    args[_key4 - 1] = arguments[_key4];
+  }
   const res = [];
   Object.values(langs).forEach(data => {
     let string = data[id];
@@ -141527,7 +140729,10 @@ const SetCurrentLang = lang => {
   currentLang = lang;
 };
 exports.SetCurrentLang = SetCurrentLang;
-const LangString = (key, ...args) => {
+const LangString = function (key) {
+  for (var _len = arguments.length, args = new Array(_len > 1 ? _len - 1 : 0), _key = 1; _key < _len; _key++) {
+    args[_key - 1] = arguments[_key];
+  }
   return (0, _lang.langString)(currentLang, key, ...args);
 };
 exports.LangString = LangString;
@@ -141542,7 +140747,8 @@ exports.distinctArray = distinctArray;
 exports.getRandomInt = getRandomInt;
 exports.paginate = paginate;
 exports.takeElements = exports.randomArrayElementIndex = exports.randomArrayElement = void 0;
-function randEl(arr, length = 1) {
+function randEl(arr) {
+  let length = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : 1;
   if (arr.length == 0) return null;
   const newArr = [...arr];
   if (length > 1) {
@@ -142554,7 +141760,8 @@ class systemUtil {
     });
     return res;
   }
-  static round(number, round = 2) {
+  static round(number) {
+    let round = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : 2;
     return +number.toFixed(round);
   }
   static radian(degrees) {
@@ -142597,7 +141804,8 @@ class systemUtil {
       return flat.concat(Array.isArray(toFlatten) ? this.flatten(toFlatten) : toFlatten);
     }, []);
   }
-  static sortArray(array, type = "DESC") {
+  static sortArray(array) {
+    let type = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : "DESC";
     return array.sort((a, b) => {
       let res = 0;
       if (type !== "DESC") {
@@ -142705,7 +141913,10 @@ class systemUtil {
     }
     return str;
   }
-  static middlePoint2d(...points) {
+  static middlePoint2d() {
+    for (var _len = arguments.length, points = new Array(_len), _key = 0; _key < _len; _key++) {
+      points[_key] = arguments[_key];
+    }
     return {
       x: points.map(q => q.x).reduce((sum, current) => {
         return sum + current;
@@ -142715,7 +141926,10 @@ class systemUtil {
       }) / points.length
     };
   }
-  static middlePoint3d(...points) {
+  static middlePoint3d() {
+    for (var _len2 = arguments.length, points = new Array(_len2), _key2 = 0; _key2 < _len2; _key2++) {
+      points[_key2] = arguments[_key2];
+    }
     return {
       x: points.map(q => q.x).reduce((sum, current) => {
         return sum + current;
@@ -142728,7 +141942,8 @@ class systemUtil {
       }) / points.length
     };
   }
-  static getTime(ms = false) {
+  static getTime() {
+    let ms = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : false;
     let dateTime = new Date();
     return `${this.digitFormat(dateTime.getHours())}:${this.digitFormat(dateTime.getMinutes())}:${this.digitFormat(dateTime.getSeconds())}${ms ? `:${this.digitFormat(dateTime.getMilliseconds())}` : ""}`;
   }
@@ -142736,7 +141951,8 @@ class systemUtil {
     let dateTime = new Date();
     return `${this.digitFormat(dateTime.getDate())}.${this.digitFormat(dateTime.getMonth() + 1)}.${this.digitFormat(dateTime.getFullYear())} ${this.digitFormat(dateTime.getHours())}:${this.digitFormat(dateTime.getMinutes())}`;
   }
-  static timeStampString(time, full = false) {
+  static timeStampString(time) {
+    let full = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : false;
     let dateTimeNow = new Date();
     let dateTime = new Date(time * 1000);
     let res = `${this.digitFormat(dateTime.getHours())}:${this.digitFormat(dateTime.getMinutes())}`;
@@ -142755,10 +141971,12 @@ class systemUtil {
     let dateTime = new Date(time * 1000);
     return `${this.digitFormat(dateTime.getMinutes())}:${this.digitFormat(dateTime.getSeconds())}`;
   }
-  static sleep(time = 1000) {
+  static sleep() {
+    let time = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : 1000;
     return new Promise((resolve, reject) => setTimeout(resolve, time));
   }
-  static randomStr(len, arr = "1234567890abcdefghijklmnopqrstuvwxyABCDEFGHIJKLMNOPQRSTUVWXY") {
+  static randomStr(len) {
+    let arr = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : "1234567890abcdefghijklmnopqrstuvwxyABCDEFGHIJKLMNOPQRSTUVWXY";
     var ans = "";
     for (var i = len; i > 0; i--) {
       ans += arr[Math.floor(Math.random() * arr.length)];
@@ -142783,7 +142001,9 @@ class systemUtil {
   static smallestNumber(number1, number2) {
     if (number1 < number2) return number1;else return number2;
   }
-  static createBlip(type, color, position, name, dimension = 0, shortRange = true) {
+  static createBlip(type, color, position, name) {
+    let dimension = arguments.length > 4 && arguments[4] !== undefined ? arguments[4] : 0;
+    let shortRange = arguments.length > 5 && arguments[5] !== undefined ? arguments[5] : true;
     return mp.blips.new(type, new mp.Vector3(position.x, position.y, position.z || 0.0), {
       shortRange,
       scale: this.blipBaseScale,
@@ -142809,7 +142029,8 @@ class systemUtil {
     if (isNaN(str)) str = 0;
     return str;
   }
-  static numberFormat(num, replaceIntEnd = true) {
+  static numberFormat(num) {
+    let replaceIntEnd = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : true;
     if (typeof num !== "number") num = Number(num);
     let n = num.toFixed(2);
     if (replaceIntEnd) n = n.replace(".00", "");
@@ -142842,10 +142063,12 @@ class systemUtil {
   static distanceToPos2D(v1, v2) {
     return Math.abs(Math.sqrt(Math.pow(v2.x - v1.x, 2) + Math.pow(v2.y - v1.y, 2)));
   }
-  static isPointInPoints(point, points, range = 5) {
+  static isPointInPoints(point, points) {
+    let range = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : 5;
     return this.isPointInPointsIndex(point, points, range) > -1;
   }
-  static isPointInPointsIndex(point, points, range = 5) {
+  static isPointInPointsIndex(point, points) {
+    let range = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : 5;
     const is3d = point.z;
     if (is3d) return points.findIndex(p => this.distanceToPos(p, point) <= range);
     return points.findIndex(p => this.distanceToPos2D(p, point) <= range);
@@ -142883,7 +142106,10 @@ class systemUtil {
   static get timestampMS() {
     return this.getTimeStampMS();
   }
-  static generateTransaction(blocksSize = 4, len = 4, arr = "123456789QWERTYUIOPASDFGHJKLZXCVBNM") {
+  static generateTransaction() {
+    let blocksSize = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : 4;
+    let len = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : 4;
+    let arr = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : "123456789QWERTYUIOPASDFGHJKLZXCVBNM";
     let block = [];
     for (let id = 0; id < len; id++) block.push(this.randomStr(blocksSize, arr));
     return block.join("_");
@@ -142964,13 +142190,19 @@ class CustomEventBase {
       }
     };
   }
-  static trigger(eventName, ...args) {
+  static trigger(eventName) {
+    for (var _len = arguments.length, args = new Array(_len > 1 ? _len - 1 : 0), _key = 1; _key < _len; _key++) {
+      args[_key - 1] = arguments[_key];
+    }
     this.registerHanldes.filter(q => q[0] == eventName).map(q => {
       q[1](...args);
     });
   }
-  static async call(eventName, ...args) {
+  static async call(eventName) {
     const q = this.registerHanldes.find(q => q[0] == eventName);
+    for (var _len2 = arguments.length, args = new Array(_len2 > 1 ? _len2 - 1 : 0), _key2 = 1; _key2 < _len2; _key2++) {
+      args[_key2 - 1] = arguments[_key2];
+    }
     if (q) return await q[1](...args);
     return null;
   }
@@ -142999,17 +142231,26 @@ class CustomEvent extends _custom.CustomEventBase {
   static encryptEventName(eventName) {
     return eventName.split("").map(s => (s.charCodeAt(0) ^ CustomEvent.key).toString(16)).join("g");
   }
-  static triggerServer(eventName, ...args) {
+  static triggerServer(eventName) {
+    for (var _len = arguments.length, args = new Array(_len > 1 ? _len - 1 : 0), _key = 1; _key < _len; _key++) {
+      args[_key - 1] = arguments[_key];
+    }
     mp.events.callRemote("trigger:client", CustomEvent.encryptEventName(eventName), JSON.stringify(args));
   }
-  static callServer(eventName, ...args) {
+  static callServer(eventName) {
+    for (var _len2 = arguments.length, args = new Array(_len2 > 1 ? _len2 - 1 : 0), _key2 = 1; _key2 < _len2; _key2++) {
+      args[_key2 - 1] = arguments[_key2];
+    }
     const requestID = CustomEvent.callServerResponse++;
     return new Promise((resolve, reject) => {
       CustomEvent.requestServerHandle.set(requestID, resolve);
       mp.events.callRemote("call:client", requestID, CustomEvent.encryptEventName(eventName), JSON.stringify(args));
     });
   }
-  static triggerCef(eventName, ...args) {
+  static triggerCef(eventName) {
+    for (var _len3 = arguments.length, args = new Array(_len3 > 1 ? _len3 - 1 : 0), _key3 = 1; _key3 < _len3; _key3++) {
+      args[_key3 - 1] = arguments[_key3];
+    }
     const data = _system.system.toBinary(JSON.stringify(args));
     mp.browsers.forEach(browser => {
       if (browser.eventReady) {
@@ -143017,7 +142258,10 @@ class CustomEvent extends _custom.CustomEventBase {
       }
     });
   }
-  static forceTriggerCef(eventName, ...args) {
+  static forceTriggerCef(eventName) {
+    for (var _len4 = arguments.length, args = new Array(_len4 > 1 ? _len4 - 1 : 0), _key4 = 1; _key4 < _len4; _key4++) {
+      args[_key4 - 1] = arguments[_key4];
+    }
     const data = _system.system.toBinary(JSON.stringify(args));
     mp.browsers.forEach(browser => {
       browser.execute(`customevent.triggerCef('${eventName}', '${data}');`);
@@ -143037,7 +142281,10 @@ CustomEvent.callServerResponseCEF = 1;
 CustomEvent.requestServerHandleCEF = new Map();
 CustomEvent.registerServerEvents = [];
 CustomEvent.registerSocketEvents = [];
-mp.events.add("socket:server", (event, ...data) => {
+mp.events.add("socket:server", function (event) {
+  for (var _len5 = arguments.length, data = new Array(_len5 > 1 ? _len5 - 1 : 0), _key5 = 1; _key5 < _len5; _key5++) {
+    data[_key5 - 1] = arguments[_key5];
+  }
   CustomEvent.registerSocketEvents.filter(item => item[0] == event).map(item => {
     item[1](...data);
   });
@@ -143109,8 +142356,16 @@ mp.events.add("call:cef:response", (requestID, res) => {
     if (browser.eventReady) browser.execute(`customevent.callServerResponseHandle(${requestID}, '${JSON.stringify(res)}');`);
   });
 });
-mp.events.add("call:server", (requestID, eventName, ...args) => mp.events.callRemote("call:cef", requestID, CustomEvent.encryptEventName(eventName), ...args));
-mp.events.add("call:clientfromcef", async (requestID, eventName, ...args) => {
+mp.events.add("call:server", function (requestID, eventName) {
+  for (var _len6 = arguments.length, args = new Array(_len6 > 2 ? _len6 - 2 : 0), _key6 = 2; _key6 < _len6; _key6++) {
+    args[_key6 - 2] = arguments[_key6];
+  }
+  return mp.events.callRemote("call:cef", requestID, CustomEvent.encryptEventName(eventName), ...args);
+});
+mp.events.add("call:clientfromcef", async function (requestID, eventName) {
+  for (var _len7 = arguments.length, args = new Array(_len7 > 2 ? _len7 - 2 : 0), _key7 = 2; _key7 < _len7; _key7++) {
+    args[_key7 - 2] = arguments[_key7];
+  }
   const fnd = await CustomEvent.call(eventName, ...args);
   mp.browsers.forEach(browser => {
     if (browser.eventReady) browser.execute(`customevent.callClientResponseHandle(${requestID}, '${JSON.stringify(fnd)}');`);
@@ -143303,7 +142558,8 @@ const textJustification = exports.textJustification = {
   left: 1,
   right: 2
 };
-function generateRandomString(length = 8) {
+function generateRandomString() {
+  let length = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : 8;
   let result = "";
   for (let i = 0; i < length; i++) {
     result += characters[Math.floor(Math.random() * charactersLength)];
@@ -143402,8 +142658,7 @@ var coordsAndSize = _interopRequireWildcard(require("./coordsAndSizes"));
 var _TimerBarBase = require("./classes/TimerBarBase");
 var _custom = require("../custom.event");
 var _system = require("../system");
-function _getRequireWildcardCache(e) { if ("function" != typeof WeakMap) return null; var r = new WeakMap(), t = new WeakMap(); return (_getRequireWildcardCache = function (e) { return e ? t : r; })(e); }
-function _interopRequireWildcard(e, r) { if (!r && e && e.__esModule) return e; if (null === e || "object" != typeof e && "function" != typeof e) return { default: e }; var t = _getRequireWildcardCache(r); if (t && t.has(e)) return t.get(e); var n = { __proto__: null }, a = Object.defineProperty && Object.getOwnPropertyDescriptor; for (var u in e) if ("default" !== u && {}.hasOwnProperty.call(e, u)) { var i = a ? Object.getOwnPropertyDescriptor(e, u) : null; i && (i.get || i.set) ? Object.defineProperty(n, u, i) : n[u] = e[u]; } return n.default = e, t && t.set(e, n), n; }
+function _interopRequireWildcard(e, t) { if ("function" == typeof WeakMap) var r = new WeakMap(), n = new WeakMap(); return (_interopRequireWildcard = function (e, t) { if (!t && e && e.__esModule) return e; var o, i, f = { __proto__: null, default: e }; if (null === e || "object" != typeof e && "function" != typeof e) return f; if (o = t ? n : r) { if (o.has(e)) return o.get(e); o.set(e, f); } for (const t in e) "default" !== t && {}.hasOwnProperty.call(e, t) && ((i = (o = Object.defineProperty) && Object.getOwnPropertyDescriptor(e, t)) && (i.get || i.set) ? o(f, t, i) : f[t] = e[t]); return f; })(e, t); }
 const {
   gfxAlignWidth,
   gfxAlignHeight,
@@ -143438,7 +142693,10 @@ setInterval(() => {
   }
 }, 200);
 const timerBarPool = exports.timerBarPool = {
-  add: function (...args) {
+  add: function () {
+    for (var _len = arguments.length, args = new Array(_len), _key = 0; _key < _len; _key++) {
+      args[_key] = arguments[_key];
+    }
     const validTimerBars = args.filter(arg => arg instanceof _TimerBarBase.TimerBarBase);
     timerBarPoolArr.push(...validTimerBars);
   },
@@ -143469,8 +142727,7 @@ exports.TimerBarBase = void 0;
 var _util = require("../util");
 var coordsAndSize = _interopRequireWildcard(require("../coordsAndSizes"));
 var _ = require("..");
-function _getRequireWildcardCache(e) { if ("function" != typeof WeakMap) return null; var r = new WeakMap(), t = new WeakMap(); return (_getRequireWildcardCache = function (e) { return e ? t : r; })(e); }
-function _interopRequireWildcard(e, r) { if (!r && e && e.__esModule) return e; if (null === e || "object" != typeof e && "function" != typeof e) return { default: e }; var t = _getRequireWildcardCache(r); if (t && t.has(e)) return t.get(e); var n = { __proto__: null }, a = Object.defineProperty && Object.getOwnPropertyDescriptor; for (var u in e) if ("default" !== u && {}.hasOwnProperty.call(e, u)) { var i = a ? Object.getOwnPropertyDescriptor(e, u) : null; i && (i.get || i.set) ? Object.defineProperty(n, u, i) : n[u] = e[u]; } return n.default = e, t && t.set(e, n), n; }
+function _interopRequireWildcard(e, t) { if ("function" == typeof WeakMap) var r = new WeakMap(), n = new WeakMap(); return (_interopRequireWildcard = function (e, t) { if (!t && e && e.__esModule) return e; var o, i, f = { __proto__: null, default: e }; if (null === e || "object" != typeof e && "function" != typeof e) return f; if (o = t ? n : r) { if (o.has(e)) return o.get(e); o.set(e, f); } for (const t in e) "default" !== t && {}.hasOwnProperty.call(e, t) && ((i = (o = Object.defineProperty) && Object.getOwnPropertyDescriptor(e, t)) && (i.get || i.set) ? o(f, t, i) : f[t] = e[t]); return f; })(e, t); }
 const {
   drawSprite
 } = mp.game.graphics;
@@ -143560,8 +142817,7 @@ var _util = require("../util");
 var coordsAndSize = _interopRequireWildcard(require("../coordsAndSizes"));
 var _TimerBarBase = require("./TimerBarBase");
 var _ = require("..");
-function _getRequireWildcardCache(e) { if ("function" != typeof WeakMap) return null; var r = new WeakMap(), t = new WeakMap(); return (_getRequireWildcardCache = function (e) { return e ? t : r; })(e); }
-function _interopRequireWildcard(e, r) { if (!r && e && e.__esModule) return e; if (null === e || "object" != typeof e && "function" != typeof e) return { default: e }; var t = _getRequireWildcardCache(r); if (t && t.has(e)) return t.get(e); var n = { __proto__: null }, a = Object.defineProperty && Object.getOwnPropertyDescriptor; for (var u in e) if ("default" !== u && {}.hasOwnProperty.call(e, u)) { var i = a ? Object.getOwnPropertyDescriptor(e, u) : null; i && (i.get || i.set) ? Object.defineProperty(n, u, i) : n[u] = e[u]; } return n.default = e, t && t.set(e, n), n; }
+function _interopRequireWildcard(e, t) { if ("function" == typeof WeakMap) var r = new WeakMap(), n = new WeakMap(); return (_interopRequireWildcard = function (e, t) { if (!t && e && e.__esModule) return e; var o, i, f = { __proto__: null, default: e }; if (null === e || "object" != typeof e && "function" != typeof e) return f; if (o = t ? n : r) { if (o.has(e)) return o.get(e); o.set(e, f); } for (const t in e) "default" !== t && {}.hasOwnProperty.call(e, t) && ((i = (o = Object.defineProperty) && Object.getOwnPropertyDescriptor(e, t)) && (i.get || i.set) ? o(f, t, i) : f[t] = e[t]); return f; })(e, t); }
 const {
   initialX,
   textScale,
@@ -143746,7 +143002,8 @@ class SystemClass extends _system.systemUtil {
   static headingToCoord(pos1, pos2) {
     return mp.game.gameplay.getHeadingFromVector2d(pos1.x - pos2.x, pos1.y - pos2.y) + 180;
   }
-  static getCurrentSpeed(target = mp.players.local) {
+  static getCurrentSpeed() {
+    let target = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : mp.players.local;
     let speed = 0;
     if (target.isSittingInAnyVehicle()) {
       let velocity = target.vehicle.getVelocity();
@@ -143755,13 +143012,21 @@ class SystemClass extends _system.systemUtil {
     }
     return speed;
   }
-  static invoke(name, ...args) {
+  static invoke(name) {
+    for (var _len = arguments.length, args = new Array(_len > 1 ? _len - 1 : 0), _key = 1; _key < _len; _key++) {
+      args[_key - 1] = arguments[_key];
+    }
     return mp.game.invoke(this.natives[name], ...args);
   }
-  static invokeVector3(name, ...args) {
+  static invokeVector3(name) {
+    for (var _len2 = arguments.length, args = new Array(_len2 > 1 ? _len2 - 1 : 0), _key2 = 1; _key2 < _len2; _key2++) {
+      args[_key2 - 1] = arguments[_key2];
+    }
     return mp.game.invokeVector3(this.natives[name], ...args);
   }
-  static createBlipInterrior(type, color, position, name, dimension = 0, shortRange = false) {
+  static createBlipInterrior(type, color, position, name) {
+    let dimension = arguments.length > 4 && arguments[4] !== undefined ? arguments[4] : 0;
+    let shortRange = arguments.length > 5 && arguments[5] !== undefined ? arguments[5] : false;
     SystemClass.interriorBlips.push({
       type,
       color,
@@ -143771,7 +143036,9 @@ class SystemClass extends _system.systemUtil {
       shortRange
     });
   }
-  static createBlipNearest(type, color, position, name, range, dimension = 0, shortRange = false) {
+  static createBlipNearest(type, color, position, name, range) {
+    let dimension = arguments.length > 5 && arguments[5] !== undefined ? arguments[5] : 0;
+    let shortRange = arguments.length > 6 && arguments[6] !== undefined ? arguments[6] : false;
     SystemClass.nearestBlips.push({
       type,
       color,
@@ -143786,7 +143053,8 @@ class SystemClass extends _system.systemUtil {
   static createDynamicBlip(id, type, color, position, name, options) {
     return new _dynamicBlip.DynamicBlip(id, type, color, position, name, options);
   }
-  static createPed(pos, heading, model, dimension = 0) {
+  static createPed(pos, heading, model) {
+    let dimension = arguments.length > 3 && arguments[3] !== undefined ? arguments[3] : 0;
     return mp.peds.new(typeof model === "string" ? mp.game.joaat(model) : model, pos, heading, dimension);
   }
 }
@@ -147053,7 +146321,8 @@ function recreate() {
       system.interriorBlipsEnt.push(system.createBlip(data.type, data.color, data.position, data.name, data.dimension, data.shortRange));
     });
   } else if (!_user.user.inInterrior) inInt = false;
-  SystemClass.nearestBlipsEnt.map(([blip, range], index) => {
+  SystemClass.nearestBlipsEnt.map((_ref, index) => {
+    let [blip, range] = _ref;
     if (mp.blips.exists(blip)) {
       if (system.distanceToPos2D(player.position, blip.getCoords()) > range) blip.destroy(), SystemClass.interriorBlipsEnt.splice(index, 1);
     }
@@ -201053,29 +200322,35 @@ const getBoneData = part => {
   };
 };
 exports.getBoneData = getBoneData;
-const getAllMasks = (male = true) => {
+const getAllMasks = function () {
+  let male = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : true;
   return (male ? _clothesData.componentsMale : _clothesData.componentsFemale).filter(q => q.component === 1);
 };
 exports.getAllMasks = getAllMasks;
-const getAllTorsos = (male = true) => {
+const getAllTorsos = function () {
+  let male = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : true;
   const torsos = (male ? _clothesData.componentsMale : _clothesData.componentsFemale).filter(q => q.component === 3);
   const maxTorsos = Math.max(...torsos.map(q => q.amount), 0);
   return maxTorsos;
 };
 exports.getAllTorsos = getAllTorsos;
-const getAllTops = (male = true) => {
+const getAllTops = function () {
+  let male = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : true;
   return (male ? _clothesData.componentsMale : _clothesData.componentsFemale).filter(q => q.component === 11);
 };
 exports.getAllTops = getAllTops;
-const getAllUndershirts = (male = true) => {
+const getAllUndershirts = function () {
+  let male = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : true;
   return (male ? _clothesData.componentsMale : _clothesData.componentsFemale).filter(q => q.component === 8);
 };
 exports.getAllUndershirts = getAllUndershirts;
-const getAllLegs = (male = true) => {
+const getAllLegs = function () {
+  let male = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : true;
   return (male ? _clothesData.componentsMale : _clothesData.componentsFemale).filter(q => q.component === 4);
 };
 exports.getAllLegs = getAllLegs;
-const getAllShoes = (male = true) => {
+const getAllShoes = function () {
+  let male = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : true;
   return (male ? _clothesData.componentsMale : _clothesData.componentsFemale).filter(q => q.component === 6);
 };
 exports.getAllShoes = getAllShoes;
@@ -202341,7 +201616,8 @@ const canUse = item_id => {
   return !!cfg.use;
 };
 exports.canUse = canUse;
-const getItemWeight = (item, count, returnKg = false) => {
+const getItemWeight = function (item, count) {
+  let returnKg = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : false;
   let cfg = inventoryShared.get(typeof item === "number" ? item : item.item_id);
   if (!cfg) return 0;
   if (typeof count !== "number") count = cfg.default_count;
@@ -202358,8 +201634,11 @@ const getItemWeightText = (item, count) => {
   if (weight > 1000) return (0, _index.langStringDefault)("inventory.7635dfaf7fc116392f7e0a61f7762f12", (weight / 1000).toFixed(3));else return (0, _index.langStringDefault)("inventory.a28e9ecb92901f4a4e8028fa53528d79", Math.floor(weight));
 };
 exports.getItemWeightText = getItemWeightText;
-function getAllItemsWeightText(...itm) {
+function getAllItemsWeightText() {
   let weight = 0;
+  for (var _len = arguments.length, itm = new Array(_len), _key = 0; _key < _len; _key++) {
+    itm[_key] = arguments[_key];
+  }
   itm.map(i => {
     weight += getItemWeight(i[0], i[1]);
   });
@@ -214242,7 +213521,10 @@ function itemMenuCEF(item) {
 }
 let dialogHandlesIds = 1;
 let dialogHandles = new Map();
-function DialogInput(title, value = "", limit = 30, type = "text") {
+function DialogInput(title) {
+  let value = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : "";
+  let limit = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : 30;
+  let type = arguments.length > 3 && arguments[3] !== undefined ? arguments[3] : "text";
   return new Promise((resolve, reject) => {
     _gui.gui.setGui("dialog");
     const id = parseInt(`${dialogHandlesIds++}`);
@@ -214255,7 +213537,10 @@ function DialogInput(title, value = "", limit = 30, type = "text") {
   });
 }
 ;
-_custom.CustomEvent.registerServer("server:input", (title, value = "", limit = 30, type = "text") => {
+_custom.CustomEvent.registerServer("server:input", function (title) {
+  let value = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : "";
+  let limit = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : 30;
+  let type = arguments.length > 3 && arguments[3] !== undefined ? arguments[3] : "text";
   return DialogInput(title, value, limit, type);
 });
 mp.events.add("client:dialog:submit", (id, value) => {
@@ -214296,7 +213581,7 @@ class MenuClass {
     if (currentMenu) currentMenu.close();
     this.opened = false;
     this.closedMenu = false;
-    this.id = parseInt(`${(_menuid = menuid++, exports.menuid = menuid, _menuid)}`);
+    this.id = parseInt(`${_menuid = menuid++, exports.menuid = menuid, _menuid}`);
     this.title = filter(title);
     this.subtitle = filter(subtitle);
     this.items = (items ? items : []).map(item => {
@@ -214330,7 +213615,8 @@ class MenuClass {
     }
     return item;
   }
-  async open(selected = null) {
+  async open() {
+    let selected = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : null;
     setTimeout(() => {
       if (!this.items) return;
       this.customParams.selected = selected ? selected : 0;
@@ -214366,7 +213652,8 @@ class MenuClass {
       _custom.CustomEvent.triggerCef("menu:open", data);
     }, 100);
   }
-  close(fromCef = false) {
+  close() {
+    let fromCef = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : false;
     exports.currentMenu = currentMenu = null;
     if (!fromCef) _custom.CustomEvent.triggerCef("menu:close");
     if (fromCef && this.onclose) this.onclose();
@@ -214385,7 +213672,8 @@ class MenuClass {
       desc: subtitle ? subtitle : ""
     });
   }
-  static closeMenu(fromCef = false) {
+  static closeMenu() {
+    let fromCef = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : false;
     if (!currentMenu) return;
     currentMenu.close(fromCef);
   }
@@ -214450,10 +213738,14 @@ _custom.CustomEvent.registerServer("server:menu:updateItem", (index, itemDto) =>
   item.rangeselect = itemDto.rangeselect;
   _custom.CustomEvent.triggerCef("menu:updateItem", index, item);
 });
-_custom.CustomEvent.registerServer("server:menu:open", (id, title, subtitle, items, customParams, workAnyTime, sprite, widthMultipler = 1) => {
+_custom.CustomEvent.registerServer("server:menu:open", function (id, title, subtitle, items, customParams, workAnyTime, sprite) {
+  let widthMultipler = arguments.length > 7 && arguments[7] !== undefined ? arguments[7] : 1;
   openMenu(id, title, subtitle, items, customParams, workAnyTime, sprite, widthMultipler);
 });
-function openMenu(id, title, subtitle, items, customParams, workAnyTime = false, sprite, widthMultipler = 1) {
+function openMenu(id, title, subtitle, items, customParams) {
+  let workAnyTime = arguments.length > 5 && arguments[5] !== undefined ? arguments[5] : false;
+  let sprite = arguments.length > 6 ? arguments[6] : undefined;
+  let widthMultipler = arguments.length > 7 && arguments[7] !== undefined ? arguments[7] : 1;
   reopen = true;
   let m = new MenuClass(title, subtitle);
   m.widthMultipler = widthMultipler;
@@ -214511,10 +213803,12 @@ class Raycast {
   static getByCursor() {
     return this.getByScreenCoord(mp.gui.cursor.position[0], mp.gui.cursor.position[1]);
   }
-  static getFront(maxDistance = 2.0) {
+  static getFront() {
+    let maxDistance = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : 2.0;
     return mp.raycasting.testCapsule(mp.players.local.getOffsetFromInWorldCoords(0.0, 1.0, 0.0), mp.players.local.getOffsetFromInWorldCoords(0.0, maxDistance, 0.0), 0.2, player.handle, [2, 4, 8, 16]);
   }
-  static getEntityLookAt(maxDistance = 5) {
+  static getEntityLookAt() {
+    let maxDistance = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : 5;
     const {
       x: screenX,
       y: screenY
@@ -214774,7 +214068,8 @@ const onclickEntityWorld = handle => {
 };
 exports.onclickEntityWorld = onclickEntityWorld;
 let dir = 0;
-const mouseMove = (cb, interval = 100) => {
+const mouseMove = function (cb) {
+  let interval = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : 100;
   let int;
   int = setInterval(() => {
     if (!leftKeyPressed && !rightKeyPressed) return;
@@ -214918,7 +214213,8 @@ setInterval(() => {
   if (mp.gui.cursor.visible) return;
   mp.gui.cursor.show(false, cursorEvent);
 }, 200);
-const tempCursorStatus = (enable = true) => {
+const tempCursorStatus = function () {
+  let enable = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : true;
   if (mp.game.ui.isPauseMenuActive()) return;
   if (!cursorEvent && enable) mp.game.invoke("0xFC695459D4D0E219", 0.5, 0.5);
   cursorEvent = enable;
@@ -215524,7 +214820,10 @@ Object.defineProperty(exports, "__esModule", {
 exports.SendUpdate = exports.GameVisualElement = void 0;
 const userUpdatedKeys = ["fraction", "houseKey", "admin", "job"];
 class GameVisualElement {
-  constructor(...updatedKeys) {
+  constructor() {
+    for (var _len = arguments.length, updatedKeys = new Array(_len), _key = 0; _key < _len; _key++) {
+      updatedKeys[_key] = arguments[_key];
+    }
     this.registeredUpdatedKeys = updatedKeys;
     pushElement(this);
   }
@@ -215593,7 +214892,10 @@ exports.colshapeHandleBase = void 0;
 var _GameVisualElement = require("./GameVisualElement");
 let ids = 0;
 class colshapeHandleBase extends _GameVisualElement.GameVisualElement {
-  constructor(position, message, handle, options, onDestroyHandler, ...updatedKeys) {
+  constructor(position, message, handle, options, onDestroyHandler) {
+    for (var _len = arguments.length, updatedKeys = new Array(_len > 5 ? _len - 5 : 0), _key = 5; _key < _len; _key++) {
+      updatedKeys[_key - 5] = arguments[_key];
+    }
     super(...updatedKeys);
     this.radius = 1;
     this.color = [33, 150, 243, 100];
@@ -215955,7 +215257,10 @@ class ScaleformTextMp {
       mp.game.graphics.drawScaleformMovie3dNonAdditive(this._handle, this.position.x, this.position.y, this.position.z, rot.x, rot.y, rot.z, 2, 2, 1, this.scale.x, this.scale.y, this.scale.z, 2);
     }
   }
-  callFunction(strFunction, ...args) {
+  callFunction(strFunction) {
+    for (var _len = arguments.length, args = new Array(_len > 1 ? _len - 1 : 0), _key = 1; _key < _len; _key++) {
+      args[_key - 1] = arguments[_key];
+    }
     if (this.isLoaded && this.isValid) {
       const graphics = mp.game.graphics;
       graphics.pushScaleformMovieFunction(this._handle, strFunction);
@@ -216393,7 +215698,10 @@ class CamerasManager {
       CamerasManagerInfo._events.set(eventName, new Set([eventFunction]));
     }
   }
-  static fireEvent(eventName, ...args) {
+  static fireEvent(eventName) {
+    for (var _len = arguments.length, args = new Array(_len > 1 ? _len - 1 : 0), _key = 1; _key < _len; _key++) {
+      args[_key - 1] = arguments[_key];
+    }
     if (CamerasManagerInfo._events.has(eventName)) {
       const event = CamerasManagerInfo._events.get(eventName);
       event.forEach(eventFunction => {
@@ -216510,7 +215818,8 @@ class CamerasManager {
   }
 }
 exports.CamerasManager = CamerasManager;
-const drawCamera = (posStart, rotStart, posEnd, rotEnd, fov, duration, fadeEnd = false) => {
+const drawCamera = function (posStart, rotStart, posEnd, rotEnd, fov, duration) {
+  let fadeEnd = arguments.length > 6 && arguments[6] !== undefined ? arguments[6] : false;
   return new Promise((resolve, reject) => {
     let camera = CamerasManager.createCamera("recordCamera", "default", posStart, rotStart, fov, null, null, duration);
     CamerasManager.setActiveCameraWithInterp(camera, posEnd, rotEnd, duration, 0, 0, null, null, duration);
@@ -216527,7 +215836,8 @@ const drawCamera = (posStart, rotStart, posEnd, rotEnd, fov, duration, fadeEnd =
   });
 };
 exports.drawCamera = drawCamera;
-const drawCameraConf = (conf, fadeEnd = false) => {
+const drawCameraConf = function (conf) {
+  let fadeEnd = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : false;
   return new Promise(async (resolve, reject) => {
     for (let id = 0; id < conf.coords.length; id++) {
       if (conf.coords[id + 1]) {
@@ -216986,7 +216296,8 @@ const generateTableData = (tableid, current) => {
 };
 _roulette.ROULETTE_TABLE_POSITIONS.map((table, index) => createTable(table.position, table.heading, table.dimension, table.chipTypePrices, index));
 const camera = _cameraManager.CamerasManager.hasCamera("casino_roulette") ? _cameraManager.CamerasManager.getCamera("casino_roulette") : _cameraManager.CamerasManager.createCamera("casino_roulette", "default", new mp.Vector3(0, 0, 0), new mp.Vector3(-90, 0, 0), 50);
-const getNearestRouletteTable = (target = mp.players.local) => {
+const getNearestRouletteTable = function () {
+  let target = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : mp.players.local;
   let res = -1;
   let q = tables.map(q => {
     return _objectSpread(_objectSpread({}, q), {}, {
@@ -217335,10 +216646,11 @@ const generateTableCells = entity => {
 };
 const area = (x1, y1, x2, y2, x3, y3) => Math.abs((x1 * (y2 - y3) + x2 * (y3 - y1) + x3 * (y1 - y2)) / 2.0);
 const check = (x1, y1, x2, y2, x3, y3, x4, y4, x, y) => area(x1, y1, x2, y2, x3, y3) + area(x1, y1, x4, y4, x3, y3) === area(x, y, x1, y1, x2, y2) + area(x, y, x2, y2, x3, y3) + area(x, y, x3, y3, x4, y4) + area(x, y, x1, y1, x4, y4);
-const onActiveAction = ({
-  id,
-  hoverItems
-}) => {
+const onActiveAction = _ref => {
+  let {
+    id,
+    hoverItems
+  } = _ref;
   if (!Array.isArray(hoverItems)) {
     return;
   }
@@ -217346,10 +216658,11 @@ const onActiveAction = ({
     currentTableData.currentTable.cellsData[hoverItems[i]].isHovered = true;
   }
 };
-const onDeActiveAction = ({
-  id,
-  hoverItems
-}) => {
+const onDeActiveAction = _ref2 => {
+  let {
+    id,
+    hoverItems
+  } = _ref2;
   if (!Array.isArray(hoverItems)) {
     return;
   }
@@ -217809,7 +217122,8 @@ function _defineProperty(e, r, t) { return (r = _toPropertyKey(r)) in e ? Object
 function _toPropertyKey(t) { var i = _toPrimitive(t, "string"); return "symbol" == typeof i ? i : i + ""; }
 function _toPrimitive(t, r) { if ("object" != typeof t || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != typeof i) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
 const player = mp.players.local;
-const getNearestSlotsMachines = (target = mp.players.local) => {
+const getNearestSlotsMachines = function () {
+  let target = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : mp.players.local;
   if (player.dimension !== _main.CASINO_MAIN_DIMENSION) return null;
   let handles = [];
   const {
@@ -217817,10 +217131,11 @@ const getNearestSlotsMachines = (target = mp.players.local) => {
     y,
     z
   } = target.position;
-  _slots.CASINO_SLOTS_DATA.map(({
-    hash,
-    model
-  }) => {
+  _slots.CASINO_SLOTS_DATA.map(_ref => {
+    let {
+      hash,
+      model
+    } = _ref;
     let handle = mp.game.object.getClosestObjectOfType(x, y, z, _slots.CASINO_SLOT_ENTER_DISTANCE, hash, true, true, true);
     if (handle) handles.push(handle);
   });
@@ -217841,7 +217156,8 @@ const getNearestSlotsMachines = (target = mp.players.local) => {
     type: "ASC"
   }]);
 };
-const getNearestSlotsMachine = (target = mp.players.local) => {
+const getNearestSlotsMachine = function () {
+  let target = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : mp.players.local;
   const q = getNearestSlotsMachines(target);
   return q ? q[0] : null;
 };
@@ -217952,7 +217268,8 @@ let currentSlotData = exports.currentSlotData = {
     currentSlotData.waitSpinResponse = true;
     const animSpin = currentSlotData.playerSpinAnim;
     _user.user.playAnim([[animSpin[0], animSpin[1]]], true);
-    _custom.CustomEvent.callServer("casino:slots:roll", currentSlotData.id, currentSlotData.currentChipSum).then(([winNumbers, isWin]) => {
+    _custom.CustomEvent.callServer("casino:slots:roll", currentSlotData.id, currentSlotData.currentChipSum).then(_ref2 => {
+      let [winNumbers, isWin] = _ref2;
       if (!winNumbers) return currentSlotData.waitSpinResponse = false;
       spinWin(player.remoteId, currentSlotData.id, winNumbers);
       setTimeout(() => {
@@ -217976,7 +217293,8 @@ const changeChipType = direction => {
   currentSlotData.currentChipSum = _slots.CASINO_SLOT_BETS_LIST[nextId];
   sendCEFData();
 };
-const sendCEFData = (exit = false) => {
+const sendCEFData = function () {
+  let exit = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : false;
   _custom.CustomEvent.triggerCef("casino:slots:data", exit ? 0 : currentSlotData.currentChipSum);
   (0, _gui.hideHud)(!exit);
 };
@@ -218340,7 +217658,8 @@ const enterDice = () => {
   return true;
 };
 exports.enterDice = enterDice;
-const nearestDiceTable = (target = mp.players.local) => {
+const nearestDiceTable = function () {
+  let target = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : mp.players.local;
   let index = -1;
   let res = [];
   _dice.DICE_TABLES_LIST.map((q, id) => {
@@ -218363,8 +217682,9 @@ const nearestDiceTable = (target = mp.players.local) => {
   return index;
 };
 exports.nearestDiceTable = nearestDiceTable;
-const nearestDiceTableObject = (target = mp.players.local) => {
+const nearestDiceTableObject = function () {
   var _tables$get;
+  let target = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : mp.players.local;
   let index = nearestDiceTable(target);
   if (index == -1) return null;
   return (_tables$get = tables.get(index)) === null || _tables$get === void 0 ? void 0 : _tables$get.object;
@@ -219212,12 +218532,12 @@ setInterval(() => {
 mp.events.add("render", () => {
   var _vehicles, _players;
   if (player.dimension) return;
-  (_vehicles = vehicles) === null || _vehicles === void 0 || _vehicles.map(veh => {
+  (_vehicles = vehicles) === null || _vehicles === void 0 ? void 0 : _vehicles.map(veh => {
     if (!mp.vehicles.exists(veh) || !veh.handle) return;
     mp.game.invoke("0xA53ED5520C07654A", player.handle, veh.handle, true);
     mp.game.invoke("0xA53ED5520C07654A", veh.handle, player.handle, true);
   });
-  (_players = players) === null || _players === void 0 || _players.map(player => {
+  (_players = players) === null || _players === void 0 ? void 0 : _players.map(player => {
     if (!mp.players.exists(player) || !player.handle) return;
     vehicles.map(veh => {
       if (!mp.vehicles.exists(veh) || !veh.handle) return;
@@ -219264,7 +218584,8 @@ setInterval(() => {
     }
   }
 }, 100);
-const anticheatProtect = (key, time = 5000) => {
+const anticheatProtect = function (key) {
+  let time = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : 5000;
   if (!anticheatProtectList[key]) anticheatProtectList[key] = 0;
   anticheatProtectList[key]++;
   setTimeout(() => {
@@ -219453,7 +218774,8 @@ mp.events.add("autosalon:setSecondaryColor", (r, g, b) => {
   };
   vehColor();
 });
-mp.events.add("autosalon:buyCar", (isFamilyMoney = false) => {
+mp.events.add("autosalon:buyCar", function () {
+  let isFamilyMoney = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : false;
   _custom.CustomEvent.triggerServer("autosalon:buyCar", currentSelectedCar, currentAutosalonId, currentPrimaryColor, currentSecondaryColor, isFamilyMoney);
 });
 mp.events.add("client:autosalon:changeCar", id => {
@@ -219550,7 +218872,8 @@ const focusCamera = () => {
 const getCurrentCar = () => {
   return currentCars.find(q => q.item == currentSelectedCar);
 };
-const respawnVehicle = (test = false) => {
+const respawnVehicle = function () {
+  let test = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : false;
   if (currentVeh && mp.vehicles.exists(currentVeh)) {
     currentVeh.destroy();
   }
@@ -221741,12 +221064,14 @@ setInterval(() => {
   });
 }, 1200);
 const vehicles = exports.vehicles = {
-  findNearests: (range = 5) => {
+  findNearests: function () {
+    let range = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : 5;
     return mp.vehicles.toArray().filter(veh => veh.handle && _system.system.distanceToPos(player.position, veh.position) <= range).sort((a, b) => {
       return _system.system.distanceToPos(player.position, a.position) - _system.system.distanceToPos(player.position, b.position);
     });
   },
-  findNearest: (range = 5) => {
+  findNearest: function () {
+    let range = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : 5;
     if (player.vehicle) return player.vehicle;
     let vehs = vehicles.findNearests(range);
     if (vehs.length >= 1) return vehs[0];else return null;
@@ -222062,7 +221387,8 @@ _custom.CustomEvent.registerServer("dress:data", data => {
   exports.dressData = dressData = data;
   _custom.CustomEvent.triggerCef("dress:data", dressData);
 });
-const createDress = (test = false) => {
+const createDress = function () {
+  let test = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : false;
   let m = new _menu2.MenuClass((0, _lang.LangString)("cloth.771d3f7110064e0a215ed1229e26c33b"), (0, _lang.LangString)("cloth.e8666c3df5533d6cd51c0a9ce3952938"));
   const list = test ? _cloth.partsListAdmin : _cloth.partsList;
   const id = test ? -1 : 0;
@@ -222348,7 +221674,9 @@ const getComponent = component => {
 };
 exports.getComponent = getComponent;
 let editVaration = 0;
-const editCloth = (id, price, name, datas, cursor = 0, page) => {
+const editCloth = function (id, price, name, datas) {
+  let cursor = arguments.length > 4 && arguments[4] !== undefined ? arguments[4] : 0;
+  let page = arguments.length > 5 ? arguments[5] : undefined;
   try {
     if (oldClothData.length == 0) generateClothData();
     resetCloth();
@@ -222510,11 +221838,12 @@ const editCloth = (id, price, name, datas, cursor = 0, page) => {
       });
     }
     submenu.open(cursor);
-    datas[editVaration].map(({
-      component,
-      drawable,
-      texture
-    }) => {
+    datas[editVaration].map(_ref => {
+      let {
+        component,
+        drawable,
+        texture
+      } = _ref;
       setComponent(component, drawable, texture);
     });
   } catch (error) {
@@ -222542,7 +221871,9 @@ function generateStandardGloveData() {
     torsoMap: new Map(new Array(16).fill(0).map((value, index) => [index, null]))
   };
 }
-const editGlove = (id, price, name, gloveDates, cursor = 0, editingVariation = 0) => {
+const editGlove = function (id, price, name, gloveDates) {
+  let cursor = arguments.length > 4 && arguments[4] !== undefined ? arguments[4] : 0;
+  let editingVariation = arguments.length > 5 && arguments[5] !== undefined ? arguments[5] : 0;
   const _menu = new _menu2.MenuClass("", (0, _lang.LangString)("cloth.07ffcc175b82131ec983db5388302adf"));
   _menu.onclose = () => {
     resetCloth();
@@ -226366,7 +225697,8 @@ const inventory = exports.inventory = {
   close: () => {}
 };
 let remCnt = 0;
-_custom.CustomEvent.registerServer("fireshow:play", async ([x, y, z]) => {
+_custom.CustomEvent.registerServer("fireshow:play", async _ref => {
+  let [x, y, z] = _ref;
   const countTry = 10;
   remCnt += countTry;
   await _system.system.sleep(2000);
@@ -226516,9 +225848,12 @@ mp.events.add("render", () => {
     }, 3000);
   }
 });
-const selectItem = (disabled = [], disableName) => {
+const selectItem = function () {
+  let disabled = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : [];
+  let disableName = arguments.length > 1 ? arguments[1] : undefined;
   return new Promise((resolve, reject) => {
-    const select = (name, category = _inventory.ITEM_TYPE_ARRAY.length) => {
+    const select = function (name) {
+      let category = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : _inventory.ITEM_TYPE_ARRAY.length;
       if (name) name = name.toLowerCase();
       let m = new _menu.MenuClass((0, _lang.LangString)("inventory.a533eacf8d8065439c7d80823da53647"));
       m.onclose = () => {
@@ -226601,7 +225936,8 @@ mp.events.add("render", () => {
   });
 });
 let flashEnabled = new Map();
-const setWeaponAddons = (target, data, oldData, tick = false) => {
+const setWeaponAddons = function (target, data, oldData) {
+  let tick = arguments.length > 3 && arguments[3] !== undefined ? arguments[3] : false;
   if (!mp.players.exists(target) || !target.handle) return;
   if (oldData) {
     const weaponHash = oldData[0];
@@ -230388,7 +229724,10 @@ var _custom = require("./custom.event");
 let ids = 0;
 let DialogAcceptHandles = new Map();
 let deathCallback;
-const DialogAccept = (text, type, time = 5000, accept = (0, _lang.LangString)("accept.5bf52afba7744d302910b603afc96352"), cancel = (0, _lang.LangString)("accept.479d70dc44b0bba56d3a4c97439bcee1")) => {
+const DialogAccept = function (text, type) {
+  let time = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : 5000;
+  let accept = arguments.length > 3 && arguments[3] !== undefined ? arguments[3] : (0, _lang.LangString)("accept.5bf52afba7744d302910b603afc96352");
+  let cancel = arguments.length > 4 && arguments[4] !== undefined ? arguments[4] : (0, _lang.LangString)("accept.479d70dc44b0bba56d3a4c97439bcee1");
   return new Promise(resolve => {
     ids++;
     const id = parseInt(`${ids}`);
@@ -230402,7 +229741,8 @@ const DialogAcceptDestroyBig = () => {
   _custom.CustomEvent.triggerCef("dialog:accept:destroyBig");
 };
 exports.DialogAcceptDestroyBig = DialogAcceptDestroyBig;
-const openDeathDialog = (time, killerId, killerName, disableChoose = false) => {
+const openDeathDialog = function (time, killerId, killerName) {
+  let disableChoose = arguments.length > 3 && arguments[3] !== undefined ? arguments[3] : false;
   return new Promise(resolve => {
     deathCallback = resolve;
     (0, _controls.tempCursorStatus)(true);
@@ -230433,7 +229773,10 @@ mp.events.add("dialog:accept:status", (id, status) => {
   DialogAcceptHandles.delete(id);
   if ([...DialogAcceptHandles].length === 0) (0, _controls.tempCursorStatus)(false);
 });
-_custom.CustomEvent.registerServer("dialog:accept", (text, type, time = 5000, accept = (0, _lang.LangString)("accept.5b1861219704ba715896570d42fb4081"), cancel = (0, _lang.LangString)("accept.f35537e52d446554b57942463954facc")) => {
+_custom.CustomEvent.registerServer("dialog:accept", function (text, type) {
+  let time = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : 5000;
+  let accept = arguments.length > 3 && arguments[3] !== undefined ? arguments[3] : (0, _lang.LangString)("accept.5b1861219704ba715896570d42fb4081");
+  let cancel = arguments.length > 4 && arguments[4] !== undefined ? arguments[4] : (0, _lang.LangString)("accept.f35537e52d446554b57942463954facc");
   return DialogAccept(text, type, time, accept, cancel);
 });
 },{"./lang":"k0IF","./controls":"yuOK","./custom.event":"py8h"}],"cBiX":[function(require,module,exports) {
@@ -231124,7 +230467,8 @@ class SplineCamera {
   addNode(position, rotation) {
     mp.game.cam.addCamSplineNode(this._cameraIndex, position.x, position.y, position.z, rotation.x, rotation.y, rotation.z, 100, 100, 1);
   }
-  startTransitionToNextNode(transitionTime, waitTime = 0) {
+  startTransitionToNextNode(transitionTime) {
+    let waitTime = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : 0;
     if (!this._isActive) {
       mp.game.cam.renderScriptCams(true, false, 0, false, false);
       this._isActive = true;
@@ -231817,7 +231161,8 @@ const devData = () => {
       _user.user.notify((0, _lang.LangString)("admin.093939048dff4c45d9830d0aba6d8ce5"), "error");
     }
   });
-  coordDebugData.map(([name, offset]) => {
+  coordDebugData.map(_ref => {
+    let [name, offset] = _ref;
     m.newItem({
       name: name,
       type: "list",
@@ -231836,7 +231181,8 @@ const devData = () => {
       _user.user.notify((0, _lang.LangString)("admin.d997dbc1215ad068ef95fbe1bfb6b672"), "error");
     }
   });
-  coordDebugData.map(([name, offset]) => {
+  coordDebugData.map(_ref2 => {
+    let [name, offset] = _ref2;
     m.newItem({
       name: name,
       type: "list",
@@ -232153,7 +231499,8 @@ const generateInventoryAttach = () => {
     }, 1000);
   });
 };
-const generateScenarioConfig = (scenario, name = "") => {
+const generateScenarioConfig = function (scenario) {
+  let name = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : "";
   const m = new _menu.MenuClass((0, _lang.LangString)("admin.e3f0b0a023cd19e3e390fcd6c10b65a4"), (0, _lang.LangString)("admin.029c5d428e57e8ca7d694f89be555f1d"));
   m.exitProtect = true;
   m.onclose = () => {
@@ -232184,7 +231531,10 @@ const generateScenarioConfig = (scenario, name = "") => {
   });
   m.open();
 };
-const generateAnimConfig = (dict, anim, upper = false, looping = false, name = "") => {
+const generateAnimConfig = function (dict, anim) {
+  let upper = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : false;
+  let looping = arguments.length > 3 && arguments[3] !== undefined ? arguments[3] : false;
+  let name = arguments.length > 4 && arguments[4] !== undefined ? arguments[4] : "";
   const m = new _menu.MenuClass((0, _lang.LangString)("admin.5f6205042ff441f5cf7fcc7f02803887"), (0, _lang.LangString)("admin.b634d05546fb53e9b31ff2988897abe2"));
   m.onclose = () => {
     devData();
@@ -233256,7 +232606,7 @@ _custom.CustomEvent.register("anim", () => {
   _custom.CustomEvent.triggerCef("anim:setFavourite", mp.storage.data.favouriteAnims);
 });
 mp.events.add("anim:stopPlaying", () => {
-  _user.user === null || _user.user === void 0 || _user.user.stopAnim();
+  _user.user === null || _user.user === void 0 ? void 0 : _user.user.stopAnim();
 });
 mp.events.add("anim:play", animId => {
   if (mp.players.local.isInAnyVehicle(false) || _user.user.cuffed || (0, _carry.isPlayerCarryOrCarried)()) return;
@@ -233317,9 +232667,9 @@ _custom.CustomEvent.registerServer("user:playAnimCustomEv", (targetID, scenarioO
   const clear = () => {
     var _songActive;
     clearInterval(int);
-    (_songActive = songActive) === null || _songActive === void 0 || _songActive.destroy();
+    (_songActive = songActive) === null || _songActive === void 0 ? void 0 : _songActive.destroy();
     attachObjects.forEach(obj => {
-      obj === null || obj === void 0 || obj.destroy();
+      obj === null || obj === void 0 ? void 0 : obj.destroy();
     });
   };
   const int = setInterval(() => {
@@ -233436,7 +232786,9 @@ const myLastAnimUpperClear = () => {
   exports.myLastAnimUpper = myLastAnimUpper = false;
 };
 exports.myLastAnimUpperClear = myLastAnimUpperClear;
-const playAnimsEntity = (entity, seq, upper = false, lopping = false) => {
+const playAnimsEntity = function (entity, seq) {
+  let upper = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : false;
+  let lopping = arguments.length > 3 && arguments[3] !== undefined ? arguments[3] : false;
   const exists = () => {
     if (!entity) return false;
     if (entity.type === "player" && !mp.players.exists(entity)) return false;
@@ -233489,7 +232841,9 @@ const playAnimsEntity = (entity, seq, upper = false, lopping = false) => {
   });
 };
 exports.playAnimsEntity = playAnimsEntity;
-const playAnims = (targetID, seq, upper = false, lopping = false) => {
+const playAnims = function (targetID, seq) {
+  let upper = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : false;
+  let lopping = arguments.length > 3 && arguments[3] !== undefined ? arguments[3] : false;
   const entity = player.remoteId === targetID ? player : mp.players.atRemoteId(targetID);
   return playAnimsEntity(entity, seq, upper, lopping);
 };
@@ -233599,7 +232953,8 @@ const renderLoadingCamera = () => {
       }
       camera = undefined;
     };
-    const destroy = async (loaded = false) => {
+    const destroy = async function () {
+      let loaded = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : false;
       if (done) return;
       done = true;
       mp.game.cam.doScreenFadeOut(0);
@@ -233687,7 +233042,8 @@ const renderLoadingCamera = () => {
         entity.setDirtLevel(item.dirt);
       }
       if (item.doors) {
-        Object.entries(item.doors).forEach(([doorIndex, state]) => {
+        Object.entries(item.doors).forEach(_ref => {
+          let [doorIndex, state] = _ref;
           entity.setDoorOpen(typeof doorIndex === "string" ? parseInt(doorIndex) : doorIndex, state, state);
         });
       }
@@ -233695,7 +233051,8 @@ const renderLoadingCamera = () => {
         entity.setModKit(item.modkit);
       }
       if (item.tuning) {
-        Object.entries(item.tuning).forEach(([modId, state]) => {
+        Object.entries(item.tuning).forEach(_ref2 => {
+          let [modId, state] = _ref2;
           entity.setMod(typeof modId === "string" ? parseInt(modId) : modId, state);
         });
       }
@@ -233870,7 +233227,8 @@ _custom.CustomEvent.registerServer("forceSetTime", hours => {
   weather.ignoreServerTime = true;
 });
 const ipls = exports.ipls = {
-  setIplPropState: (interiorId, prop, state = true) => {
+  setIplPropState: function (interiorId, prop) {
+    let state = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : true;
     if (state) mp.game.interior.enableInteriorProp(interiorId, prop);else mp.game.interior.disableInteriorProp(interiorId, prop);
   },
   iplMichaelDefault: () => {
@@ -234137,7 +233495,8 @@ Object.defineProperty(exports, "__esModule", {
 exports.tattoosShared = void 0;
 var _index = require("./lang/index");
 const tattoosShared = exports.tattoosShared = {
-  getTattoos: (male = 1) => {
+  getTattoos: function () {
+    let male = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : 1;
     return (!male ? tattoosShared.data.filter(item => item[3]) : tattoosShared.data.filter(item => item[2])).map(item => {
       return {
         name: item[0],
@@ -235659,7 +235018,7 @@ mp.events.add("lsc:healthed", () => {
 const stopLsc = sendServer => {
   if (lscOpened) {
     var _mp$players$local$veh;
-    (_mp$players$local$veh = mp.players.local.vehicle) === null || _mp$players$local$veh === void 0 || _mp$players$local$veh.freezePosition(false);
+    (_mp$players$local$veh = mp.players.local.vehicle) === null || _mp$players$local$veh === void 0 ? void 0 : _mp$players$local$veh.freezePosition(false);
     mp.game.cam.renderScriptCams(false, false, 0, false, false);
     lscOpened = false;
     if (addVehicle && addVehicle.handle && addVehicle.dimension == player.dimension) addVehicle.destroy();
@@ -235857,7 +235216,7 @@ const lscOpen = async (vehicleCost, currentTuning, businessItems) => {
   healthed = !need_repair;
   _custom.CustomEvent.triggerCef("lsc:start", lscUpgrade, veh.getVariable("modelname") || "", lscShopID, lscVehicleID, vehicleCost, WHEELS_TYPE, WHEELS, need_repair, wheelMultiplier);
   lscOpened = true;
-  (_camera = camera) === null || _camera === void 0 || _camera.pointAt(player.vehicle.handle, 0, 0, 0, true);
+  (_camera = camera) === null || _camera === void 0 ? void 0 : _camera.pointAt(player.vehicle.handle, 0, 0, 0, true);
 };
 mp.events.add("entityStreamIn", entity => {
   if (entity.isAVehicle()) {
@@ -235983,7 +235342,8 @@ mp.events.add("render", () => {
 });
 setInterval(() => {
   if (!_user.user.login) return;
-  mp.game.gxt.set("PM_PAUSE_HDR", `<font color="${_system.system.randomArrayElement(pauseMenuColorArray)}">ONYX ${_user.user.name} [${_user.user.id}] ~r~|~w~ Online: ${mp.players.length}`);
+  if (!mp.players.local) return;
+  mp.game.gxt.set("PM_PAUSE_HDR", `<font color="${_system.system.randomArrayElement(pauseMenuColorArray)}">Astro ${_user.user.name} [${_user.user.id}] ~r~|~w~ Online: ${mp.players.length}`);
   _custom.CustomEvent.triggerCef("hud:zone", escape(gui.zone.getCurrentZone()), escape(gui.zone.getCurrentStreet()));
 }, 2000);
 _custom.CustomEvent.registerServer("stopcef", () => {
@@ -236085,11 +235445,15 @@ const gui = exports.gui = {
     }
   },
   currentGui: null,
-  setGuiWithEvent: (guiName, cefEventName, ...cefEventArgs) => {
+  setGuiWithEvent: function (guiName, cefEventName) {
     gui.setGui(guiName);
+    for (var _len = arguments.length, cefEventArgs = new Array(_len > 2 ? _len - 2 : 0), _key = 2; _key < _len; _key++) {
+      cefEventArgs[_key - 2] = arguments[_key];
+    }
     if (cefEventName) _custom.CustomEvent.triggerCef(cefEventName, ...cefEventArgs);
   },
-  setGui: (guiName, fromCef = false) => {
+  setGui: function (guiName) {
+    let fromCef = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : false;
     if (gui.currentGui === guiName) return;
     gui.currentGui = guiName;
     if (hideHudStatus) {
@@ -236120,7 +235484,16 @@ const gui = exports.gui = {
   get is_block_keys() {
     return gui.cursor || !!gui.currentGui || _user.user.dead;
   },
-  drawText: (text, xPos, yPos, scale = 0.2, r = 255, g = 255, b = 255, a = 255, font = 0, justify = 1, shadow = false, outline = false) => {
+  drawText: function (text, xPos, yPos) {
+    let scale = arguments.length > 3 && arguments[3] !== undefined ? arguments[3] : 0.2;
+    let r = arguments.length > 4 && arguments[4] !== undefined ? arguments[4] : 255;
+    let g = arguments.length > 5 && arguments[5] !== undefined ? arguments[5] : 255;
+    let b = arguments.length > 6 && arguments[6] !== undefined ? arguments[6] : 255;
+    let a = arguments.length > 7 && arguments[7] !== undefined ? arguments[7] : 255;
+    let font = arguments.length > 8 && arguments[8] !== undefined ? arguments[8] : 0;
+    let justify = arguments.length > 9 && arguments[9] !== undefined ? arguments[9] : 1;
+    let shadow = arguments.length > 10 && arguments[10] !== undefined ? arguments[10] : false;
+    let outline = arguments.length > 11 && arguments[11] !== undefined ? arguments[11] : false;
     if (!mp.game.ui.isHudComponentActive(0)) return false;
     mp.game.ui.setTextFont(font);
     if (typeof scale === "number") mp.game.ui.setTextScale(1, scale);else mp.game.ui.setTextScale(scale[0], scale[1]);
@@ -236146,7 +235519,9 @@ const gui = exports.gui = {
     let y = yPos + hSize * 0.5;
     mp.game.invoke("0x3A618A217E5154F0", x, y, wSize, hSize, r, g, b, a);
   },
-  drawText3D: (caption, x, y, z, scale = 0.5, distanceScale = false) => {
+  drawText3D: function (caption, x, y, z) {
+    let scale = arguments.length > 4 && arguments[4] !== undefined ? arguments[4] : 0.5;
+    let distanceScale = arguments.length > 5 && arguments[5] !== undefined ? arguments[5] : false;
     if (!mp.game.ui.isHudComponentActive(0)) return false;
     if (!scale) scale = 0.5;
     z = z + 0.5;
@@ -236174,7 +235549,10 @@ setInterval(() => {
   if (!_user.user.login) return;
   _custom.CustomEvent.triggerCef("hud:data", `${_system.system.digitFormat(_world.weather.realDay)} ${_world.MonthNames2[_world.weather.realMonth]}`, "", "", mp.players.length, _user.user.isAdminNow(), _user.user.id, _world.weather.realHour, _world.weather.realMinute);
 }, 1000);
-_custom.CustomEvent.registerServer("server:setGui", (guiName, cefEventName, ...cefEventArgs) => {
+_custom.CustomEvent.registerServer("server:setGui", function (guiName, cefEventName) {
+  for (var _len2 = arguments.length, cefEventArgs = new Array(_len2 > 2 ? _len2 - 2 : 0), _key2 = 2; _key2 < _len2; _key2++) {
+    cefEventArgs[_key2 - 2] = arguments[_key2];
+  }
   gui.setGuiWithEvent(guiName, cefEventName, ...cefEventArgs);
 });
 mp.events.add("cef:setGui", guiName => {
@@ -236186,11 +235564,19 @@ mp.events.add("cef:setCursor", status => {
 mp.events.add("setChatActiveInput", status => {
   gui.chat.active = status;
 });
-mp.events.add("console:cef", (...message) => {
+mp.events.add("console:cef", function () {
+  for (var _len3 = arguments.length, message = new Array(_len3), _key3 = 0; _key3 < _len3; _key3++) {
+    message[_key3] = arguments[_key3];
+  }
   mp.console.logInfo((0, _lang.LangString)("gui.3a419069cc50f81d5984c00b26b0c854", message.join(" ")));
 });
 mp.events.add("chatMessage", message => _custom.CustomEvent.triggerServer("chatMessage", message));
-mp.events.add("chatCommand", (command, ...args) => _custom.CustomEvent.triggerServer("chatCommand", command, ...args));
+mp.events.add("chatCommand", function (command) {
+  for (var _len4 = arguments.length, args = new Array(_len4 > 1 ? _len4 - 1 : 0), _key4 = 1; _key4 < _len4; _key4++) {
+    args[_key4 - 1] = arguments[_key4];
+  }
+  return _custom.CustomEvent.triggerServer("chatCommand", command, ...args);
+});
 mp.events.add("auth:saveLogin", login => {
   mp.storage.data.login = login;
 });
@@ -236236,7 +235622,8 @@ mp.events.add("menu:setDefaultPos", (x, y) => {
   mp.storage.data.menuX = x;
   mp.storage.data.menuY = y;
 });
-_custom.CustomEvent.registerServer("showWithPicture", (title, sender, message, notifPic, time = 8000) => {
+_custom.CustomEvent.registerServer("showWithPicture", function (title, sender, message, notifPic) {
+  let time = arguments.length > 4 && arguments[4] !== undefined ? arguments[4] : 8000;
   _user.user.notify(`${sender ? `${sender}: ` : ""}${message}`, "info", notifPic, time, title);
 });
 let bigmap = {
@@ -236316,7 +235703,8 @@ mp.events.add("render", () => {
 });
 let acceptsIds = 0;
 let acceptsIdsProm = new Map();
-const acceptButton = (text, img, time = 15000) => {
+const acceptButton = function (text, img) {
+  let time = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : 15000;
   return new Promise((resolve, reject) => {
     acceptsIds++;
     const id = parseInt(`${acceptsIds}`);
@@ -236332,7 +235720,8 @@ mp.events.add("cef:alert:accept:result", (id, status) => {
 mp.events.add("gui::closeCurrent", () => {
   gui.setGui(null);
 });
-_custom.CustomEvent.registerServer("cef:accept", (text, img, time = 15000) => {
+_custom.CustomEvent.registerServer("cef:accept", function (text, img) {
+  let time = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : 15000;
   return new Promise((resolve, reject) => {
     acceptButton(text, img, time).then(status => {
       resolve(status);
@@ -236443,7 +235832,9 @@ const handleCamZoom = currentCamera => {
 };
 exports.handleCamZoom = handleCamZoom;
 const cameraManager = exports.cameraManager = {
-  createOrbitCam: (x, y, z, height, maxRadius = 100, fov = 20) => {
+  createOrbitCam: function (x, y, z, height) {
+    let maxRadius = arguments.length > 4 && arguments[4] !== undefined ? arguments[4] : 100;
+    let fov = arguments.length > 5 && arguments[5] !== undefined ? arguments[5] : 20;
     _posX = x;
     _posY = y;
     _posZ = z;
@@ -238453,7 +237844,9 @@ exports.dispatch = void 0;
 var _custom = require("./custom.event");
 var _user = require("./user");
 const dispatch = exports.dispatch = {
-  call: (faction, text, pos = true, timeSecond = 120) => {
+  call: function (faction, text) {
+    let pos = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : true;
+    let timeSecond = arguments.length > 3 && arguments[3] !== undefined ? arguments[3] : 120;
     _custom.CustomEvent.triggerServer("dispatch:call", faction, text, pos, timeSecond);
   }
 };
@@ -238804,7 +238197,7 @@ var _user = require("./user");
 const player = mp.players.local;
 mp.events.add("family:cargoBattle:setGPS", id => {
   var _allBattles$get;
-  (_allBattles$get = allBattles.get(id)) === null || _allBattles$get === void 0 || _allBattles$get.setGPS();
+  (_allBattles$get = allBattles.get(id)) === null || _allBattles$get === void 0 ? void 0 : _allBattles$get.setGPS();
 });
 _custom.CustomEvent.registerServer("family:cargoBattle:start", (x, y, z, id) => {
   if (!allBattles.get(id)) {
@@ -239043,7 +238436,8 @@ _custom.CustomEvent.registerServer("survival:init", (food, water) => {
   survival.food = food;
   survival.water = water;
 });
-const selectIll = (heal = false) => {
+const selectIll = function () {
+  let heal = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : false;
   return new Promise(resolve => {
     const m = new _menu.MenuClass((0, _lang.LangString)("survival.42eaa1b3741029c9c93f2eba1735c888"));
     m.onclose = () => {
@@ -239885,14 +239279,16 @@ var BarberShopItemIds;
   BarberShopItemIds[BarberShopItemIds["LENSES"] = 3] = "LENSES";
   BarberShopItemIds[BarberShopItemIds["NAILS"] = 4] = "NAILS";
 })(BarberShopItemIds || (exports.BarberShopItemIds = BarberShopItemIds = {}));
-const getItemIdCost = (data, id, defaultValue = 0) => {
+const getItemIdCost = function (data, id) {
+  let defaultValue = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : 0;
   return data.find(q => q.item === id) ? data.find(q => q.item === id).price : defaultValue;
 };
 const getBarberItemDeafaultCost = item => {
   if (item === BarberShopItemIds.HAIR) return BarberShopCost.hair;else if (item === BarberShopItemIds.PAINT) return BarberShopCost.paint;else if (item === BarberShopItemIds.LENSES) return BarberShopCost.lenses;else if (item === BarberShopItemIds.NAILS) return BarberShopCost.nails;
 };
 exports.getBarberItemDeafaultCost = getBarberItemDeafaultCost;
-const getComponentCost = (component, data = []) => {
+const getComponentCost = function (component) {
+  let data = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : [];
   if (["hair", "beard", "beardOpacity", "eyebrows", "eyebrowOpacity"].includes(component)) return getItemIdCost(data, BarberShopItemIds.HAIR, BarberShopCost.hair);
   if (["eyecolor"].includes(component)) return getItemIdCost(data, BarberShopItemIds.LENSES, BarberShopCost.lenses);
   if (["nails"].includes(component)) return getItemIdCost(data, BarberShopItemIds.NAILS, BarberShopCost.nails);
@@ -240315,8 +239711,11 @@ function checkCamInAir() {
     (0, _gui.hideHud)(false);
   }
 }
-_custom.CustomEvent.registerServer("spawn:select", (...params) => {
+_custom.CustomEvent.registerServer("spawn:select", function () {
   _gui.gui.setGui("spawn");
+  for (var _len = arguments.length, params = new Array(_len), _key = 0; _key < _len; _key++) {
+    params[_key] = arguments[_key];
+  }
   _custom.CustomEvent.triggerCef("spawn:select", ...params);
   const player = mp.players.local;
   player.call('moveSkyCamera', [player, 'up', 1, false]);
@@ -240350,7 +239749,8 @@ _custom.CustomEvent.registerServer("drug:clean", () => {
   if (alcoControlTimer) alcoControlTimer = 1;
   if (drugScreenTimer) drugScreenTimer = 1;
 });
-_custom.CustomEvent.registerServer("drug:use", (time, alco = false) => {
+_custom.CustomEvent.registerServer("drug:use", function (time) {
+  let alco = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : false;
   if (alco) {
     alcoControlTimer += time;
     return;
@@ -240547,13 +239947,15 @@ _custom.CustomEvent.registerServer("newDating", data => {
     user.myDating.push(data);
   }
 });
-_custom.CustomEvent.registerServer("turnToFace", (targetid, duration = -1) => {
+_custom.CustomEvent.registerServer("turnToFace", function (targetid) {
+  let duration = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : -1;
   const target = mp.players.atRemoteId(targetid);
   if (!target.handle) return;
   user.stopAnim();
   player.taskTurnToFace(target.handle, duration);
 });
-_custom.CustomEvent.registerServer("goToCoord", (x, y, z, h, slide = 0) => {
+_custom.CustomEvent.registerServer("goToCoord", function (x, y, z, h) {
+  let slide = arguments.length > 4 && arguments[4] !== undefined ? arguments[4] : 0;
   player.taskTurnToFaceCoord(x, y, z, 100);
   player.taskGoStraightToCoord(x, y, z, 1.0, -1, typeof h === "number" ? h : player.getHeading(), slide);
 });
@@ -240584,7 +239986,8 @@ mp.nametags.enabled = false;
 setInterval(() => {
   mp.game.player.setHealthRechargeMultiplier(0.0);
 }, 500);
-function drawSprite(dict, name, scale, heading, colour, x, y, layer = 0) {
+function drawSprite(dict, name, scale, heading, colour, x, y) {
+  let layer = arguments.length > 7 && arguments[7] !== undefined ? arguments[7] : 0;
   let resolution = mp.game.graphics.getScreenActiveResolution(0, 0),
     textureResolution = mp.game.graphics.getTextureResolution(dict, name),
     textureScale = [scale[0] * textureResolution.x / resolution.x, scale[1] * textureResolution.y / resolution.y];
@@ -240778,7 +240181,8 @@ _custom.CustomEvent.registerServer("verifyVehModel", model => {
 });
 let helpKey;
 let helpKeyText;
-const setNailsOverlay = (index, user, defaultOpacity = 1.0) => {
+const setNailsOverlay = function (index, user) {
+  let defaultOpacity = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : 1.0;
   const overlayValue = user.getLocalSkinData("NAILS");
   const nailsData = _barbershop.nailsConfig.find(data => data.Id === overlayValue);
   mp.console.logInfo(`nailsData ${nailsData}`);
@@ -240811,23 +240215,34 @@ const user = exports.user = {
     if (ammo == 65535) ammo = 0;
     return ammo;
   },
-  getNearestPed(r = 5, onlyVisible = true) {
+  getNearestPed() {
+    let r = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : 5;
+    let onlyVisible = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : true;
     return user.getNearestPeds(r, onlyVisible)[0];
   },
-  getNearestPeds(r = 5, onlyVisible = true) {
+  getNearestPeds() {
+    let r = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : 5;
+    let onlyVisible = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : true;
     return mp.peds.toArray().filter(ped => ped.dimension == player.dimension && _system.system.distanceToPos(ped.getCoordsAutoAlive(), player.position) <= r && (!onlyVisible || ped.getAlpha() > 20)).sort((a, b) => {
       return _system.system.distanceToPos(a.getCoordsAutoAlive(), player.position) - _system.system.distanceToPos(b.getCoordsAutoAlive(), player.position);
     });
   },
-  getNearestPlayer(r = 5, onlyVisible = true) {
+  getNearestPlayer() {
+    let r = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : 5;
+    let onlyVisible = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : true;
     return user.getNearestPlayers(r, onlyVisible)[0];
   },
-  getNearestPlayers(r = 5, onlyVisible = true) {
+  getNearestPlayers() {
+    let r = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : 5;
+    let onlyVisible = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : true;
     return mp.players.toArray().filter(tPlayer => tPlayer.dimension == player.dimension && tPlayer.id != player.id && _system.system.distanceToPos(tPlayer.getCoordsAutoAlive(), player.position) <= r && (!onlyVisible || tPlayer.getAlpha() > 20)).sort((a, b) => {
       return _system.system.distanceToPos(a.getCoordsAutoAlive(), player.position) - _system.system.distanceToPos(b.getCoordsAutoAlive(), player.position);
     });
   },
-  getNearestPlayersInCoord(position, dimension = 0, r = 5, onlyVisible = true) {
+  getNearestPlayersInCoord(position) {
+    let dimension = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : 0;
+    let r = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : 5;
+    let onlyVisible = arguments.length > 3 && arguments[3] !== undefined ? arguments[3] : true;
     return mp.players.toArray().filter(tPlayer => tPlayer.dimension == dimension && _system.system.distanceToPos(tPlayer.getCoordsAutoAlive(), position) <= r && (!onlyVisible || tPlayer.getAlpha() > 20)).sort((a, b) => {
       return _system.system.distanceToPos(a.getCoordsAutoAlive(), position) - _system.system.distanceToPos(b.getCoordsAutoAlive(), position);
     });
@@ -240836,18 +240251,21 @@ const user = exports.user = {
     if (vehicle.dimension == _system.GLOBAL_DIMENSION) return true;
     return vehicle.dimension == player.dimension;
   },
-  getNearestVehicle(r = 5) {
+  getNearestVehicle() {
+    let r = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : 5;
     let vehs = mp.vehicles.toArray().filter(veh => this.isVehicleInSameDimension(veh) && _system.system.distanceToPos(veh.getCoordsAutoAlive(), player.position) <= r && !veh.autosalon).sort((a, b) => {
       return _system.system.distanceToPos(a.getCoordsAutoAlive(), player.position) - _system.system.distanceToPos(b.getCoordsAutoAlive(), player.position);
     });
     if (vehs.length > 0) return vehs[0];
   },
-  getNearestVehicles(r = 5) {
+  getNearestVehicles() {
+    let r = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : 5;
     return mp.vehicles.toArray().filter(veh => veh.dimension == player.dimension && _system.system.distanceToPos(veh.getCoordsAutoAlive(), player.position) <= r && !veh.autosalon).sort((a, b) => {
       return _system.system.distanceToPos(a.getCoordsAutoAlive(), player.position) - _system.system.distanceToPos(b.getCoordsAutoAlive(), player.position);
     });
   },
-  setBlur: (status, transitionTime = 1000) => {
+  setBlur: function (status) {
+    let transitionTime = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : 1000;
     if (status) mp.game.graphics.transitionToBlurred(transitionTime);else mp.game.graphics.transitionFromBlurred(transitionTime);
   },
   get showHelpText() {
@@ -240978,7 +240396,8 @@ const user = exports.user = {
       this.removeHelpKey();
     }, time);
   },
-  notifyBig(title, text, time = 5000) {
+  notifyBig(title, text) {
+    let time = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : 5000;
     _custom.CustomEvent.triggerCef("cef:notifyBig", title, text, time);
   },
   removeHelpKey() {
@@ -240992,7 +240411,9 @@ const user = exports.user = {
   addWaypointHistory: (x, y, z, name) => {
     _custom.CustomEvent.triggerCef("gps:chatNotify", name, x, y, z);
   },
-  setWaypoint: (x, y, z, notify = true, chatNotify) => {
+  setWaypoint: function (x, y, z) {
+    let notify = arguments.length > 3 && arguments[3] !== undefined ? arguments[3] : true;
+    let chatNotify = arguments.length > 4 ? arguments[4] : undefined;
     mp.game.ui.setNewWaypoint(x, y);
     if (chatNotify) {
       user.addWaypointHistory(x, y, z, chatNotify);
@@ -241031,7 +240452,8 @@ const user = exports.user = {
       player.taskStartScenarioInPlace(name, 0, true);
     }
   },
-  goToCoord: (pos, heading, speed = 1.0) => {
+  goToCoord: function (pos, heading) {
+    let speed = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : 1.0;
     return new Promise(async resolve => {
       const seqId = [228];
       mp.game.invoke(_system.system.natives.OPEN_SEQUENCE_TASK, seqId);
@@ -241092,7 +240514,12 @@ const user = exports.user = {
       });
     });
   },
-  playAnim: (seq, upper = false, lopping = false, target, song, attach) => {
+  playAnim: function (seq) {
+    let upper = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : false;
+    let lopping = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : false;
+    let target = arguments.length > 3 ? arguments[3] : undefined;
+    let song = arguments.length > 4 ? arguments[4] : undefined;
+    let attach = arguments.length > 5 ? arguments[5] : undefined;
     if (!target && (song || attach)) {
       setTimeout(() => {
         _custom.CustomEvent.triggerServer("user:playAnimCustom", seq, song, attach);
@@ -241185,7 +240612,11 @@ const user = exports.user = {
   login: false,
   trackSuspect: -1,
   trackSuspectLastTime: 0,
-  notify: (text, type = "info", img, time = _alert.DEFAULT_ALERT_TIME, title) => {
+  notify: function (text) {
+    let type = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : "info";
+    let img = arguments.length > 2 ? arguments[2] : undefined;
+    let time = arguments.length > 3 && arguments[3] !== undefined ? arguments[3] : _alert.DEFAULT_ALERT_TIME;
+    let title = arguments.length > 4 ? arguments[4] : undefined;
     text = _system.system.filterInput(text);
     text = text.trim();
     _custom.CustomEvent.triggerCef("cef:alert:setAlert", type, text, img, time, title);
@@ -241200,7 +240631,8 @@ const user = exports.user = {
     _custom.CustomEvent.triggerServer("enableAdmin", value);
     if (!value && !user.family) _custom.CustomEvent.trigger("family:cargoBattle:stopAll");
   },
-  isAdminNow(level = 1) {
+  isAdminNow() {
+    let level = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : 1;
     if (!user.enabledAdmin) return false;
     if (!user.admin_level) return false;
     if (typeof level === "number") return user.admin_level >= level;
@@ -241211,11 +240643,18 @@ const user = exports.user = {
   get test() {
     return test;
   },
-  getSex: (target = mp.players.local) => {
+  getSex: function () {
+    let target = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : mp.players.local;
     if (target.model === mp.game.joaat("mp_f_freemode_01")) return "F";else if (target.model === mp.game.joaat("mp_m_freemode_01")) return "M";
   },
-  isMale: (target = mp.players.local) => user.getSex(target) == "M",
-  isFeemale: (target = mp.players.local) => user.getSex(target) == "F",
+  isMale: function () {
+    let target = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : mp.players.local;
+    return user.getSex(target) == "M";
+  },
+  isFeemale: function () {
+    let target = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : mp.players.local;
+    return user.getSex(target) == "F";
+  },
   teleport: async (x, y, z, h, select) => {
     if (select == true) {
       player.freezePosition(true);
@@ -241247,11 +240686,15 @@ const user = exports.user = {
     await _system.system.sleep(500);
     user.hideLoadDisplay();
   },
-  hideLoadDisplay: (duration = 500, hud = true) => {
+  hideLoadDisplay: function () {
+    let duration = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : 500;
+    let hud = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : true;
     mp.game.cam.doScreenFadeIn(duration);
     _custom.CustomEvent.triggerCef("fadeOut", duration);
   },
-  showLoadDisplay: (duration = 500, hud = true) => {
+  showLoadDisplay: function () {
+    let duration = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : 500;
+    let hud = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : true;
     mp.game.cam.doScreenFadeOut(duration);
     _custom.CustomEvent.triggerCef("fadeIn", duration);
   },
@@ -241263,7 +240706,8 @@ const user = exports.user = {
   setPlayerModel: model => {
     _custom.CustomEvent.triggerServer("server:user:setPlayerModel", model);
   },
-  updateCharacterFace: (isLocal = false) => {
+  updateCharacterFace: function () {
+    let isLocal = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : false;
     if (!isLocal) return _custom.CustomEvent.triggerServer("server:user:updateCharacterFace");
     player.setHeadBlendData(user.getLocalSkinData("SHAPE_THRID_ID"), user.getLocalSkinData("SHAPE_SECOND_ID"), 0, user.getLocalSkinData("SKIN_THRID_ID"), user.getLocalSkinData("SKIN_SECOND_ID"), 0, user.getLocalSkinData("SHAPE_MIX"), user.getLocalSkinData("SKIN_MIX"), 0, true);
     let features = user.getLocalSkinData("FACE_SPECIFICATIONS");
@@ -241380,14 +240824,16 @@ const getHashWeapon = weapon => {
 _custom.CustomEvent.registerServer("user:removeWeapon", () => {
   clearAllWeapons();
 });
-_custom.CustomEvent.registerServer("user:giveWeapon", (weapon, ammo, equipNow = true) => {
+_custom.CustomEvent.registerServer("user:giveWeapon", function (weapon, ammo) {
+  let equipNow = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : true;
   let hash = typeof weapon === "number" ? weapon : getHashWeapon(weapon);
   if (!hash) return user.notify("bad hash");
   exports.myWeapons = myWeapons = hash;
   exports.myWeaponsHash = myWeaponsHash = _system.system.encryptCodes(myWeapons.toString(), myWeaponsHashStr);
   player.giveWeapon(hash, ammo, equipNow);
 });
-const giveWeaponLocally = (weapon, ammo, equipNow = true) => {
+const giveWeaponLocally = function (weapon, ammo) {
+  let equipNow = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : true;
   let hash = typeof weapon === "number" ? weapon : getHashWeapon(weapon);
   exports.myWeapons = myWeapons = hash;
   exports.myWeaponsHash = myWeaponsHash = _system.system.encryptCodes(myWeapons.toString(), myWeaponsHashStr);
@@ -241402,7 +240848,8 @@ const nowPutIntoVehicleBlock = () => {
   }, 1000);
 };
 exports.nowPutIntoVehicleBlock = nowPutIntoVehicleBlock;
-_custom.CustomEvent.registerServer("user:leaveVehicle", (flag = 16) => {
+_custom.CustomEvent.registerServer("user:leaveVehicle", function () {
+  let flag = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : 16;
   if (!player.vehicle) return;
   player.taskLeaveVehicle(player.vehicle.handle, flag);
 });
@@ -242495,8 +241942,11 @@ _order.ORDER_MENU_POS.map(item => {
 
 var _custom = require("../custom.event");
 var _gui = require("../gui");
-_custom.CustomEvent.registerServer("fuel:open", (...args) => {
+_custom.CustomEvent.registerServer("fuel:open", function () {
   _gui.gui.setGui("fuel");
+  for (var _len = arguments.length, args = new Array(_len), _key = 0; _key < _len; _key++) {
+    args[_key] = arguments[_key];
+  }
   _custom.CustomEvent.triggerCef("fuel:open", ...args);
 });
 },{"../custom.event":"py8h","../gui":"bk91"}],"EGzc":[function(require,module,exports) {
@@ -242787,7 +242237,8 @@ const getTasksOnKey = key => {
   }
   return tasks;
 };
-mp.events.add("hotkeys:set", (task, key, notify = true) => {
+mp.events.add("hotkeys:set", function (task, key) {
+  let notify = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : true;
   currentHotkeys[task] = key;
   mp.storage.data.hotkeys[task] = key;
   if (notify) _user.user.notify((0, _lang.LangString)("hotkeys.62bb21c83e511ca4f1cf0e1ec501f662"), "success");
@@ -242868,7 +242319,8 @@ var _survival = require("./survival");
 var _user = require("./user");
 var _hotkeys = require("./hotkeys");
 var _fractions = require("./fractions");
-_custom.CustomEvent.registerServer("mainmenu:data", (name, exp, level, wanted_level, wanted_reason, fraction, rank, players, business, house, ads, vipName, vipEnd, donate_money, warns, job, bizList, bankNumber, bankPos, donateX, online, total, bonus, carbonus, donateX3, achieve, achieveDaily, promocodeMy, promocodeMyCount, promocodeMyRewardGived, report = false) => {
+_custom.CustomEvent.registerServer("mainmenu:data", function (name, exp, level, wanted_level, wanted_reason, fraction, rank, players, business, house, ads, vipName, vipEnd, donate_money, warns, job, bizList, bankNumber, bankPos, donateX, online, total, bonus, carbonus, donateX3, achieve, achieveDaily, promocodeMy, promocodeMyCount, promocodeMyRewardGived) {
+  let report = arguments.length > 30 && arguments[30] !== undefined ? arguments[30] : false;
   _gui.gui.setGui("mainmenu");
   _custom.CustomEvent.triggerCef("mainmenu:setCrosshairSettings", mp.storage.data.crosshair);
   _custom.CustomEvent.triggerCef("mainmenu:data", name, _survival.survival.food, _survival.survival.water, _user.user.isMale(), exp, level, wanted_level, wanted_reason, warns, 0, job, _fractions.fractionCfg.getFractionName(fraction), _fractions.fractionCfg.getRankName(fraction, rank), house, business, players, _hotkeys.currentHotkeys, mp.storage.data.voiceSettings, mp.storage.data.menuItems, ads, vipName, vipEnd, donate_money, bizList, bankNumber, bankPos, donateX, donateX3, online, total, bonus, mp.storage.data.alertsEnable, carbonus, achieve, achieveDaily, promocodeMy, promocodeMyCount, promocodeMyRewardGived, _user.user.getNearestPlayers(50).map(q => {
@@ -243130,7 +242582,9 @@ function restartVoice() {
   mp.voiceChat.cleanupAndReload(true, true, true);
   mp.game.ui.notifications.show((0, _lang.LangString)("voice.558cac1a710e8da5e3769423efcbf143"));
 }
-function removeWorldVoice(nplayer, disconnect = true, triggerServer = true) {
+function removeWorldVoice(nplayer) {
+  let disconnect = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : true;
+  let triggerServer = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : true;
   if (typeof nplayer == "number") nplayer = mp.players.atRemoteId(nplayer);
   if (!mp.players.exists(nplayer)) return;
   if (nplayer.remoteId == phoneTarget) return;
@@ -246508,7 +245962,8 @@ const getDoorStatus = id => {
   return doorsStatus.get(id);
 };
 exports.getDoorStatus = getDoorStatus;
-const setDoorStatus = (id, status, ignoreAccess = false) => {
+const setDoorStatus = function (id, status) {
+  let ignoreAccess = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : false;
   _custom.CustomEvent.triggerServer("door:status", id, status, ignoreAccess);
 };
 exports.setDoorStatus = setDoorStatus;
@@ -246560,7 +246015,10 @@ exports.invokeHook = invokeHook;
 exports.registerHookHandler = registerHookHandler;
 exports.unregisterHookHandler = unregisterHookHandler;
 const registeredHooks = new Map();
-function invokeHook(name, ...args) {
+function invokeHook(name) {
+  for (var _len = arguments.length, args = new Array(_len > 1 ? _len - 1 : 0), _key = 1; _key < _len; _key++) {
+    args[_key - 1] = arguments[_key];
+  }
   const hookHandlers = registeredHooks.get(name);
   if (hookHandlers) {
     return hookHandlers.map(handler => handler(...args)).filter(result => !!result || typeof result === "boolean");
@@ -246889,7 +246347,8 @@ setInterval(() => {
 "use strict";
 
 var _user = require("./user");
-mp.events.add("gps:set", (x, y, z, chatNotify, alert = true) => {
+mp.events.add("gps:set", function (x, y, z, chatNotify) {
+  let alert = arguments.length > 4 && arguments[4] !== undefined ? arguments[4] : true;
   _user.user.setWaypoint(x, y, z, alert, chatNotify);
 });
 },{"./user":"ggMw"}],"sBsW":[function(require,module,exports) {
@@ -246928,7 +246387,8 @@ let currentJailReason = "";
 let currentJailAdmin = false;
 let currentJailHash;
 let currentJailHashCode = _system.system.randomStr(10);
-_custom.CustomEvent.registerServer("jail:sync", (time, reason, admin = false) => {
+_custom.CustomEvent.registerServer("jail:sync", function (time, reason) {
+  let admin = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : false;
   currentJailTime = time;
   currentJailReason = reason;
   currentJailAdmin = admin;
@@ -249677,8 +249137,7 @@ var _util = require("../util");
 var coordsAndSize = _interopRequireWildcard(require("../coordsAndSizes"));
 var _TimerBarBase = require("./TimerBarBase");
 var _ = require("..");
-function _getRequireWildcardCache(e) { if ("function" != typeof WeakMap) return null; var r = new WeakMap(), t = new WeakMap(); return (_getRequireWildcardCache = function (e) { return e ? t : r; })(e); }
-function _interopRequireWildcard(e, r) { if (!r && e && e.__esModule) return e; if (null === e || "object" != typeof e && "function" != typeof e) return { default: e }; var t = _getRequireWildcardCache(r); if (t && t.has(e)) return t.get(e); var n = { __proto__: null }, a = Object.defineProperty && Object.getOwnPropertyDescriptor; for (var u in e) if ("default" !== u && {}.hasOwnProperty.call(e, u)) { var i = a ? Object.getOwnPropertyDescriptor(e, u) : null; i && (i.get || i.set) ? Object.defineProperty(n, u, i) : n[u] = e[u]; } return n.default = e, t && t.set(e, n), n; }
+function _interopRequireWildcard(e, t) { if ("function" == typeof WeakMap) var r = new WeakMap(), n = new WeakMap(); return (_interopRequireWildcard = function (e, t) { if (!t && e && e.__esModule) return e; var o, i, f = { __proto__: null, default: e }; if (null === e || "object" != typeof e && "function" != typeof e) return f; if (o = t ? n : r) { if (o.has(e)) return o.get(e); o.set(e, f); } for (const t in e) "default" !== t && {}.hasOwnProperty.call(e, t) && ((i = (o = Object.defineProperty) && Object.getOwnPropertyDescriptor(e, t)) && (i.get || i.set) ? o(f, t, i) : f[t] = e[t]); return f; })(e, t); }
 const {
   drawSprite
 } = mp.game.graphics;
@@ -249989,7 +249448,8 @@ const scareAnim = async ped => {
   while (!mp.game.streaming.hasAnimDictLoaded(scaredlib)) await _system.system.sleep(100);
   mp.game.invoke("0xEA47FE3719165B94", ped.handle, scaredlib, scaredanim, 2.0001, 2.0001, -1, 1, 0, 0, 0, 0);
 };
-const taskGoCoord = (ped, pos, heading = 0) => {
+const taskGoCoord = function (ped, pos) {
+  let heading = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : 0;
   const seqId = [228];
   mp.game.invoke(_system.system.natives.OPEN_SEQUENCE_TASK, seqId);
   mp.game.invoke(_system.system.natives.TASK_GO_STRAIGHT_TO_COORD, 0, pos.x, pos.y, pos.z, 1.0, -1, heading + 0.001, 0.05);
@@ -250746,7 +250206,8 @@ _custom.CustomEvent.registerServer("grab:explode", (x, y, z, h) => {
     }, 1000);
   });
 });
-_custom.CustomEvent.registerServer("grab:door:add", (id, noexplode = false) => {
+_custom.CustomEvent.registerServer("grab:door:add", function (id) {
+  let noexplode = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : false;
   exploded.set(id, true);
   const cfg = _grab.GRAB_POS_LIST[id];
   if (!cfg) return;
@@ -250955,7 +250416,8 @@ let blips = [];
 setInterval(() => {
   if (!_user.user.login) return;
   const mypos = mp.players.local.position;
-  blips.map(([blip, dist, pos], id) => {
+  blips.map((_ref, id) => {
+    let [blip, dist, pos] = _ref;
     if (!blip || !mp.blips.exists(blip)) return blips.splice(id, 1);
     if (_system.system.distanceToPos2D(pos, mypos) <= dist) {
       blip.destroy();
@@ -250964,7 +250426,8 @@ setInterval(() => {
   });
 }, 1000);
 _custom.CustomEvent.registerServer("gps:blips", list => {
-  blips.map(([blip, dist, pos], id) => {
+  blips.map((_ref2, id) => {
+    let [blip, dist, pos] = _ref2;
     if (!blip || !mp.blips.exists(blip)) return;
     blip.destroy();
   });
@@ -251041,10 +250504,11 @@ const discord = exports.discord = {
     if (!text) text = (0, _lang.LangString)("discord.5ed4696006c37c7f24e3509e5677e897");
     if (text === currentSetText) return;
     currentSetText = text;
-    mp.discord.update("ONYX Role Play", text);
+    mp.discord.update("GG Roleplay", text);
   }
 };
 setInterval(() => {
+  if (!mp.players.local) return;
   discord.update();
 }, 1000);
 },{"./lang":"k0IF","./user":"ggMw","./survival":"nroP","./casino/roulette":"YFCp","./casino/dice":"UScX"}],"oS9n":[function(require,module,exports) {
@@ -251252,7 +250716,9 @@ _custom.CustomEvent.registerServer("race:test", (model, pos, start, laps) => {
     _custom.CustomEvent.triggerServer("raceedit:exit");
   });
 });
-const drivePoints = (vehicleid, checkpoints, laps = 1, checkSize = 4) => {
+const drivePoints = function (vehicleid, checkpoints) {
+  let laps = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : 1;
+  let checkSize = arguments.length > 3 && arguments[3] !== undefined ? arguments[3] : 4;
   return new Promise(async resolve => {
     const allChecksCount = checkpoints.length * laps;
     let checkBar = 1;
@@ -253851,15 +253317,21 @@ const npcDialog = exports.npcDialog = {
   }
 };
 class NpcSpawn {
-  constructor(pos, heading, model, name, handleFunc, range = 10, dimension = 0, rangeColshape = 2) {
+  constructor(pos, heading, model, name, handleFunc) {
+    var _this = this;
+    let range = arguments.length > 5 && arguments[5] !== undefined ? arguments[5] : 10;
+    let dimension = arguments.length > 6 && arguments[6] !== undefined ? arguments[6] : 0;
+    let rangeColshape = arguments.length > 7 && arguments[7] !== undefined ? arguments[7] : 2;
     this._r = 10;
     this._d = 0;
     this.playCustomAnim = false;
-    this.playAnim = async (seq, upper = false, lopping = false) => {
-      this.playCustomAnim = true;
-      let res = await (0, _anim.playAnimsEntity)(this.ped, seq, upper, lopping);
-      this.playCustomAnim = false;
-      this.playDefaultAnim();
+    this.playAnim = async function (seq) {
+      let upper = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : false;
+      let lopping = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : false;
+      _this.playCustomAnim = true;
+      let res = await (0, _anim.playAnimsEntity)(_this.ped, seq, upper, lopping);
+      _this.playCustomAnim = false;
+      _this.playDefaultAnim();
       return res;
     };
     this.playDefaultAnim = () => {
@@ -254125,7 +253597,8 @@ var _custom = require("./custom.event");
 var _gui = require("./gui");
 let signatureIDS = 0;
 let signaturePromises = new Map();
-const getSignature = (document, info = (0, _lang.LangString)("signature.4a513b1b8b0f2e28ae21645e03df56e0")) => {
+const getSignature = function (document) {
+  let info = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : (0, _lang.LangString)("signature.4a513b1b8b0f2e28ae21645e03df56e0");
   return new Promise(resolve => {
     _gui.gui.setGui("signature");
     signatureIDS++;
@@ -255473,7 +254946,8 @@ let enable = false;
 let spectator = false;
 let time;
 let isCapture;
-_custom.CustomEvent.registerServer("deathmath:stop", (full = true) => {
+_custom.CustomEvent.registerServer("deathmath:stop", function () {
+  let full = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : true;
   enable = false;
   isCapture = false;
   if (!full) {
@@ -255491,7 +254965,11 @@ _custom.CustomEvent.registerServer("deathmath:stop", (full = true) => {
   }
   blip = null;
 });
-_custom.CustomEvent.registerServer("deathmath:start", (data, spect = false, startnow = true, waitSeconds, zoneId) => {
+_custom.CustomEvent.registerServer("deathmath:start", function (data) {
+  let spect = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : false;
+  let startnow = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : true;
+  let waitSeconds = arguments.length > 3 ? arguments[3] : undefined;
+  let zoneId = arguments.length > 4 ? arguments[4] : undefined;
   team1 = data[0];
   team2 = data[1];
   team1_name = data[2];
@@ -255620,7 +255098,8 @@ let currentZoneFight = null;
 let gangwarBlips = [];
 let fightCenter;
 let stage = null;
-_custom.CustomEvent.registerServer("deathmath:stop", (full = true) => {
+_custom.CustomEvent.registerServer("deathmath:stop", function () {
+  let full = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : true;
   if (!currentZoneFight) return;
   currentZoneFight = null;
   stage = null;
@@ -255658,7 +255137,11 @@ const isPlayerOusideCapture = () => {
   });
 };
 const isDefenderInUnavailablePosition = () => !isAttackerInUnavailablePosition();
-_custom.CustomEvent.registerServer("deathmath:start", (data, spect = false, startnow = true, waitSeconds, zoneId) => {
+_custom.CustomEvent.registerServer("deathmath:start", function (data) {
+  let spect = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : false;
+  let startnow = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : true;
+  let waitSeconds = arguments.length > 3 ? arguments[3] : undefined;
+  let zoneId = arguments.length > 4 ? arguments[4] : undefined;
   if (!zoneId) return;
   const player = mp.players.local;
   currentZoneFight = zoneId;
@@ -259467,7 +258950,8 @@ class LuckyWheel {
     }
     this.wheel.isSpinning = false;
   }
-  loadAnimDict(isMale = null) {
+  loadAnimDict() {
+    let isMale = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : null;
     if (isMale !== null) {
       const dict = isMale ? _wheel2.WHEEL_ANIM_DICT_MALE : _wheel2.WHEEL_ANIM_DICT_FEMALE;
       if (!mp.game.streaming.hasAnimDictLoaded(dict)) mp.game.streaming.requestAnimDict(dict);
@@ -259617,7 +259101,8 @@ _custom.CustomEvent.registerServer("jobdress:edit", (id, index, data, name) => {
     _custom.CustomEvent.triggerServer("job:dress:clear");
     _menu.MenuClass.closeMenu();
   };
-  const q = (z = 0) => {
+  const q = function () {
+    let z = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : 0;
     let m = new _menu.MenuClass("", typeof index === "number" ? (0, _lang.LangString)("job.dress.76ecd5fc0a1deea137ad21574b777ed0") : (0, _lang.LangString)("job.dress.557986b18da7ffaf4891efe3165e1abd"));
     m.onclose = () => {
       close();
@@ -261746,7 +261231,8 @@ setInterval(() => {
     if (!item || !mp.objects.exists(item) || !item.handle || item.dimension !== player.dimension) clearMiningProps(id);
   });
 }, 5000);
-const clearMiningProps = (id, onlyAttach = false) => {
+const clearMiningProps = function (id) {
+  let onlyAttach = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : false;
   if (attachedMiningProps.has(id)) {
     attachedMiningProps.get(id).map(item => {
       if (mp.objects.exists(item)) item.destroy();
@@ -264422,7 +263908,7 @@ class FamilyBlipTracker {
     if (this._trackedPlayers.includes(player)) {
       var _this$_trackedBlips$i;
       const idx = this._trackedPlayers.indexOf(player);
-      (_this$_trackedBlips$i = this._trackedBlips[idx]) === null || _this$_trackedBlips$i === void 0 || _this$_trackedBlips$i.destroy();
+      (_this$_trackedBlips$i = this._trackedBlips[idx]) === null || _this$_trackedBlips$i === void 0 ? void 0 : _this$_trackedBlips$i.destroy();
       this._trackedPlayers.splice(idx, 1);
       this._trackedBlips.splice(idx, 1);
     }
@@ -266470,7 +265956,7 @@ class FieldFarmActivity extends _IFarmActivity.FarmActivityBase {
   }
   onPointProcessed(idx) {
     var _this$workColshapes$g;
-    (_this$workColshapes$g = this.workColshapes.get(idx)) === null || _this$workColshapes$g === void 0 || _this$workColshapes$g.destroy();
+    (_this$workColshapes$g = this.workColshapes.get(idx)) === null || _this$workColshapes$g === void 0 ? void 0 : _this$workColshapes$g.destroy();
   }
   onWorkStarted(points) {
     _custom.CustomEvent.triggerCef("farmHud:show", _config.ActivityType.Field, this.data.stage);
@@ -266525,7 +266011,7 @@ class GreenhouseFarmActivity extends _IFarmActivity.FarmActivityBase {
   }
   onPointProcessed(idx) {
     var _this$workColshapes$g;
-    (_this$workColshapes$g = this.workColshapes.get(idx)) === null || _this$workColshapes$g === void 0 || _this$workColshapes$g.destroy();
+    (_this$workColshapes$g = this.workColshapes.get(idx)) === null || _this$workColshapes$g === void 0 ? void 0 : _this$workColshapes$g.destroy();
   }
   onWorkStarted(points) {
     _custom.CustomEvent.triggerCef("farmHud:show", _config.ActivityType.Greenhouse, this.data.stage);
@@ -266616,7 +266102,7 @@ class FarmController {
   init() {
     _custom.CustomEvent.registerServer("farm:work:start", data => {
       var _this$currentActivity;
-      (_this$currentActivity = this.currentActivity) === null || _this$currentActivity === void 0 || _this$currentActivity.destroyAllWorkColshapes();
+      (_this$currentActivity = this.currentActivity) === null || _this$currentActivity === void 0 ? void 0 : _this$currentActivity.destroyAllWorkColshapes();
       switch (data.type) {
         case _config.ActivityType.Field:
           this.currentActivity = new _field.FieldFarmActivity(data);
@@ -268084,7 +267570,8 @@ class DiveManager {
   showHudOxygen(toggle) {
     _custom.CustomEvent.triggerCef("diving:oxygen:show", toggle);
   }
-  updateOxygen(setMaxOxygen = false) {
+  updateOxygen() {
+    let setMaxOxygen = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : false;
     if (setMaxOxygen) {
       _custom.CustomEvent.triggerCef("diving:oxygen:update", this._oxygen, this._maxOxygen);
     } else {
@@ -268756,21 +268243,21 @@ _custom.CustomEvent.register("petControl", () => {
     name: (0, _lang.LangString)("index.5089a8028ae515e8372f1e611c9df887"),
     onpress: () => {
       const pet = pets.find(pet => pet.data.controllerId === mp.players.local.remoteId);
-      pet === null || pet === void 0 || pet.changeCurrentState(_pets.PetState.Sit);
+      pet === null || pet === void 0 ? void 0 : pet.changeCurrentState(_pets.PetState.Sit);
     }
   });
   m.newItem({
     name: (0, _lang.LangString)("index.78e025c88de52fea36625de3da914953"),
     onpress: () => {
       const pet = pets.find(pet => pet.data.controllerId === mp.players.local.remoteId);
-      pet === null || pet === void 0 || pet.changeCurrentState(_pets.PetState.Stand);
+      pet === null || pet === void 0 ? void 0 : pet.changeCurrentState(_pets.PetState.Stand);
     }
   });
   m.newItem({
     name: (0, _lang.LangString)("index.eb9630fef2b015a5cd7ce5ee9e7b52bd"),
     onpress: () => {
       const pet = pets.find(pet => pet.data.controllerId === mp.players.local.remoteId);
-      pet === null || pet === void 0 || pet.changeCurrentState(_pets.PetState.Follow);
+      pet === null || pet === void 0 ? void 0 : pet.changeCurrentState(_pets.PetState.Follow);
     }
   });
   m.newItem({
@@ -268798,7 +268285,7 @@ _custom.CustomEvent.registerServer("pet:create", async (data, vehicleId, seat) =
 _custom.CustomEvent.registerServer("pet:delete", async data => {
   const pet = pets.find(p => p.data.id == data.id);
   if (!pet) return;
-  pet === null || pet === void 0 || pet.destroy();
+  pet === null || pet === void 0 ? void 0 : pet.destroy();
   pets.splice(pets.indexOf(pet), 1);
 });
 _custom.CustomEvent.registerServer("pet:changeState", (petId, newState) => {
@@ -268857,7 +268344,7 @@ setInterval(() => {
   if (_system.system.distanceToPos(pet.coords, mp.players.local.position) >= 100 || mp.players.local.dimension != lastDim) {
     pet.data.position = pet.coords;
     _custom.CustomEvent.triggerServer("pet:delete", pet.data);
-    pet === null || pet === void 0 || pet.destroy();
+    pet === null || pet === void 0 ? void 0 : pet.destroy();
     pets.splice(pets.indexOf(pet), 1);
     _user.user.notify((0, _lang.LangString)("index.be0abb65bb44ae0ae40f2182a98aeea9"), "error", "CHAR_CHOP");
   }

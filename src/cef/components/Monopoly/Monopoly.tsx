@@ -176,8 +176,8 @@ const Monopoly = () => {
 
                 <div className="monopoly-board-body-center">
                     <img src={svg["onyx"]} className="monopoly-board-body-center__logo" alt=""/>
-                    <div className="monopoly-board-body-center__title">{LangString("components.Monopoly.Monopoly.29c50d9ebb4186de8d86eff8a613b73c")}</div>
-                    <div className="monopoly-board-body-center__text">{LangString("components.Monopoly.Monopoly.8f837441b7c1ad5128a4a7d5dd7a7548")}</div>
+                    <div className="monopoly-board-body-center__title">{LangString("components.Monopoly.Monopoly.29c50d9ebb4186de8d86eff8a613b73c")}</div> // 🈶 "Monopoly"
+                    <div className="monopoly-board-body-center__text">{LangString("components.Monopoly.Monopoly.8f837441b7c1ad5128a4a7d5dd7a7548")}</div> // 🈶 "[BLACK EDITION]"
                 </div>
 
                 {players[0]?.ownedFirmIds.map(id => {
@@ -285,7 +285,7 @@ const Monopoly = () => {
                         <img src={brands["apple"]} className="monopoly-board-body-block__logo" alt=""/>
 
                         <div className="monopoly-board-body-block__price monopoly-board-body-block__price-red">
-                            <span>{LangString("components.Monopoly.Monopoly.988e2d1769fd46b5ec374edda36307bb")}</span>
+                            <span>{LangString("components.Monopoly.Monopoly.988e2d1769fd46b5ec374edda36307bb")}</span> // 🈶 "500$"
                         </div>
 
                         <div className="monopoly-board-body-block-figurines">
@@ -297,7 +297,7 @@ const Monopoly = () => {
                         <img src={brands["samsung"]} className="monopoly-board-body-block__logo" alt=""/>
 
                         <div className="monopoly-board-body-block__price monopoly-board-body-block__price-red">
-                            <span>{LangString("components.Monopoly.Monopoly.3d56ce27791e6bdf6a73795bbc895465")}</span>
+                            <span>{LangString("components.Monopoly.Monopoly.3d56ce27791e6bdf6a73795bbc895465")}</span> // 🈶 "550$"
                         </div>
                     </div>
 
@@ -310,7 +310,7 @@ const Monopoly = () => {
                         <img src={brands["kfc"]} className="monopoly-board-body-block__logo" alt=""/>
 
                         <div className="monopoly-board-body-block__price monopoly-board-body-block__price-aqua">
-                            <span>{LangString("components.Monopoly.Monopoly.a14b8bfd9253b382f253fd59fbc7ab19")}</span>
+                            <span>{LangString("components.Monopoly.Monopoly.a14b8bfd9253b382f253fd59fbc7ab19")}</span> // 🈶 "600$"
                         </div>
                     </div>
 
@@ -318,7 +318,7 @@ const Monopoly = () => {
                         <img src={brands["mac"]} className="monopoly-board-body-block__logo" alt=""/>
 
                         <div className="monopoly-board-body-block__price monopoly-board-body-block__price-aqua">
-                            <span>{LangString("components.Monopoly.Monopoly.c99f8f19f1362582e01c3bdb1310992a")}</span>
+                            <span>{LangString("components.Monopoly.Monopoly.c99f8f19f1362582e01c3bdb1310992a")}</span> // 🈶 "650$"
                         </div>
                     </div>
 
@@ -335,7 +335,7 @@ const Monopoly = () => {
                         <img src={brands["ps"]} className="monopoly-board-body-block__logo" alt=""/>
 
                         <div className="monopoly-board-body-block__price monopoly-board-body-block__price-blue">
-                            <span>{LangString("components.Monopoly.Monopoly.1d6784a5d0e4e1689436393dcfa9b7d9")}</span>
+                            <span>{LangString("components.Monopoly.Monopoly.1d6784a5d0e4e1689436393dcfa9b7d9")}</span> // 🈶 "700$"
                         </div>
                     </div>
 
@@ -343,7 +343,7 @@ const Monopoly = () => {
                         <img src={brands["xbox"]} className="monopoly-board-body-block__logo" alt=""/>
 
                         <div className="monopoly-board-body-block__price monopoly-board-body-block__price-blue">
-                            <span>{LangString("components.Monopoly.Monopoly.aee4655923f1df5fe4c01337a7b93e7c")}</span>
+                            <span>{LangString("components.Monopoly.Monopoly.aee4655923f1df5fe4c01337a7b93e7c")}</span> // 🈶 "800$"
                         </div>
 
                         <div className="monopoly-board-body-block-figurines">
@@ -364,7 +364,7 @@ const Monopoly = () => {
                         <img src={brands["bmw"]} className="monopoly-board-body-block__logo" alt=""/>
 
                         <div className="monopoly-board-body-block__price monopoly-board-body-block__price-purple">
-                            <span>{LangString("components.Monopoly.Monopoly.9db5c58efc074015112490e1a6323060")}</span>
+                            <span>{LangString("components.Monopoly.Monopoly.9db5c58efc074015112490e1a6323060")}</span> // 🈶 "900$"
                         </div>
 
                         <div className="monopoly-board-body-block-figurines">
@@ -376,7 +376,7 @@ const Monopoly = () => {
                         <img src={brands["mercedes"]} className="monopoly-board-body-block__logo" alt=""/>
 
                         <div className="monopoly-board-body-block__price monopoly-board-body-block__price-purple">
-                            <span>{LangString("components.Monopoly.Monopoly.fd721882c375a31bd78283b86505e987")}</span>
+                            <span>{LangString("components.Monopoly.Monopoly.fd721882c375a31bd78283b86505e987")}</span> // 🈶 "950$"
                         </div>
 
                         <div className="monopoly-board-body-block-figurines">
@@ -401,7 +401,7 @@ const Monopoly = () => {
                         <img src={brands["lv"]} className="monopoly-board-body-block__logo" alt=""/>
 
                         <div className="monopoly-board-body-block__price monopoly-board-body-block__price-sky">
-                            <span>{LangString("components.Monopoly.Monopoly.331c6f5c368e3e1215905ebf3789d1c4")}</span>
+                            <span>{LangString("components.Monopoly.Monopoly.331c6f5c368e3e1215905ebf3789d1c4")}</span> // 🈶 "1000$"
                         </div>
 
                         <div className="monopoly-board-body-block-figurines">
@@ -422,7 +422,7 @@ const Monopoly = () => {
                         <img src={brands["gucci"]} className="monopoly-board-body-block__logo" alt=""/>
 
                         <div className="monopoly-board-body-block__price monopoly-board-body-block__price-sky">
-                            <span>{LangString("components.Monopoly.Monopoly.f6e43f70c1b32a5d899a11d9c3c39eaa")}</span>
+                            <span>{LangString("components.Monopoly.Monopoly.f6e43f70c1b32a5d899a11d9c3c39eaa")}</span> // 🈶 "1200$"
                         </div>
 
                         <div className="monopoly-board-body-block-figurines">
@@ -442,7 +442,7 @@ const Monopoly = () => {
                     <div className="monopoly-board-body-block">
                         <img src={brands["chanel"]} className="monopoly-board-body-block__logo" alt=""/>
                         <div className="monopoly-board-body-block__price monopoly-board-body-block__price-sky">
-                            <span>{LangString("components.Monopoly.Monopoly.e52f21c404232ceb35e34f303eaf8ddd")}</span>
+                            <span>{LangString("components.Monopoly.Monopoly.e52f21c404232ceb35e34f303eaf8ddd")}</span> // 🈶 "1500$"
                         </div>
 
                         <div className="monopoly-board-body-block-figurines">
@@ -467,7 +467,7 @@ const Monopoly = () => {
                         <img src={brands["fleeca"]} className="monopoly-board-body-block__logo" alt=""/>
 
                         <div className="monopoly-board-body-block__price  monopoly-board-body-block__price-rose">
-                            <span>{LangString("components.Monopoly.Monopoly.fff5772311fa4b60f724d694c91560ab")}</span>
+                            <span>{LangString("components.Monopoly.Monopoly.fff5772311fa4b60f724d694c91560ab")}</span> // 🈶 "1500$"
                         </div>
 
                         <div className="monopoly-board-body-block-figurines">
@@ -479,7 +479,7 @@ const Monopoly = () => {
                         <img src={brands["maze"]} className="monopoly-board-body-block__logo" alt=""/>
 
                         <div className="monopoly-board-body-block__price  monopoly-board-body-block__price-rose">
-                            <span>{LangString("components.Monopoly.Monopoly.f96bbf6a876e85a4dd9e6c58853000fd")}</span>
+                            <span>{LangString("components.Monopoly.Monopoly.f96bbf6a876e85a4dd9e6c58853000fd")}</span> // 🈶 "1700$"
                         </div>
 
                         <div className="monopoly-board-body-block-figurines">

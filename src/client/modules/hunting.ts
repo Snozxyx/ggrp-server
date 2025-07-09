@@ -21,8 +21,8 @@ const getMiddlePosZone = (zoneid: number) => {
     if(!zone) return null;
     return system.middlePoint2d(...zone);
 }
-HUNTING_ANIMALS_POSITION_ZONE.map((item, id) => {
-    system.createBlip(HUNTING_BLIP.id, HUNTING_BLIP.color, getMiddlePosZone(id), LangString("hunting.2de0e21be7efdcc3da17df92fe3e37cd"), 0);
+HUNTING_ANIMALS_POSITION_ZONE.map((item, id) => { // 🈶 "Hunting"
+    system.createBlip(HUNTING_BLIP.id, HUNTING_BLIP.color, getMiddlePosZone(id), LangString("hunting.2de0e21be7efdcc3da17df92fe3e37cd"), 0); // 🈶 "Hunting"
 })
 
 mp.events.add("entityControllerChange", (ped: PedMp, controller: PlayerMp) => {

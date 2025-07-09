@@ -21,13 +21,13 @@ export default class ActivityBuilder {
     private static buildColShapes(activity: BaseActivity, spot: IActivitySpot): void {
         const ped = system.createPed(system.getVector3Mp(spot.pedPos[0]), spot.pedPos[1], activity.settings.managerPedHash)
 
-        colshapes.new(system.getVector3Mp(spot.pedPos[0]).subtract(new mp.Vector3(0, 0, 1)),
-            player => player?.user?.LangString("activityBuilder.33a7049b24143a64553084c981e8e5f7") ?? langStringDefault("activityBuilder.33a7049b24143a64553084c981e8e5f7"),
+        colshapes.new(system.getVector3Mp(spot.pedPos[0]).subtract(new mp.Vector3(0, 0, 1)), // 🈶 "Find a job"
+            player => player?.user?.LangString("activityBuilder.33a7049b24143a64553084c981e8e5f7") ?? langStringDefault("activityBuilder.33a7049b24143a64553084c981e8e5f7"), // 🈶 "Find a job"
             player => activity.onPlayerInteractedWithPed(player),
             { type: -1, onEnterHandler: _ => ped.setVariable("pedHi", 1)}
         )
-        colshapes.new(system.getVector3Mp(spot.storagePos),
-            player => player?.user?.LangString("activityBuilder.40d7642b17657ebd40224d4df9750acf") ?? langStringDefault("activityBuilder.40d7642b17657ebd40224d4df9750acf"),
+        colshapes.new(system.getVector3Mp(spot.storagePos), // 🈶 "Warehouse"
+            player => player?.user?.LangString("activityBuilder.40d7642b17657ebd40224d4df9750acf") ?? langStringDefault("activityBuilder.40d7642b17657ebd40224d4df9750acf"), // 🈶 "Warehouse"
             player => activity.onPlayerInteractedWithStock(player),
             { type: 1, radius: 0.8 }
         )

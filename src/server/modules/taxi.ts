@@ -11,20 +11,20 @@ import {getAchievConfigByType} from "../../shared/achievements";
 import {JOB_TASK_MANAGER_EVENT} from "./battlePass/tasks/jobTaskManager";
 import { langStringDefault } from "../../shared/lang";
 
-colshapes.new(TAXI_CONF.carRent.pos, player => player.user.LangString("taxi.title"), player => {
+colshapes.new(TAXI_CONF.carRent.pos, player => player.user.LangString("taxi.title"), player => { // 🈶 "Taxi rental station"
     const user = player.user;
     if(!user) return;
     if (user.level < LEVEL_PERMISSIONS.TAXI) return player.notify(player.user.LangString("taxi.level", LEVEL_PERMISSIONS.TAXI))
-    if(!user.taxiJob) return player.notify(player.user.LangString("taxi.taxiJob"), 'error', 'CHAR_TAXI');
-    const m = menu.new(player, player.user.LangString("taxi.title"), player.user.LangString("taxi.subtitle"));
+    if(!user.taxiJob) return player.notify(player.user.LangString("taxi.taxiJob"), 'error', 'CHAR_TAXI'); // 🈶 "To rent a taxi, you need to work as a taxi driver"
+    const m = menu.new(player, player.user.LangString("taxi.title"), player.user.LangString("taxi.subtitle")); // 🈶 "Taxi rental station"
 
-    TAXI_CONF.carRent.cars.map(car => {
+    TAXI_CONF.carRent.cars.map(car => { // 🈶 "You can view the list of orders in the transport interaction menu. Orders can only be executed on work vehicles"
         const cfg = Vehicle.getVehicleConfig(car.model);
         if(!cfg) return;
-        m.newItem({
+        m.newItem({ // 🈶 "You can view the list of orders in the transport interaction menu. Orders can only be executed on work vehicles"
             name: cfg.name,
             more: `$${system.numberFormat(car.cost)}`,
-            desc: player.user.LangString("taxi.desc"),
+            desc: player.user.LangString("taxi.desc"), // 🈶 "You can view the list of orders in the transport interaction menu. Orders can only be executed on work vehicles"
             onpress: () => {
                 user.tryPayment(car.cost, 'all', () => {
                     return user.taxiJob && !user.taxiCar
@@ -52,31 +52,31 @@ colshapes.new(TAXI_CONF.carRent.pos, player => player.user.LangString("taxi.titl
     m.open();
 })
 
-system.createBlip(198, 70, TAXI_CONF.carRent.pos, langStringDefault("taxi.taxiBlip"));
+system.createBlip(198, 70, TAXI_CONF.carRent.pos, langStringDefault("taxi.taxiBlip")); // 🈶 "Taxi park"
 
 Vehicle.addBlockNpcCarZone(TAXI_CONF.carRent.pos)
 
 new NpcSpawn(TAXI_CONF.npc.pos, TAXI_CONF.npc.heading, TAXI_CONF.npc.model, TAXI_CONF.npc.name, (player) => {
     const user = player.user;
     if(!user) return;
-    const m = menu.new(player, player.user.LangString("taxi.title"), player.user.LangString("taxi.subtitle"));
+    const m = menu.new(player, player.user.LangString("taxi.title"), player.user.LangString("taxi.subtitle")); // 🈶 "Taxi rental station"
 
     if(user.taxiJob){
-        m.newItem({
-            name: player.user.LangString("taxi.menu.item1"),
+        m.newItem({ // 🈶 "Resign"
+            name: player.user.LangString("taxi.menu.item1"), // 🈶 "Resign"
             onpress: () => {
                 m.close();
-                player.notify(player.user.LangString("taxi.menu.item1.notify"), 'error', 'CHAR_TAXI')
+                player.notify(player.user.LangString("taxi.menu.item1.notify"), 'error', 'CHAR_TAXI') // 🈶 "You have successfully quit your job. We look forward to seeing you again"
                 leaveJob(player);
             }
         })
     } else {
-        m.newItem({
-            name: player.user.LangString("taxi.menu.item2"),
+        m.newItem({ // 🈶 "Find a job"
+            name: player.user.LangString("taxi.menu.item2"), // 🈶 "Find a job"
             onpress: () => {
                 if (user.level < LEVEL_PERMISSIONS.TAXI) return player.notify(player.user.LangString("taxi.menu.item2.notify", LEVEL_PERMISSIONS.TAXI))
                 m.close();
-                player.notify(player.user.LangString("taxi.menu.item2.notify2"), 'success', 'CHAR_TAXI');
+                player.notify(player.user.LangString("taxi.menu.item2.notify2"), 'success', 'CHAR_TAXI'); // 🈶 "You have successfully secured a job"
                 user.taxiJob = true;
             }
         })
@@ -96,12 +96,12 @@ export const taxi = {
     newOrder: (player: PlayerMp, start: {x: number, y: number}, end: {x: number, y: number}, startName: string, endName: string) => {
         const user = player.user;
         if(!user) return;
-        if(user.taxiJob) return player.notify(player.user.LangString("taxi.neworder.taxiJob"), 'error', 'CHAR_TAXI');
-        if(taxi.list.find(order => order.user === user.id)) return player.notify(player.user.LangString("taxi.neworder.list"), 'error', 'CHAR_TAXI');
+        if(user.taxiJob) return player.notify(player.user.LangString("taxi.neworder.taxiJob"), 'error', 'CHAR_TAXI'); // 🈶 "You cannot order a taxi because you are working in one."
+        if(taxi.list.find(order => order.user === user.id)) return player.notify(player.user.LangString("taxi.neworder.list"), 'error', 'CHAR_TAXI'); // 🈶 "You already have an active order"
         const dist = system.distanceToPos2D(start, end);
-        if(dist < 100) return player.notify(player.user.LangString("taxi.neworder.dist"), 'error', 'CHAR_TAXI');
+        if(dist < 100) return player.notify(player.user.LangString("taxi.neworder.dist"), 'error', 'CHAR_TAXI'); // 🈶 "The order must be at least 100 meters long"
         orderids++;
-        player.notify(player.user.LangString("taxi.neworder.notify"), 'success', 'CHAR_TAXI');
+        player.notify(player.user.LangString("taxi.neworder.notify"), 'success', 'CHAR_TAXI'); // 🈶 "Searching for a driver, stand by..."
         mp.players.toArray().filter(target => target.user && target.user.taxiJob).map(target => {
             const str = target.user.LangString("taxi.neworder.str", system.numberFormat(taxi.calculateOrderCost(start, end)), system.distanceToPos2D(start, end).toFixed(2))
             target.notify(str, 'info', 'CHAR_TAXI');
@@ -114,39 +114,39 @@ export const taxi = {
     takeOrder: (player: PlayerMp, id: number) => {
         const user = player.user;
         if(!user) return;
-        if(!user.taxiJob) return player.notify(player.user.LangString('taxi.takeOrder.taxiJob'), 'error', 'CHAR_TAXI');
-        if(!user.taxiCar) return player.notify(player.user.LangString('taxi.takeOrder.taxiCar'), 'error', 'CHAR_TAXI');
-        if(player.taxiNpc) return player.notify(player.user.LangString('taxi.takeOrder.taxiNpc'), 'error', 'CHAR_TAXI');
-        if(taxi.list.find(q => q.driver === user.id)) return player.notify(player.user.LangString("taxi.takeOrder.list"), 'error', 'CHAR_TAXI');
+        if(!user.taxiJob) return player.notify(player.user.LangString('taxi.takeOrder.taxiJob'), 'error', 'CHAR_TAXI'); // 🈶 "You need to work in a taxi to pick up an order"
+        if(!user.taxiCar) return player.notify(player.user.LangString('taxi.takeOrder.taxiCar'), 'error', 'CHAR_TAXI'); // 🈶 "You need to rent a company vehicle to pick up the order"
+        if(player.taxiNpc) return player.notify(player.user.LangString('taxi.takeOrder.taxiNpc'), 'error', 'CHAR_TAXI'); // 🈶 "You have already placed a random order"
+        if(taxi.list.find(q => q.driver === user.id)) return player.notify(player.user.LangString("taxi.takeOrder.list"), 'error', 'CHAR_TAXI'); // 🈶 "You already have an active order"
         const order = taxi.list.find(q => q.id === id)
-        if(!order) return player.notify(player.user.LangString("taxi.takeOrder.notOrder"), 'error', 'CHAR_TAXI');
-        if(order.user === user.id) return player.notify(player.user.LangString("taxi.takeOrder.me"), 'error', 'CHAR_TAXI');
+        if(!order) return player.notify(player.user.LangString("taxi.takeOrder.notOrder"), 'error', 'CHAR_TAXI'); // 🈶 "The order is no longer available"
+        if(order.user === user.id) return player.notify(player.user.LangString("taxi.takeOrder.me"), 'error', 'CHAR_TAXI'); // 🈶 "You cannot accept your own order"
         const passanger = User.get(order.user);
-        if(!passanger || !mp.players.exists(passanger)) return player.notify(player.user.LangString("taxi.takeOrder.notOrder"), 'error', 'CHAR_TAXI'), taxi.removeOrder(id);
-        if(order.driver) return player.notify(player.user.LangString("taxi.takeOrder.driver"), 'error', 'CHAR_TAXI');
-        if(!passanger.user.tryRemoveBankMoney(taxi.calculateOrderCost(order.start, order.end), true, passanger.user.LangString('taxi.takeOrder.tryRemoveMoney', order.id, order.startName, order.endName)
-        , passanger.user.LangString("taxi.takeOrder.tryRemoveMoneyInit"))){
+        if(!passanger || !mp.players.exists(passanger)) return player.notify(player.user.LangString("taxi.takeOrder.notOrder"), 'error', 'CHAR_TAXI'), taxi.removeOrder(id); // 🈶 "The order is no longer available"
+        if(order.driver) return player.notify(player.user.LangString("taxi.takeOrder.driver"), 'error', 'CHAR_TAXI'); // 🈶 "The order has already been taken by another driver"
+        if(!passanger.user.tryRemoveBankMoney(taxi.calculateOrderCost(order.start, order.end), true, passanger.user.LangString('taxi.takeOrder.tryRemoveMoney', order.id, order.startName, order.endName) // 🈶 "Taxi service"
+        , passanger.user.LangString("taxi.takeOrder.tryRemoveMoneyInit"))){ // 🈶 "Taxi service"
             taxi.removeOrder(id);
-            passanger.notify(passanger.user.LangString("taxi.takeOrder.tryRemoveMoney.notify"), 'error', 'CHAR_TAXI');
-            return player.notify(player.user.LangString("taxi.takeOrder.tryRemoveMoney.notify2"), 'error', 'CHAR_TAXI');
+            passanger.notify(passanger.user.LangString("taxi.takeOrder.tryRemoveMoney.notify"), 'error', 'CHAR_TAXI'); // 🈶 "Order canceled. You do not have enough money for the payment"
+            return player.notify(player.user.LangString("taxi.takeOrder.tryRemoveMoney.notify2"), 'error', 'CHAR_TAXI'); // 🈶 "The booking is canceled. The passenger does not have enough money for the payment"
         }
         order.driver = user.id;
-        player.notify(player.user.LangString("taxi.takeOrder.notify"), 'success', 'CHAR_TAXI');
-        passanger.notify(passanger.user.LangString("taxi.takeOrder.notify2"), 'success', 'CHAR_TAXI');
+        player.notify(player.user.LangString("taxi.takeOrder.notify"), 'success', 'CHAR_TAXI'); // 🈶 "Order accepted"
+        passanger.notify(passanger.user.LangString("taxi.takeOrder.notify2"), 'success', 'CHAR_TAXI'); // 🈶 "The driver has taken your order, wait for your arrival."
         user.setWaypoint(order.start.x, order.start.y, 0, user.LangString("taxi.takeOrder.waypoint", order.id));
     },
     orderList: (player: PlayerMp) => {
         const user = player.user;
         if(!user) return;
-        const m = menu.new(player, user.LangString("taxi.takeOrder.tryRemoveMoneyInit"), user.LangString("taxi.orderList.subtitle"));
+        const m = menu.new(player, user.LangString("taxi.takeOrder.tryRemoveMoneyInit"), user.LangString("taxi.orderList.subtitle")); // 🈶 "Taxi service"
         let myOrder = taxi.list.find(q => q.driver === user.id)
         if(myOrder){
-            m.newItem({
-                name: user.LangString("taxi.orderList.menu.item1"),
+            m.newItem({ // 🈶 "~r~Cancel current order"
+                name: user.LangString("taxi.orderList.menu.item1"), // 🈶 "~r~Cancel current order"
                 onpress: () => {
                     myOrder = taxi.list.find(q => q.driver === user.id)
-                    if(!myOrder) return player.notify(player.user.LangString("taxi.orderList.menu.item1.myOrder"), 'error', 'CHAR_TAXI'), taxi.orderList(player);
-                    menu.accept(player, player.user.LangString("taxi.orderList.menu.item1.accept"), 'big').then(status => {
+                    if(!myOrder) return player.notify(player.user.LangString("taxi.orderList.menu.item1.myOrder"), 'error', 'CHAR_TAXI'), taxi.orderList(player); // 🈶 "You have no current order"
+                    menu.accept(player, player.user.LangString("taxi.orderList.menu.item1.accept"), 'big').then(status => { // 🈶 "Are you sure you want to cancel the order?"
                         if(!status) return;
                         taxi.setOrderEnd(myOrder.id, false);
                         taxi.orderList(player);
@@ -156,19 +156,19 @@ export const taxi = {
         }
         const list = taxi.list.filter(q => !q.driver);
         if(list.length === 0){
-            m.newItem({
-                name: player.user.LangString("taxi.orderList.menu.item2"),
+            m.newItem({ // 🈶 "~r~No orders"
+                name: player.user.LangString("taxi.orderList.menu.item2"), // 🈶 "~r~No orders"
                 more: ``
             })
-            m.newItem({
-                name: player.user.LangString("taxi.orderList.menu.item3"),
-                desc: player.user.LangString("taxi.orderList.menu.item3.desc"),
+            m.newItem({ // 🈶 "~b~Take a random order"
+                name: player.user.LangString("taxi.orderList.menu.item3"), // 🈶 "~b~Take a random order"
+                desc: player.user.LangString("taxi.orderList.menu.item3.desc"), // 🈶 "The system generates a transport order for a random passenger"
                 more: ``,
                 onpress: () => {
-                    if(player.taxiNpc) return player.notify(player.user.LangString("taxi.orderList.menu.item3.taxiNPC"), 'error');
-                    if(!user.taxiCar) return player.notify(player.user.LangString("taxi.orderList.menu.item3.taxiCar"), 'error');
+                    if(player.taxiNpc) return player.notify(player.user.LangString("taxi.orderList.menu.item3.taxiNPC"), 'error'); // 🈶 "You have already placed a random order"
+                    if(!user.taxiCar) return player.notify(player.user.LangString("taxi.orderList.menu.item3.taxiCar"), 'error'); // 🈶 "You do not have a rented taxi"
                     myOrder = taxi.list.find(q => q.driver === user.id)
-                    if(myOrder) return player.notify(player.user.LangString("taxi.orderList.menu.item3.myOrder"), 'error', 'CHAR_TAXI'), taxi.orderList(player);
+                    if(myOrder) return player.notify(player.user.LangString("taxi.orderList.menu.item3.myOrder"), 'error', 'CHAR_TAXI'), taxi.orderList(player); // 🈶 "You already have an active order"
                     m.close();
                     const ind = system.randomArrayElementIndex(TAXI_CONF.ordersNpc)
                     if(ind === -1) return;
@@ -197,7 +197,7 @@ export const taxi = {
         const sum = taxi.calculateOrderCost(order.start, order.end);
         const passanger = User.get(order.user)
         if(!status){
-            if(passanger && mp.players.exists(passanger)) passanger.user.addMoney(sum, true, passanger.user.LangString("taxi.setOrderEnd.addMoney"));
+            if(passanger && mp.players.exists(passanger)) passanger.user.addMoney(sum, true, passanger.user.LangString("taxi.setOrderEnd.addMoney")); // 🈶 "Taxi reimbursements"
         } else {
             const driver = User.get(order.driver)
             if(driver && mp.players.exists(driver)) {
@@ -215,9 +215,9 @@ export const taxi = {
     }
 }
 
-CustomEvent.registerClient('taxi:delivernpc', player => {
+CustomEvent.registerClient('taxi:delivernpc', player => { // 🈶 "NPC delivery"
     if(!player.taxiNpc) return;
-    player.user.addMoney(player.taxiNpc, true, player.user.LangString("taxi.delivernpc.addMoney"));
+    player.user.addMoney(player.taxiNpc, true, player.user.LangString("taxi.delivernpc.addMoney")); // 🈶 "NPC delivery"
     player.user.achiev.achievTickByType("taxiDriverCount")
     player.user.achiev.achievTickByType("taxiDriverSum", player.taxiNpc)
     player.taxiNpc = null;
@@ -237,7 +237,7 @@ mp.events.add('playerExitVehicle', (player: PlayerMp, vehicle: VehicleMp) => {
     if(!driver) return taxi.setOrderEnd(order.id, false);
     taxi.setOrderEnd(order.id, true);
 })
-mp.events.add('playerEnterVehicle', (player: PlayerMp, vehicle: VehicleMp) => {
+mp.events.add('playerEnterVehicle', (player: PlayerMp, vehicle: VehicleMp) => { // 🈶 "Do not leave the vehicle until you have reached your destination"
     if(!player.user) return;
     if(player.dimension) return;
     if(!vehicle.taxiCar) return;
@@ -245,8 +245,8 @@ mp.events.add('playerEnterVehicle', (player: PlayerMp, vehicle: VehicleMp) => {
     if(!order) return;
     const driver = User.get(vehicle.taxiCar);
     if(!driver) return;
-    player.notify(player.user.LangString("taxi.enterVeh"), 'warning', 'CHAR_TAXI');
-    driver.notify(driver.user.LangString("taxi.enterVehDriver"), 'warning', 'CHAR_TAXI');
+    player.notify(player.user.LangString("taxi.enterVeh"), 'warning', 'CHAR_TAXI'); // 🈶 "Do not leave the vehicle until you have reached your destination"
+    driver.notify(driver.user.LangString("taxi.enterVehDriver"), 'warning', 'CHAR_TAXI'); // 🈶 "Your passenger has entered the vehicle. Bring him or her safely on board"
     driver.user.setWaypoint(order.end.x, order.end.y, 0, driver.user.LangString("taxi.enterVehDriverWaypoint", order.id));
 })
 

@@ -17,20 +17,20 @@ CustomEvent.registerServer("boxgame:stopBag", () => {
     takeBag()
 })
 
-CustomEvent.registerServer("boxgame:takeBag", (pos) => {
-    localBlip = mp.blips.new(164, new mp.Vector3(pos.x, pos.y, pos.z),
+CustomEvent.registerServer("boxgame:takeBag", (pos) => { // 🈶 "Deliver the bag"
+    localBlip = mp.blips.new(164, new mp.Vector3(pos.x, pos.y, pos.z), // 🈶 "Deliver the bag"
     {
-        name: LangString("boxgame.4fccff5b973528b9bd1b1e823da3861f"),
+        name: LangString("boxgame.4fccff5b973528b9bd1b1e823da3861f"), // 🈶 "Deliver the bag"
         scale: 0.9,
         color: 1,
         shortRange: false,
         dimension: 0
         });
     
-    localColshape = colshapes.new(new mp.Vector3(pos.x, pos.y, pos.z - 1), LangString("boxgame.29176b1288276b4d1a4e4826c321ce05"), (player) => {
+    localColshape = colshapes.new(new mp.Vector3(pos.x, pos.y, pos.z - 1), LangString("boxgame.29176b1288276b4d1a4e4826c321ce05"), (player) => { // 🈶 "Place the bag"
         if (isAlreadyPlacingBag) return;
         isAlreadyPlacingBag = true;
-        playAnimationWithResult(["anim@heists@money_grab@duffel", "loop"], 3, LangString("boxgame.21f94ac42bdac5fe5f8dc4cd93ecbc78")).then(isDone => {
+        playAnimationWithResult(["anim@heists@money_grab@duffel", "loop"], 3, LangString("boxgame.21f94ac42bdac5fe5f8dc4cd93ecbc78")).then(isDone => { // 🈶 "Hand over the bag"
             if (!isDone) return;
             takeBag();
             CustomEvent.triggerServer("boxgame:bagEnd")

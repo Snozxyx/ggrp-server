@@ -109,13 +109,13 @@ export class ProvodaGame extends Component<{
             <div className="provoda_browser">
                 <div className="provoda_info">
                     <div>
-                        <h1>{LangString("components.MiniGame.Provoda.index.81be2e8bb69f337fe2113bf2f8a72a95")}</h1>
-                        <h2>{LangString("components.MiniGame.Provoda.index.d982467f33fc3594663c4e5e788e7ada")}</h2>
-                        <h3>{LangString("components.MiniGame.Provoda.index.005dba2eeb72fba20d54015e1d7248f3")}</h3>
+                        <h1>{LangString("components.MiniGame.Provoda.index.81be2e8bb69f337fe2113bf2f8a72a95")}</h1> // 🈶 "Assemble"
+                        <h2>{LangString("components.MiniGame.Provoda.index.d982467f33fc3594663c4e5e788e7ada")}</h2> // 🈶 "Wires"
+                        <h3>{LangString("components.MiniGame.Provoda.index.005dba2eeb72fba20d54015e1d7248f3")}</h3> // 🈶 "You need to connect the colored wires so that the equipment works again. Good luck!"
                     </div>
                     <div className="provoda_bottom">
                         <img src={Mouse}/>
-                        <h4>{LangString("components.MiniGame.Provoda.index.e37eb56f0fc60c02d36f25fdba66d719")}</h4>
+                        <h4>{LangString("components.MiniGame.Provoda.index.e37eb56f0fc60c02d36f25fdba66d719")}</h4> // 🈶 "Connect the wires with the mouse"
                     </div>
                 </div>
                 <div style={{zIndex:( this.state.provoda[0].filter( (data)=>data.attached === true).length >= this.state.provoda[0].length ? 99999 : -1), display:"flex", position: "absolute", justifyContent:"center", width:"20vh", height:"20vh"}}>

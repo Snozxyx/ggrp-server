@@ -10,7 +10,7 @@ let currentItems = new Map<number, number>();
 let currentItemsSplit = new Map<number, number[]>();
 let currentBlock = new Map<number, boolean>();
 
-FARMING_POSITIONS.map((item, id) => {
+FARMING_POSITIONS.map((item, id) => { // 🈶 "You can`t take on a job right now"
     currentItems.set(id, item.amount_max);
     currentItemsSplit.set(id, new Array(item.pos.length).fill(Math.floor(item.amount_max / item.pos.length)));
     const count = (posid: number) => {
@@ -27,24 +27,24 @@ FARMING_POSITIONS.map((item, id) => {
         currentItemsSplit.set(id, [...q])
     }, item.tick_interval_minutes * 60000)
 
-    colshapes.new(item.pos.map(q => new mp.Vector3(q.x, q.y, q.z)), item.name, async (player, posid) => {
+    colshapes.new(item.pos.map(q => new mp.Vector3(q.x, q.y, q.z)), item.name, async (player, posid) => { // 🈶 "You can`t take on a job right now"
         const user = player.user;
         const uid = user.id;
-        if (currentBlock.has(uid)) return player.notify(player.user.LangString("farm.f83935a66d64519a0546aca1e33dd9fd"), 'error')
+        if (currentBlock.has(uid)) return player.notify(player.user.LangString("farm.f83935a66d64519a0546aca1e33dd9fd"), 'error') // 🈶 "You can`t take on a job right now"
 
         if (item.needNotFraction && user.fraction)
-            player.notify(player.user.LangString("farm.4b55200a968aface3fc92a3d2116ce14"), 'error');
+            player.notify(player.user.LangString("farm.4b55200a968aface3fc92a3d2116ce14"), 'error'); // 🈶 "Available only for those not in a faction"
 
         if (item.fraction && !item.family){
-            if (!item.fraction.includes(user.fraction)) return player.notify(player.user.LangString("farm.e92547f1990570be703040607c227d38"), 'error');
+            if (!item.fraction.includes(user.fraction)) return player.notify(player.user.LangString("farm.e92547f1990570be703040607c227d38"), 'error'); // 🈶 "You are not in a faction you have access to."
         }
 
         if (item.family) {
-            if (!user.family) return player.notify(player.user.LangString("farm.a2134042781efa9b981054024591b00f"), 'error');
+            if (!user.family) return player.notify(player.user.LangString("farm.a2134042781efa9b981054024591b00f"), 'error'); // 🈶 "You must belong to the family"
         }
 
-        if(item.needFamily && !user.family) return player.notify(player.user.LangString("farm.953d3dedacb7df031edb870d67646df5"), 'error');
-        if(count(posid) <= 0) return player.notify(player.user.LangString("farm.4b1ee215616a41b1af969747c686699b"), 'error')
+        if(item.needFamily && !user.family) return player.notify(player.user.LangString("farm.953d3dedacb7df031edb870d67646df5"), 'error'); // 🈶 "You must belong to the family"
+        if(count(posid) <= 0) return player.notify(player.user.LangString("farm.4b1ee215616a41b1af969747c686699b"), 'error') // 🈶 "Empty"
         const itemid = typeof item.item === "number" ? item.item : system.randomArrayElement(item.item)
         if(!user.canTakeItem(itemid)) return player.notify(player.user.LangString("farm.aa2f78b5e9e75a2df5df0f217d927f49", getBaseItemNameById(itemid)), 'error')
         if(item.anim){
@@ -53,7 +53,7 @@ FARMING_POSITIONS.map((item, id) => {
             currentBlock.delete(uid)
             if(!status) return;
         }
-        if(count(posid) <= 0) return player.notify(player.user.LangString("farm.b42cffe9683a623a067a28cb17d5ce46"), 'error')
+        if(count(posid) <= 0) return player.notify(player.user.LangString("farm.b42cffe9683a623a067a28cb17d5ce46"), 'error') // 🈶 "Empty"
         if(!user.canTakeItem(itemid)) return player.notify(player.user.LangString("farm.ddac7940aa8bb9e3b5916e8ca26b1355", getBaseItemNameById(itemid)), 'error');
         user.giveItem(itemid);
 

@@ -43,23 +43,23 @@ async function divorceWithConsent(player: PlayerMp) {
         .find(p => p.user && p.user.partner === player.user.id);
 
     if (!playerPartner) {
-        const partnerText = player.user.male ? player.user.LangString("wedding.divorce.male") : player.user.LangString("wedding.divorce.female");
+        const partnerText = player.user.male ? player.user.LangString("wedding.divorce.male") : player.user.LangString("wedding.divorce.female"); // 🈶 "should be your wife"
         return player.notify(player.user.LangString("wedding.divorce.notify", partnerText), "error");
     }
 
-    player.notify(player.user.LangString("wedding.divorce.notify2"), "success");
-    const partnerAnswer = await menu.accept(playerPartner, playerPartner.user.LangString("wedding.divorce.accept"));
+    player.notify(player.user.LangString("wedding.divorce.notify2"), "success"); // 🈶 "Request sent"
+    const partnerAnswer = await menu.accept(playerPartner, playerPartner.user.LangString("wedding.divorce.accept")); // 🈶 "Do you agree to a divorce?"
     if (!mp.players.exists(player)) return;
 
     if (!partnerAnswer) {
-        return player.notify(player.user.LangString("wedding.divorce.accept.fail"), "error");
+        return player.notify(player.user.LangString("wedding.divorce.accept.fail"), "error"); // 🈶 "The partner refused to divorce"
     }
 
     player.user.setPartner(null);
     playerPartner.user.setPartner(null);
 
-    player.notify(player.user.LangString("wedding.divorce.accept.ok"));
-    playerPartner.notify(playerPartner.user.LangString("wedding.divorce.accept.ok"));
+    player.notify(player.user.LangString("wedding.divorce.accept.ok")); // 🈶 "You have been successfully divorced"
+    playerPartner.notify(playerPartner.user.LangString("wedding.divorce.accept.ok")); // 🈶 "You have been successfully divorced"
 }
 
 async function divorceWithMoney(player: PlayerMp) {
@@ -69,7 +69,7 @@ async function divorceWithMoney(player: PlayerMp) {
     }
 
     if (player.user.money < WEEDING_PAY) {
-        return player.notify(player.user.LangString("wedding.divorce.nomoney"), "error");
+        return player.notify(player.user.LangString("wedding.divorce.nomoney"), "error"); // 🈶 "You do not have enough money"
     }
 
     player.user.removeMoney(WEEDING_PAY, true, "Geschieden");
@@ -79,17 +79,17 @@ async function divorceWithMoney(player: PlayerMp) {
     partnerUser.partnerId = 0;
     await saveEntity(partnerUser);
 
-    player.notify(player.user.LangString("wedding.divorce.ok"), "success");
+    player.notify(player.user.LangString("wedding.divorce.ok"), "success"); // 🈶 "Action successfully completed"
 }
 
-CustomEvent.registerCef("marriage::sendOffer", (player, targetId: number) => {
+CustomEvent.registerCef("marriage::sendOffer", (player, targetId: number) => { // 🈶 "This player is already about to get married"
     const target = UserStatic.get(targetId);
     if (!target) {
         return;
     }
 
     if (isPlayerInMarriageProcess(target)) {
-        return player.notify(player.user.LangString("wedding.marriage.busy"));
+        return player.notify(player.user.LangString("wedding.marriage.busy")); // 🈶 "This player is already about to get married"
     }
 
     const playerData = [...player.user.name.split(" "), player.dbid];
@@ -162,7 +162,7 @@ function checkProcessValid(processIdx: number): boolean {
     return false;
 }
 
-CustomEvent.registerCef("marriage::confirmSign", (player) => {
+CustomEvent.registerCef("marriage::confirmSign", (player) => { // 🈶 "Wait for your partner to sign the marriage contract"
     const processIdx = marriageProcesses.findIndex(process => process.offerTarget === player);
     if (processIdx === -1) {
         return player.user.setGui(null);
@@ -210,7 +210,7 @@ CustomEvent.registerCef("marriage::confirmSign", (player) => {
         return;
     }
 
-    player.notify(player.user.LangString("wedding.marriage.confirm"));
+    player.notify(player.user.LangString("wedding.marriage.confirm")); // 🈶 "Wait for your partner to sign the marriage contract"
 });
 
 CustomEvent.registerCef("marriage::closeMenu", (player) => {

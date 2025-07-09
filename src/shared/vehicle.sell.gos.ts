@@ -2,7 +2,7 @@ import { langStringDefault } from "./lang/index";
 
 export const VEHICLE_SELL_GOS_CONFIG = {
     model: "a_m_m_prolhost_01",
-    name: langStringDefault("vehicle.sell.gos.74582efec384c834e2a08b4eb151b512"),
+    name: langStringDefault("vehicle.sell.gos.74582efec384c834e2a08b4eb151b512"), // 🈶 "Padlo"
     pos: new mp.Vector3(-1657.18, -818.59, 10.16),
     heading: 157,
     distanceForSell: 30

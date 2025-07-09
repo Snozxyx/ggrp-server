@@ -6,7 +6,7 @@ let signatureIDS = 0;
 
 let signaturePromises = new Map<number,(res: boolean) => any>()
 
-export const getSignature = (document: string, info: string = LangString("signature.4a513b1b8b0f2e28ae21645e03df56e0")) => {
+export const getSignature = (document: string, info: string = LangString("signature.4a513b1b8b0f2e28ae21645e03df56e0")) => { // 🈶 "Put a signature on your documents"
     return new Promise((resolve) => {
         gui.setGui("signature");
         signatureIDS++

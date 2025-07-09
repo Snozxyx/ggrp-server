@@ -81,7 +81,7 @@ export class Can extends Component<{}, {
 
             <div className="exit" onClick={() => this.close()}>
                 <div className="exit__icon"><img src={svg["closeIcon"]} alt="#"/></div>
-                <div className="exit__title">{LangString("components.Farm.components.Game.Can.Can.b1fca58082ae39808b38653ea8f89403")}</div>
+                <div className="exit__title">{LangString("components.Farm.components.Game.Can.Can.b1fca58082ae39808b38653ea8f89403")}</div> // 🈶 "Close"
             </div>
 
             <img src={png["logo"]} className="farm-entrance__logo" alt=""/>
@@ -98,13 +98,13 @@ export class Can extends Component<{}, {
 
                     <div className="farm-dotGame-block-content-nav">
                         <div className="farm-dotGame-block-content-nav__title">
-                            <span>{LangString("components.Farm.components.Game.Can.Can.dfe0adfc0f21e8be77aef55186f213b1")}</span>{LangString("components.Farm.components.Game.Can.Can.54518c505b6558c26939d88435672ea6")}
+                            <span>{LangString("components.Farm.components.Game.Can.Can.dfe0adfc0f21e8be77aef55186f213b1")}</span>{LangString("components.Farm.components.Game.Can.Can.54518c505b6558c26939d88435672ea6")} // 🈶 "WATER"
                         </div>
 
                         <div className="farm-dotGame-block-content-nav__line"/>
 
                         <div className="farm-dotGame-block-content-nav__description">
-                            {LangString("components.Farm.components.Game.Can.Can.e25bea70e820abc3e507136f70b2ec16")} <br/>{LangString("components.Farm.components.Game.Can.Can.a3ec30f8f435f88b93bfb39548b39737")}
+                            {LangString("components.Farm.components.Game.Can.Can.e25bea70e820abc3e507136f70b2ec16")} <br/>{LangString("components.Farm.components.Game.Can.Can.a3ec30f8f435f88b93bfb39548b39737")} // 🈶 "Click alternately"
                         </div>
 
                     </div>
@@ -122,7 +122,7 @@ export class Can extends Component<{}, {
                     <div className={"fuel_water fuel_can"} style={{top: `${(100 - this.state.fill)}%`}}/>
 
                     <span className="farm-milkGame-container__percent">{ this.state.fill }%</span>
-                    <span className="farm-milkGame-container__title">{LangString("components.Farm.components.Game.Can.Can.f5bea49f0d17ed618bb6367b914e3f66")} <br/> {LangString("components.Farm.components.Game.Can.Can.94481199d4424216cc6761b081509ecc")}</span>
+                    <span className="farm-milkGame-container__title">{LangString("components.Farm.components.Game.Can.Can.f5bea49f0d17ed618bb6367b914e3f66")} <br/> {LangString("components.Farm.components.Game.Can.Can.94481199d4424216cc6761b081509ecc")}</span> // 🈶 "Level"
                 </div>
 
             </div>

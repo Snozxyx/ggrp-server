@@ -3450,7 +3450,7 @@ SyncClass.handle("serverReboot", (val: number) => {
 
 const rebTm = (time: number) => {
     if (timerReboot && timerReboot.exists) timerReboot.destroy();
-    if(time) timerReboot = hudBar.timer(LangString("system.351bc705a047ef62d11078b1fee24969"), time);
+    if(time) timerReboot = hudBar.timer(LangString("system.351bc705a047ef62d11078b1fee24969"), time); // 🈶 "Server restart"
     else timerReboot = null;
 }
 

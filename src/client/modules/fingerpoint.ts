@@ -43,7 +43,7 @@ let pointing = {
             user.stopAnim()
 
         } else {
-            mp.console.logInfo(LangString("fingerpoint.441cde80c8569bc9f04bb3fe2082ebab"))
+            mp.console.logInfo(LangString("fingerpoint.441cde80c8569bc9f04bb3fe2082ebab")) // 🈶 "NO ACTIVE POINTING"
         }
     },
 

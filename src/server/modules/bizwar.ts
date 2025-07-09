@@ -80,7 +80,7 @@ export class BizWar {
                 BIZWAR_PREPARATION_TIME * 60, this._battlePoint);
         })
         
-        this._preparationTimeout = setTimeout(() => {
+        this._preparationTimeout = setTimeout(() => { // 🈶 "Unknown"
             const attackersCount = this.getAttackersCount();
             const defendersCount = this.getDefendersCount();
             if (Math.max(defendersCount, attackersCount) / Math.min(defendersCount, attackersCount) * 100 <= DIFFERENCE_BETWEEN_TEAMS_LIMIT)
@@ -90,7 +90,7 @@ export class BizWar {
                 if (attackersCount > defendersCount) {
                     this.business.mafiaOwner = this.pretender;
                     this.business.save();
-                    this.getMembers().forEach(m => m.notify(langStringDefault("bizwar.4e82133ff4ee48a290bb82c9c91b3671", fractionCfg.getFraction(this.pretender)?.name ?? langStringDefault("bizwar.74bdc761a3705fedc4fce5ecbb5d9053"), this.business.name)))
+                    this.getMembers().forEach(m => m.notify(langStringDefault("bizwar.4e82133ff4ee48a290bb82c9c91b3671", fractionCfg.getFraction(this.pretender)?.name ?? langStringDefault("bizwar.74bdc761a3705fedc4fce5ecbb5d9053"), this.business.name))) // 🈶 "Unknown"
                 }
                 BizWar.currentBizWars.splice(BizWar.currentBizWars.indexOf(this), 1);
             }
@@ -117,8 +117,8 @@ export class BizWar {
         team1.map(q => dm.insertPlayer(q, 1));
         team2.map(q => dm.insertPlayer(q, 2));
         dm.name = langStringDefault("bizwar.b59936145c20d502347a01719013bea4", this.business.name);
-        dm.team1_name = fractionCfg.getFraction(this.business.mafiaOwner)?.name ?? langStringDefault("bizwar.1bd35c5b6a0a4d37fd0f252146b434a4");
-        dm.team2_name = fractionCfg.getFraction(this.pretender)?.name ?? langStringDefault("bizwar.d65c38629dc9fa39de2480d505505b31");
+        dm.team1_name = fractionCfg.getFraction(this.business.mafiaOwner)?.name ?? langStringDefault("bizwar.1bd35c5b6a0a4d37fd0f252146b434a4"); // 🈶 "Unknown"
+        dm.team2_name = fractionCfg.getFraction(this.pretender)?.name ?? langStringDefault("bizwar.d65c38629dc9fa39de2480d505505b31"); // 🈶 "Unknown"
         dm.team1_image = '';
         dm.team2_image = '';
         // dm.team1_start = cfg.opponentPos
@@ -164,35 +164,35 @@ export class BizWar {
  * @param creator - Игрок запускающий бизвар
  * @param forceStart - Запустить войну без проверок на лимиты */
 export const startBizWar = (business: BusinessEntity, pretender: User, creator: User, forceStart: boolean = false): void => {
-    if (BizWar.currentBizWars.find(b => b.business.id === business.id)) return creator.notify(langStringDefault("bizwar.0bac8cadc7b3791eaafc125e199ca19a"), 'error');
-    if (business.price <= 0) return creator.notify(langStringDefault("bizwar.3a1a5e45db99bc3b2b25e30e918bd1ef"), 'error');
+    if (BizWar.currentBizWars.find(b => b.business.id === business.id)) return creator.notify(langStringDefault("bizwar.0bac8cadc7b3791eaafc125e199ca19a"), 'error'); // 🈶 "There is already a war for this business"
+    if (business.price <= 0) return creator.notify(langStringDefault("bizwar.3a1a5e45db99bc3b2b25e30e918bd1ef"), 'error'); // 🈶 "This business cannot be attacked"
     if (!pretender.fractionData?.mafia) return
     
     const owner = fractionCfg.getFraction(business.mafiaOwner)
     if (!owner) {
         if (BizWar.attacks.has(pretender.fractionData.id) && BizWar.attacks.get(pretender.fractionData.id) >= ATTACKS_DAILY_LIMIT)
-            return creator.notify(langStringDefault("bizwar.6080881c6a4195afc56376ec15222f1d"), 'error');
+            return creator.notify(langStringDefault("bizwar.6080881c6a4195afc56376ec15222f1d"), 'error'); // 🈶 "You have no more attacks today"
         
         business.mafiaOwner = pretender.fractionData.id;
         BizWar.attacks.set(pretender.fractionData.id, (BizWar.attacks.get(pretender.fractionData.id) ?? 0) + 1)
         business.save();
-        creator.notify(langStringDefault("bizwar.d71c05054277c76208867a497eb341d2"));
+        creator.notify(langStringDefault("bizwar.d71c05054277c76208867a497eb341d2")); // 🈶 "You won the business without a war"
         return;
     }
     
-    if (owner.id === pretender.fraction) return creator.notify(langStringDefault("bizwar.e63bf09ae1ee86351793653287053c95"), 'error');
+    if (owner.id === pretender.fraction) return creator.notify(langStringDefault("bizwar.e63bf09ae1ee86351793653287053c95"), 'error'); // 🈶 "You cannot attack your own business"
 
     if (BizWar.currentBizWars.find(b => b.pretender == pretender.fraction || b.business.mafiaOwner == pretender.fraction
         || b.pretender == business.mafiaOwner || b.business.mafiaOwner == business.mafiaOwner))
-        return creator.notify(langStringDefault("bizwar.e4c01a3ecf1398d065d4e68aac273e42"), 'error');
+        return creator.notify(langStringDefault("bizwar.e4c01a3ecf1398d065d4e68aac273e42"), 'error'); // 🈶 "Enemies are already preparing for another battle for the business"
     
     if (canAttack(pretender.fraction) && canDefend(owner.id)) {
         const bizWarPoint = getRandomFreeBizWarPoint();
-        if (!bizWarPoint) return creator.notify(langStringDefault("bizwar.1105ec28e9b236668292d4924bdbf4d7"), 'error');
+        if (!bizWarPoint) return creator.notify(langStringDefault("bizwar.1105ec28e9b236668292d4924bdbf4d7"), 'error'); // 🈶 "All war locations are occupied"
         
         BizWar.currentBizWars.push(new BizWar(business, pretender.fraction, bizWarPoint));
     }
-    else return creator.notify(langStringDefault("bizwar.baf50da67bc2c18c717b85e3762990b9"), 'error');
+    else return creator.notify(langStringDefault("bizwar.baf50da67bc2c18c717b85e3762990b9"), 'error'); // 🈶 "A side cannot start a fight for the business"
 }
 
 const canAttack = (fractionId: number) => {
@@ -219,8 +219,8 @@ const getRandomFreeBizWarPoint = (): IBizWarPoint => {
 /** Добавить пункт с началом бизвара в существующее меню управления бизнесом */
 export const createBizMenuBizWarItem = (user: User, menu: MenuClass, biz: BusinessEntity) => {
     if (canUserStartBizWar) {
-        menu.newItem({
-            name: user.LangString("bizwar.f6f56f5fddb84aece541eda19e73b443"),
+        menu.newItem({ // 🈶 "~r~Start a war for the business"
+            name: user.LangString("bizwar.f6f56f5fddb84aece541eda19e73b443"), // 🈶 "~r~Start a war for the business"
             onpress: () => {
                 startBizWar(biz, user, user);
             }

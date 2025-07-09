@@ -35,7 +35,7 @@ interface chatDialogData {
 let dialogId = 1;
 const chatDialogs:chatDialogData[] = [];
 
-setTimeout(() => {
+setTimeout(() => { // 🈶 "Government chats"
     const adminChat = dialogSystem.createDialog('Admin-Chat', 'admin_chat', 60);
     const adminCheat = dialogSystem.createDialog('Anticheat', 'admin_cheat', 90);
     fractionCfg.list.map(item => {
@@ -44,7 +44,7 @@ setTimeout(() => {
     fractionCfg.list.map(item => {
         dialogSystem.createDialogFraction(langStringDefault("chat.5f6fc11f5de1f276a9d5f7e2653c6374", item.name), item.id, 20);
     })
-    dialogSystem.createDialog(langStringDefault("chat.138a133356f3bc91c2441de50d7f77d2"), 'all_faction_chat', 30);
+    dialogSystem.createDialog(langStringDefault("chat.138a133356f3bc91c2441de50d7f77d2"), 'all_faction_chat', 30); // 🈶 "Government chats"
 }, 100)
 
 CustomEvent.registerCef('dialogchat:sendmessage', (player, id: string, text: string) => {
@@ -118,18 +118,18 @@ export const dialogSystem = {
             CustomEvent.triggerCef(target, 'dialogchat:newmessage', id, data);
         })
         if (dialog.id.includes('all_faction_chat') && player) {
-            mp.players.toArray().filter(q => mp.players.exists(q) && q.user && q.user.is_gos && q.user.rank >= 7 && (!q.dialog || !q.dialog.includes(id))).map(target => {
-                target.notify(target.user.LangString("chat.f937d117ac20cf244992807598e7b86a"), 'success');
+            mp.players.toArray().filter(q => mp.players.exists(q) && q.user && q.user.is_gos && q.user.rank >= 7 && (!q.dialog || !q.dialog.includes(id))).map(target => { // 🈶 "A new message in the government authorities chatroom"
+                target.notify(target.user.LangString("chat.f937d117ac20cf244992807598e7b86a"), 'success'); // 🈶 "A new message in the government authorities chatroom"
                 target.outputChatBox(target.user.LangString("chat.684a733be20f53237e8720c7eb912e92", player.user.name, player.user.id, system.filterInput(text)))
             })
         } else if (dialog.id.includes('faction_') && player){
-            mp.players.toArray().filter(q => mp.players.exists(q) && q.user && q.user.fraction === dialog.fraction && (!q.dialog || !q.dialog.includes(id))).map(target => {
-                target.notify(target.user.LangString("chat.ef15528afc1872108d8ea1426c126cbd"), 'success');
+            mp.players.toArray().filter(q => mp.players.exists(q) && q.user && q.user.fraction === dialog.fraction && (!q.dialog || !q.dialog.includes(id))).map(target => { // 🈶 "New message in faction chat"
+                target.notify(target.user.LangString("chat.ef15528afc1872108d8ea1426c126cbd"), 'success'); // 🈶 "New message in faction chat"
                 target.outputChatBox(target.user.LangString("chat.e1e71dc38b547586fdc451bc536127e5", player.user.name, player.user.id, system.filterInput(text)))
             })
         } else if (dialog.id.includes('family_') && player){
-            mp.players.toArray().filter(q => mp.players.exists(q) && q.user && q.user.family && q.user.family.id === dialog.family && (!q.dialog || !q.dialog.includes(id))).map(target => {
-                target.notify(target.user.LangString("chat.324b875dea00a15da55ef23029f145a2"), 'success');
+            mp.players.toArray().filter(q => mp.players.exists(q) && q.user && q.user.family && q.user.family.id === dialog.family && (!q.dialog || !q.dialog.includes(id))).map(target => { // 🈶 "A new message in the family chatroom"
+                target.notify(target.user.LangString("chat.324b875dea00a15da55ef23029f145a2"), 'success'); // 🈶 "A new message in the family chatroom"
             })
         } else if (dialog.id === "admin_chat" && player){
             mp.players.toArray().filter(q => mp.players.exists(q) && q.user && q.user.admin_level && (!q.dialog || !q.dialog.includes(id))).map(target => {

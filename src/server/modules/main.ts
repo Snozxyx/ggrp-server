@@ -29,29 +29,29 @@ CustomEvent.registerClient('admin:mainmenu:ads', player => {
 const adsMenu = (player: PlayerMp) => {
     const user = player.user;
     if (!user) return;
-    if (!user.hasPermission('admin:mainmenu:ads')) return player.notify(player.user.LangString("main.43d2f0ff158a228e793b739133188b1a"), "error");
-    let m = menu.new(player, player.user.LangString("main.4b09e0882d84283baa982a93baf1ab58"), player.user.LangString("main.8e173b949bf086c88a2ec580ca64f9cf"));
-    m.newItem({
-        name: player.user.LangString("main.a4bf80b881d78d66e427969861ccd59b"),
+    if (!user.hasPermission('admin:mainmenu:ads')) return player.notify(player.user.LangString("main.43d2f0ff158a228e793b739133188b1a"), "error"); // 🈶 "You have no access"
+    let m = menu.new(player, player.user.LangString("main.4b09e0882d84283baa982a93baf1ab58"), player.user.LangString("main.8e173b949bf086c88a2ec580ca64f9cf")); // 🈶 "Commitments catalog"
+    m.newItem({ // 🈶 "New announcement"
+        name: player.user.LangString("main.a4bf80b881d78d66e427969861ccd59b"), // 🈶 "New announcement"
         onpress: () => {
-            menu.input(player, player.user.LangString("main.dad57301238b316000fa89ba357e5f70"), "", 60).then(title => {
+            menu.input(player, player.user.LangString("main.dad57301238b316000fa89ba357e5f70"), "", 60).then(title => { // 🈶 "Enter a title"
                 if(!title) return;
-                menu.input(player, player.user.LangString("main.2f1312990ac276d949bae8aed208e59e"), "", 320, 'textarea').then(text => {
+                menu.input(player, player.user.LangString("main.2f1312990ac276d949bae8aed208e59e"), "", 320, 'textarea').then(text => { // 🈶 "Enter text"
                     if (!text) return;
-                    menu.selector(player, player.user.LangString("main.f662ff813ea29cf1bed823b53f9cfb0f"), [player.user.LangString("main.5131741f07c3417c9c85b701f1dc56d8"), player.user.LangString("main.a5cf4fa43230ea215a62fba4cf920c9e")], true).then(async val => {
+                    menu.selector(player, player.user.LangString("main.f662ff813ea29cf1bed823b53f9cfb0f"), [player.user.LangString("main.5131741f07c3417c9c85b701f1dc56d8"), player.user.LangString("main.a5cf4fa43230ea215a62fba4cf920c9e")], true).then(async val => { // 🈶 "Shop button"
                         if(typeof val !== "number") return;
                         let item = new MenuAdsEntity();
                         item.title = title;
                         item.text = text;
                         if(val){
-                            item.button = await menu.input(player, player.user.LangString("main.ce487f0dfd283ca205771644dd554bc0"), player.user.LangString("main.13d16f08f8be4a4f4251d24ff080dd9d"), 60);
-                            if (!item.button) return player.notify(player.user.LangString("main.5beb6b77ba16814da07923703044676e"), 'error'), adsMenu(player);
+                            item.button = await menu.input(player, player.user.LangString("main.ce487f0dfd283ca205771644dd554bc0"), player.user.LangString("main.13d16f08f8be4a4f4251d24ff080dd9d"), 60); // 🈶 "Enter button text"
+                            if (!item.button) return player.notify(player.user.LangString("main.5beb6b77ba16814da07923703044676e"), 'error'), adsMenu(player); // 🈶 "Cancel"
                         }
-                        item.pic = await menu.input(player, player.user.LangString("main.c94b4bf76304fa278e9c9fd221921503"), "", 60);
+                        item.pic = await menu.input(player, player.user.LangString("main.c94b4bf76304fa278e9c9fd221921503"), "", 60); // 🈶 "Name of the image file (without .png, if you do not specify - the image will not be displayed)"
                         if (val) item.pos = { x: player.position.x, y: player.position.y, z: player.position.z - 1 };
-                        item.save().then(r => {
+                        item.save().then(r => { // 🈶 "Announcement added"
                             catalog.set(r.id, r);
-                            player.notify(player.user.LangString("main.1c67a2dd3238c315ed7434f7cc704ce6"), "success");
+                            player.notify(player.user.LangString("main.1c67a2dd3238c315ed7434f7cc704ce6"), "success"); // 🈶 "Announcement added"
                             return adsMenu(player);
                         })
                     })
@@ -59,101 +59,101 @@ const adsMenu = (player: PlayerMp) => {
             })
         }
     })
-    catalog.forEach(item => {
-        m.newItem({
+    catalog.forEach(item => { // 🈶 "Commitment action"
+        m.newItem({ // 🈶 "Commitment action"
             name: item.title,
             desc: item.text,
             onpress: () => {
-                let submenu = menu.new(player, player.user.LangString("main.320358af919848a33c3d1e272a8c924f"), item.title)
-                submenu.newItem({
-                    name: player.user.LangString("main.c0a9d470dcbf04596b0aaf9fe4c08e4f"),
+                let submenu = menu.new(player, player.user.LangString("main.320358af919848a33c3d1e272a8c924f"), item.title) // 🈶 "Commitment action"
+                submenu.newItem({ // 🈶 "Rename"
+                    name: player.user.LangString("main.c0a9d470dcbf04596b0aaf9fe4c08e4f"), // 🈶 "Rename"
                     desc: item.title,
                     onpress: () => {
-                        menu.input(player, player.user.LangString("main.d3a10361609195fb4998ee16aa6ad9a2"), item.title, 60).then(val => {
+                        menu.input(player, player.user.LangString("main.d3a10361609195fb4998ee16aa6ad9a2"), item.title, 60).then(val => { // 🈶 "Enter a new title"
                             if(!val) return adsMenu(player);
                             item.title = val;
-                            item.save().then(() => {
-                                player.notify(player.user.LangString("main.8f406435c892af68207599561a9f6983"), "success");
+                            item.save().then(() => { // 🈶 "Retained value"
+                                player.notify(player.user.LangString("main.8f406435c892af68207599561a9f6983"), "success"); // 🈶 "Retained value"
                                 adsMenu(player);
                             })
                         })
                     }
                 })
-                submenu.newItem({
-                    name: player.user.LangString("main.8b9543d28ba8e105fd6b159b7c3fe002"),
+                submenu.newItem({ // 🈶 "Change description"
+                    name: player.user.LangString("main.8b9543d28ba8e105fd6b159b7c3fe002"), // 🈶 "Change description"
                     desc: item.text,
                     onpress: () => {
-                        menu.input(player, player.user.LangString("main.3b7dee1a008e1218afd45b9feacafd32"), item.text, 320).then(val => {
+                        menu.input(player, player.user.LangString("main.3b7dee1a008e1218afd45b9feacafd32"), item.text, 320).then(val => { // 🈶 "Enter a new description"
                             if(!val) return adsMenu(player);
                             item.text = val;
-                            item.save().then(() => {
-                                player.notify(player.user.LangString("main.11c3809f3076f683e66caee1f40fd3ae"), "success");
+                            item.save().then(() => { // 🈶 "Retained value"
+                                player.notify(player.user.LangString("main.11c3809f3076f683e66caee1f40fd3ae"), "success"); // 🈶 "Retained value"
                                 adsMenu(player);
                             })
                         })
                     }
                 })
-                submenu.newItem({
-                    name: player.user.LangString("main.4b89698049745928cf85f56ee03b661d"),
+                submenu.newItem({ // 🈶 "Change image"
+                    name: player.user.LangString("main.4b89698049745928cf85f56ee03b661d"), // 🈶 "Change image"
                     desc: item.pic,
                     onpress: () => {
-                        menu.input(player, player.user.LangString("main.13d83175f181bd6758289be5b88fd17a"), item.pic, 320).then(val => {
+                        menu.input(player, player.user.LangString("main.13d83175f181bd6758289be5b88fd17a"), item.pic, 320).then(val => { // 🈶 "Name of the image file (without .png, if you do not specify - the image will not be displayed)"
                             if(typeof val !== "string") return adsMenu(player);
                             item.pic = val;
-                            item.save().then(() => {
-                                player.notify(player.user.LangString("main.d699acfe8739530bbdd5b04081a3cbe4"), "success");
+                            item.save().then(() => { // 🈶 "Retained value"
+                                player.notify(player.user.LangString("main.d699acfe8739530bbdd5b04081a3cbe4"), "success"); // 🈶 "Retained value"
                                 adsMenu(player);
                             })
                         })
                     }
                 })
-                submenu.newItem({
-                    name: item.pos ? player.user.LangString("main.cecef663ff9827a875923fe66d466823") : player.user.LangString("main.572431885041ae658aceb1cb87a835bb"),
+                submenu.newItem({ // 🈶 "Change coordinates to current coordinates"
+                    name: item.pos ? player.user.LangString("main.cecef663ff9827a875923fe66d466823") : player.user.LangString("main.572431885041ae658aceb1cb87a835bb"), // 🈶 "Change coordinates to current coordinates"
                     onpress: () => {
                         item.pos = {x: player.position.x, y: player.position.y, z: player.position.z - 1};
-                        item.save().then(() => {
-                            player.notify(player.user.LangString("main.911726e718643dbad6af8cd5f7cdeb1e"), "success");
+                        item.save().then(() => { // 🈶 "Set coordinates"
+                            player.notify(player.user.LangString("main.911726e718643dbad6af8cd5f7cdeb1e"), "success"); // 🈶 "Set coordinates"
                             adsMenu(player);
                         })
                     }
                 })
                 if(item.pos){
-                    submenu.newItem({
-                        name: player.user.LangString("main.5891907b5bb222c26a6e7b4f9a989b14"),
+                    submenu.newItem({ // 🈶 "Button text"
+                        name: player.user.LangString("main.5891907b5bb222c26a6e7b4f9a989b14"), // 🈶 "Button text"
                         desc: item.button,
                         onpress: () => {
-                            menu.input(player, player.user.LangString("main.92793fe7ad3d1d8f45d7b8c593043309"), item.text, 320).then(val => {
+                            menu.input(player, player.user.LangString("main.92793fe7ad3d1d8f45d7b8c593043309"), item.text, 320).then(val => { // 🈶 "Enter new button text"
                                 if (!val) return adsMenu(player);
                                 item.button = val;
-                                item.save().then(() => {
-                                    player.notify(player.user.LangString("main.1daef7a7e5e05648826b97904c534b8f"), "success");
+                                item.save().then(() => { // 🈶 "Retained value"
+                                    player.notify(player.user.LangString("main.1daef7a7e5e05648826b97904c534b8f"), "success"); // 🈶 "Retained value"
                                     adsMenu(player);
                                 })
                             })
                         }
                     })
-                    submenu.newItem({
-                        name: player.user.LangString("main.3093aa76b324e524a2022cdf4651b71c"),
+                    submenu.newItem({ // 🈶 "~r~Delete coordinates"
+                        name: player.user.LangString("main.3093aa76b324e524a2022cdf4651b71c"), // 🈶 "~r~Delete coordinates"
                         onpress: () => {
-                            menu.accept(player).then(status => {
+                            menu.accept(player).then(status => { // 🈶 "Coordinates removed"
                                 if(!status) return adsMenu(player);
                                 item.pos = null;
-                                item.save().then(() => {
-                                    player.notify(player.user.LangString("main.aed6bd22249a9a82ff4ef85a9c0bed71"), "success");
+                                item.save().then(() => { // 🈶 "Coordinates removed"
+                                    player.notify(player.user.LangString("main.aed6bd22249a9a82ff4ef85a9c0bed71"), "success"); // 🈶 "Coordinates removed"
                                     adsMenu(player);
                                 })
                             })
                         }
                     })  
                 }
-                submenu.newItem({
-                    name: player.user.LangString("main.75ee6542232af6feaa6ca59863291da0"),
+                submenu.newItem({ // 🈶 "~r~Delete announcement"
+                    name: player.user.LangString("main.75ee6542232af6feaa6ca59863291da0"), // 🈶 "~r~Delete announcement"
                     onpress: () => {
-                        menu.accept(player).then(status => {
+                        menu.accept(player).then(status => { // 🈶 "Announcement removed"
                             if (!status) return adsMenu(player);
                             const id = item.id;
-                            item.remove().then(() => {
-                                player.notify(player.user.LangString("main.5026d7b1360e0bee06784b62175ef8de"), "success");
+                            item.remove().then(() => { // 🈶 "Announcement removed"
+                                player.notify(player.user.LangString("main.5026d7b1360e0bee06784b62175ef8de"), "success"); // 🈶 "Announcement removed"
                                 catalog.delete(id);
                                 adsMenu(player);
                             })
@@ -255,7 +255,7 @@ CustomEvent.registerCef('mainmenu:changePassword', (player, old_password: string
     user.newPassword(new_password);
     return true;
 })
-CustomEvent.registerCef('mediapromo:takereward', async (player, id: number) => {
+CustomEvent.registerCef('mediapromo:takereward', async (player, id: number) => { // 🈶 "Partner program award"
     const user = player.user;
     if (!user) return;
     if(id !== user.account.promocode_my_reward) return;
@@ -264,10 +264,10 @@ CustomEvent.registerCef('mediapromo:takereward', async (player, id: number) => {
     const count = user.account.promocode_my ? await PromocodeUseEntity.count({ code: user.account.promocode_my}) : 0
     if(count < cfg.count) return;
     user.account.promocode_my_reward++;
-    if(id === 0) user.addMoney(cfg.data, true, user.LangString("main.619a12bf6d5331b5181fad3de61005f4"));
+    if(id === 0) user.addMoney(cfg.data, true, user.LangString("main.619a12bf6d5331b5181fad3de61005f4")); // 🈶 "Partner program award"
     if(id === 1) {
         user.giveVip('Diamond', 30);
-        player.notify(player.user.LangString("main.073adaf3b0a57665476dfef0488dcf7a"))
+        player.notify(player.user.LangString("main.073adaf3b0a57665476dfef0488dcf7a")) // 🈶 "You received Diamond VIP for 30 days!"
     }
     if(id === 2) {
         user.account.freeFamily++;
@@ -283,64 +283,64 @@ CustomEvent.registerCef('mediapromo:takereward', async (player, id: number) => {
         advancedString: 'veh|'+cfg.data
     })
     saveEntity(user.account);
-    player.notify(player.user.LangString("main.ea2fe11a5f0d5fc0266060e2a220cda1"), 'success');
+    player.notify(player.user.LangString("main.ea2fe11a5f0d5fc0266060e2a220cda1"), 'success'); // 🈶 "Reward received successfully"
     SocketSyncWeb.fireTarget(player, 'mymediapromo', JSON.stringify({promocodeMy: user.account.promocode_my, promocodeMyCount: count, promocodeMyRewardGived: user.account.promocode_my_reward}))
 })
-CustomEvent.registerCef('mediapromo:create', (player, newpromo: string) => {
+CustomEvent.registerCef('mediapromo:create', (player, newpromo: string) => { // 🈶 "You must specify the promo code"
     const user = player.user;
     if (!user) return;
     if(newpromo) newpromo = system.filterInput(newpromo);
-    if (!newpromo) return player.notify(player.user.LangString("main.a61b0b609c6fa2ca1ae8c5c5be6ec8fd"), 'error')
-    if(user.account.promocode_my) return player.notify(player.user.LangString("main.53d9dc881a12e5003e707c04764dd0f5"), 'error')
-    AccountEntity.find({ promocode_my: newpromo }).then(async dublicate => {
+    if (!newpromo) return player.notify(player.user.LangString("main.a61b0b609c6fa2ca1ae8c5c5be6ec8fd"), 'error') // 🈶 "You must specify the promo code"
+    if(user.account.promocode_my) return player.notify(player.user.LangString("main.53d9dc881a12e5003e707c04764dd0f5"), 'error') // 🈶 "You already have a promo code"
+    AccountEntity.find({ promocode_my: newpromo }).then(async dublicate => { // 🈶 "You already have a promo code"
         if (!mp.players.exists(player)) return;
-        if(user.account.promocode_my) return player.notify(player.user.LangString("main.8bef9d638239fbead449c245ad6411d2"), 'error')
+        if(user.account.promocode_my) return player.notify(player.user.LangString("main.8bef9d638239fbead449c245ad6411d2"), 'error') // 🈶 "You already have a promo code"
         if (dublicate.length > 0) {
-            if (dublicate.length > 0) return player.notify(player.user.LangString("main.6848201ecfd66a050ba2dadb450ecf80"), "error");
+            if (dublicate.length > 0) return player.notify(player.user.LangString("main.6848201ecfd66a050ba2dadb450ecf80"), "error"); // 🈶 "This promo code is already in use"
         }
-        if ((await PromocodeList.count({ code: newpromo })) > 0) return player.notify(player.user.LangString("main.af841aa8137b85c43dc04c6d723f5372"), "error")
-        if ((await PromocodeUseEntity.count({ code: newpromo })) > 0) return player.notify(player.user.LangString("main.1dea1c0abd6c3b66d8d82f7dec2ec6a7"), "error")
+        if ((await PromocodeList.count({ code: newpromo })) > 0) return player.notify(player.user.LangString("main.af841aa8137b85c43dc04c6d723f5372"), "error") // 🈶 "The specified promo code is already in use"
+        if ((await PromocodeUseEntity.count({ code: newpromo })) > 0) return player.notify(player.user.LangString("main.1dea1c0abd6c3b66d8d82f7dec2ec6a7"), "error") // 🈶 "The specified promo code is already in use"
         user.account.promocode_my = newpromo;
-        user.account.save().then(() => {
+        user.account.save().then(() => { // 🈶 "New promo code successfully specified"
             if (!mp.players.exists(player)) return;
-            player.notify(player.user.LangString("main.1228e663092cfe9feb3633b2067db23e"))
+            player.notify(player.user.LangString("main.1228e663092cfe9feb3633b2067db23e")) // 🈶 "New promo code successfully specified"
         })
     })
 })
 
 
-CustomEvent.registerCef('mainmenu:buyVip', (player, id: VipId, month: number) => {
+CustomEvent.registerCef('mainmenu:buyVip', (player, id: VipId, month: number) => { // 🈶 "The VIP rate is not selected correctly"
     const user = player.user;
     if(!user) return;
     const cfg = getVipConfig(id);
-    if(!cfg) return player.notify(player.user.LangString("main.f52b53a03d6ea06185442287696d042e"), 'error');
+    if(!cfg) return player.notify(player.user.LangString("main.f52b53a03d6ea06185442287696d042e"), 'error'); // 🈶 "The VIP rate is not selected correctly"
     const cost = cfg.cost * month;
     if(user.donate_money < cost) return player.notify(player.user.LangString("main.5c3bab9a65dd6e146a4529268ee4fcf3", cfg.name), 'error');
     user.giveVip(id, month * 30)
-    user.removeDonateMoney(cost, user.LangString("main.911af134e8ff70e8bb66d1e8aced5d27"))
+    user.removeDonateMoney(cost, user.LangString("main.911af134e8ff70e8bb66d1e8aced5d27")) // 🈶 "Bought VIP status"
     user.save();
     player.notify(player.user.LangString("main.aed33b18f77a63c55172a60acbc9465e", cfg.name), 'success');
     CustomEvent.triggerCef(player, 'mainmenu:coins', user.donate_money);
 })
-CustomEvent.registerCef('mainmenu:buyShop', async (player, id: number, value?: any) => {
+CustomEvent.registerCef('mainmenu:buyShop', async (player, id: number, value?: any) => { // 🈶 "The donation service is not selected correctly"
     const user = player.user;
     if(!user) return;
     const cfg = getDonateItemConfig(id);
-    if(!cfg) return player.notify(player.user.LangString("main.8bc014741178a1a48fcdb2c3a4f707bd"), 'error');
+    if(!cfg) return player.notify(player.user.LangString("main.8bc014741178a1a48fcdb2c3a4f707bd"), 'error'); // 🈶 "The donation service is not selected correctly"
     if(id == 4){
-        if (!value || isNaN(value) || value < 1) return player.notify(player.user.LangString("main.f27f382253e435fdd11f32aa000e7a54"), 'error');
+        if (!value || isNaN(value) || value < 1) return player.notify(player.user.LangString("main.f27f382253e435fdd11f32aa000e7a54"), 'error'); // 🈶 "The amount to be exchanged is incorrect"
         const cost = value * cfg.price;
-        if (user.donate_money < value) return player.notify(player.user.LangString("main.29e1464563133ce463cfbdeba6cc533b"), 'error');
-        user.removeDonateMoney(value, user.LangString("main.767bdd18f610fcb885fb001f9ff4dfc0"))
+        if (user.donate_money < value) return player.notify(player.user.LangString("main.29e1464563133ce463cfbdeba6cc533b"), 'error'); // 🈶 "You do not have enough money to exchange so many coins"
+        user.removeDonateMoney(value, user.LangString("main.767bdd18f610fcb885fb001f9ff4dfc0")) // 🈶 "Coin exchange"
         let sum = cost;
         if(getX2Param('donate')) sum *= 2;
         if(getX2Param('donate3')) sum *= 3;
-        user.addMoney(sum, true, user.LangString("main.c47c79a3a981bb81715c69f95b528733"));
+        user.addMoney(sum, true, user.LangString("main.c47c79a3a981bb81715c69f95b528733")); // 🈶 "Coin exchange"
         user.save();
     } else if(id == 3){
-        if(!player.user.mp_character) return player.notify(player.user.LangString("main.f9b7508a52500e85ab79960e6d3e008f"), 'error')
-        if (user.donate_money < cfg.price) return player.notify(player.user.LangString("main.e437225801ad43ede5b354610abdd001"), 'error');
-        user.removeDonateMoney(cfg.price, user.LangString("main.1949d9df53daa4033b1dbd4938468b8d"))
+        if(!player.user.mp_character) return player.notify(player.user.LangString("main.f9b7508a52500e85ab79960e6d3e008f"), 'error') // 🈶 "You cannot change your appearance unless you use a non-standard skin"
+        if (user.donate_money < cfg.price) return player.notify(player.user.LangString("main.e437225801ad43ede5b354610abdd001"), 'error'); // 🈶 "You do not have enough money to change your appearance"
+        user.removeDonateMoney(cfg.price, user.LangString("main.1949d9df53daa4033b1dbd4938468b8d")) // 🈶 "Changed appearance"
         user.skin = null;
         user.save();
         user.startCustomization();
@@ -349,47 +349,47 @@ CustomEvent.registerCef('mainmenu:buyShop', async (player, id: number, value?: a
     } else if(id == 2){
         const warns = [...user.entity.warns];
         const index = warns.findIndex(q => q.time > system.timestamp)
-        if (!user.haveActiveWarns || index == -1) return player.notify(player.user.LangString("main.9c47d6566d8a00ca2d840252ed4e68be"), 'error');
-        if (user.donate_money < cfg.price) return player.notify(player.user.LangString("main.21c503db3296a7065ec2ffdeabf5472c"), 'error');
+        if (!user.haveActiveWarns || index == -1) return player.notify(player.user.LangString("main.9c47d6566d8a00ca2d840252ed4e68be"), 'error'); // 🈶 "You do not have an active warning"
+        if (user.donate_money < cfg.price) return player.notify(player.user.LangString("main.21c503db3296a7065ec2ffdeabf5472c"), 'error'); // 🈶 "You do not have enough funds to remove the rejection"
         warns.splice(index, 1);
         user.entity.warns = warns;
-        user.removeDonateMoney(cfg.price, user.LangString("main.e54f98a24eb0005a5dc4b2d62d499a48"))
-        player.notify(player.user.LangString("main.bc5dea711ac4b7fa9de27ef2e3d5ec39"), 'success')
+        user.removeDonateMoney(cfg.price, user.LangString("main.e54f98a24eb0005a5dc4b2d62d499a48")) // 🈶 "Removed lime"
+        player.notify(player.user.LangString("main.bc5dea711ac4b7fa9de27ef2e3d5ec39"), 'success') // 🈶 "The active rejection has been lifted"
         user.save();
     } else if(id == 1){
-        if (user.donate_money < cfg.price) return player.notify(player.user.LangString("main.a970f41f42bbe07523e31efe40981405"), 'error');
-        if(value.split(' ').length !== 2) return player.notify(player.user.LangString("main.3d2559dec4ecb34013a07a2e69645e28"), 'error');
+        if (user.donate_money < cfg.price) return player.notify(player.user.LangString("main.a970f41f42bbe07523e31efe40981405"), 'error'); // 🈶 "You do not have enough money to change your name"
+        if(value.split(' ').length !== 2) return player.notify(player.user.LangString("main.3d2559dec4ecb34013a07a2e69645e28"), 'error'); // 🈶 "Enter your first and last name in Latin, separated by a space"
         const [name, fam] = value.split(' ');
-        if(!name.match(/^[a-zA-Z]{0,20}$/i)) return player.notify(player.user.LangString("main.b39aa70d64e12a1e9c729fc388e573b9"), 'error')
-        if(!fam.match(/^[a-zA-Z]{0,20}$/i)) return player.notify(player.user.LangString("main.2f03156da133f355f7f3cc2aa8eb88d3"), 'error')
+        if(!name.match(/^[a-zA-Z]{0,20}$/i)) return player.notify(player.user.LangString("main.b39aa70d64e12a1e9c729fc388e573b9"), 'error') // 🈶 "Latin only"
+        if(!fam.match(/^[a-zA-Z]{0,20}$/i)) return player.notify(player.user.LangString("main.2f03156da133f355f7f3cc2aa8eb88d3"), 'error') // 🈶 "Latin only"
         const exists = !!(await UserEntity.count({ rp_name: `${value}` }))
-        if(exists) return player.notify(player.user.LangString("main.a6940ec23708bae4f7772f3d2ec216e5"), 'error');
-        user.removeDonateMoney(cfg.price, user.LangString("main.0fa16b4f7d4d8ca465e52993f8c9f8ee"))
+        if(exists) return player.notify(player.user.LangString("main.a6940ec23708bae4f7772f3d2ec216e5"), 'error'); // 🈶 "This name is already registered"
+        user.removeDonateMoney(cfg.price, user.LangString("main.0fa16b4f7d4d8ca465e52993f8c9f8ee")) // 🈶 "Changed name"
         user.name = value;
-        player.notify(player.user.LangString("main.dbaa2ced18910e46032090d2e8097512"), 'success')
+        player.notify(player.user.LangString("main.dbaa2ced18910e46032090d2e8097512"), 'success') // 🈶 "You have successfully changed your name"
         RpHistoryEntity.delete({user: {id: user.id}})
         UserDatingEntity.delete({user: {id: user.id}})
         UserDatingEntity.delete({target: {id: user.id}})
         user.save();
     } else if(id == 5){
-        if (user.donate_money < cfg.price) return player.notify(player.user.LangString("main.04dee00eac79f40bdc18e78ad597fcf8"), 'error');
-        user.removeDonateMoney(cfg.price, player.user.LangString("main.4e4c527e8c030ca188c050ae75250c23"))
-        if(value < 18 || value > 77) return player.notify(player.user.LangString("main.179ab11fdf5aee1568a1aa6b28285472"), 'error');
+        if (user.donate_money < cfg.price) return player.notify(player.user.LangString("main.04dee00eac79f40bdc18e78ad597fcf8"), 'error'); // 🈶 "You do not have enough money to change your age"
+        user.removeDonateMoney(cfg.price, player.user.LangString("main.4e4c527e8c030ca188c050ae75250c23")) // 🈶 "Changed age"
+        if(value < 18 || value > 77) return player.notify(player.user.LangString("main.179ab11fdf5aee1568a1aa6b28285472"), 'error'); // 🈶 "Only 18 to 77 years old are allowed"
         user.age = value;
-        player.notify(player.user.LangString("main.1119d6f40f51eac37bd8fe06f8bf5a15"), 'success')
+        player.notify(player.user.LangString("main.1119d6f40f51eac37bd8fe06f8bf5a15"), 'success') // 🈶 "You have successfully changed your age"
         user.save();
     } else if(id == 7){
-        if (user.donate_money < cfg.price) return player.notify(player.user.LangString("main.e76728ea457e512bd1f0b3332d78474e"), 'error');
-        if (user.entity.inventory_level >= PLAYER_INVENTORY_MAX_LEVEL) return player.notify(player.user.LangString("main.2a4bf972216bc955fbeb3e0cb14d2b0a"), 'error');
+        if (user.donate_money < cfg.price) return player.notify(player.user.LangString("main.e76728ea457e512bd1f0b3332d78474e"), 'error'); // 🈶 "You do not have enough money to buy space in your inventory"
+        if (user.entity.inventory_level >= PLAYER_INVENTORY_MAX_LEVEL) return player.notify(player.user.LangString("main.2a4bf972216bc955fbeb3e0cb14d2b0a"), 'error'); // 🈶 "The inventory is at its maximum"
         user.entity.inventory_level++;
-        user.removeDonateMoney(cfg.price, user.LangString("main.01e01f9ca403798db7bb69d9ce6b9dfa"))
-        player.notify(player.user.LangString("main.1607237e56663dc8eec3ef029011b1bc"), 'success')
+        user.removeDonateMoney(cfg.price, user.LangString("main.01e01f9ca403798db7bb69d9ce6b9dfa")) // 🈶 "Increased inventory"
+        player.notify(player.user.LangString("main.1607237e56663dc8eec3ef029011b1bc"), 'success') // 🈶 "The inventory has been successfully increased"
         user.save();
         if(player.openInventory) return inventory.reloadInventory(player)
     } else if(id == 6){
-        if (user.donate_money < cfg.price) return player.notify(player.user.LangString("main.019a0853f06bc13c2ed47fe969e00a35"), 'error');
+        if (user.donate_money < cfg.price) return player.notify(player.user.LangString("main.019a0853f06bc13c2ed47fe969e00a35"), 'error'); // 🈶 "You do not have enough money to buy an additional vehicle slot"
         if(user.current_vehicle_limit >= DEFAULT_VEHICLE_PLAYER_LIMIT_MAX) return player.notify(player.user.LangString("main.205fac46a384d6c9ce98f77c2fbd8089", DEFAULT_VEHICLE_PLAYER_LIMIT_MAX), "error");
-        user.removeDonateMoney(cfg.price, user.LangString("main.a157acf92974bfa41c6f334362f9246f"))
+        user.removeDonateMoney(cfg.price, user.LangString("main.a157acf92974bfa41c6f334362f9246f")) // 🈶 "Purchased an additional vehicle slot"
         user.addVehicleLimit();
         player.notify(player.user.LangString("main.a433ff05870d94bc339399b65947790b", user.current_vehicle_limit), 'success')
         user.save();
@@ -397,20 +397,20 @@ CustomEvent.registerCef('mainmenu:buyShop', async (player, id: number, value?: a
     CustomEvent.triggerCef(player, 'mainmenu:coins', user.donate_money);
 })
 
-CustomEvent.registerCef('mainmenu:buyPacket', (player, id: number) => {
+CustomEvent.registerCef('mainmenu:buyPacket', (player, id: number) => { // 🈶 "You do not have enough money to buy the package"
     const user = player.user;
     if(!user) return;
     const cfg = PACKETS.find(q => q.id === id);
     if(!cfg) return;
-    if (user.donate_money < cfg.price) return player.notify(player.user.LangString("main.2f93a68cbcf1ab22a22f40c8a3dff4fc"), 'error');
-    user.removeDonateMoney(cfg.price, player.user.LangString("main.9659be5aee62f239d8b00697a7a82699")+(cfg.name))
+    if (user.donate_money < cfg.price) return player.notify(player.user.LangString("main.2f93a68cbcf1ab22a22f40c8a3dff4fc"), 'error'); // 🈶 "You do not have enough money to buy the package"
+    user.removeDonateMoney(cfg.price, player.user.LangString("main.9659be5aee62f239d8b00697a7a82699")+(cfg.name)) // 🈶 "Bought a donation package"
     const item = cfg.items
     if(item.vip) user.giveVip(item.vip.type, item.vip.time * 30);
     if(item.licenses) item.licenses.map(lic => user.giveLicense(lic.id, lic.days))
     if(item.money) user.addMoney(item.money, true, user.LangString("main.b8297628bd775d07d8db432999595f64", cfg.name));
     if(item.items) item.items.map(q => user.giveItem(q))
     user.save();
-    player.notify(player.user.LangString("main.c34e6253658a194c336a4a3d3462918d"), 'success')
+    player.notify(player.user.LangString("main.c34e6253658a194c336a4a3d3462918d"), 'success') // 🈶 "The package has been successfully purchased"
 
     CustomEvent.triggerCef(player, 'mainmenu:coins', user.donate_money);
 })

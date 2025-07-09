@@ -136,14 +136,14 @@ export class Boombox extends Component<{}, {
                     CEF.gui.setGui(null);
                 }}>
                     <div><img src={close} alt=""/></div>
-                    <p>{LangString("components.Boombox.index.6b35b6115822cc8e70c2b20a16c9e2c2")}</p>
+                    <p>{LangString("components.Boombox.index.6b35b6115822cc8e70c2b20a16c9e2c2")}</p> // 🈶 "Close"
                 </button>
                 <div className="boombox-wrapper">
                     <button className="boombox-take" onClick={e => {
                         e.preventDefault();
                         CEF.gui.setGui(null);
                         CustomEvent.triggerServer("boombox:take", this.state.id)
-                    }}><p>{LangString("components.Boombox.index.66abe0368e735b9f0ff84a671b302327")}</p></button>
+                    }}><p>{LangString("components.Boombox.index.66abe0368e735b9f0ff84a671b302327")}</p></button> // 🈶 "Pick Up Player"
                     <div className="boom-topline">
                         <div className="boom-input">
                             <i className="boom-faq"><img src={svg["question"]} alt=""/></i>
@@ -155,9 +155,9 @@ export class Boombox extends Component<{}, {
                             </div>
 
                             {this.state.loading ? <>
-                                <input type="text" disabled value={LangString("components.Boombox.index.f0caf7be26459af661cdf8372a0f0c12")} />
+                                <input type="text" disabled value={LangString("components.Boombox.index.f0caf7be26459af661cdf8372a0f0c12")} /> // 🈶 "Uploading Your Song..."
                             </> : <>
-                                <input type="text" placeholder={LangString("components.Boombox.index.9baa3263c1c4e6f0ee308c7268d5b9cd")} value={this.state.url} onChange={e => {
+                                <input type="text" placeholder={LangString("components.Boombox.index.9baa3263c1c4e6f0ee308c7268d5b9cd")} value={this.state.url} onChange={e => { // 🈶 "Song URL on Spotify, Youtube, or Playlist ID"
                                     e.preventDefault()
                                     this.setState({url: e.currentTarget.value})
                                 }} />
@@ -168,10 +168,10 @@ export class Boombox extends Component<{}, {
                             e.preventDefault()
                             if(this.state.loading) return;
                             if(!this.currentInputSongType) return;
-                            if(this.currentInputSongType === "player" && this.state.url.substr(1) === this.state.id.toString()) return CEF.alert.setAlert("error", LangString("components.Boombox.index.2194a5f49f3e0733f254e3f511dde80c"))
+                            if(this.currentInputSongType === "player" && this.state.url.substr(1) === this.state.id.toString()) return CEF.alert.setAlert("error", LangString("components.Boombox.index.2194a5f49f3e0733f254e3f511dde80c")) // 🈶 "Entered ID is the same as the current ID"
                             this.setState({loading: true});
                             CustomEvent.callServer("boombox:load", this.state.id, this.currentInputSongType, this.state.url).then(status => this.setState({loading: false}))
-                        }}>{!this.state.loading ? <img src={svg["add"]} alt=""/> : ""}<p>{!this.state.loading ? LangString("components.Boombox.index.42a3d5fde3faa39ceba4d9abc4085b77") : LangString("components.Boombox.index.4adeea2dadb1db997415038f6b57d19c")}</p></button>
+                        }}>{!this.state.loading ? <img src={svg["add"]} alt=""/> : ""}<p>{!this.state.loading ? LangString("components.Boombox.index.42a3d5fde3faa39ceba4d9abc4085b77") : LangString("components.Boombox.index.4adeea2dadb1db997415038f6b57d19c")}</p></button> // 🈶 "add"
                     </div>
                     <div className="boom-playlist">
                         <div className="boom-playlist-shadow"></div>
@@ -182,12 +182,12 @@ export class Boombox extends Component<{}, {
                         <div className="boom-playlist-list-wrapper">
                             <div className="boom-playlist-id">
                                 <div>
-                                    <p>{LangString("components.Boombox.index.62d5bcae1ae182ffef5e667257c4c2bf")}</p>
+                                    <p>{LangString("components.Boombox.index.62d5bcae1ae182ffef5e667257c4c2bf")}</p> // 🈶 "Player ID"
                                     <p className="bp-id"><strong>W{this.state.id}</strong></p>
                                 </div>
                                 <button onClick={e => {
                                     e.preventDefault()
-                                    CEF.alert.setAlert("info", LangString("components.Boombox.index.bf9bbbd0721249dfdea687a1a4fa0e21"))
+                                    CEF.alert.setAlert("info", LangString("components.Boombox.index.bf9bbbd0721249dfdea687a1a4fa0e21")) // 🈶 "Player ID copied"
                                     CEF.copy(`W${this.state.id}`)
                                 }}>
                                     <img src={svg["copy"]} alt=""/>
@@ -238,7 +238,7 @@ export class Boombox extends Component<{}, {
                     </div>
                     <div className="boom-content">
                         <div className="boom-main-list-wrapper">
-                            <p className="boom-mini-title">{LangString("components.Boombox.index.69928db1b928a44304044b3b628f6c63")}</p>
+                            <p className="boom-mini-title">{LangString("components.Boombox.index.69928db1b928a44304044b3b628f6c63")}</p> // 🈶 "Newer Compositions"
                             {/* Admins können so viele haben, wie sie wollen (es gibt eine Schriftrolle) */}
                             <div className="boom-main-list">
                                 {this.state.playListLast.map((item, id) => {
@@ -268,7 +268,7 @@ export class Boombox extends Component<{}, {
                             </div>
                         </div>
                         <div className="boom-main-list-wrapper add-composition-list">
-                            <p className="boom-mini-title">{LangString("components.Boombox.index.b50d73dbc649b30f6dabe0f3fe2ec599")}</p>
+                            <p className="boom-mini-title">{LangString("components.Boombox.index.b50d73dbc649b30f6dabe0f3fe2ec599")}</p> // 🈶 "My Compositions"
                             {/* Admins können so viele haben, wie sie wollen (es gibt eine Schriftrolle) */}
                             <div className="boom-main-list">
                                 {this.state.playListMy.map((item, id) => {

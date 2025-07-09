@@ -74,7 +74,7 @@ export class SuccessScreen extends Component<{}, {
                                     CEF.gui.setCursor(false);
                                 }
                             }}>
-                                <p>{LangString("components.SuccessInfo.index.b8d9cf54d56ac0250193f5c1a0d135e3")}</p>
+                                <p>{LangString("components.SuccessInfo.index.b8d9cf54d56ac0250193f5c1a0d135e3")}</p> // 🈶 "I see"
                             </button>
                         </div>
                     </div>

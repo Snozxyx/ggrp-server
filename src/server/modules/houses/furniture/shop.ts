@@ -9,12 +9,12 @@ import {
 import {NpcSpawn} from "../../npc";
 import {CustomEvent} from "../../custom.event";
 
-setTimeout(() => {
+setTimeout(() => { // 🈶 "Furniture store"
     new NpcSpawn(
         FURNITURE_SHOP_POSITION,
         FURNITURE_SHOP_HEADING,
         FURNITURE_SHOP_NPC_MODEL,
-        langStringDefault("shop.e54dfbd645e3b328edadff8688497b3d"),
+        langStringDefault("shop.e54dfbd645e3b328edadff8688497b3d"), // 🈶 "Furniture store"
         (player: PlayerMp) => {
             if (!player.user) return;
             player.dimension = FURNITURE_SHOP_VIEW_DIMENSION;
@@ -24,14 +24,14 @@ setTimeout(() => {
     )
 }, 1000)
 
-mp.blips.new(
+mp.blips.new( // 🈶 "Furniture store"
     FURNITURE_SHOP_BLIP_SPRITE,
     FURNITURE_SHOP_POSITION,
     {
         color: FURNITURE_SHOP_BLIP_COLOR,
         shortRange: true,
         dimension: 0,
-        name: langStringDefault("shop.06b1526a5b20a22235c338bc4cbdf29b")
+        name: langStringDefault("shop.06b1526a5b20a22235c338bc4cbdf29b") // 🈶 "Furniture store"
     }
 )
 

@@ -59,21 +59,21 @@ const tpHouseMenu = (player: PlayerMp, item: HousesTeleportsItem, tpid: number) 
     rooms.map(room => {
         if(!floors.includes(room.d)) floors.push(room.d);
     });
-    const m = menu.new(player, item.name, player.user.LangString("houses.aef39699cf1595ac08d9da9338b8a596"));
+    const m = menu.new(player, item.name, player.user.LangString("houses.aef39699cf1595ac08d9da9338b8a596")); // 🈶 "List of floors"
     if(player.dimension){
-        m.newItem({
-            name: langStringDefault("houses.973396ec293f459d84603a71f56b1f3f"),
+        m.newItem({ // 🈶 "Go outside"
+            name: langStringDefault("houses.973396ec293f459d84603a71f56b1f3f"), // 🈶 "Go outside"
             onpress: () => {
                 m.close();
                 user.teleport(item.pos.x, item.pos.y, item.pos.z, item.posH, 0);
             }
         })
     }
-    floors.map((floor, floorShow) => {
+    floors.map((floor, floorShow) => { // 🈶 "Running"
         const thisrooms = rooms.filter(q => q.d === floor);
-        m.newItem({
+        m.newItem({ // 🈶 "Running"
             name: `${(floorShow + 1)} Boden`,
-            more: player.dimension === floor ? langStringDefault("houses.d045763fbb857825f17e30e5d8769c85") : '',
+            more: player.dimension === floor ? langStringDefault("houses.d045763fbb857825f17e30e5d8769c85") : '', // 🈶 "Running"
             desc: langStringDefault("houses.e1de7c257c4d288adf80ab5dfa07a821", thisrooms.map(q => q.id).join(', ')),
             onpress: () => {
                 m.close();
@@ -93,24 +93,24 @@ const tpVehicleMenu = (player: PlayerMp, item: HousesTeleportsItem, tpid: number
     rooms.map(room => {
         if(!floors.includes(room.d)) floors.push(room.d);
     });
-    const m = menu.new(player, item.name, player.user.LangString("houses.107a78621aff34ba5df2ffcd9c7582ba"));
+    const m = menu.new(player, item.name, player.user.LangString("houses.107a78621aff34ba5df2ffcd9c7582ba")); // 🈶 "List of floors"
     if(player.dimension){
-        m.newItem({
-            name: langStringDefault("houses.dbd6c9bc3300543d3b9a22254eddc323"),
+        m.newItem({ // 🈶 "Go outside"
+            name: langStringDefault("houses.dbd6c9bc3300543d3b9a22254eddc323"), // 🈶 "Go outside"
             onpress: () => {
                 m.close();
                 user.teleportVeh(item.carExit.x, item.carExit.y, item.carExit.z, item.carH, 0);
             }
         })
     }
-    floors.map((floor, floorShow) => {
+    floors.map((floor, floorShow) => { // 🈶 "Running"
         const thisrooms = rooms.filter(q => q.d === floor);
-        m.newItem({
+        m.newItem({ // 🈶 "Running"
             name: `${(floorShow + 1)} Boden`,
-            more: player.dimension === floor ? langStringDefault("houses.194804e33bafe2bc0cdded41830077bd") : '',
+            more: player.dimension === floor ? langStringDefault("houses.194804e33bafe2bc0cdded41830077bd") : '', // 🈶 "Running"
             desc: langStringDefault("houses.91f71652753c361291a24b88ac78f2b3", thisrooms.map(q => q.id).join(', ')),
             onpress: () => {
-                const submenu = menu.new(player, player.user.LangString("houses.c8903e9e21f0823f300d22dd41d02689"));
+                const submenu = menu.new(player, player.user.LangString("houses.c8903e9e21f0823f300d22dd41d02689")); // 🈶 "List of apartments"
                 submenu.onclose = () => {
                     tpVehicleMenu(player, item, tpid);
                 }
@@ -147,12 +147,12 @@ const houseMenu = (player: PlayerMp, int:  interriorGarageData | interriorHouseD
     const user = player.user;
     if(!user) return;
     let item = houses.get(player.dimension)
-    if (!item) return player.notify(player.user.LangString("houses.2f8dc514400ed6c0fde213b897597189"), "error");
+    if (!item) return player.notify(player.user.LangString("houses.2f8dc514400ed6c0fde213b897597189"), "error"); // 🈶 "You seem to be stuck, please ask the administrator for help."
     const m = menu.new(player, "", `${item.name} №${item.id}`)
     m.sprite = "house";
 
-    m.newItem({
-        name: langStringDefault("houses.7c674dd42f57e5c549443c7133ce46e9"),
+    m.newItem({ // 🈶 "Leave the house"
+        name: langStringDefault("houses.7c674dd42f57e5c549443c7133ce46e9"), // 🈶 "Leave the house"
         onpress: () => {
             m.close();
             furniture.leaveHouse(player);
@@ -163,7 +163,7 @@ const houseMenu = (player: PlayerMp, int:  interriorGarageData | interriorHouseD
                     player.user.teleport(item.car_x, item.car_y, item.car_z, item.car_h, item.car_d);
                 } else {
                     const tpcfg = HousesTeleportsList[item.forTp - 1];
-                    if(!tpcfg) return player.notify(player.user.LangString("houses.914d50e0956722a8b20909036858a2ce"), 'error');
+                    if(!tpcfg) return player.notify(player.user.LangString("houses.914d50e0956722a8b20909036858a2ce"), 'error'); // 🈶 "An error has occurred"
                     player.user.teleport(tpcfg.carExit.x, tpcfg.carExit.y, tpcfg.carExit.z, tpcfg.carH, 0);
                 }
             }
@@ -172,8 +172,8 @@ const houseMenu = (player: PlayerMp, int:  interriorGarageData | interriorHouseD
         }
     })
     if (item.car_interrior && int.type == "house"){
-        m.newItem({
-            name: langStringDefault("houses.61a5f0531a5eabcfe75d5461a85f49a4"),
+        m.newItem({ // 🈶 "Enter the garage"
+            name: langStringDefault("houses.61a5f0531a5eabcfe75d5461a85f49a4"), // 🈶 "Enter the garage"
             onpress: () => {
                 m.close();
                 furniture.leaveHouse(player);
@@ -182,23 +182,23 @@ const houseMenu = (player: PlayerMp, int:  interriorGarageData | interriorHouseD
         })
     }
     if(item.haveChest){
-        m.newItem({
-            name: langStringDefault("houses.b4e2d4cc0679079440ede9c9769a6ef8"),
+        m.newItem({ // 🈶 "Enter the warehouse"
+            name: langStringDefault("houses.b4e2d4cc0679079440ede9c9769a6ef8"), // 🈶 "Enter the warehouse"
             onpress: () => {
                 m.close();
                 let haveAccess = !!item.opened;
                 if (player.user.isAdminNow(6)) haveAccess = true;
                 if (!item.key) haveAccess = true;
                 if (!haveAccess) haveAccess = !!player.user.allMyItems.find(itm => itm.item_id == houses.key_id && itm.advancedNumber == item.key && itm.advancedString == "house_chest");
-                if (!haveAccess) return player.notify(player.user.LangString("houses.b1e5611ff8b2e47ec950894fc4356df5"), "error")
+                if (!haveAccess) return player.notify(player.user.LangString("houses.b1e5611ff8b2e47ec950894fc4356df5"), "error") // 🈶 "You don`t have the keys to the warehouse"
                 player.user.teleport(HOUSE_STOCK_ENTER_POS.x, HOUSE_STOCK_ENTER_POS.y, HOUSE_STOCK_ENTER_POS.z, HOUSE_STOCK_ENTER_POS.h, item.id);
             }
         })
     }
 
     if (item.interrior && int.type == "garage"){
-        m.newItem({
-            name: langStringDefault("houses.28b32a6db9e50acfbd42c05712aa9501"),
+        m.newItem({ // 🈶 "Enter the house"
+            name: langStringDefault("houses.28b32a6db9e50acfbd42c05712aa9501"), // 🈶 "Enter the house"
             onpress: () => {
                 m.close();
 
@@ -206,10 +206,10 @@ const houseMenu = (player: PlayerMp, int:  interriorGarageData | interriorHouseD
                 if (player.user.isAdminNow(6)) haveAccess = true;
                 if (!item.key) haveAccess = true;
                 if (!haveAccess) haveAccess = !!player.user.allMyItems.find(itm => itm.item_id == houses.key_id && itm.advancedNumber == item.key && itm.advancedString == "house");
-                if (!haveAccess) return player.notify(player.user.LangString("houses.685c6b01205f9666a90b3b920146f87a"), "error")
+                if (!haveAccess) return player.notify(player.user.LangString("houses.685c6b01205f9666a90b3b920146f87a"), "error") // 🈶 "You don`t have keys to the house"
 
                 let int = getInteriorHouseById(item.interrior);
-                if (!int) return player.notify(player.user.LangString("houses.77d5c025860f5f6f3f97438ae1966788"), "error")
+                if (!int) return player.notify(player.user.LangString("houses.77d5c025860f5f6f3f97438ae1966788"), "error") // 🈶 "There is an error in the building, inform the administration about this moment"
                 houses.enterHouse(player, item)
                 furniture.enterHouse(player, item);
             }
@@ -420,18 +420,18 @@ const houseMenu = (player: PlayerMp, int:  interriorGarageData | interriorHouseD
             const multiple = Math.pow(HOUSE_CHEST_LEVEL_COST_MULTIPLE, item.haveChestLevel + 1)
             const costCoin = HOUSE_CHEST_LEVEL_COST_COIN * multiple;
             const cost = item.haveChestLevel >= HOUSE_CHEST_MAX_LEVEL ? 0 : HOUSE_CHEST_LEVEL_COST * multiple;
-            m.newItem({
-                name: langStringDefault("houses.1e148ecc8bff90c0c889914030273490"),
+            m.newItem({ // 🈶 "Storage upgrade"
+                name: langStringDefault("houses.1e148ecc8bff90c0c889914030273490"), // 🈶 "Storage upgrade"
                 more: `${item.haveChestLevel} / ${HOUSE_CHEST_MAX_LEVEL}`,// HOUSE_CHEST_KG_PER_LEVEL `Следующее улучшение стоит $${system.numberFormat(cost)} или ${costCoin} коинов`
-                desc: langStringDefault("houses.03c551122fe83a0e17129cef219eca43", cost ? langStringDefault("houses.d91a56970c5195e8ea83a903b83e8355", HOUSE_CHEST_KG_PER_LEVEL) : langStringDefault("houses.5ebc708a94cb112857932854abab1aff")),
+                desc: langStringDefault("houses.03c551122fe83a0e17129cef219eca43", cost ? langStringDefault("houses.d91a56970c5195e8ea83a903b83e8355", HOUSE_CHEST_KG_PER_LEVEL) : langStringDefault("houses.5ebc708a94cb112857932854abab1aff")), // 🈶 "The warehouse stock has reached its maximum height"
                 onpress: () => {
-                    if(item.haveChestLevel >= HOUSE_CHEST_MAX_LEVEL) return player.notify(player.user.LangString("houses.f101fca3cf991bee0f314d6c4ed52314"), 'error');
+                    if(item.haveChestLevel >= HOUSE_CHEST_MAX_LEVEL) return player.notify(player.user.LangString("houses.f101fca3cf991bee0f314d6c4ed52314"), 'error'); // 🈶 "The warehouse has reached its maximum level"
                     const multiple = Math.pow(HOUSE_CHEST_LEVEL_COST_MULTIPLE, item.haveChestLevel + 1)
                     const costCoin = HOUSE_CHEST_LEVEL_COST_COIN * multiple;
                     const cost = HOUSE_CHEST_LEVEL_COST * multiple;
-                    menu.selector(player, player.user.LangString("houses.b855f83215a852b686f031d865c4a8fb"), [player.user.LangString("houses.4e9489102c3a49d94e8953798fa4e9a7", system.numberFormat(cost)), player.user.LangString("houses.8e5ef46232eeedf85375e4047ee1fc96", system.numberFormat(costCoin))], true).then(status => {
+                    menu.selector(player, player.user.LangString("houses.b855f83215a852b686f031d865c4a8fb"), [player.user.LangString("houses.4e9489102c3a49d94e8953798fa4e9a7", system.numberFormat(cost)), player.user.LangString("houses.8e5ef46232eeedf85375e4047ee1fc96", system.numberFormat(costCoin))], true).then(status => { // 🈶 "Payment option"
                         if(typeof status !== "number" || status < 0) return;
-                        if(item.haveChestLevel >= HOUSE_CHEST_MAX_LEVEL) return player.notify(player.user.LangString("houses.67675185e00522a088f95e1ddaa41173"), 'error');
+                        if(item.haveChestLevel >= HOUSE_CHEST_MAX_LEVEL) return player.notify(player.user.LangString("houses.67675185e00522a088f95e1ddaa41173"), 'error'); // 🈶 "The warehouse has reached its maximum level"
                         const multiple = Math.pow(HOUSE_CHEST_LEVEL_COST_MULTIPLE, item.haveChestLevel + 1)
                         const costCoin = HOUSE_CHEST_LEVEL_COST_COIN * multiple;
                         const cost = HOUSE_CHEST_LEVEL_COST * multiple;
@@ -439,63 +439,63 @@ const houseMenu = (player: PlayerMp, int:  interriorGarageData | interriorHouseD
 
                         if(item.forFamily){
                             const family = user.family;
-                            if(!family || family.id !== item.familyId || !user.family.isCan(user.familyRank, 'houseUpgrade')) return player.notify(player.user.LangString("houses.d95194292cdac2223438766db423eb8b"), 'error')
+                            if(!family || family.id !== item.familyId || !user.family.isCan(user.familyRank, 'houseUpgrade')) return player.notify(player.user.LangString("houses.d95194292cdac2223438766db423eb8b"), 'error') // 🈶 "You cannot make improvements to this house"
                             if(status === 0){
-                                if(family.money < cost) return player.notify(player.user.LangString("houses.5e668ac4b8d63baa0c3e9e5f4674e9a6"), 'error');
+                                if(family.money < cost) return player.notify(player.user.LangString("houses.5e668ac4b8d63baa0c3e9e5f4674e9a6"), 'error'); // 🈶 "Your family doesn`t have enough money"
                                 family.removeMoney(cost, player,langStringDefault("houses.e697a2c2b54e2f37f80f49fa2dafedd5", item.haveChestLevel+1));
                             } else {
-                                if(family.donate < costCoin) return player.notify(player.user.LangString("houses.c2d436ed6cfdd1f419e13d98a058f387"), 'error');
+                                if(family.donate < costCoin) return player.notify(player.user.LangString("houses.c2d436ed6cfdd1f419e13d98a058f387"), 'error'); // 🈶 "Your family doesn`t have enough coins"
                                 family.removeDonateMoney(costCoin, player,langStringDefault("houses.4b38143bda1ee39dc8e96ad59d1b714c", item.haveChestLevel+1));
                             }
                         } else {
                             if(status === 0){
-                                if(!user.bank_have) return player.notify(player.user.LangString("houses.cb7c215f8165d0a16af42bd1c559f07e"), "error");
-                                if(user.bank_money < cost) return player.notify(player.user.LangString("houses.734262c6119e6019e13e647ca27f9fb6"), 'error');
-                                user.removeBankMoney(cost, true, user.LangString("houses.313d08a814577e6c0dd66ea603c3bcbe", item.haveChestLevel+1), user.LangString("houses.2ced5aca5d512a4361208153a495ccc6"));
+                                if(!user.bank_have) return player.notify(player.user.LangString("houses.cb7c215f8165d0a16af42bd1c559f07e"), "error"); // 🈶 "You must have a bank account"
+                                if(user.bank_money < cost) return player.notify(player.user.LangString("houses.734262c6119e6019e13e647ca27f9fb6"), 'error'); // 🈶 "You do not have enough money"
+                                user.removeBankMoney(cost, true, user.LangString("houses.313d08a814577e6c0dd66ea603c3bcbe", item.haveChestLevel+1), user.LangString("houses.2ced5aca5d512a4361208153a495ccc6")); // 🈶 "House maintenance"
                             } else {
-                                if(user.donate_money < costCoin) return player.notify(player.user.LangString("houses.b671c305b9f7ded29f6894e130640456"), 'error');
-                                user.removeDonateMoney(costCoin, user.LangString("houses.cdc8a7ad61f3e377c59c8fbf1299722b"))
+                                if(user.donate_money < costCoin) return player.notify(player.user.LangString("houses.b671c305b9f7ded29f6894e130640456"), 'error'); // 🈶 "You do not have enough coins"
+                                user.removeDonateMoney(costCoin, user.LangString("houses.cdc8a7ad61f3e377c59c8fbf1299722b")) // 🈶 "Increases storage in the house"
                             }
                         }
                         item.haveChestLevel++;
                         item.save();
-                        player.notify(player.user.LangString("houses.225d733bd01736ad5c531172f4d1b282"), 'success');
+                        player.notify(player.user.LangString("houses.225d733bd01736ad5c531172f4d1b282"), 'success'); // 🈶 "The storage level has been successfully raised"
                         houseMenu(player, int);
                     })
                 }
             })
         }
-        m.newItem({
-            name: langStringDefault("houses.19787a75c3bb99b5c4499b6836afbb05"),
-            desc: langStringDefault("houses.9817767c62ff6132b08a331647cee979"),
+        m.newItem({ // 🈶 "Storage improvements"
+            name: langStringDefault("houses.19787a75c3bb99b5c4499b6836afbb05"), // 🈶 "Storage improvements"
+            desc: langStringDefault("houses.9817767c62ff6132b08a331647cee979"), // 🈶 "Storage room - a place located inside the house, accessible to anyone who happens to be in the apartment"
             onpress: () => {
                 const current = item.stock;
-                const submenu = menu.new(player, player.user.LangString("houses.8bf34faf7a9758c289f3805c62a204c1"), `${item.name} №${item.id}`)
+                const submenu = menu.new(player, player.user.LangString("houses.8bf34faf7a9758c289f3805c62a204c1"), `${item.name} №${item.id}`) // 🈶 "Storage"
                 submenu.sprite = "house";
                 const nextUpgrade = HOUSE_UPGRADE_LEVEL_COST.find((upgrade, index) => (index == (item.stock + 1) && upgrade.house <= item.price))
                 const currentUpgrade = HOUSE_UPGRADE_LEVEL_COST.find((upgrade, index) => (index == (item.stock)))
-                submenu.newItem({
-                    name: langStringDefault("houses.102bb1480e427b6b330092cf05ccf82b"),
+                submenu.newItem({ // 🈶 "Repository"
+                    name: langStringDefault("houses.102bb1480e427b6b330092cf05ccf82b"), // 🈶 "Repository"
                     more: `LVL: ${item.stock}`,
-                    desc: nextUpgrade ? langStringDefault("houses.bed5b7e79cf22f7a0378c933299eb35a", system.numberFormat(nextUpgrade.price), (nextUpgrade.amount - currentUpgrade.amount)) : (item.stock ? langStringDefault("houses.9b880dd437f221f9ffa8ee92ca12d8c1") : langStringDefault("houses.f1963fa88d84b190b9fef317f740f371")),
+                    desc: nextUpgrade ? langStringDefault("houses.bed5b7e79cf22f7a0378c933299eb35a", system.numberFormat(nextUpgrade.price), (nextUpgrade.amount - currentUpgrade.amount)) : (item.stock ? langStringDefault("houses.9b880dd437f221f9ffa8ee92ca12d8c1") : langStringDefault("houses.f1963fa88d84b190b9fef317f740f371")), // 🈶 "The house storage has reached its maximum improvement level"
                     onpress: () => {
-                        if (!nextUpgrade) return player.notify(player.user.LangString("houses.3db4227c60b651f82b8c8338b7ac1829"), "error");
+                        if (!nextUpgrade) return player.notify(player.user.LangString("houses.3db4227c60b651f82b8c8338b7ac1829"), "error"); // 🈶 "It`s best not to do anything else"
 
                         const success = () => {
                             item.stock++;
                             item.save();
-                            player.notify(player.user.LangString("houses.7952f54d8c4d495f43e5d273f576c143"), 'success');
+                            player.notify(player.user.LangString("houses.7952f54d8c4d495f43e5d273f576c143"), 'success'); // 🈶 "The vault has been successfully upgraded"
                         }
                         if(item.forFamily){
                             const family = user.family;
-                            if(!family || family.id !== item.familyId || !user.family.isCan(user.familyRank, 'houseUpgrade')) return player.notify(player.user.LangString("houses.386de0c49d88cc4407421ec23ef3f469"), 'error')
-                            if(family.money < nextUpgrade.price) return player.notify(player.user.LangString("houses.d42cb63758a47a208057bbb70cb4039c"), 'error');
-                            family.removeMoney(nextUpgrade.price, player,langStringDefault("houses.e7968dee3590e6d8bd0d97cd1066857e"));
+                            if(!family || family.id !== item.familyId || !user.family.isCan(user.familyRank, 'houseUpgrade')) return player.notify(player.user.LangString("houses.386de0c49d88cc4407421ec23ef3f469"), 'error') // 🈶 "You cannot make improvements to this house"
+                            if(family.money < nextUpgrade.price) return player.notify(player.user.LangString("houses.d42cb63758a47a208057bbb70cb4039c"), 'error'); // 🈶 "Your family does not have enough money"
+                            family.removeMoney(nextUpgrade.price, player,langStringDefault("houses.e7968dee3590e6d8bd0d97cd1066857e")); // 🈶 "Set up a spacious closet in the apartment"
                             success();
                         } else {
-                            user.tryPayment(nextUpgrade.price, "all", () => {
+                            user.tryPayment(nextUpgrade.price, "all", () => { // 🈶 "Installing a spacious closet"
                                 return current === item.stock
-                            }, user.LangString("houses.003dd093926a8c0826ec98c70bf0574a"), user.LangString("houses.352b658d54a442d46739bd943f159ce5")).then(res => {
+                            }, user.LangString("houses.003dd093926a8c0826ec98c70bf0574a"), user.LangString("houses.352b658d54a442d46739bd943f159ce5")).then(res => { // 🈶 "Installing a spacious closet"
                                 if (!res) return;
                                 success()
                             })
@@ -509,21 +509,21 @@ const houseMenu = (player: PlayerMp, int:  interriorGarageData | interriorHouseD
     }
     if (int.type == "house" && !item.familyId) {
         if(item.residents.includes(user.id)){
-            m.newItem({
-                name: langStringDefault("houses.3a2c4336fab476db3631e765645d44f7"),
+            m.newItem({ // 🈶 "Move out"
+                name: langStringDefault("houses.3a2c4336fab476db3631e765645d44f7"), // 🈶 "Move out"
                 onpress: () => {
-                    menu.accept(player, player.user.LangString("houses.4f33fb1c0020bfd5f85696cdae469953"), 'small').then(status => {
+                    menu.accept(player, player.user.LangString("houses.4f33fb1c0020bfd5f85696cdae469953"), 'small').then(status => { // 🈶 "Are you sure you want to be evicted?"
                         if(!item.residents.includes(user.id)) return;
                         const d = [...item.residents];
                         if(d.findIndex(q => q === user.id) > -1) d.splice(d.findIndex(q => q === user.id), 1);
                         if (item.car_interrior) {
                             let int = getInteriorGarageById(item.car_interrior);
                             if (int) {
-                                Vehicle.getPlayerVehicles(user.id).map(veh => {
+                                Vehicle.getPlayerVehicles(user.id).map(veh => { // 🈶 "Loss of house"
                                     const pos = veh.position;
                                     if (pos.d === item.id) {
                                         if (system.distanceToPos2D({ x: pos.x, y: pos.y }, { x: int.cars[0].x, y: int.cars[0].y }) < 100) {
-                                            veh.moveToParkingFine(houseVehicleRemoveFine, !veh.vehicle.usedAfterRespawn, langStringDefault("houses.b78acc2c90768607796193906ad8f5b0"))
+                                            veh.moveToParkingFine(houseVehicleRemoveFine, !veh.vehicle.usedAfterRespawn, langStringDefault("houses.b78acc2c90768607796193906ad8f5b0")) // 🈶 "Loss of house"
                                         }
                                     }
                                 })
@@ -533,20 +533,20 @@ const houseMenu = (player: PlayerMp, int:  interriorGarageData | interriorHouseD
                         item.residents = d;
                         item.save();
                         menu.close(player);
-                        player.notify(player.user.LangString("houses.0a64a71509d05b7631e39f476cfe00e1"), 'success');
+                        player.notify(player.user.LangString("houses.0a64a71509d05b7631e39f476cfe00e1"), 'success'); // 🈶 "You have been successfully evicted"
                     })
                 }
             })
         }
         if ((item.userId === user.id || user.isAdminNow(5))) {
             if(item.max_residents){
-                m.newItem({
-                    name: langStringDefault("houses.4a37056a9251e29175fe9e71389ec68e"),
+                m.newItem({ // 🈶 "Population list"
+                    name: langStringDefault("houses.4a37056a9251e29175fe9e71389ec68e"), // 🈶 "Population list"
                     more: langStringDefault("houses.344e560d10d0d016e51b95f658c3ade5", item.residents.length, item.max_residents),
                     onpress: () => {
                         const s = () => {
-                            User.getDatas(...item.residents).then(residents => {
-                                const submenu = menu.new(player, player.user.LangString("houses.e6ec6ca4377dcea057f95ce87a295fc7"));
+                            User.getDatas(...item.residents).then(residents => { // 🈶 "Population list"
+                                const submenu = menu.new(player, player.user.LangString("houses.e6ec6ca4377dcea057f95ce87a295fc7")); // 🈶 "Population list"
                                 submenu.sprite = "house";
                                 submenu.onclose = () => {
                                     houseMenu(player, int);
@@ -554,24 +554,24 @@ const houseMenu = (player: PlayerMp, int:  interriorGarageData | interriorHouseD
                                 if(item.residents.length < item.max_residents){
                                     const nearestPlayer = user.getNearestPlayer(2);
                                     if(nearestPlayer){
-                                        submenu.newItem({
+                                        submenu.newItem({ // 🈶 "A player has moved too far away"
                                             name: langStringDefault("houses.4effb10820443e5c05759ec5e5e04dd6", nearestPlayer.user.name, nearestPlayer.dbid),
                                             onpress: () => {
-                                                if(!nearestPlayer || !mp.players.exists(nearestPlayer)) return player.notify(player.user.LangString("houses.dd03d5ebd9e27d03d2f288872c328361"), 'error');
-                                                menu.accept(nearestPlayer, langStringDefault("houses.4edbb3359111d72632d3d70b54fb4d07"), 'small').then(status => {
+                                                if(!nearestPlayer || !mp.players.exists(nearestPlayer)) return player.notify(player.user.LangString("houses.dd03d5ebd9e27d03d2f288872c328361"), 'error'); // 🈶 "A player has moved too far away"
+                                                menu.accept(nearestPlayer, langStringDefault("houses.4edbb3359111d72632d3d70b54fb4d07"), 'small').then(status => { // 🈶 "Do you want to be housebroken?"
                                                     if(!mp.players.exists(player)) return;
-                                                    if(!status) return player.notify(player.user.LangString("houses.600a03ecf6c814e85713a814b34e0fc6"), 'error');
-                                                    if(item.residents.length >= item.max_residents) return player.notify(player.user.LangString("houses.ddfbbb52e7e08e4cb6140ad24a629728"), 'error');
+                                                    if(!status) return player.notify(player.user.LangString("houses.600a03ecf6c814e85713a814b34e0fc6"), 'error'); // 🈶 "The player refused"
+                                                    if(item.residents.length >= item.max_residents) return player.notify(player.user.LangString("houses.ddfbbb52e7e08e4cb6140ad24a629728"), 'error'); // 🈶 "You have no more space to move in"
                                                     if(houses.dataArray.find(q => q.residents.includes(nearestPlayer.dbid) || q.userId === nearestPlayer.dbid)){
-                                                        player.notify(player.user.LangString("houses.751f918ab1225adbe5c19ba2f3f738f4"), 'error');
-                                                        nearestPlayer.notify(langStringDefault("houses.d35b55f99460d3ff288a0602c0e0bd14"), 'error');
+                                                        player.notify(player.user.LangString("houses.751f918ab1225adbe5c19ba2f3f738f4"), 'error'); // 🈶 "The player already lives somewhere"
+                                                        nearestPlayer.notify(langStringDefault("houses.d35b55f99460d3ff288a0602c0e0bd14"), 'error'); // 🈶 "You already live somewhere"
                                                         return;
                                                     }
                                                     const q = [...item.residents];
                                                     q.push(nearestPlayer.dbid);
                                                     item.residents = q;
-                                                    player.notify(player.user.LangString("houses.73815b8e3ad7ce6854ce07eabc8c250f"), 'success');
-                                                    nearestPlayer.notify(langStringDefault("houses.7fd91942201860e3096b1f735b698198"), 'success');
+                                                    player.notify(player.user.LangString("houses.73815b8e3ad7ce6854ce07eabc8c250f"), 'success'); // 🈶 "Player successfully logged in"
+                                                    nearestPlayer.notify(langStringDefault("houses.7fd91942201860e3096b1f735b698198"), 'success'); // 🈶 "You have been successfully logged in"
                                                     player.user.achiev.achievTickByType("inviteResident")
                                                     nearestPlayer.user.achiev.achievTickByType("beResident")
                                                     CustomEvent.triggerClient(nearestPlayer, 'house:homeBlip:create', 
@@ -583,34 +583,34 @@ const houseMenu = (player: PlayerMp, int:  interriorGarageData | interriorHouseD
                                             }
                                         })
                                     } else {
-                                        submenu.newItem({
-                                            name: langStringDefault("houses.f53dce3b2609dec3224553a9e6608e7d"),
-                                            desc: langStringDefault("houses.9bd175a6305623c8284687442af52213")
+                                        submenu.newItem({ // 🈶 "Place a player in the neighborhood"
+                                            name: langStringDefault("houses.f53dce3b2609dec3224553a9e6608e7d"), // 🈶 "Place a player in the neighborhood"
+                                            desc: langStringDefault("houses.9bd175a6305623c8284687442af52213") // 🈶 "To move a player in, they must be nearby."
                                         })
                                     }
                                 } else {
-                                    submenu.newItem({
-                                        name: langStringDefault("houses.7d1bfbdbc4f546782d812cf6ac40fb10"),
-                                        desc: langStringDefault("houses.a4600462f967b2e88b235f7ee0b746a4")
+                                    submenu.newItem({ // 🈶 "Place a player in the neighborhood"
+                                        name: langStringDefault("houses.7d1bfbdbc4f546782d812cf6ac40fb10"), // 🈶 "Place a player in the neighborhood"
+                                        desc: langStringDefault("houses.a4600462f967b2e88b235f7ee0b746a4") // 🈶 "There is no more room in the house to accommodate a player."
                                     })
                                 }
-                                residents.map(resident => {
-                                    submenu.newItem({
+                                residents.map(resident => { // 🈶 "Loss of apartment"
+                                    submenu.newItem({ // 🈶 "Loss of apartment"
                                         name: resident.rp_name,
                                         more: `#${resident.id}`,
                                         onpress: () => {
-                                            menu.accept(player, player.user.LangString("houses.b99cf7915bd86790f980f47a67dfff96", resident.rp_name)).then(status => {
+                                            menu.accept(player, player.user.LangString("houses.b99cf7915bd86790f980f47a67dfff96", resident.rp_name)).then(status => { // 🈶 "Loss of apartment"
                                                 if(!status) return;
                                                 const d = [...item.residents];
                                                 if(d.findIndex(q => q === resident.id) > -1) d.splice(d.findIndex(q => q === resident.id), 1);
                                                 if (item.car_interrior) {
                                                     let int = getInteriorGarageById(item.car_interrior);
                                                     if (int) {
-                                                        Vehicle.getPlayerVehicles(resident.id).map(veh => {
+                                                        Vehicle.getPlayerVehicles(resident.id).map(veh => { // 🈶 "Loss of apartment"
                                                             const pos = veh.position;
                                                             if (pos.d === item.id) {
                                                                 if (system.distanceToPos2D({ x: pos.x, y: pos.y }, { x: int.cars[0].x, y: int.cars[0].y }) < 100) {
-                                                                    veh.moveToParkingFine(houseVehicleRemoveFine, !veh.vehicle.usedAfterRespawn, langStringDefault("houses.ddef55d8eafaa66b37e743922e43031b"))
+                                                                    veh.moveToParkingFine(houseVehicleRemoveFine, !veh.vehicle.usedAfterRespawn, langStringDefault("houses.ddef55d8eafaa66b37e743922e43031b")) // 🈶 "Loss of apartment"
                                                                 }
                                                             }
                                                         })
@@ -637,8 +637,8 @@ const houseMenu = (player: PlayerMp, int:  interriorGarageData | interriorHouseD
     m.open();
 }
 
-interriors.map(int => {
-    colshapes.new(new mp.Vector3(int.enter.x, int.enter.y, int.enter.z), int.type == "garage" ? langStringDefault("houses.ca4778461b74e926d5a5102294cca137") : langStringDefault("houses.a631f56994800172e477bf5e18af2907"), player => {
+interriors.map(int => { // 🈶 "Garage menu"
+    colshapes.new(new mp.Vector3(int.enter.x, int.enter.y, int.enter.z), int.type == "garage" ? langStringDefault("houses.ca4778461b74e926d5a5102294cca137") : langStringDefault("houses.a631f56994800172e477bf5e18af2907"), player => { // 🈶 "Garage menu"
         houseMenu(player, int);
     }, {
         // radius: int.type == "house" ? 1 : 3,
@@ -646,7 +646,7 @@ interriors.map(int => {
     })
 })
 
-colshapes.new(new mp.Vector3(HOUSE_STOCK_ENTER_POS.x, HOUSE_STOCK_ENTER_POS.y, HOUSE_STOCK_ENTER_POS.z), player => player?.user?.LangString("houses.1e67caa77b62d5dc879ea9f150c4e4be") ?? langStringDefault("houses.1e67caa77b62d5dc879ea9f150c4e4be"), player => {
+colshapes.new(new mp.Vector3(HOUSE_STOCK_ENTER_POS.x, HOUSE_STOCK_ENTER_POS.y, HOUSE_STOCK_ENTER_POS.z), player => player?.user?.LangString("houses.1e67caa77b62d5dc879ea9f150c4e4be") ?? langStringDefault("houses.1e67caa77b62d5dc879ea9f150c4e4be"), player => { // 🈶 "Output"
     if(!player.user) return
     if(!player.dimension) return;
     const house = houses.get(player.dimension);
@@ -658,7 +658,7 @@ colshapes.new(new mp.Vector3(HOUSE_STOCK_ENTER_POS.x, HOUSE_STOCK_ENTER_POS.y, H
     drawStaticName: 'scaleform'
 })
 
-mp.events.add("playerEnterVehicle", (player:PlayerMp, vehicle) => {
+mp.events.add("playerEnterVehicle", (player:PlayerMp, vehicle) => { // 🈶 "An error occurred"
     if (!player.user) return;
     if (!vehicle.dbid) return;
     if (!player.dimension) return;
@@ -671,7 +671,7 @@ mp.events.add("playerEnterVehicle", (player:PlayerMp, vehicle) => {
         player.user.teleportVeh(house.car_x, house.car_y, house.car_z, house.car_h, house.d);
     } else {
         const tpcfg = HousesTeleportsList[house.forTp - 1];
-        if(!tpcfg) return player.notify(player.user.LangString("houses.f0f72949caedfd6c0f403aa044c4c104"), 'error');
+        if(!tpcfg) return player.notify(player.user.LangString("houses.f0f72949caedfd6c0f403aa044c4c104"), 'error'); // 🈶 "An error occurred"
         player.user.teleportVeh(tpcfg.carExit.x, tpcfg.carExit.y, tpcfg.carExit.z, tpcfg.carH, 0);
     }
     setTimeout(() => {
@@ -698,26 +698,26 @@ export const isPlayerHasHouseKey = (player: PlayerMp, house: HouseEntity) : bool
 }
 
 const enterGarage = (player: PlayerMp, house: HouseEntity) => {
-    if (player.dimension === house.d && (!house.forFamily  && !house.userId) && (house.forFamily && house.familyId != player.user.family.id)) return player.notify(player.user.LangString("houses.482ac15391d613ea88db17023e061a2b"), "error");
+    if (player.dimension === house.d && (!house.forFamily  && !house.userId) && (house.forFamily && house.familyId != player.user.family.id)) return player.notify(player.user.LangString("houses.482ac15391d613ea88db17023e061a2b"), "error"); // 🈶 "The garage is closed because the house has not been purchased yet"
     let int = getInteriorGarageById(house.car_interrior);
-    if (!int) return player.notify(player.user.LangString("houses.cc7910418daf851c42ef58a8a68ad925"), "error")
+    if (!int) return player.notify(player.user.LangString("houses.cc7910418daf851c42ef58a8a68ad925"), "error") // 🈶 "There is an error in the building, inform the administration about this issue"
     let haveAccess = false;
     if (player.user.isAdminNow(6)) haveAccess = true;
     if (!haveAccess) haveAccess = isPlayerHasHouseKey(player, house);
-    if (!haveAccess) return player.notify(player.user.LangString("houses.41d19ba4ff00dad6fc449c0544bc270a"), "error")
+    if (!haveAccess) return player.notify(player.user.LangString("houses.41d19ba4ff00dad6fc449c0544bc270a"), "error") // 🈶 "You do not have keys to the house"
 
     const veh = player.vehicle;
     if(veh){
         const driver = veh.getOccupant(0);
-        if(!driver || driver.id != player.id) return player.notify(player.user.LangString("houses.82c888f86f17e93ef692beb3f9d3aa76"));
-        if( !veh.entity || (!veh.entity.familyOwner && !veh.user) || !veh.dbid) return player.notify(player.user.LangString("houses.d0e94dda8f022456eadd7c91b252caf7"), 'error');
-        if(!house.garageAccessVehicle(veh)) return player.notify(player.user.LangString("houses.6fc757c2ece7565851aff0a8defc776b"), "error");
+        if(!driver || driver.id != player.id) return player.notify(player.user.LangString("houses.82c888f86f17e93ef692beb3f9d3aa76")); // 🈶 "You must be in the driver`s seat to enter the garage"
+        if( !veh.entity || (!veh.entity.familyOwner && !veh.user) || !veh.dbid) return player.notify(player.user.LangString("houses.d0e94dda8f022456eadd7c91b252caf7"), 'error'); // 🈶 "This vehicle must belong to the house owner"
+        if(!house.garageAccessVehicle(veh)) return player.notify(player.user.LangString("houses.6fc757c2ece7565851aff0a8defc776b"), "error"); // 🈶 "This vehicle does not belong to the house owner"
         const spawn_position = veh.entity.position;
         if (houses.isVehInHouse(house, veh)){
             player.user.teleportVeh(spawn_position.x, spawn_position.y, spawn_position.z, spawn_position.h, house.id);
         } else {
             let freeSlot = houses.getFreeVehicleSlot(house);
-            if(!freeSlot) return player.notify(player.user.LangString("houses.bff7ea7bcae90ed46abdaee4c89546f6"), "error");
+            if(!freeSlot) return player.notify(player.user.LangString("houses.bff7ea7bcae90ed46abdaee4c89546f6"), "error"); // 🈶 "There are no free spaces in the garage to accommodate another vehicle"
             veh.entity.position = {
                 x: freeSlot.x,
                 y: freeSlot.y,
@@ -725,7 +725,7 @@ const enterGarage = (player: PlayerMp, house: HouseEntity) => {
                 h: freeSlot.h,
                 d: house.id
             }
-            player.notify(player.user.LangString("houses.ba57936178030bc73cc0fed6d3ac1482"), "success");
+            player.notify(player.user.LangString("houses.ba57936178030bc73cc0fed6d3ac1482"), "success"); // 🈶 "The vehicles are now stored in this garage"
             player.user.teleportVeh(freeSlot.x, freeSlot.y, freeSlot.z, freeSlot.h, house.id);
         }
         veh.entity.engine = false;
@@ -747,7 +747,7 @@ export const houses = {
     setDoorOpenStatus: (house: HouseEntity, opened: boolean) => {
         house.opened = opened ? 1 : 0;
         let q = houses.dataList.get(house.id);
-        if (q) (q[1] as ScaleformTextMp).text =  langStringDefault("houses.c99b5964af94999e458e67f2c45e5d17", house.name, house.id, house.userId || house.familyId ? `${house.opened ? langStringDefault("houses.53dddb79e3853da894ba585279c6f551") : langStringDefault("houses.f211ec75d3d41af054f982ce8e1f8c08")}` : `~g~${system.numberFormat(house.price)}`);
+        if (q) (q[1] as ScaleformTextMp).text =  langStringDefault("houses.c99b5964af94999e458e67f2c45e5d17", house.name, house.id, house.userId || house.familyId ? `${house.opened ? langStringDefault("houses.53dddb79e3853da894ba585279c6f551") : langStringDefault("houses.f211ec75d3d41af054f982ce8e1f8c08")}` : `~g~${system.numberFormat(house.price)}`); // 🈶 "~g~Open"
     },
 
     enterHouse: (player: PlayerMp, item: HouseEntity) => {
@@ -857,11 +857,11 @@ export const houses = {
         return { ...freeSlot, d: item.id};
     },
     load: () => {
-        console.time(langStringDefault("houses.714e1fbc8531f169b615b6ffa5b7acd9"))
+        console.time(langStringDefault("houses.714e1fbc8531f169b615b6ffa5b7acd9")) // 🈶 "Loading houses"
         return new Promise((resolve, reject) => {
-            HouseEntity.find().then(items => {
+            HouseEntity.find().then(items => { // 🈶 "Loading houses"
                 items.map(item => houses.loadItem(item))
-                console.timeEnd(langStringDefault("houses.1899026779deccc24229afc12aacff14"))
+                console.timeEnd(langStringDefault("houses.1899026779deccc24229afc12aacff14")) // 🈶 "Loading houses"
                 resolve(null)
 
                 mp.events.call(HOUSES_LOADED_EVENT, items);
@@ -907,32 +907,32 @@ export const houses = {
                 houseEntity.key = system.getRandomInt(10000000, 90000000);
                 houseEntity.tax = 0;
                 let int = getInteriorGarageById(houseEntity.car_interrior);
-                User.getDatas(...houseEntity.userList).then(users => {
+                User.getDatas(...houseEntity.userList).then(users => { // 🈶 "Loss of apartment"
                     if (!users) return;
-                    users.map(userEntity => {
+                    users.map(userEntity => { // 🈶 "Loss of apartment"
                         if (targetId === userEntity.id && !houseEntity.forFamily) return;
                         const vehs = houseEntity.air_x || houseEntity.car_interrior ? Vehicle.getPlayerVehicles(userEntity.id) : []
                         if (houseEntity.car_interrior) {
                             if (int) {
-                                vehs.map(veh => {
+                                vehs.map(veh => { // 🈶 "Loss of apartment"
                                     const pos = veh.position;
                                     if (pos.d === houseEntity.id) {
                                         if (system.isPointInPoints({x: pos.x, y: pos.y}, int.cars)) {
-                                            veh.moveToParkingFine(houseVehicleRemoveFine, !veh.vehicle.usedAfterRespawn, langStringDefault("houses.bb809e84a3d8905e552267ae5a8ef3fc"))
+                                            veh.moveToParkingFine(houseVehicleRemoveFine, !veh.vehicle.usedAfterRespawn, langStringDefault("houses.bb809e84a3d8905e552267ae5a8ef3fc")) // 🈶 "Loss of apartment"
                                         }
                                     }
                                 })
                             }
                         }
                         if (houseEntity.air_x) {
-                            vehs.map(veh => {
+                            vehs.map(veh => { // 🈶 "Loss of apartment"
                                 const pos = veh.position;
                                 if (pos.d === houseEntity.air_d) {
                                     if (system.isPointInPoints({x: pos.x, y: pos.y}, [{
                                         x: houseEntity.air_x,
                                         y: houseEntity.air_y
                                     }])) {
-                                        veh.moveToParkingFine(houseVehicleRemoveFine, !veh.vehicle.usedAfterRespawn, langStringDefault("houses.62db88b3b38c5b18ce5fa61d92e1ef94"))
+                                        veh.moveToParkingFine(houseVehicleRemoveFine, !veh.vehicle.usedAfterRespawn, langStringDefault("houses.62db88b3b38c5b18ce5fa61d92e1ef94")) // 🈶 "Loss of apartment"
                                     }
                                 }
                             })
@@ -940,7 +940,7 @@ export const houses = {
                     })
                 })
             }
-            if (houseEntity.familyId) Vehicle.getFamilyVehicles(houseEntity.familyId).map(veh => veh.moveToParkingFine(houseVehicleRemoveFine, !veh.vehicle.usedAfterRespawn, langStringDefault("houses.583c7628871150782964110c34a5f36e")))
+            if (houseEntity.familyId) Vehicle.getFamilyVehicles(houseEntity.familyId).map(veh => veh.moveToParkingFine(houseVehicleRemoveFine, !veh.vehicle.usedAfterRespawn, langStringDefault("houses.583c7628871150782964110c34a5f36e"))) // 🈶 "Loss of apartment"
 
             houseEntity.residents = [];
 
@@ -965,7 +965,7 @@ export const houses = {
                         houseEntity.userId = target.user.entity.id;
                         houseEntity.tax = houseEntity.taxDay * 2;
                         target.user.achiev.achievTickByType("buyHouse");
-                        target.notify(target.user.LangString("houses.40395f213efb3021fed9edadf8a9a19f"), 'warning');
+                        target.notify(target.user.LangString("houses.40395f213efb3021fed9edadf8a9a19f"), 'warning'); // 🈶 "Taxes are paid for 2 days. Don`t forget to pay them for a longer period"
                     } else {
                         const q = await User.getData(targetId)
                         if (q) {
@@ -1011,10 +1011,10 @@ export const houses = {
 
             let q = houses.dataList.get(houseEntity.id);
 
-            if (q) (q[0] as ScaleformTextMp).text = langStringDefault("houses.0472c1c7d958a80be3897f16de55d40b", houseEntity.name, houseEntity.id, houseEntity.userId || houseEntity.familyId ? `${houseEntity.opened ? langStringDefault("houses.b25e97d33ecf0785b0c681afd78840df") : langStringDefault("houses.517810c9ff01185f07eb6fdf9e6d53f7")}` : `~g~${system.numberFormat(houseEntity.price)}`);
+            if (q) (q[0] as ScaleformTextMp).text = langStringDefault("houses.0472c1c7d958a80be3897f16de55d40b", houseEntity.name, houseEntity.id, houseEntity.userId || houseEntity.familyId ? `${houseEntity.opened ? langStringDefault("houses.b25e97d33ecf0785b0c681afd78840df") : langStringDefault("houses.517810c9ff01185f07eb6fdf9e6d53f7")}` : `~g~${system.numberFormat(houseEntity.price)}`); // 🈶 "~g~Open"
 
             if (houseEntity.haveMoneyChest) {
-                q.push(colshapes.new(HOUSE_MONEY_POS, player => player?.user?.LangString("houses.630b6d2583cb5f139274b4a922039802") ?? langStringDefault("houses.630b6d2583cb5f139274b4a922039802"), (p) => houses.openMoneyChestMenu(p, houseEntity), {
+                q.push(colshapes.new(HOUSE_MONEY_POS, player => player?.user?.LangString("houses.630b6d2583cb5f139274b4a922039802") ?? langStringDefault("houses.630b6d2583cb5f139274b4a922039802"), (p) => houses.openMoneyChestMenu(p, houseEntity), { // 🈶 "Money safe"
                     color: [100, 103, 163, 100],
                     dimension: houseEntity.id,
                     type: 1,
@@ -1029,33 +1029,33 @@ export const houses = {
     },
     updateScaleformText: (item: HouseEntity) => {
         let q = houses.dataList.get(item.id);
-        if (q) (q[1] as ScaleformTextMp).text = langStringDefault("houses.bb35005be148de9c39723e452c63f808", item.name, item.id, item.userId || item.familyId ? `${item.opened ? langStringDefault("houses.31cd01cbaf89544627468db264cd47cc") : langStringDefault("houses.7a3e542e28d66d818d5e4902f3b967df")}` : `~g~${system.numberFormat(item.price)}`);
+        if (q) (q[1] as ScaleformTextMp).text = langStringDefault("houses.bb35005be148de9c39723e452c63f808", item.name, item.id, item.userId || item.familyId ? `${item.opened ? langStringDefault("houses.31cd01cbaf89544627468db264cd47cc") : langStringDefault("houses.7a3e542e28d66d818d5e4902f3b967df")}` : `~g~${system.numberFormat(item.price)}`); // 🈶 "~g~Open"
     },
     buyHouse: (player: PlayerMp, item: HouseEntity, res: ()=>void) => {
         const user = player.user;
         if(!user) return;
-        const m = menu.new(player, player.user.LangString("houses.14da1a1a9c012a2e02595080d74bb715"), `${item.name} #${item.id}`);
+        const m = menu.new(player, player.user.LangString("houses.14da1a1a9c012a2e02595080d74bb715"), `${item.name} #${item.id}`); // 🈶 "Buy a house"
         m.sprite = "house";
 
-        m.newItem({
-            name: langStringDefault("houses.49202d6aad22e49ae170b859bd7b562a"),
+        m.newItem({ // 🈶 "Cost"
+            name: langStringDefault("houses.49202d6aad22e49ae170b859bd7b562a"), // 🈶 "Cost"
             more: `$${system.numberFormat(item.price)}`
         })
 
 
-        m.newItem({
-            name: langStringDefault("houses.3e9a899426495497d66da990ece6ed4b"),
+        m.newItem({ // 🈶 "Buy it"
+            name: langStringDefault("houses.3e9a899426495497d66da990ece6ed4b"), // 🈶 "Buy it"
             onpress: async () => {
-                if (!item.canPurchase) return player.notify(player.user.LangString("houses.6875d3db2e3b761525ae6d874c3f4c39"));
-                if(item.userId || item.familyId) return player.notify(player.user.LangString("houses.df8a123606c9d3ff7bcfd922b43f3afd"), 'error');
-                if (player.user.houseEntityLive) return player.notify(player.user.LangString("houses.742a90a932a060880354b99e6c26d06a"), "error")
-                if (await player.user.tryPayment(item.price, "all", () => {
+                if (!item.canPurchase) return player.notify(player.user.LangString("houses.6875d3db2e3b761525ae6d874c3f4c39")); // 🈶 "This house is not yet available for purchase"
+                if(item.userId || item.familyId) return player.notify(player.user.LangString("houses.df8a123606c9d3ff7bcfd922b43f3afd"), 'error'); // 🈶 "This house has already been purchased"
+                if (player.user.houseEntityLive) return player.notify(player.user.LangString("houses.742a90a932a060880354b99e6c26d06a"), "error") // 🈶 "You are already registered"
+                if (await player.user.tryPayment(item.price, "all", () => { // 🈶 "Bought a house #"
                     return !(item.userId || item.familyId)
-                }, langStringDefault("houses.bfc01358c9c9708e33cdc3937ce89887") + item.id, player.user.LangString("houses.c6c3403a289860d65062f3f8fd6fd902"))) {
+                }, langStringDefault("houses.bfc01358c9c9708e33cdc3937ce89887") + item.id, player.user.LangString("houses.c6c3403a289860d65062f3f8fd6fd902"))) { // 🈶 "Bought a house #"
                     item.user = player.user.entity;
                     item.key = system.getRandomInt(10000000, 90000000);
                     houses.setOwner(item, player, false);
-                    player.notify(player.user.LangString("houses.a63852489e252222268af3ad551a4fce"))
+                    player.notify(player.user.LangString("houses.a63852489e252222268af3ad551a4fce")) // 🈶 "The house was successfully purchased"
                     inventory.createItem({
                         owner_type: OWNER_TYPES.PLAYER,
                         owner_id: player.user.id,
@@ -1069,23 +1069,23 @@ export const houses = {
             }
         })
 
-        m.newItem({
-            name: langStringDefault("houses.5b5d10ad65657b3a565fa01ce7547ee8"),
+        m.newItem({ // 🈶 "Buy into the family"
+            name: langStringDefault("houses.5b5d10ad65657b3a565fa01ce7547ee8"), // 🈶 "Buy into the family"
             onpress: async () => {
                 const family = user.family;
-                if (!item.canPurchase) return player.notify(player.user.LangString("houses.0a3f7945e614bde49c1e3f45209352a7"));
-                if (!family || !family.isCan(user.familyRank, 'buyHouse')) return player.notify(player.user.LangString("houses.6cbb39a31545900d764b97797c191e6d"), "error")
+                if (!item.canPurchase) return player.notify(player.user.LangString("houses.0a3f7945e614bde49c1e3f45209352a7")); // 🈶 "This house is not yet available for purchase"
+                if (!family || !family.isCan(user.familyRank, 'buyHouse')) return player.notify(player.user.LangString("houses.6cbb39a31545900d764b97797c191e6d"), "error") // 🈶 "You cannot buy a family home"
                 const allowClass = family.getFamilyCanHouseClass;
                 if(!!item.forTp && !allowClass.inMultiHouse)
-                    return player.notify(player.user.LangString("houses.58fa74e24b7509c95d4bd29057dee431"), "error")
+                    return player.notify(player.user.LangString("houses.58fa74e24b7509c95d4bd29057dee431"), "error") // 🈶 "Your family status does not allow you to have a house in the chosen category."
                 if(!!item.air_x && !allowClass.inHouseWithAir)
-                    return player.notify(player.user.LangString("houses.ab29fc3febe865e84b948e89276bf961"), "error")
+                    return player.notify(player.user.LangString("houses.ab29fc3febe865e84b948e89276bf961"), "error") // 🈶 "Your family status does not allow you to have a house in the chosen category. Try to buy a house without a helipad or an apartment in a multi-family house"
                 if(!item.forTp && !item.air_x && !allowClass.inCustomHouse)
-                    return player.notify(player.user.LangString("houses.d63aa64448d652e197bb7aa6af6f2b34"), "error")
-                if (family.house) return player.notify(player.user.LangString("houses.572be9529226e7582ea2c1e760398550"), 'error');
-                if (family.money < item.price) return player.notify(player.user.LangString("houses.71de25e7a2896e48ebc87c2a3797c469"), 'error');
+                    return player.notify(player.user.LangString("houses.d63aa64448d652e197bb7aa6af6f2b34"), "error") // 🈶 "Your family status does not allow you to have a house in the chosen category. Try to buy an apartment in a multi-family house"
+                if (family.house) return player.notify(player.user.LangString("houses.572be9529226e7582ea2c1e760398550"), 'error'); // 🈶 "Your family already has a house"
+                if (family.money < item.price) return player.notify(player.user.LangString("houses.71de25e7a2896e48ebc87c2a3797c469"), 'error'); // 🈶 "Your family does not have enough money"
                 family.removeMoney(item.price, player,langStringDefault("houses.4da8092ffaff1862f78311477094f447", item.name, item.id))
-                player.notify(player.user.LangString("houses.131f6bafd9f4bd90f67da8fef356d896"), 'success')
+                player.notify(player.user.LangString("houses.131f6bafd9f4bd90f67da8fef356d896"), 'success') // 🈶 "The house was successfully purchased"
                 houses.setOwner(item, family.id, true)
                 if(res) res();
             }
@@ -1125,51 +1125,51 @@ export const houses = {
 
 
         const houseInt = getInteriorHouseById(item.interrior);
-        ents.push(new ScaleformTextMp(new mp.Vector3(item.x, item.y, item.z + 1),  langStringDefault("houses.302cd1811434dbf084764811ecd45611", item.name, item.id, item.userId || item.familyId ? `${item.opened ? langStringDefault("houses.2fc2a7917f1b47d0ef6b94116b51e241") : langStringDefault("houses.f47cbc34bc48407d556aff827f51cc33")}` : `~g~${system.numberFormat(item.price)}`), {
+        ents.push(new ScaleformTextMp(new mp.Vector3(item.x, item.y, item.z + 1),  langStringDefault("houses.302cd1811434dbf084764811ecd45611", item.name, item.id, item.userId || item.familyId ? `${item.opened ? langStringDefault("houses.2fc2a7917f1b47d0ef6b94116b51e241") : langStringDefault("houses.f47cbc34bc48407d556aff827f51cc33")}` : `~g~${system.numberFormat(item.price)}`), { // 🈶 "~g~Open"
             dimension: item.d
         }));
-        ents.push(colshapes.new(new mp.Vector3(item.x, item.y, item.z), () => { return `${item.name} #${item.id}`}, player => {
-            if (!houseInt) return player.notify(player.user.LangString("houses.38512110364eff9f2e716af8663139e9"), "error")
+        ents.push(colshapes.new(new mp.Vector3(item.x, item.y, item.z), () => { return `${item.name} #${item.id}`}, player => { // 🈶 "There is an error in the building, inform the administration about this issue"
+            if (!houseInt) return player.notify(player.user.LangString("houses.38512110364eff9f2e716af8663139e9"), "error") // 🈶 "There is an error in the building, inform the administration about this issue"
             const cmenu = async () => {
                 const user = player.user
                 const m = menu.new(player, "", `${item.name} #${item.id}`)
                 m.sprite = "house";
                 if (!item.userId && !item.familyId) {
-                    m.newItem({
-                        name: langStringDefault("houses.fcd1164815c93865c662beb6c5545005"),
+                    m.newItem({ // 🈶 "Buy"
+                        name: langStringDefault("houses.fcd1164815c93865c662beb6c5545005"), // 🈶 "Buy"
                         more: `$${system.numberFormat(item.price)}`,
-                        desc: `${item.forFamily ? langStringDefault("houses.b807001a6e43968695b04b8c8c0bd823", item.forTp ? langStringDefault("houses.ed25b9c16f3ab81d3d066c946913afc3") : langStringDefault("houses.afc56ad52c427d4f0686b1b70401cbf4")) : langStringDefault("houses.46f28f2d499e3e3f785da6a9da23abf0", item.forTp ? langStringDefault("houses.bbcd894f2052e7194164689ab1fe41fb") : langStringDefault("houses.9fdba94ee4a1ade1d701bc104c7e7881"))}`,
+                        desc: `${item.forFamily ? langStringDefault("houses.b807001a6e43968695b04b8c8c0bd823", item.forTp ? langStringDefault("houses.ed25b9c16f3ab81d3d066c946913afc3") : langStringDefault("houses.afc56ad52c427d4f0686b1b70401cbf4")) : langStringDefault("houses.46f28f2d499e3e3f785da6a9da23abf0", item.forTp ? langStringDefault("houses.bbcd894f2052e7194164689ab1fe41fb") : langStringDefault("houses.9fdba94ee4a1ade1d701bc104c7e7881"))}`, // 🈶 "Apartment"
                         onpress: async () => {
                             houses.buyHouse(player, item, cmenu);
                         }
                     })
-                    m.newItem({
-                        name: langStringDefault("houses.2701756be438e1bd804c572fa876f2ec"),
-                        more: `${item.car_interrior ? langStringDefault("houses.8d18a58e7f6b5d6e461ec1bb233e8e09") + getInteriorGarageById(item.car_interrior).cars.length + langStringDefault("houses.e308e650b6b4b760b7bbfe294e7a01c3") : langStringDefault("houses.decaecc4360a140149023ed17239a466")}`
+                    m.newItem({ // 🈶 "Garage"
+                        name: langStringDefault("houses.2701756be438e1bd804c572fa876f2ec"), // 🈶 "Garage"
+                        more: `${item.car_interrior ? langStringDefault("houses.8d18a58e7f6b5d6e461ec1bb233e8e09") + getInteriorGarageById(item.car_interrior).cars.length + langStringDefault("houses.e308e650b6b4b760b7bbfe294e7a01c3") : langStringDefault("houses.decaecc4360a140149023ed17239a466")}` // 🈶 "~g~Available ("
                     })
-                    m.newItem({
-                        name: langStringDefault("houses.ac7a676a9dc63b66c683d4e7bdd4ea40"),
-                        more: `${item.haveChest ? langStringDefault("houses.c1f1f638dd0548899604f490f541a650") : langStringDefault("houses.8cf62cfa5986d0109988cb733a65b513")}`
+                    m.newItem({ // 🈶 "Warehouse"
+                        name: langStringDefault("houses.ac7a676a9dc63b66c683d4e7bdd4ea40"), // 🈶 "Warehouse"
+                        more: `${item.haveChest ? langStringDefault("houses.c1f1f638dd0548899604f490f541a650") : langStringDefault("houses.8cf62cfa5986d0109988cb733a65b513")}` // 🈶 "~g~Available"
                     })
                     if(item.haveChest){
-                        m.newItem({
-                            name: langStringDefault("houses.89a6bec283ec41e69af9dd37fcead3ea"),
-                            more: `${item.haveMoneyChest ? langStringDefault("houses.7492ffab3cd5dc1537765ea3393f6e28") : langStringDefault("houses.a24cc79ad4f1bfefb53436984e17d98a")}`
+                        m.newItem({ // 🈶 "Money safe"
+                            name: langStringDefault("houses.89a6bec283ec41e69af9dd37fcead3ea"), // 🈶 "Money safe"
+                            more: `${item.haveMoneyChest ? langStringDefault("houses.7492ffab3cd5dc1537765ea3393f6e28") : langStringDefault("houses.a24cc79ad4f1bfefb53436984e17d98a")}` // 🈶 "~g~Available"
                         })
                     }
-                    m.newItem({
-                        name: langStringDefault("houses.6db222775d0de247e4d5315de54d3621"),
-                        more: `${!!item.air_x ? langStringDefault("houses.b2461ec0ef01fba5a5ffbb00bda37469") : langStringDefault("houses.653e17db530a80acf3f488e543e52d83")}`
+                    m.newItem({ // 🈶 "Helipad"
+                        name: langStringDefault("houses.6db222775d0de247e4d5315de54d3621"), // 🈶 "Helipad"
+                        more: `${!!item.air_x ? langStringDefault("houses.b2461ec0ef01fba5a5ffbb00bda37469") : langStringDefault("houses.653e17db530a80acf3f488e543e52d83")}` // 🈶 "~g~Available"
                     })
-                    m.newItem({
-                        name: langStringDefault("houses.307956aacda8f0db533fc094cabd64ae"),
-                        more: `${houseInt.stock ? langStringDefault("houses.c00e4a889b34fc97deab6155288ae54a") : langStringDefault("houses.86f4b2b61a9e9e66e188b53eadbe17ab")}`
+                    m.newItem({ // 🈶 "Repository"
+                        name: langStringDefault("houses.307956aacda8f0db533fc094cabd64ae"), // 🈶 "Repository"
+                        more: `${houseInt.stock ? langStringDefault("houses.c00e4a889b34fc97deab6155288ae54a") : langStringDefault("houses.86f4b2b61a9e9e66e188b53eadbe17ab")}` // 🈶 "~g~Available"
                     })
-                    m.newItem({
-                        name: langStringDefault("houses.8e92ea1c4f14bcbfb9385b1d41a4c7f0"),
+                    m.newItem({ // 🈶 "To see the house"
+                        name: langStringDefault("houses.8e92ea1c4f14bcbfb9385b1d41a4c7f0"), // 🈶 "To see the house"
                         onpress: () => {
                             m.close();
-                            if (item.userId) return player.notify(player.user.LangString("houses.9db5e424e716bc4a10c51332d3d4f106"), 'error')
+                            if (item.userId) return player.notify(player.user.LangString("houses.9db5e424e716bc4a10c51332d3d4f106"), 'error') // 🈶 "The house has already been purchased"
                             player.user.teleport(houseInt.enter.x, houseInt.enter.y, houseInt.enter.z, houseInt.enter.h, item.id);
                         }
                     })
@@ -1177,8 +1177,8 @@ export const houses = {
                     if(item.userId) {
                         const owner = await User.getData(item.userId);
                         if (owner) {
-                            m.newItem({
-                                name: langStringDefault("houses.ca169cd7aba2d617d40e64330de97f9a"),
+                            m.newItem({ // 🈶 "Homeowner"
+                                name: langStringDefault("houses.ca169cd7aba2d617d40e64330de97f9a"), // 🈶 "Homeowner"
                                 desc: `${owner.rp_name} (${owner.id})`
                             })
                         }
@@ -1186,61 +1186,61 @@ export const houses = {
                     if(item.familyId) {
                         const owner = Family.getByID(item.familyId)
                         if(owner) {
-                            m.newItem({
-                                name: langStringDefault("houses.285b86a9fc6e8351925104d1766036b5"),
+                            m.newItem({ // 🈶 "Family home"
+                                name: langStringDefault("houses.285b86a9fc6e8351925104d1766036b5"), // 🈶 "Family home"
                                 desc: `${owner.name}`
                             })
                         }
                     }
                     if (player.user.hasPermission('admin:houses:door') || !!user.allMyItems.find(itm => itm.item_id == houses.key_id && itm.advancedNumber == item.key && itm.advancedString == "house")) {
-                        m.newItem({
-                            name: langStringDefault("houses.2a87324141debf868e62b17970c69411"),
-                            more: !item.opened ? langStringDefault("houses.03ffafc3fc224653462e1f43d2f68d62") : langStringDefault("houses.071786a18c754e2ab549c6a1eb00bc54"),
+                        m.newItem({ // 🈶 "Door"
+                            name: langStringDefault("houses.2a87324141debf868e62b17970c69411"), // 🈶 "Door"
+                            more: !item.opened ? langStringDefault("houses.03ffafc3fc224653462e1f43d2f68d62") : langStringDefault("houses.071786a18c754e2ab549c6a1eb00bc54"), // 🈶 "~g~Closed"
                             onpress: () => {
                                 m.close();
-                                if (player.user.spam(1000)) return player.notify(player.user.LangString("houses.584bbd4c3d44def510d43be11545ca74"), 'error');
+                                if (player.user.spam(1000)) return player.notify(player.user.LangString("houses.584bbd4c3d44def510d43be11545ca74"), 'error'); // 🈶 "Take your time"
 
                                 houses.setDoorOpenStatus(item, !item.opened);
 
-                                player.notify(langStringDefault("houses.44b83e289f715315ff425b7085fcd749") + (item.opened ? langStringDefault("houses.c229d9cd89f568c848e4329cdf013ed9") : langStringDefault("houses.7d4877874ba4c268355d9b4daec22e77")), "success");
-                                Logs.new(`house_door_${item.id}`, `${user.name} [${user.id}]`, `${item.opened ? langStringDefault("houses.4ce3e625760a10d481c9c384e55b44f3") : langStringDefault("houses.e225e4d9f0f13aec214637e42278d310")} Tür`);
+                                player.notify(langStringDefault("houses.44b83e289f715315ff425b7085fcd749") + (item.opened ? langStringDefault("houses.c229d9cd89f568c848e4329cdf013ed9") : langStringDefault("houses.7d4877874ba4c268355d9b4daec22e77")), "success"); // 🈶 "Door "
+                                Logs.new(`house_door_${item.id}`, `${user.name} [${user.id}]`, `${item.opened ? langStringDefault("houses.4ce3e625760a10d481c9c384e55b44f3") : langStringDefault("houses.e225e4d9f0f13aec214637e42278d310")} Tür`); // 🈶 "Open"
                                 item.save();
                             },
                         })
-                        m.newItem({
-                            name: langStringDefault("houses.e813b8b031738efe000731359c671798"),
-                            desc: langStringDefault("houses.c5ae495360cc7aada0334af8fd753e7c"),
+                        m.newItem({ // 🈶 "Door lock records"
+                            name: langStringDefault("houses.e813b8b031738efe000731359c671798"), // 🈶 "Door lock records"
+                            desc: langStringDefault("houses.c5ae495360cc7aada0334af8fd753e7c"), // 🈶 "You can see who opened and closed the door lock."
                             onpress: () => {
                                 Logs.open(player,`house_door_${item.id}`, langStringDefault("houses.b62ae890333be7dd1c42a3ead5880b5e", item.name, item.id));
                             },
                         })
                     }
-                    m.newItem({
-                        name: langStringDefault("houses.de32d6341d60cf3a26ff63f2f237c1c8"),
+                    m.newItem({ // 🈶 "Enter the house"
+                        name: langStringDefault("houses.de32d6341d60cf3a26ff63f2f237c1c8"), // 🈶 "Enter the house"
                         onpress: () => {
                             m.close();
                             let haveAccess = !!item.opened;
                             if (player.user.isAdminNow(6)) haveAccess = true;
                             if (!item.key) haveAccess = true;
                             if (!haveAccess) haveAccess = !!player.user.allMyItems.find(itm => itm.item_id == houses.key_id && itm.advancedNumber == item.key && itm.advancedString == "house");
-                            if (!haveAccess) return player.notify(player.user.LangString("houses.f65601d4ebe4978881aa55dd7f56a24c"), "error")
+                            if (!haveAccess) return player.notify(player.user.LangString("houses.f65601d4ebe4978881aa55dd7f56a24c"), "error") // 🈶 "You do not have keys to the house"
                             player.user.teleport(houseInt.enter.x, houseInt.enter.y, houseInt.enter.z, houseInt.enter.h, item.id);
                             houses.enterHouse(player, item)
                             furniture.enterHouse(player, item);
                         }
                     })
                     if (item.userId === player.user.id || player.user.isAdminNow(6) || (item.forFamily && user.familyId === item.familyId && user.family.isCan(user.familyRank, 'keyDublicate'))) {
-                        m.newItem({
-                            name: langStringDefault("houses.e68ec1246cd8440fec98cf7def4e253f"),
+                        m.newItem({ // 🈶 "Make a copy of the house keys"
+                            name: langStringDefault("houses.e68ec1246cd8440fec98cf7def4e253f"), // 🈶 "Make a copy of the house keys"
                             more: `$${system.numberFormat(houseKeyCost)}`,
                             onpress: async () => {
                                 m.close();
                                 let haveAccess = false;
                                 if (player.user.isAdminNow(6)) haveAccess = true;
                                 if (!haveAccess) {
-                                    haveAccess = await player.user.tryPayment(houseKeyCost, "all", () => {
+                                    haveAccess = await player.user.tryPayment(houseKeyCost, "all", () => { // 🈶 "Payment for issuing duplicate keys for the house #"
                                         return (item.userId === player.user.id || player.user.isAdminNow(6) || (item.forFamily && user.familyId === item.familyId && user.family.isCan(user.familyRank, 'keyDublicate')))
-                                    }, langStringDefault("houses.880bf8b30e256151a72799903f16eece") + item.id, player.user.LangString("houses.468151a96ab1c349732a70b949851681"))
+                                    }, langStringDefault("houses.880bf8b30e256151a72799903f16eece") + item.id, player.user.LangString("houses.468151a96ab1c349732a70b949851681")) // 🈶 "Payment for issuing duplicate keys for the house #"
                                 }
                                 if (!haveAccess) return;
                                 inventory.createItem({
@@ -1251,21 +1251,21 @@ export const houses = {
                                     advancedString: "house",
                                     serial: langStringDefault("houses.9be2a374fe985267eeaada159763bf4b", item.name, item.id, item.forFamily ? langStringDefault("houses.e9314fa4f93c3d3da3476273b55b2ed4", user.name) : ``),
                                 })
-                                player.notify(player.user.LangString("houses.f465c8c69a76963606c45318258491ce"), "success")
+                                player.notify(player.user.LangString("houses.f465c8c69a76963606c45318258491ce"), "success") // 🈶 "You have a duplicate key"
                             }
                         })
                         if(item.haveChest){
-                            m.newItem({
-                                name: langStringDefault("houses.a75ee56cf68dfbd7f92e80b7c5704614"),
+                            m.newItem({ // 🈶 "Make a duplicate of the storage keys"
+                                name: langStringDefault("houses.a75ee56cf68dfbd7f92e80b7c5704614"), // 🈶 "Make a duplicate of the storage keys"
                                 more: `$${system.numberFormat(houseKeyCost)}`,
                                 onpress: async () => {
                                     m.close();
                                     let haveAccess = false;
                                     if (player.user.isAdminNow(6)) haveAccess = true;
                                     if (!haveAccess) {
-                                        haveAccess = await player.user.tryPayment(houseKeyCost, "all", () => {
+                                        haveAccess = await player.user.tryPayment(houseKeyCost, "all", () => { // 🈶 "Payment for issuing duplicate keys for the house storage #"
                                             return (item.userId === player.user.id || player.user.isAdminNow(6) || (item.forFamily && user.familyId === item.familyId && user.family.isCan(user.familyRank, 'keyDublicate')))
-                                        }, langStringDefault("houses.72775cf8f838223c7c6862957cc7b3a9") + item.id, player.user.LangString("houses.716b85684b7c7468e20fe0992e5f4a09"))
+                                        }, langStringDefault("houses.72775cf8f838223c7c6862957cc7b3a9") + item.id, player.user.LangString("houses.716b85684b7c7468e20fe0992e5f4a09")) // 🈶 "Payment for issuing duplicate keys for the house storage #"
                                     }
                                     if (!haveAccess) return;
                                     inventory.createItem({
@@ -1276,15 +1276,15 @@ export const houses = {
                                         advancedString: "house_chest",
                                         serial: langStringDefault("houses.942700593bc17e7bf5529679a876656b", item.name, item.id, item.forFamily ? langStringDefault("houses.09dbae0d6872e6ffaf35297c762badb2", user.name) : ``),
                                     })
-                                    player.notify(player.user.LangString("houses.1ee90cafc194a6213292b03aed90e0c4"), "success")
+                                    player.notify(player.user.LangString("houses.1ee90cafc194a6213292b03aed90e0c4"), "success") // 🈶 "You have a duplicate key"
                                 }
                             })
                         }
                         if(item.userId === player.user.id || player.user.isAdminNow(6) || (item.forFamily && user.family.isCan(user.familyRank, 'changeLock'))){
-                            m.newItem({
-                                name: langStringDefault("houses.c696f10aff024b5caf0aab082d6dd27d"),
+                            m.newItem({ // 🈶 "Change the lock"
+                                name: langStringDefault("houses.c696f10aff024b5caf0aab082d6dd27d"), // 🈶 "Change the lock"
                                 more: `$${system.numberFormat(houseLockRepairCost)}`,
-                                desc: langStringDefault("houses.f3e34fd43087a002fe53e2364cb73411"),
+                                desc: langStringDefault("houses.f3e34fd43087a002fe53e2364cb73411"), // 🈶 "If you change the lock, all existing keys will no longer fit"
                                 onpress: async () => {
                                     m.close();
                                     let haveAccess = false;
@@ -1295,42 +1295,42 @@ export const houses = {
                                                 haveAccess = true
                                                 user.family.removeMoney(houseLockRepairCost, player, langStringDefault("houses.b7281d43ea5a181ae97f1f1ca70b2648", item.id))
                                             } else {
-                                                player.notify(player.user.LangString("houses.778be0539226e45293a161d4456850ad"), 'error');
+                                                player.notify(player.user.LangString("houses.778be0539226e45293a161d4456850ad"), 'error'); // 🈶 "Your family does not have enough money to change the locks"
                                             }
                                         } else {
-                                            haveAccess = await player.user.tryPayment(houseLockRepairCost, "all", () => {
+                                            haveAccess = await player.user.tryPayment(houseLockRepairCost, "all", () => { // 🈶 "Payment for the services of a locksmith for changing a house lock #"
                                                 return (item.userId === player.user.id || player.user.isAdminNow(6) || (item.forFamily && user.familyId === item.familyId && user.family.isCan(user.familyRank, 'changeLock')))
-                                            }, langStringDefault("houses.dfc31154881a6b5d9e2c9f958fe826ff") + item.id, player.user.LangString("houses.2d1351c3ac35b9c53dc6b8790d2f11be"))
+                                            }, langStringDefault("houses.dfc31154881a6b5d9e2c9f958fe826ff") + item.id, player.user.LangString("houses.2d1351c3ac35b9c53dc6b8790d2f11be")) // 🈶 "Payment for the services of a locksmith for changing a house lock #"
                                         }
                                     }
                                     if (!haveAccess) return;
                                     item.key = system.getRandomInt(10000000, 90000000);
                                     item.save();
-                                    player.notify(player.user.LangString("houses.5e0c8a0b62bfd491d52d89821176be52"), "success")
+                                    player.notify(player.user.LangString("houses.5e0c8a0b62bfd491d52d89821176be52"), "success") // 🈶 "The lock has been replaced"
                                 }
                             })
                         }
                     }
                 }
                 if (item.userId === player.dbid || (item.forFamily && item.familyId === user.familyId && user.family.isCan(user.familyRank, 'sellHouse'))) {
-                    m.newItem({
-                        name: langStringDefault("houses.07ba37dbb62c42d25c5709ce910b3874"),
+                    m.newItem({ // 🈶 "Sell to the state"
+                        name: langStringDefault("houses.07ba37dbb62c42d25c5709ce910b3874"), // 🈶 "Sell to the state"
                         more: `$${system.numberFormat(item.price - ((item.price / 100) * SELL_GOS_TAX_PERCENT))}`,
                         desc: langStringDefault("houses.a86c01cb281580507c21cb35b2b41fc4", SELL_GOS_TAX_PERCENT),
                         onpress: () => {
                             const vehs = houses.vehiclesInHouses(item).length
-                            menu.accept(player, player.user.LangString("houses.1b978db9261d47af24d917bd5eeb352d", vehs > 0 ? langStringDefault("houses.cc2c20b65ce5d5e811c7cd1e561d5400") : '')).then(status => {
+                            menu.accept(player, player.user.LangString("houses.1b978db9261d47af24d917bd5eeb352d", vehs > 0 ? langStringDefault("houses.cc2c20b65ce5d5e811c7cd1e561d5400") : '')).then(status => { // 🈶 " All vehicles parked in the garage at home will be sent to the impound lot."
                                 if (!status) return;
                                 if(item.forFamily){
-                                    if(!item.familyId || item.familyId !== user.familyId) return player.notify(player.user.LangString("houses.911f682579c6fb6f3938e8d4c0e01399"), 'error');
-                                    user.family.addMoney(item.price - ((item.price / 100) * SELL_GOS_TAX_PERCENT), player,langStringDefault("houses.b9a03d54276706d098aa16948c48327e"))
+                                    if(!item.familyId || item.familyId !== user.familyId) return player.notify(player.user.LangString("houses.911f682579c6fb6f3938e8d4c0e01399"), 'error'); // 🈶 "The house no longer belongs to your family"
+                                    user.family.addMoney(item.price - ((item.price / 100) * SELL_GOS_TAX_PERCENT), player,langStringDefault("houses.b9a03d54276706d098aa16948c48327e")) // 🈶 "Sell a house in the state"
                                 } else {
-                                    if (!user.bank_have) return player.notify(player.user.LangString("houses.eae18a09bae2c441e5578f966063c341"), "error");
+                                    if (!user.bank_have) return player.notify(player.user.LangString("houses.eae18a09bae2c441e5578f966063c341"), "error"); // 🈶 "You must have a bank account to sell your house"
                                     if (item.userId !== player.dbid) return;
-                                    user.addBankMoney(item.price - ((item.price / 100) * SELL_GOS_TAX_PERCENT), true, user.LangString("houses.bbef0981e41647c13dcc003e5235f76d", item.name, item.id), user.LangString("houses.b029053eef1bea3e114279499b2fea88"))
+                                    user.addBankMoney(item.price - ((item.price / 100) * SELL_GOS_TAX_PERCENT), true, user.LangString("houses.bbef0981e41647c13dcc003e5235f76d", item.name, item.id), user.LangString("houses.b029053eef1bea3e114279499b2fea88")) // 🈶 "Real estate agency"
                                 }
                                 houses.setOwner(item, null, true);
-                                player.notify(player.user.LangString("houses.00d0f82f5ee263a5f4ef80257bee42cc"), 'success')
+                                player.notify(player.user.LangString("houses.00d0f82f5ee263a5f4ef80257bee42cc"), 'success') // 🈶 "The house was successfully sold"
                                 menu.close(player);
                             })
                         }
@@ -1339,31 +1339,31 @@ export const houses = {
                     if(item.userId === player.dbid){
                         const target = user.getNearestPlayer(2);
                         if (target && !item.forFamily) {
-                            m.newItem({
-                                name: langStringDefault("houses.3a5741640559be13e04b350e3aecd981"),
+                            m.newItem({ // 🈶 "Sell to a player"
+                                name: langStringDefault("houses.3a5741640559be13e04b350e3aecd981"), // 🈶 "Sell to a player"
                                 onpress: () => {
                                     const vehs = houses.vehiclesInHouses(item).length
-                                    menu.accept(player, player.user.LangString("houses.4b45360356552612b08046361d5a4c95", vehs > 0 ? player.user.LangString("houses.158f30fc1098bcfe08a0f5ab4b7ccd70") : '')).then(async status => {
+                                    menu.accept(player, player.user.LangString("houses.4b45360356552612b08046361d5a4c95", vehs > 0 ? player.user.LangString("houses.158f30fc1098bcfe08a0f5ab4b7ccd70") : '')).then(async status => { // 🈶 " All vehicles parked in the garage at home will be sent to the impound lot."
                                         if (!status) return;
                                         if (!mp.players.exists(target)) return;
-                                        if (!user.bank_have) return player.notify(player.user.LangString("houses.d898605f2bba1f6236ca51ef490bde86"), "error");
-                                        if (!target.user.bank_have) return target.notify(target.user.LangString("houses.9d027311c4069d357024fb39466c29b3"), "error");
-                                        if (target.user.house) return target.notify(target.user.LangString("houses.a7f0eb5758474fda267287f4d1cecd0f"), "error");
-                                        const sum = await menu.input(player, player.user.LangString("houses.fcb746bbadb0dbb85505d8313374e9cf"), '', 7, 'int');
+                                        if (!user.bank_have) return player.notify(player.user.LangString("houses.d898605f2bba1f6236ca51ef490bde86"), "error"); // 🈶 "You must have a bank account to sell your house"
+                                        if (!target.user.bank_have) return target.notify(target.user.LangString("houses.9d027311c4069d357024fb39466c29b3"), "error"); // 🈶 "You must have a bank account to buy a house"
+                                        if (target.user.house) return target.notify(target.user.LangString("houses.a7f0eb5758474fda267287f4d1cecd0f"), "error"); // 🈶 "You cannot have more than one house at the same time"
+                                        const sum = await menu.input(player, player.user.LangString("houses.fcb746bbadb0dbb85505d8313374e9cf"), '', 7, 'int'); // 🈶 "Enter the amount"
                                         if(!sum || sum < 0) return;
-                                        menu.accept(target, target.user.LangString("houses.7c662b51008c91602adb70a6bd9ddcaf", system.numberFormat(sum))).then(status2 => {
+                                        menu.accept(target, target.user.LangString("houses.7c662b51008c91602adb70a6bd9ddcaf", system.numberFormat(sum))).then(status2 => { // 🈶 "The house does not belong to you"
                                             if (!status2) return;
                                             if (!mp.players.exists(target)) return;
                                             if (!mp.players.exists(player)) return;
-                                            if(user.house !== item.id) return player.notify(player.user.LangString("houses.a5de06270b8105f3115f11f92d2834b2"), 'error'), target.notify(target.user.LangString("houses.2da34bbff0bfdf320a43cf479ea181e6"), 'error');
-                                            if (target.user.tryRemoveBankMoney(sum, true, langStringDefault("houses.dcaf8f169c5cc51623780fb42f4aa345", item.name, item.id, player.user.name, player.dbid), langStringDefault("houses.c1646eca59f98f3df5ed1f33c427b812"))) {
+                                            if(user.house !== item.id) return player.notify(player.user.LangString("houses.a5de06270b8105f3115f11f92d2834b2"), 'error'), target.notify(target.user.LangString("houses.2da34bbff0bfdf320a43cf479ea181e6"), 'error'); // 🈶 "The house does not belong to you"
+                                            if (target.user.tryRemoveBankMoney(sum, true, langStringDefault("houses.dcaf8f169c5cc51623780fb42f4aa345", item.name, item.id, player.user.name, player.dbid), langStringDefault("houses.c1646eca59f98f3df5ed1f33c427b812"))) { // 🈶 "Real estate agency"
                                                 houses.setOwner(item, target, false);
-                                                user.addBankMoney(sum, true, user.LangString("houses.0f540dc486a6d42eb0f8467bc614fbcc", item.name, item.id, target.user.name, target.dbid), user.LangString("houses.7ed1820ab7c60232c37da9b97107ac4d"))
-                                                player.notify(player.user.LangString("houses.b1ef1f7b9b0e47589eb64708844c0e67"), 'success')
-                                                target.notify(target.user.LangString("houses.b8ee78acd9c9fb2e089b999f57ba2ee5"), 'success')
+                                                user.addBankMoney(sum, true, user.LangString("houses.0f540dc486a6d42eb0f8467bc614fbcc", item.name, item.id, target.user.name, target.dbid), user.LangString("houses.7ed1820ab7c60232c37da9b97107ac4d")) // 🈶 "Real estate agency"
+                                                player.notify(player.user.LangString("houses.b1ef1f7b9b0e47589eb64708844c0e67"), 'success') // 🈶 "The deal was a success"
+                                                target.notify(target.user.LangString("houses.b8ee78acd9c9fb2e089b999f57ba2ee5"), 'success') // 🈶 "The deal was a success"
                                             } else {
-                                                player.notify(player.user.LangString("houses.4638b5d96278ea61bb1df97427fa04b1"), 'error')
-                                                target.notify(target.user.LangString("houses.254da028b444e2fdf4e9810caf3a688b"), 'error')
+                                                player.notify(player.user.LangString("houses.4638b5d96278ea61bb1df97427fa04b1"), 'error') // 🈶 "The deal did not go through"
+                                                target.notify(target.user.LangString("houses.254da028b444e2fdf4e9810caf3a688b"), 'error') // 🈶 "The deal did not go through"
                                             }
                                             menu.close(player);
                                             menu.close(target);
@@ -1377,31 +1377,31 @@ export const houses = {
                     }
                 }
                 if (player.user.hasPermission('admin:gamedata:edithouse')) {
-                    m.newItem({
-                        name: langStringDefault("houses.157343473cec16cba70a0fd8ff520589"),
+                    m.newItem({ // 🈶 "~b~House management"
+                        name: langStringDefault("houses.157343473cec16cba70a0fd8ff520589"), // 🈶 "~b~House management"
                         onpress: async () => {}
                     })
-                    m.newItem({
-                        name: langStringDefault("houses.77ba8c3c5e1bbe27b8775b55951cfcab"),
+                    m.newItem({ // 🈶 "Change the value of the house"
+                        name: langStringDefault("houses.77ba8c3c5e1bbe27b8775b55951cfcab"), // 🈶 "Change the value of the house"
                         more: `$${system.numberFormat(item.price)}`,
                         onpress: async () => {
                             m.close();
-                            menu.input(player, player.user.LangString("houses.2d870fd0338efd2b955f31edf65a27df"), item.price, 7, 'int').then(status => {
+                            menu.input(player, player.user.LangString("houses.2d870fd0338efd2b955f31edf65a27df"), item.price, 7, 'int').then(status => { // 🈶 "Enter the new value of the house"
                                 if (!status || status < 0 || status > 9999999) return;
                                 const lastValue = item.price;
                                 item.price = status;
                                 houses.updateScaleformText(item);
                                 cmenu()
                                 writeSpecialLog(langStringDefault("houses.1fa832ed2475e5a259683038562dee08", item.price, status), player, item.id);
-                                player.notify(player.user.LangString("houses.fc23aa9c540b48734fb3d16716d17e68"), 'success')
+                                player.notify(player.user.LangString("houses.fc23aa9c540b48734fb3d16716d17e68"), 'success') // 🈶 "The cost of the house has been changed"
                                 saveEntity(item)
                             }) 
                         }
                     })
-                    m.newItem({
-                        name: langStringDefault("houses.a3b4933ced7268cbb625f2f53d558499"),
-                        desc: langStringDefault("houses.afc7287907e055fb659b490f871045d2"),
-                        more: item.interrior ? getInteriorHouseById(item.interrior).name : langStringDefault("houses.bfe44b99924602a4f56109a0d67df1c3"),
+                    m.newItem({ // 🈶 "Change the interior of the house"
+                        name: langStringDefault("houses.a3b4933ced7268cbb625f2f53d558499"), // 🈶 "Change the interior of the house"
+                        desc: langStringDefault("houses.afc7287907e055fb659b490f871045d2"), // 🈶 "Make sure no one is inside so the player does not get stuck."
+                        more: item.interrior ? getInteriorHouseById(item.interrior).name : langStringDefault("houses.bfe44b99924602a4f56109a0d67df1c3"), // 🈶 "~r~It is necessary to specify"
                         onpress: () => {
 
                             const ints:[number, string][] = interriors.filter(q => q.type === "house").map(q => {
@@ -1409,21 +1409,21 @@ export const houses = {
                             });
                             const z = ints.findIndex(q => q[0] === item.interrior)
 
-                            menu.selector(player, player.user.LangString("houses.15f6d47e2c10ba0f04cf1ab8f693646e"), ints.map(q => `${q[0]}) ${q[1]}`), true, null, true, z > -1 ? z : 0).then(index => {
+                            menu.selector(player, player.user.LangString("houses.15f6d47e2c10ba0f04cf1ab8f693646e"), ints.map(q => `${q[0]}) ${q[1]}`), true, null, true, z > -1 ? z : 0).then(index => { // 🈶 "Choose the interior"
                                 if(typeof index !== "number") return;
                                 if(!ints[index]) return;
                                 item.interrior = ints[index][0];
                                 furniture.clearPlacementFurniture(player, item);
                                 saveEntity(item);
                                 cmenu();
-                                player.notify(player.user.LangString("houses.ff67238bba395bbcfbbfe3a76cdb9e36"), 'success')
+                                player.notify(player.user.LangString("houses.ff67238bba395bbcfbbfe3a76cdb9e36"), 'success') // 🈶 "The interior has been changed"
                             })
                         }
                     })
-                    m.newItem({
-                        name: langStringDefault("houses.9c515a55d182f14ef5571d1d02bd26ff"),
-                        desc: langStringDefault("houses.95fcd704ee53fcd570aa8a4e5890f935"),
-                        more: item.car_interrior ? getInteriorGarageById(item.car_interrior).name : langStringDefault("houses.237f691cdf0d9a68c2fe55424527605f"),
+                    m.newItem({ // 🈶 "Change the interior of the garage"
+                        name: langStringDefault("houses.9c515a55d182f14ef5571d1d02bd26ff"), // 🈶 "Change the interior of the garage"
+                        desc: langStringDefault("houses.95fcd704ee53fcd570aa8a4e5890f935"), // 🈶 "Make sure no one is in the house so the player does not get stuck. Also note that all vehicles tied to the house will go to the parking lot if the house is already bought. It is a necessity"
+                        more: item.car_interrior ? getInteriorGarageById(item.car_interrior).name : langStringDefault("houses.237f691cdf0d9a68c2fe55424527605f"), // 🈶 "~r~There is no garage"
                         onpress: () => {
 
                             const ints:[number, string][] = interriors.filter(q => q.type === "garage").map(q => {
@@ -1431,30 +1431,30 @@ export const houses = {
                             });
                             const z = ints.findIndex(q => q[0] === item.car_interrior)
 
-                            menu.selector(player, player.user.LangString("houses.fc4a89b8aba235604888e229e0cdbf5e"), ints.map(q => `${q[0]}) ${q[1]}`), true, null, true, z > -1 ? z : 0).then(index => {
+                            menu.selector(player, player.user.LangString("houses.fc4a89b8aba235604888e229e0cdbf5e"), ints.map(q => `${q[0]}) ${q[1]}`), true, null, true, z > -1 ? z : 0).then(index => { // 🈶 "Choose the interior"
                                 if(typeof index !== "number") return;
                                 if(!ints[index]) return;
                                 item.car_interrior = ints[index][0];
                                 saveEntity(item);
                                 cmenu();
-                                player.notify(player.user.LangString("houses.f160de4a8fbd6b671b71022288cb874d"), 'success')
+                                player.notify(player.user.LangString("houses.f160de4a8fbd6b671b71022288cb874d"), 'success') // 🈶 "The interior has been changed"
                             })
                         }
                     })
-                    m.newItem({
-                        name: langStringDefault("houses.95df52132bf7647414bb8ace41767e16"),
+                    m.newItem({ // 🈶 "~r~Delete the house"
+                        name: langStringDefault("houses.95df52132bf7647414bb8ace41767e16"), // 🈶 "~r~Delete the house"
                         onpress: async () => {
                             m.close();
-                            menu.accept(player).then(status => {
+                            menu.accept(player).then(status => { // 🈶 "The house has been removed"
                                 if (!status) return;
                                 writeSpecialLog(langStringDefault("houses.b7ca8e5c2516207b9f8719f41896cd92", houses.get(item.id).x, houses.get(item.id).y, houses.get(item.id).z), player, item.userId ? item.userId : 0);
                                 houses.delete(item);
-                                player.notify(player.user.LangString("houses.9f3c2b19c360114a19b56b03efc42ba7"), 'success')
+                                player.notify(player.user.LangString("houses.9f3c2b19c360114a19b56b03efc42ba7"), 'success') // 🈶 "The house has been removed"
                             })
                         }
                     })
-                    m.newItem({
-                        name: langStringDefault("houses.6a53fa7be5dae68e1dcb634de007eaa8"),
+                    m.newItem({ // 🈶 "~r~Remove mining"
+                        name: langStringDefault("houses.6a53fa7be5dae68e1dcb634de007eaa8"), // 🈶 "~r~Remove mining"
                         onpress: async () => {
                             m.close();
                             menu.accept(player).then(status => {
@@ -1476,12 +1476,12 @@ export const houses = {
             type: -1
         }))
         if(item.car_interrior && !item.forTp){
-            ents.push(colshapes.new(new mp.Vector3(item.car_x, item.car_y, item.car_z + 0.03), () => { return langStringDefault("houses.e4ac723eafdedf72e255fadc1b7d851e", item.name, item.id)}, player => {
+            ents.push(colshapes.new(new mp.Vector3(item.car_x, item.car_y, item.car_z + 0.03), () => { return langStringDefault("houses.e4ac723eafdedf72e255fadc1b7d851e", item.name, item.id)}, player => { // 🈶 "Enter the garage"
                 const m = menu.new(player, "", player.user.LangString("houses.65a0d28c49d4098c87c3668a4dbf8d8c", item.name, item.id))
                 m.sprite = "house";
                 
-                m.newItem({
-                    name: langStringDefault("houses.608450159889004a01e5ce12c3985be4"),
+                m.newItem({ // 🈶 "Enter the garage"
+                    name: langStringDefault("houses.608450159889004a01e5ce12c3985be4"), // 🈶 "Enter the garage"
                     onpress: async () => {
                         m.close();
                         enterGarage(player, item)
@@ -1500,7 +1500,7 @@ export const houses = {
             }, 'admin', 'houseKey'))
         }
         if(item.haveMoneyChest){
-            ents.push(colshapes.new(HOUSE_MONEY_POS, player => player?.user?.LangString("houses.fc1548fd6189d250a61759498c1f694c") ?? langStringDefault("houses.fc1548fd6189d250a61759498c1f694c"), (p) => houses.openMoneyChestMenu(p, item), {
+            ents.push(colshapes.new(HOUSE_MONEY_POS, player => player?.user?.LangString("houses.fc1548fd6189d250a61759498c1f694c") ?? langStringDefault("houses.fc1548fd6189d250a61759498c1f694c"), (p) => houses.openMoneyChestMenu(p, item), { // 🈶 "Money safe"
                 color: [100, 103, 163, 100],
                 dimension: item.id,
                 type: 1,
@@ -1512,58 +1512,58 @@ export const houses = {
     openMoneyChestMenu: (player: PlayerMp, item: HouseEntity) => {
         const user = player.user;
         if(!user) return;
-        const m = menu.new(player, player.user.LangString("houses.2551ce3c7f2bf2edd563d65f3120b549"));
-        m.newItem({
-            name: langStringDefault("houses.3b9f1464ed48d49a462ad3ef7da96a39"),
+        const m = menu.new(player, player.user.LangString("houses.2551ce3c7f2bf2edd563d65f3120b549")); // 🈶 "Money safe"
+        m.newItem({ // 🈶 "Balance"
+            name: langStringDefault("houses.3b9f1464ed48d49a462ad3ef7da96a39"), // 🈶 "Balance"
             more: `$${system.numberFormat(item.moneyChest)}`
         })
-        m.newItem({
-            name: langStringDefault("houses.c2a9790b2fe56327349c8c6af02659f4"),
+        m.newItem({ // 🈶 "Take the funds"
+            name: langStringDefault("houses.c2a9790b2fe56327349c8c6af02659f4"), // 🈶 "Take the funds"
             onpress: () => {
-                if(!item.forFamily && item.userId !== user.id) return player.notify(player.user.LangString("houses.3817d9ce0171eae7ba1d770e8142e3c7"))
-                if(item.forFamily && ((item.familyId !== user.familyId) || !user.family || !user.family.isCan(user.familyRank, 'money_take'))) return player.notify(player.user.LangString("houses.992a15f84e02b8c2692ef25017b70ace"))
+                if(!item.forFamily && item.userId !== user.id) return player.notify(player.user.LangString("houses.3817d9ce0171eae7ba1d770e8142e3c7")) // 🈶 "You cannot take money from the safe"
+                if(item.forFamily && ((item.familyId !== user.familyId) || !user.family || !user.family.isCan(user.familyRank, 'money_take'))) return player.notify(player.user.LangString("houses.992a15f84e02b8c2692ef25017b70ace")) // 🈶 "You cannot take money from the safe"
                 menu.close(player);
-                menu.input(player, player.user.LangString("houses.804e8ee4362c36dc4f5de40f9f63a870"), Math.min(100, item.moneyChest), 8, 'int').then(sum => {
+                menu.input(player, player.user.LangString("houses.804e8ee4362c36dc4f5de40f9f63a870"), Math.min(100, item.moneyChest), 8, 'int').then(sum => { // 🈶 "Enter the amount"
                     if(!sum || isNaN(sum) || sum <= 0) return;
-                    if(!item.forFamily && item.userId !== user.id) return player.notify(player.user.LangString("houses.fef9f1fd36ee37d2a303d98637f15938"))
-                    if(item.forFamily && ((item.familyId !== user.familyId) || !user.family || !user.family.isCan(user.familyRank, 'money_take'))) return player.notify(player.user.LangString("houses.dd2fdf89336fc9e05088e09401594e6c"))
-                    if(sum > item.moneyChest) return player.notify(player.user.LangString("houses.42f7de00df78c6874ecbda03df87cac3"), 'error');
+                    if(!item.forFamily && item.userId !== user.id) return player.notify(player.user.LangString("houses.fef9f1fd36ee37d2a303d98637f15938")) // 🈶 "You cannot take money from the safe"
+                    if(item.forFamily && ((item.familyId !== user.familyId) || !user.family || !user.family.isCan(user.familyRank, 'money_take'))) return player.notify(player.user.LangString("houses.dd2fdf89336fc9e05088e09401594e6c")) // 🈶 "You cannot take money from the safe"
+                    if(sum > item.moneyChest) return player.notify(player.user.LangString("houses.42f7de00df78c6874ecbda03df87cac3"), 'error'); // 🈶 "The specified amount is not in the safe"
                     user.addMoney(sum, true, user.LangString("houses.14cd936a640ecfca9276a5c6e414d815", item.id));
-                    item.removeMoneyChest(sum, player, langStringDefault("houses.6f62ccf00f09aacc97e3f6761d210ff7"))
+                    item.removeMoneyChest(sum, player, langStringDefault("houses.6f62ccf00f09aacc97e3f6761d210ff7")) // 🈶 "Took money from the safe"
                 })
             }
         })
-        m.newItem({
-            name: langStringDefault("houses.baf96c1859bc93db88f29a148365cb47"),
+        m.newItem({ // 🈶 "Set the funds"
+            name: langStringDefault("houses.baf96c1859bc93db88f29a148365cb47"), // 🈶 "Set the funds"
             onpress: () => {
                 menu.close(player);
-                menu.input(player, player.user.LangString("houses.0051c1c041a35e9375b48d285b48115f"), Math.min(100, user.money), 8, 'int').then(sum => {
+                menu.input(player, player.user.LangString("houses.0051c1c041a35e9375b48d285b48115f"), Math.min(100, user.money), 8, 'int').then(sum => { // 🈶 "Enter the amount"
                     if(!sum || isNaN(sum) || sum <= 0) return;
-                    if(sum > user.money) return player.notify(player.user.LangString("houses.9d8b9adf2e6e190daf1fa3dd646b002a"), 'error');
+                    if(sum > user.money) return player.notify(player.user.LangString("houses.9d8b9adf2e6e190daf1fa3dd646b002a"), 'error'); // 🈶 "You do not have the specified amount"
                     user.removeMoney(sum, true, user.LangString("houses.f58727a34d4de482ccb1e93ea24bf6af", item.id));
-                    item.addMoneyChest(sum, player, langStringDefault("houses.735205d104d550e1a60c17cfbb96f7fe"))
+                    item.addMoneyChest(sum, player, langStringDefault("houses.735205d104d550e1a60c17cfbb96f7fe")) // 🈶 "Put the money in the safe"
                 })
             }
         })
-        m.newItem({
-            name: langStringDefault("houses.71b070ada84bc76d9b54e362e01079b6"),
+        m.newItem({ // 🈶 "Records"
+            name: langStringDefault("houses.71b070ada84bc76d9b54e362e01079b6"), // 🈶 "Records"
             onpress: () => {
-                Logs.open(player, `housemoney_${item.id}`, player.user.LangString("houses.309df444db776db3a219587998022b64"))
+                Logs.open(player, `housemoney_${item.id}`, player.user.LangString("houses.309df444db776db3a219587998022b64")) // 🈶 "Safe"
             }
         })
         if((user.grab_money_shop || user.grab_money) && item.forFamily){
             let amount = user.grab_money ? user.grab_money : user.grab_money_shop;
-            m.newItem({
-                name: langStringDefault("houses.22fea867e091a3226a859200ed0f47f1"),
+            m.newItem({ // 🈶 "Unload the bag with money"
+                name: langStringDefault("houses.22fea867e091a3226a859200ed0f47f1"), // 🈶 "Unload the bag with money"
                 more: `$${system.numberFormat(amount)}`,
                 onpress: () => {
                     amount = user.grab_money ? user.grab_money : user.grab_money_shop;
                     if (!amount) return;
                     m.close();
-                    item.addMoneyChest(amount, player, langStringDefault("houses.aa9a54d70376864cc552726ba922c2f1"))
+                    item.addMoneyChest(amount, player, langStringDefault("houses.aa9a54d70376864cc552726ba922c2f1")) // 🈶 "Unloaded a bag full of money"
                     user.grab_money_shop = 0;
                     user.grab_money = 0;
-                    player.notify(player.user.LangString("houses.31e712324dc1b99da42f84d5fba71636"), "success");
+                    player.notify(player.user.LangString("houses.31e712324dc1b99da42f84d5fba71636"), "success"); // 🈶 "You have successfully unloaded a bag full of money"
                 }
             })
         }
@@ -1575,25 +1575,25 @@ export const houses = {
             item.name = await CustomEvent.callClient(player, "currentStreet")
             item.price = 0;
         }
-        const m = menu.new(player, player.user.LangString("houses.b0cc368c5ccf14b9cb282a3fb9b570c6"))
+        const m = menu.new(player, player.user.LangString("houses.b0cc368c5ccf14b9cb282a3fb9b570c6")) // 🈶 "Create a home"
 
         if(!item.forTp){
-            m.newItem({
-                name: langStringDefault("houses.634adbb38bf23544c36c7a7bd1801e64"),
+            m.newItem({ // 🈶 "Name (Street and house number)"
+                name: langStringDefault("houses.634adbb38bf23544c36c7a7bd1801e64"), // 🈶 "Name (Street and house number)"
                 more: item.name,
                 onpress: () => {
-                    menu.input(player, player.user.LangString("houses.b455c43dff113d00bc7a16184047837b"), item.name, 100).then(val => {
+                    menu.input(player, player.user.LangString("houses.b455c43dff113d00bc7a16184047837b"), item.name, 100).then(val => { // 🈶 "Title"
                         if(val) item.name = val;
                         houses.createNewHouseMenu(player, item);
                     })
                 }
             })
         }
-        m.newItem({
-            name: langStringDefault("houses.df76d9d2dbd0c40f4e01022b782c5f6d"),
+        m.newItem({ // 🈶 "Cost"
+            name: langStringDefault("houses.df76d9d2dbd0c40f4e01022b782c5f6d"), // 🈶 "Cost"
             more: `$${system.numberFormat(item.price)}`,
             onpress: () => {
-                menu.input(player, player.user.LangString("houses.633ac5e38a8ac7ed8a4620ec55bc0f42"), item.price, 100, "int").then(val => {
+                menu.input(player, player.user.LangString("houses.633ac5e38a8ac7ed8a4620ec55bc0f42"), item.price, 100, "int").then(val => { // 🈶 "Cost"
                     if (val) item.price = val;
                     houses.createNewHouseMenu(player, item);
                 })
@@ -1609,10 +1609,10 @@ export const houses = {
         //     }
         // })
 
-        m.newItem({
+        m.newItem({ // 🈶 "For a residential block"
             type: 'list',
-            name: langStringDefault("houses.0db1652a6e07a1199bf0749b3ea4900c"),
-            list: [langStringDefault("houses.e8ea1af5abddba2ec66b4f3b125493f3"), ...HousesTeleportsList.map(q => q.name)],
+            name: langStringDefault("houses.0db1652a6e07a1199bf0749b3ea4900c"), // 🈶 "For a residential block"
+            list: [langStringDefault("houses.e8ea1af5abddba2ec66b4f3b125493f3"), ...HousesTeleportsList.map(q => q.name)], // 🈶 "No"
             listSelected: item.forTp,
             onchange: (val) => {
                 let change = !!item.forTp != !!val;
@@ -1621,29 +1621,29 @@ export const houses = {
             }
         })
         if(!item.forTp){
-            m.newItem({
-                name: langStringDefault("houses.f0636408364cdd4f7aa592d2482ff9c0"),
-                more: item.air_x ? langStringDefault("houses.ab1a06193f12fce5fcc16f77a5716a63") : langStringDefault("houses.e1a77b2b8ed93e4cba94f11ff1fb9390"),
+            m.newItem({ // 🈶 "Helipad"
+                name: langStringDefault("houses.f0636408364cdd4f7aa592d2482ff9c0"), // 🈶 "Helipad"
+                more: item.air_x ? langStringDefault("houses.ab1a06193f12fce5fcc16f77a5716a63") : langStringDefault("houses.e1a77b2b8ed93e4cba94f11ff1fb9390"), // 🈶 "~g~Specified"
                 onpress: () => {
                     item.air_x = player.position.x;
                     item.air_y = player.position.y;
                     item.air_z = player.position.z - 1;
                     item.air_h = player.heading;
                     item.air_d = player.dimension;
-                    player.notify(player.user.LangString("houses.66d54257926a00282bbc75818f9fa7c3"), "success")
+                    player.notify(player.user.LangString("houses.66d54257926a00282bbc75818f9fa7c3"), "success") // 🈶 "The helipad is in place"
                     houses.createNewHouseMenu(player, item);
                 }
             })
-            m.newItem({
-                name: langStringDefault("houses.4ad0f9ebe24028e3cf8ece85e6ac806b"),
-                more: item.x ? langStringDefault("houses.6605f727109109950fbfb03a1f744f7a") : langStringDefault("houses.47aa389fa2ac72c0b38eb52d860bbbb8"),
+            m.newItem({ // 🈶 "Entry point"
+                name: langStringDefault("houses.4ad0f9ebe24028e3cf8ece85e6ac806b"), // 🈶 "Entry point"
+                more: item.x ? langStringDefault("houses.6605f727109109950fbfb03a1f744f7a") : langStringDefault("houses.47aa389fa2ac72c0b38eb52d860bbbb8"), // 🈶 "~g~Specified"
                 onpress: () => {
                     item.x = player.position.x;
                     item.y = player.position.y;
                     item.z = player.position.z - 1;
                     item.h = player.heading;
                     item.d = player.dimension;
-                    player.notify(player.user.LangString("houses.c36ff5e4063cf8bb1a0c229578fa3fef"), "success")
+                    player.notify(player.user.LangString("houses.c36ff5e4063cf8bb1a0c229578fa3fef"), "success") // 🈶 "The house tag is set"
                     houses.createNewHouseMenu(player, item);
                 }
             })
@@ -1658,32 +1658,32 @@ export const houses = {
                     item.h = pos.h;
                     item.d = pos.d;
                 } else {
-                    player.notify(player.user.LangString("houses.4cc2f262f6e946ce396390f733daa712"), 'error');
+                    player.notify(player.user.LangString("houses.4cc2f262f6e946ce396390f733daa712"), 'error'); // 🈶 "Attention! You can no longer create an apartment in this building"
                 }
             }
-            m.newItem({
-                name: langStringDefault("houses.c67ea26c2e6bf31cedf79d91be745abe"),
-                more: item.x ? langStringDefault("houses.7548656da4e11cc954f470fe4cd77007") : langStringDefault("houses.6d6c23607a12e56c43e9273f7fa1c9e5"),
+            m.newItem({ // 🈶 "Entry point"
+                name: langStringDefault("houses.c67ea26c2e6bf31cedf79d91be745abe"), // 🈶 "Entry point"
+                more: item.x ? langStringDefault("houses.7548656da4e11cc954f470fe4cd77007") : langStringDefault("houses.6d6c23607a12e56c43e9273f7fa1c9e5"), // 🈶 "~g~Specified"
                 onpress: () => {
-                    player.notify(player.user.LangString("houses.8221d85068f785b634f9cc49de954c3b"))
+                    player.notify(player.user.LangString("houses.8221d85068f785b634f9cc49de954c3b")) // 🈶 "The location of the house is self-chosen"
                 }
             })
         }
 
-        m.newItem({
+        m.newItem({ // 🈶 "Add a warehouse"
             type: 'list',
-            name: langStringDefault("houses.aa600bc5944c5a223dc79126ca0ce28a"),
-            list: [langStringDefault("houses.b34ea108f2e06dfb404e3183728de10d"), langStringDefault("houses.c01918319a805297c9f2b0c645debe6c")],
+            name: langStringDefault("houses.aa600bc5944c5a223dc79126ca0ce28a"), // 🈶 "Add a warehouse"
+            list: [langStringDefault("houses.b34ea108f2e06dfb404e3183728de10d"), langStringDefault("houses.c01918319a805297c9f2b0c645debe6c")], // 🈶 "No"
             listSelected: item.haveChest,
             onchange: (val) => {
                 item.haveChest = val;
             }
         })
 
-        m.newItem({
+        m.newItem({ // 🈶 "Install a money safe in the warehouse"
             type: 'list',
-            name: langStringDefault("houses.5ffe9de3ab1ffd457dd73ec13d0e2c0f"),
-            list: [langStringDefault("houses.e58c6ec178c19db92ff145570af8bdc4"), langStringDefault("houses.5d8e908691e760087066f2650a48aa5f")],
+            name: langStringDefault("houses.5ffe9de3ab1ffd457dd73ec13d0e2c0f"), // 🈶 "Install a money safe in the warehouse"
+            list: [langStringDefault("houses.e58c6ec178c19db92ff145570af8bdc4"), langStringDefault("houses.5d8e908691e760087066f2650a48aa5f")], // 🈶 "No"
             listSelected: item.haveMoneyChest,
             onchange: (val) => {
                 item.haveMoneyChest = val;
@@ -1692,11 +1692,11 @@ export const houses = {
 
 
         if (item.x){
-            m.newItem({
-                name: langStringDefault("houses.8e2453d695a2f9662c8329cd2d825ff3"),
-                more: item.interrior ? getInteriorHouseById(item.interrior).name : langStringDefault("houses.735e31924f08387d5e67ad25d097155c"),
+            m.newItem({ // 🈶 "Home interior"
+                name: langStringDefault("houses.8e2453d695a2f9662c8329cd2d825ff3"), // 🈶 "Home interior"
+                more: item.interrior ? getInteriorHouseById(item.interrior).name : langStringDefault("houses.735e31924f08387d5e67ad25d097155c"), // 🈶 "~r~It is necessary to specify"
                 onpress: () => {
-                    let submenu = menu.new(player, player.user.LangString("houses.2d6df2f36c96baf0c82e38283b6327a5"), "")
+                    let submenu = menu.new(player, player.user.LangString("houses.2d6df2f36c96baf0c82e38283b6327a5"), "") // 🈶 "Choose the interior"
                     interriors.filter(q => q.type === "house").map(int => {
                         submenu.newItem({
                             name: int.name,
@@ -1711,34 +1711,34 @@ export const houses = {
             })
         }
         if(!item.forTp){
-            m.newItem({
-                name: langStringDefault("houses.1201f667350373952b60fc7f36f30081"),
-                more: item.car_x ? langStringDefault("houses.b5acb2eb7ff1983e6511b8158e03c6a2") : langStringDefault("houses.ec73e6b52a36d5b7f155b287f6e3fe3b"),
+            m.newItem({ // 🈶 "Garage location"
+                name: langStringDefault("houses.1201f667350373952b60fc7f36f30081"), // 🈶 "Garage location"
+                more: item.car_x ? langStringDefault("houses.b5acb2eb7ff1983e6511b8158e03c6a2") : langStringDefault("houses.ec73e6b52a36d5b7f155b287f6e3fe3b"), // 🈶 "~g~Specified"
                 onpress: () => {
                     if(item.car_x){
                         item.car_x = 0;
                         item.car_y = 0;
                         item.car_z = 0;
                         item.car_h = 0;
-                        player.notify(player.user.LangString("houses.4a149dac238b2ad4441fdaada6048544"), "success")
+                        player.notify(player.user.LangString("houses.4a149dac238b2ad4441fdaada6048544"), "success") // 🈶 "Reset garage tag"
                     } else {
                         item.car_x = player.position.x;
                         item.car_y = player.position.y;
                         item.car_z = player.position.z - 1;
                         item.car_h = player.heading;
                         item.car_d = player.dimension;
-                        player.notify(player.user.LangString("houses.00585519888a58aa14aa1272051fa76f"), "success")
+                        player.notify(player.user.LangString("houses.00585519888a58aa14aa1272051fa76f"), "success") // 🈶 "Garage tag is set"
                     }
                     houses.createNewHouseMenu(player, item);
                 }
             })
         }
         if (item.car_x || item.forTp) {
-            m.newItem({
-                name: langStringDefault("houses.74732d37e96c3f69614acc270fecb6ff"),
-                more: item.car_interrior ? getInteriorGarageById(item.car_interrior).name : langStringDefault("houses.4d773cb9cf3e27578e38d869e2b25d9f", item.forTp ? langStringDefault("houses.5ae30da9236555469fb0e13128afcb07") : langStringDefault("houses.9658a43014264d3bf85151c68bb27117")),
+            m.newItem({ // 🈶 "Garage interior"
+                name: langStringDefault("houses.74732d37e96c3f69614acc270fecb6ff"), // 🈶 "Garage interior"
+                more: item.car_interrior ? getInteriorGarageById(item.car_interrior).name : langStringDefault("houses.4d773cb9cf3e27578e38d869e2b25d9f", item.forTp ? langStringDefault("houses.5ae30da9236555469fb0e13128afcb07") : langStringDefault("houses.9658a43014264d3bf85151c68bb27117")), // 🈶 "You can"
                 onpress: () => {
-                    let submenu = menu.new(player, player.user.LangString("houses.c557577789c6eef9b99819bfc2a8d717"), "")
+                    let submenu = menu.new(player, player.user.LangString("houses.c557577789c6eef9b99819bfc2a8d717"), "") // 🈶 "Choose the interior"
                     getInteriorsGarage().map(int => {
                         submenu.newItem({
                             name: langStringDefault("houses.5c9d0490e7e854a661ec1d0d251b7c0b", int.name, int.cars.length),
@@ -1752,18 +1752,18 @@ export const houses = {
                 }
             })
         }
-        m.newItem({
-            name: langStringDefault("houses.8db17cf04ea70f6972ff07bbd5a99694"),
+        m.newItem({ // 🈶 "~g~Save"
+            name: langStringDefault("houses.8db17cf04ea70f6972ff07bbd5a99694"), // 🈶 "~g~Save"
             onpress: async () => {
-                if (!item.name) return player.notify(player.user.LangString("houses.37946f7fa2d4f2b897f5ed118bb8d027"), "error");
-                if (!item.price) return player.notify(player.user.LangString("houses.bdcec26911e192ac29d6f49e8a9cd2e4"), "error");
-                if (!item.x) return player.notify(player.user.LangString("houses.fdb0cf50a373fc7368a0225a6088f976"), "error");
-                if (!item.interrior) return player.notify(player.user.LangString("houses.af3a6cd6c1780e4fe9b1eda94dcbfe25"), "error");
-                if (!item.forTp && item.car_x && !item.car_interrior) return player.notify(player.user.LangString("houses.1aea62924cc2439de9d8aadbfb3b8394"), "error");
-                if(!item.haveChest && item.haveMoneyChest) return player.notify(player.user.LangString("houses.0527634e35a81bffc2a9f41454f0d5b7"), "error");
+                if (!item.name) return player.notify(player.user.LangString("houses.37946f7fa2d4f2b897f5ed118bb8d027"), "error"); // 🈶 "Name (street) of the house not specified"
+                if (!item.price) return player.notify(player.user.LangString("houses.bdcec26911e192ac29d6f49e8a9cd2e4"), "error"); // 🈶 "House price not specified"
+                if (!item.x) return player.notify(player.user.LangString("houses.fdb0cf50a373fc7368a0225a6088f976"), "error"); // 🈶 "House tag not specified"
+                if (!item.interrior) return player.notify(player.user.LangString("houses.af3a6cd6c1780e4fe9b1eda94dcbfe25"), "error"); // 🈶 "Home interior is not selected"
+                if (!item.forTp && item.car_x && !item.car_interrior) return player.notify(player.user.LangString("houses.1aea62924cc2439de9d8aadbfb3b8394"), "error"); // 🈶 "Garage tag is displayed, but interior is not selected"
+                if(!item.haveChest && item.haveMoneyChest) return player.notify(player.user.LangString("houses.0527634e35a81bffc2a9f41454f0d5b7"), "error"); // 🈶 "A money safe can only be added by adding a warehouse"
                 let count = 1;
                 if(item.forTp){
-                    count = await menu.input(player, player.user.LangString("houses.3f0a8c49b271dc5c9149878968007692"), 1, 2, 'int');
+                    count = await menu.input(player, player.user.LangString("houses.3f0a8c49b271dc5c9149878968007692"), 1, 2, 'int'); // 🈶 "Number of apartments"
                     if(!count || count < 0 || count > 99) return;
                 }
                 m.close();
@@ -1795,8 +1795,8 @@ export const houses = {
                     }
                 }
                 writeSpecialLog(langStringDefault("houses.d69d1f8d121f6845739ce48451779e8d", item.x, item.y, item.z), player, 0);
-                if(herr) player.notify(player.user.LangString("houses.614bd627eb0027b2f56df61b46cdb9be"), 'error')
-                else player.notify(player.user.LangString("houses.67616b8451898df3f0a99df9f83c0e00"), 'success')
+                if(herr) player.notify(player.user.LangString("houses.614bd627eb0027b2f56df61b46cdb9be"), 'error') // 🈶 "An error occurred during the operation"
+                else player.notify(player.user.LangString("houses.67616b8451898df3f0a99df9f83c0e00"), 'success') // 🈶 "Operation completed successfully"
             }
         })
 
@@ -1807,16 +1807,16 @@ export const houses = {
 export function openHouseEditAdminMenu(player: PlayerMp, house: HouseEntity) {
     const m = menu.new(player, player.user.LangString("houses.601c37c7b506c5c31659d0b52ed6e980", house.id));
 
-    m.newItem({
-        name: langStringDefault("houses.bce65189fb34671ba6d650c90ea47cde"),
+    m.newItem({ // 🈶 "Teleport to the entrance"
+        name: langStringDefault("houses.bce65189fb34671ba6d650c90ea47cde"), // 🈶 "Teleport to the entrance"
         onpress: () => {
             player.user.teleport(house.x, house.y, house.z, house.h, house.d);
         }
     });
 
-    m.newItem({
-        name: langStringDefault("houses.b1434411d42e05ad21e3bafd38e9e641"),
-        more: langStringDefault("houses.0cdcba8916e25fb7cfaefb99235cab7d"),
+    m.newItem({ // 🈶 "Move the entry tag"
+        name: langStringDefault("houses.b1434411d42e05ad21e3bafd38e9e641"), // 🈶 "Move the entry tag"
+        more: langStringDefault("houses.0cdcba8916e25fb7cfaefb99235cab7d"), // 🈶 "Moves the entry tag to the current position (does not change the dimension)"
         onpress: () => {
             house.x = player.position.x;
             house.y = player.position.y;
@@ -1828,13 +1828,13 @@ export function openHouseEditAdminMenu(player: PlayerMp, house: HouseEntity) {
             houses.clearHouseEntities(house);
             houses.loadItem(house);
 
-            player.notify(player.user.LangString("houses.ed97488fb238bad9c056ee3b801af830"), 'success');
+            player.notify(player.user.LangString("houses.ed97488fb238bad9c056ee3b801af830"), 'success'); // 🈶 "Home entry tag moved to a new position"
         }
     });
 
-    m.newItem({
-        name: langStringDefault("houses.ceac062c7f1ff0e11efa51e0f28bdbbe"),
-        more: langStringDefault("houses.d939f2fd870b1914877e4554aee235ad"),
+    m.newItem({ // 🈶 "Move the garage tag"
+        name: langStringDefault("houses.ceac062c7f1ff0e11efa51e0f28bdbbe"), // 🈶 "Move the garage tag"
+        more: langStringDefault("houses.d939f2fd870b1914877e4554aee235ad"), // 🈶 "Moves the garage tag to the current position"
         onpress: () => {
             house.car_x = player.position.x;
             house.car_y = player.position.y;
@@ -1846,14 +1846,14 @@ export function openHouseEditAdminMenu(player: PlayerMp, house: HouseEntity) {
             houses.clearHouseEntities(house);
             houses.loadItem(house);
 
-            player.notify(player.user.LangString("houses.67f7e316c4daca431dd40c070c97c3ed"), 'success');
+            player.notify(player.user.LangString("houses.67f7e316c4daca431dd40c070c97c3ed"), 'success'); // 🈶 "The garage tag was moved to a new position"
         }
     });
 
     m.open();
 }
 
-gui.chat.registerCommand('openhouseedit', (player, houseIdStr) => {
+gui.chat.registerCommand('openhouseedit', (player, houseIdStr) => { // 🈶 "No house with this ID found"
     if (!player.user.hasPermission('admin:houses:editmarks')) {
         return;
     }
@@ -1862,7 +1862,7 @@ gui.chat.registerCommand('openhouseedit', (player, houseIdStr) => {
     const house = houses.get(houseId);
 
     if (!house) {
-        return player.notify(player.user.LangString("houses.56f3ee393ff2203606e0101b38bb5b13"), 'error');
+        return player.notify(player.user.LangString("houses.56f3ee393ff2203606e0101b38bb5b13"), 'error'); // 🈶 "No house with this ID found"
     }
 
     openHouseEditAdminMenu(player, house);

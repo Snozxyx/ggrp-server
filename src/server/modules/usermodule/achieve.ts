@@ -227,7 +227,7 @@ export class UserAchiev extends UserAddonClass {
         const reward = cfg.reward
         if(reward){
             if(reward.exp) this.user.giveExp(reward.exp)
-            if(reward.money) this.user.addMoney(reward.money, true, this.user.LangString("achieve.ac9afc3d5658906e81ff3dc2cbe83e49"));
+            if(reward.money) this.user.addMoney(reward.money, true, this.user.LangString("achieve.ac9afc3d5658906e81ff3dc2cbe83e49")); // 🈶 "Achievement Award"
             if(reward.item) reward.item.map(item => this.user.giveItem(item, false))
         }
         this.setTempAchievData(key, data);
@@ -243,7 +243,7 @@ export class UserAchiev extends UserAddonClass {
         const reward = cfg.reward
         if(reward){
             if(reward.exp) this.user.giveExp(reward.exp)
-            if(reward.money) this.user.addMoney(reward.money, true, this.user.LangString("achieve.b3fef368f585dd000eca314def5a4747"));
+            if(reward.money) this.user.addMoney(reward.money, true, this.user.LangString("achieve.b3fef368f585dd000eca314def5a4747")); // 🈶 "Achievement Award"
             if(reward.item) reward.item.map(item => this.user.giveItem(item, false))
         }
         this.setCurrentAchievData(key, data);

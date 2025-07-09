@@ -39,9 +39,9 @@ class Autopilot {
 
         if (!this.point) {
             this.point = null;
-            return user.notify(LangString("index.782ff4865eb85e938556ede842337474"), "error");
+            return user.notify(LangString("index.782ff4865eb85e938556ede842337474"), "error"); // 🈶 "You must set a point on the map to activate the autopilot"
         } else {
-            user.notify(LangString("index.bea815c224d725df42633fd1861c9c34"), "info");
+            user.notify(LangString("index.bea815c224d725df42633fd1861c9c34"), "info"); // 🈶 "The route is set, let`s go"
 
             this.isActive = true;
             this.player.taskVehicleDriveToCoord(
@@ -56,7 +56,7 @@ class Autopilot {
                 30,
                 1
             );
-            this.interval = setInterval(() => {
+            this.interval = setInterval(() => { // 🈶 "Engine stopped, autopilot stopped."
                 if (!this.isActive) {
                     clearInterval(this.interval);
                     this.isActive = false;
@@ -79,7 +79,7 @@ class Autopilot {
                     this.point = null;
                     this.player.clearTasks();
                     this.player.taskVehicleTempAction(veh.handle, 27, 10000);
-                    user.notify(LangString("index.17f134ef1e9253018287d2046dedf15e"), "info");
+                    user.notify(LangString("index.17f134ef1e9253018287d2046dedf15e"), "info"); // 🈶 "Engine stopped, autopilot stopped."
                     return;
                 }
 
@@ -100,7 +100,7 @@ class Autopilot {
                     this.point = null;
                     this.player.clearTasks();
                     this.player.taskVehicleTempAction(veh.handle, 27, 10000);
-                    user.notify(LangString("index.e224e75927808af197339d5580d767b6"), "info");
+                    user.notify(LangString("index.e224e75927808af197339d5580d767b6"), "info"); // 🈶 "You have reached your destination"
                 }
             }, 300);
         }

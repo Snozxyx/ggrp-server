@@ -235,21 +235,21 @@ class ItemDraw extends Component<ItemDrawProps, ItemDrawState> {
     get drawEquipHotkeyChoice() {
         let items: JSX.Element[] = [];
         if (this.hotkeys.find(q => q === this.id)) {
-            items.push(<li key={"equip_hotkey_li_unload"} onClick={e => {
+            items.push(<li key={"equip_hotkey_li_unload"} onClick={e => { // 🈶 "Delete hotkey"
                 e.preventDefault();
                 this.choiceItem({task: "unload_hotkey", owner_id: this.hotkeySlot})
             }}>
                 <img tabIndex={-1} src={svg["use"]} width="24" height="24" alt={""}/>
-                <p tabIndex={-1} className="p-14px fw500 dark">{LangString("components.Inventory.index_new.146ee2f7858225ffc22cd671a4e35ded")} {this.hotkeySlot + 1}</p>
+                <p tabIndex={-1} className="p-14px fw500 dark">{LangString("components.Inventory.index_new.146ee2f7858225ffc22cd671a4e35ded")} {this.hotkeySlot + 1}</p> // 🈶 "Delete hotkey"
             </li>)
         } else {
             for (let id = 0; id < 5; id++) {
-                items.push(<li onClick={e => {
+                items.push(<li onClick={e => { // 🈶 "Assign to"
                     e.preventDefault();
                     this.choiceItem({task: "load_hotkey", owner_id: id})
                 }} key={`equip_hotkey_li_${id}`}>
                     <img tabIndex={-1} src={svg["keyboard"]} width="24" height="24" alt={""}/>
-                    <p tabIndex={-1} className="p-14px fw500 dark">{LangString("components.Inventory.index_new.f44822dddda3e4f024201e7101568b72")} {id + 1} {LangString("components.Inventory.index_new.790e448886c728ca3c33a6a0979dec77")}</p>
+                    <p tabIndex={-1} className="p-14px fw500 dark">{LangString("components.Inventory.index_new.f44822dddda3e4f024201e7101568b72")} {id + 1} {LangString("components.Inventory.index_new.790e448886c728ca3c33a6a0979dec77")}</p> // 🈶 "Assign to"
                 </li>)
             }
         }
@@ -273,15 +273,15 @@ class ItemDraw extends Component<ItemDrawProps, ItemDrawState> {
               <div tabIndex={-1} className="dialog_grid" />
               <img tabIndex={-1} className="dialog_ellipse" src={ellipse} />
               <div tabIndex={-1} className="dialog_box">
-                <h1>{LangString("components.Inventory.index_new.06bb7a64bbfb18bfd5d89a3bb214dec9")}</h1>
-                <p>{LangString("components.Inventory.index_new.17bda8603ae02ee2ca65f676ae3ad6cd")}</p>
+                <h1>{LangString("components.Inventory.index_new.06bb7a64bbfb18bfd5d89a3bb214dec9")}</h1> // 🈶 "Separation"
+                <p>{LangString("components.Inventory.index_new.17bda8603ae02ee2ca65f676ae3ad6cd")}</p> // 🈶 "Choose the amount you want to separate"
                 <div tabIndex={-1} className="dialog_info">
                     {this.addSlider( this.state.split, this.item.count-1 , (value:number) => { this.setState( { ...this.state, split: value })})}
                 </div>
                 <h5>{this.state.split}/{this.item.count-this.state.split}</h5>
                 <div tabIndex={-1} className="dialog_button">
-                  <div tabIndex={-1} className="dialog_key" onClick={() => this.modalResponse(0)} >{LangString("components.Inventory.index_new.44ed1f05ba67cc28636f31f40338561d")}</div>
-                  <div tabIndex={-1} className="dialog_key" onClick={() => this.modalResponse(1)} >{LangString("components.Inventory.index_new.d7e58648a9b54448d34cf9062c4a17f8")}</div>
+                  <div tabIndex={-1} className="dialog_key" onClick={() => this.modalResponse(0)} >{LangString("components.Inventory.index_new.44ed1f05ba67cc28636f31f40338561d")}</div> // 🈶 "More"
+                  <div tabIndex={-1} className="dialog_key" onClick={() => this.modalResponse(1)} >{LangString("components.Inventory.index_new.d7e58648a9b54448d34cf9062c4a17f8")}</div> // 🈶 "Cancel"
                 </div>
               </div>
             </div>
@@ -332,7 +332,7 @@ class ItemDraw extends Component<ItemDrawProps, ItemDrawState> {
                         {/*<p tabIndex={-1} className="p-12px fw500 dark-04">x{this.item.count}</p>*/}
                         <div tabIndex={-1} className="weight-backpack">
                             <img tabIndex={-1} src={svg["backpack-dark-04"]} alt={""}/>
-                            <p tabIndex={-1} className="p-12px fw500 dark-04">{(getItemWeight(this.item.item_id, this.item.count) / 1000).toFixed(3)} {LangString("components.Inventory.index_new.739004ccdc4044a3ff718ef7e040f939")}</p>
+                            <p tabIndex={-1} className="p-12px fw500 dark-04">{(getItemWeight(this.item.item_id, this.item.count) / 1000).toFixed(3)} {LangString("components.Inventory.index_new.739004ccdc4044a3ff718ef7e040f939")}</p> // 🈶 "kg"
                         </div>
                     </div>
                     {desc ? <div tabIndex={-1} className="text-wrap">
@@ -348,7 +348,7 @@ class ItemDraw extends Component<ItemDrawProps, ItemDrawState> {
                             this.transfer(OWNER_TYPES.PLAYER, CEF.id)
                         }}>
                             <img tabIndex={-1} src={svg["pat-pass"]} width="24" height="24" alt=""/>
-                            <p tabIndex={-1} className="p-14px fw500 dark">{LangString("components.Inventory.index_new.aeb02289cf740735e740b1dd611c1eac")}</p>
+                            <p tabIndex={-1} className="p-14px fw500 dark">{LangString("components.Inventory.index_new.aeb02289cf740735e740b1dd611c1eac")}</p> // 🈶 "Increase"
                         </li>
                         {this.itemCfg.canSplit && this.item.count > 1 &&
                             <li onClick={e => {
@@ -357,7 +357,7 @@ class ItemDraw extends Component<ItemDrawProps, ItemDrawState> {
                                 this.setState({ ...this.state,rightClick: false, split: 1 });
                             }}>
                                 <img tabIndex={-1} src={svg["divide"]} width="24" height="24" alt=""/>
-                                <p tabIndex={-1} className="p-14px fw500 dark">{LangString("components.Inventory.index_new.5ec3a7b7ac14fabd456a668cea53b7c6")}</p>
+                                <p tabIndex={-1} className="p-14px fw500 dark">{LangString("components.Inventory.index_new.5ec3a7b7ac14fabd456a668cea53b7c6")}</p> // 🈶 "Share"
                             </li>
                         }
                     </>
@@ -369,7 +369,7 @@ class ItemDraw extends Component<ItemDrawProps, ItemDrawState> {
                                 this.addToExchange()
                             }}>
                                 <img tabIndex={-1} src={svg["throw-away"]} width="24" height="24" alt=""/>
-                                <p tabIndex={-1} className="p-14px fw500 dark">{LangString("components.Inventory.index_new.212af58646412a0b348506bbec7630ff")}</p>
+                                <p tabIndex={-1} className="p-14px fw500 dark">{LangString("components.Inventory.index_new.212af58646412a0b348506bbec7630ff")}</p> // 🈶 "Add to exchange"
                             </li>
                         }
                         <li onClick={e => {
@@ -377,7 +377,7 @@ class ItemDraw extends Component<ItemDrawProps, ItemDrawState> {
                             this.dropItem()
                         }}>
                             <img tabIndex={-1} src={svg["throw-away"]} width="24" height="24" alt=""/>
-                            <p tabIndex={-1} className="p-14px fw500 dark">{LangString("components.Inventory.index_new.b7d400cf04e15dd3095c3f16eab2eac4")}</p>
+                            <p tabIndex={-1} className="p-14px fw500 dark">{LangString("components.Inventory.index_new.b7d400cf04e15dd3095c3f16eab2eac4")}</p> // 🈶 "Throw it away"
                         </li>
                         {this.itemCfg.type === ITEM_TYPE.BAGS && CONTAINERS_DATA.find(d => d.item_id === this.item.item_id)?.bag_sync &&
                         <li onClick={e => {
@@ -385,7 +385,7 @@ class ItemDraw extends Component<ItemDrawProps, ItemDrawState> {
                             this.selectToDisplay()
                         }}>
                             <img tabIndex={-1} src={svg["throw-away"]} width="24" height="24" alt=""/>
-                            <p tabIndex={-1} className="p-14px fw500 dark">{LangString("components.Inventory.index_new.e4ca3588a1e1ce91d7c3356b59186ede")}</p>
+                            <p tabIndex={-1} className="p-14px fw500 dark">{LangString("components.Inventory.index_new.e4ca3588a1e1ce91d7c3356b59186ede")}</p> // 🈶 "Display bag"
                         </li>
                         }
                         {canUse ? <li onClick={e => {
@@ -394,7 +394,7 @@ class ItemDraw extends Component<ItemDrawProps, ItemDrawState> {
                             this.useItem(e)
                         }}>
                             <img tabIndex={-1} src={svg["use"]} width="24" height="24" alt=""/>
-                            <p tabIndex={-1} className="p-14px fw500 dark">{this.inventory.state.weapons && this.inventory.state.weapons.id === this.id ? LangString("components.Inventory.index_new.69f00569c1ee458dc599abf492599458") : (this.itemCfg.inHand ? LangString("components.Inventory.index_new.bd02271417d0a2e9ef6b55456b148ba6") : LangString("components.Inventory.index_new.27654810e285a5caa1a68fd1a82268ec") )}</p>
+                            <p tabIndex={-1} className="p-14px fw500 dark">{this.inventory.state.weapons && this.inventory.state.weapons.id === this.id ? LangString("components.Inventory.index_new.69f00569c1ee458dc599abf492599458") : (this.itemCfg.inHand ? LangString("components.Inventory.index_new.bd02271417d0a2e9ef6b55456b148ba6") : LangString("components.Inventory.index_new.27654810e285a5caa1a68fd1a82268ec") )}</p> // 🈶 "Take off the outfit"
                         </li> : <></>}
                         {canUse && this.itemCfg.type === ITEM_TYPE.WEAPON && this.weaponCfg && this.weaponCfg.addons ? <li onClick={e => {
                             e.preventDefault();
@@ -402,7 +402,7 @@ class ItemDraw extends Component<ItemDrawProps, ItemDrawState> {
                             this.weaponMods(e)
                         }}>
                             <img tabIndex={-1} src={svg["use"]} width="24" height="24" alt=""/>
-                            <p tabIndex={-1} className="p-14px fw500 dark">{LangString("components.Inventory.index_new.9a97095deb05114a1ea65212b7e8b6c6")}</p>
+                            <p tabIndex={-1} className="p-14px fw500 dark">{LangString("components.Inventory.index_new.9a97095deb05114a1ea65212b7e8b6c6")}</p> // 🈶 "Changes"
                         </li> : <></>}
                         {this.itemCfg.canSplit && this.item.count > 1 ? <li onClick={e => {
                             e.preventDefault();
@@ -411,18 +411,18 @@ class ItemDraw extends Component<ItemDrawProps, ItemDrawState> {
 //                            this.split()
                         }}>
                             <img tabIndex={-1} src={svg["divide"]} width="24" height="24" alt=""/>
-                            <p tabIndex={-1} className="p-14px fw500 dark">{LangString("components.Inventory.index_new.aa5110ca58e58cfde6f17531f3c2520e")}</p>
+                            <p tabIndex={-1} className="p-14px fw500 dark">{LangString("components.Inventory.index_new.aa5110ca58e58cfde6f17531f3c2520e")}</p> // 🈶 "Share"
                         </li> : <></>}
 
-                        {this.blocks.filter(q => q.owner_type !== OWNER_TYPES.WORLD && !(q.owner_type === this.owner_type && q.owner_id === this.owner_id)).map(target => {
+                        {this.blocks.filter(q => q.owner_type !== OWNER_TYPES.WORLD && !(q.owner_type === this.owner_type && q.owner_id === this.owner_id)).map(target => { // 🈶 "Take"
                             return <li onClick={e => {
                                 e.preventDefault();
                                 this.transfer(target.owner_type, target.owner_id)
                             }} key={`item_choice_${target.owner_type}_${target.owner_id}`}>
                                 <img tabIndex={-1} src={svg["pat-pass"]} width="24" height="24" alt=""/>
                                 {target.owner_type === OWNER_TYPES.PLAYER && target.owner_id === CEF.id ?
-                                    <p tabIndex={-1} className="p-14px fw500 dark">{LangString("components.Inventory.index_new.9ee8953630de6633efc116035c1312e9")}</p> :
-                                    <p tabIndex={-1} className="p-14px fw500 dark">{target.owner_type === OWNER_TYPES.PLAYER ? LangString("components.Inventory.index_new.16f6057e990fff45ca656c1a86d170e3") : ([OWNER_TYPES.VEHICLE, OWNER_TYPES.VEHICLE_TEMP].includes(target.owner_type) ? LangString("components.Inventory.index_new.67d9dab0bcfaf650e33bf3d4105a2a48") : LangString("components.Inventory.index_new.9a728b834feb93a2f4e2b95379c7fa50"))} {target.name} {target.desc}</p>}
+                                    <p tabIndex={-1} className="p-14px fw500 dark">{LangString("components.Inventory.index_new.9ee8953630de6633efc116035c1312e9")}</p> : // 🈶 "Take"
+                                    <p tabIndex={-1} className="p-14px fw500 dark">{target.owner_type === OWNER_TYPES.PLAYER ? LangString("components.Inventory.index_new.16f6057e990fff45ca656c1a86d170e3") : ([OWNER_TYPES.VEHICLE, OWNER_TYPES.VEHICLE_TEMP].includes(target.owner_type) ? LangString("components.Inventory.index_new.67d9dab0bcfaf650e33bf3d4105a2a48") : LangString("components.Inventory.index_new.9a728b834feb93a2f4e2b95379c7fa50"))} {target.name} {target.desc}</p>} // 🈶 "Pass to a player"
 
                             </li>
                         })}
@@ -760,44 +760,44 @@ export class InventoryClass extends Component<{}, InventoryMainData> {
             extra: null
         }), ...generateTestInventory(system.getRandomInt(1, 2))];
 
-        myItems.filter(q => CONTAINERS_DATA.find(s => s.item_id === q[1])).map(item => {
-            data.push({
+        myItems.filter(q => CONTAINERS_DATA.find(s => s.item_id === q[1])).map(item => { // 🈶 "Dynamic inventory"
+            data.push({ // 🈶 "Dynamic inventory"
                 owner_id: item[0],
                 owner_type: CONTAINERS_DATA.find(s => s.item_id === item[1]).owner_type,
                 items: myItems,
                 weight_max: 80000,
-                name: LangString("components.Inventory.index_new.c3a41681bc690c0555cb5bfdb4512b63"),
+                name: LangString("components.Inventory.index_new.c3a41681bc690c0555cb5bfdb4512b63"), // 🈶 "Dynamic inventory"
                 desc: `#${item[0]}`
             })
         })
 
-        data.push({
+        data.push({ // 🈶 "My inventory"
             owner_id: CEF.id,
             owner_type: OWNER_TYPES.PLAYER,
             items: myItems,
             // items: [],
             weight_max: 80000,
-            name: LangString("components.Inventory.index_new.6e8a49635a29e0beb37948749b4b9468"),
+            name: LangString("components.Inventory.index_new.6e8a49635a29e0beb37948749b4b9468"), // 🈶 "My inventory"
             desc: ""
         })
-        data.push({
+        data.push({ // 🈶 "Objects on the floor"
             owner_id: 0,
             owner_type: OWNER_TYPES.WORLD,
             items: generateTestInventory(system.getRandomInt(10, 30)),
             // items: [],
             weight_max: 80000,
-            name: LangString("components.Inventory.index_new.a17c93a09e8ecb30a12db5c660d64505"),
+            name: LangString("components.Inventory.index_new.a17c93a09e8ecb30a12db5c660d64505"), // 🈶 "Objects on the floor"
             desc: ""
         })
         for (let q = 0; q < count; q++) {
             const id = system.getRandomInt(1000, 10000);
             const items = generateTestInventory(system.getRandomInt(20, 30));
-            data.push({
+            data.push({ // 🈶 "Player equipment"
                 owner_id: id,
                 owner_type: OWNER_TYPES.PLAYER,
                 items,
                 weight_max: 80000,
-                name: LangString("components.Inventory.index_new.04a41ce64245440ca4a27902591192a5"),
+                name: LangString("components.Inventory.index_new.04a41ce64245440ca4a27902591192a5"), // 🈶 "Player equipment"
                 desc: `#${id}`
             })
         }
@@ -810,7 +810,7 @@ export class InventoryClass extends Component<{}, InventoryMainData> {
                 hotkeys.push(item[0]);
             }
         }
-        this.setState({
+        this.setState({ // 🈶 "My"
             blocks: data, hotkeys, weapons: {
                 item_id: 500,
                 id: 120,
@@ -820,13 +820,13 @@ export class InventoryClass extends Component<{}, InventoryMainData> {
             },
             exchangeData: {
                 myData: {
-                    playerName: LangString("components.Inventory.index_new.db96a89ab78c225f6a13a8c01d89019c"),
+                    playerName: LangString("components.Inventory.index_new.db96a89ab78c225f6a13a8c01d89019c"), // 🈶 "My"
                     money: 0,
                     items: generateTestInventory(system.getRandomInt(1, 5)),
                     readyStatus: ExchangeReadyStatus.NOT_READY
                 },
                 targetData: {
-                    playerName: LangString("components.Inventory.index_new.04d979cd9cba56894a47adcece670160"),
+                    playerName: LangString("components.Inventory.index_new.04d979cd9cba56894a47adcece670160"), // 🈶 "Player"
                     money: 0,
                     items: generateTestInventory(system.getRandomInt(6, 8)),
                     readyStatus: ExchangeReadyStatus.NOT_READY
@@ -951,8 +951,8 @@ export class InventoryClass extends Component<{}, InventoryMainData> {
                 <div tabIndex={-1} className="absence-wrap">
                     <img tabIndex={-1} src={svg["hands-around"]} width="24" height="24" alt=""/>
                     <div tabIndex={-1} className="text-wrap">
-                        <p tabIndex={-1} className="p-16px fw700 ls-01 upper">{LangString("components.Inventory.index_new.9f88766045c0fa29cbf0fc7bf9d6b3ca")}</p>
-                        <p tabIndex={-1} className="p-16px fw500 ls-01 upper fff-06">{LangString("components.Inventory.index_new.993ce0f3a289928a77792994f86184e9")}</p>
+                        <p tabIndex={-1} className="p-16px fw700 ls-01 upper">{LangString("components.Inventory.index_new.9f88766045c0fa29cbf0fc7bf9d6b3ca")}</p> // 🈶 "Objects around you"
+                        <p tabIndex={-1} className="p-16px fw500 ls-01 upper fff-06">{LangString("components.Inventory.index_new.993ce0f3a289928a77792994f86184e9")}</p> // 🈶 "Radius 5 meters"
                     </div>
                 </div>
             </div>
@@ -970,10 +970,10 @@ export class InventoryClass extends Component<{}, InventoryMainData> {
             <div tabIndex={-1} className="topline-storage">
                 {owner_type === OWNER_TYPES.WORLD ? <>
                     <div tabIndex={-1} className="leftside">
-                        <p tabIndex={-1} className="p-16px w700 ls-01 upper">{LangString("components.Inventory.index_new.e4f0da67b26cf896a55eccdae9c24a92")}</p>
+                        <p tabIndex={-1} className="p-16px w700 ls-01 upper">{LangString("components.Inventory.index_new.e4f0da67b26cf896a55eccdae9c24a92")}</p> // 🈶 "Objects around you"
                     </div>
                     <div tabIndex={-1} className="rightside">
-                        <p tabIndex={-1} className="p p-16px fw500 ls-01 upper fff-06">{LangString("components.Inventory.index_new.ef38cc64b1f0a284ef6c270ac4b14883")}</p>
+                        <p tabIndex={-1} className="p p-16px fw500 ls-01 upper fff-06">{LangString("components.Inventory.index_new.ef38cc64b1f0a284ef6c270ac4b14883")}</p> // 🈶 "Radius 5 meters"
                     </div>
                 </> : (draggable ? <>
                     <div tabIndex={-1} className="leftside-row">
@@ -981,8 +981,8 @@ export class InventoryClass extends Component<{}, InventoryMainData> {
                         <p tabIndex={-1} className="p-16px fw500 ls-01 upper fff-06">{desc}</p>
                     </div>
                     <div tabIndex={-1} className="rightside-row">
-                        <p tabIndex={-1} className="p-16px fw700 ls-01 upper fff-04">{(weight / 1000).toFixed(1)} {LangString("components.Inventory.index_new.ea85cae3c0a45dc59be59b42996e2fd7")}</p>
-                        <p tabIndex={-1} className="p-16px fw500 ls-01 upper fff-02">{LangString("components.Inventory.index_new.70b61f77642e65ec2fde0af890806425")} {(max_weight / 1000).toFixed(1)} {LangString("components.Inventory.index_new.b7e16ed3be699c40c70ed073b240141a")} <span tabIndex={-1} onClick={e => {
+                        <p tabIndex={-1} className="p-16px fw700 ls-01 upper fff-04">{(weight / 1000).toFixed(1)} {LangString("components.Inventory.index_new.ea85cae3c0a45dc59be59b42996e2fd7")}</p> // 🈶 "kg"
+                        <p tabIndex={-1} className="p-16px fw500 ls-01 upper fff-02">{LangString("components.Inventory.index_new.70b61f77642e65ec2fde0af890806425")} {(max_weight / 1000).toFixed(1)} {LangString("components.Inventory.index_new.b7e16ed3be699c40c70ed073b240141a")} <span tabIndex={-1} onClick={e => { // 🈶 "of"
                             e.preventDefault();
                             const blocks = [...this.state.blocks];
                             const index = blocks.findIndex(q => q.owner_type === owner_type && q.owner_id === owner_id);
@@ -990,7 +990,7 @@ export class InventoryClass extends Component<{}, InventoryMainData> {
                                 blocks[index].show = false;
                                 this.setState({blocks})
                             }
-                        }}>{LangString("components.Inventory.index_new.8b497e5138390c78f7d1f1c3b714db1c")}</span></p>
+                        }}>{LangString("components.Inventory.index_new.8b497e5138390c78f7d1f1c3b714db1c")}</span></p> // 🈶 "[X]"
                     </div>
                 </> : <>
                     <div tabIndex={-1} className="leftside">
@@ -999,8 +999,8 @@ export class InventoryClass extends Component<{}, InventoryMainData> {
                     </div>
                     <div tabIndex={-1} className="mini-backpack-level">
                         <div tabIndex={-1} className="text-wrap">
-                            <p tabIndex={-1} className="p-16px fw700 ls-01 upper fff-04">{(weight / 1000).toFixed(1)} {LangString("components.Inventory.index_new.fe9c1c5d72f86f648be3d84898805f36")}</p>
-                            <p tabIndex={-1} className="p-16px fw500 ls-01 upper fff-02">{LangString("components.Inventory.index_new.3746796b6f79fade0234a98b9a49d51e")} {(max_weight / 1000).toFixed(1)} {LangString("components.Inventory.index_new.47c544da3cb755fb0419effe55810290")}</p>
+                            <p tabIndex={-1} className="p-16px fw700 ls-01 upper fff-04">{(weight / 1000).toFixed(1)} {LangString("components.Inventory.index_new.fe9c1c5d72f86f648be3d84898805f36")}</p> // 🈶 "kg"
+                            <p tabIndex={-1} className="p-16px fw500 ls-01 upper fff-02">{LangString("components.Inventory.index_new.3746796b6f79fade0234a98b9a49d51e")} {(max_weight / 1000).toFixed(1)} {LangString("components.Inventory.index_new.47c544da3cb755fb0419effe55810290")}</p> // 🈶 "of"
                         </div>
                         <div tabIndex={-1} className="miniLevelBackpack br4">
                             <span tabIndex={-1} style={{height: `${Math.min(100, (weight / max_weight) * 100)}%`}} className="br4"/>
@@ -1111,11 +1111,11 @@ export class InventoryClass extends Component<{}, InventoryMainData> {
                         <div tabIndex={-1} className="help-buttons-wrapper" style={{ display: help_offst !== -1 ? "flex":"none", right: `${help_offst}px` }}>
                         <div tabIndex={-1} className="help-item">
                             <img tabIndex={-1} src={svg["mouse-LKM"]} alt=""/>
-                            <p><span tabIndex={-1}>{LangString("components.Inventory.index_new.53bbc1e3f3e4b5d8e04d89427edb43d8")}</span>{LangString("components.Inventory.index_new.fe595d9f4c24cd34d3bcd0dbc80f1f35")}</p>
+                            <p><span tabIndex={-1}>{LangString("components.Inventory.index_new.53bbc1e3f3e4b5d8e04d89427edb43d8")}</span>{LangString("components.Inventory.index_new.fe595d9f4c24cd34d3bcd0dbc80f1f35")}</p> // 🈶 "Left mouse button"
                         </div>
                         <div tabIndex={-1} className="help-item">
                             <img tabIndex={-1} src={svg["mouse-RKM"]} alt=""/>
-                            <p><span tabIndex={-1}>{LangString("components.Inventory.index_new.a027068fc194c95af916a047f8b3ea9c")}</span>{LangString("components.Inventory.index_new.5a17acbfd722a20fb850553e8e500c17")}</p>
+                            <p><span tabIndex={-1}>{LangString("components.Inventory.index_new.a027068fc194c95af916a047f8b3ea9c")}</span>{LangString("components.Inventory.index_new.5a17acbfd722a20fb850553e8e500c17")}</p> // 🈶 "Right mouse button"
                         </div>
                     </div>
 
@@ -1145,25 +1145,25 @@ export class InventoryClass extends Component<{}, InventoryMainData> {
                                         CustomEvent.triggerServer("inventory::exchange::confirm")
                                     }}>
                                         <img tabIndex={-1} src={svg[this.getExchangeReadyButtonImg()]} alt=""/>
-                                        <span tabIndex={-1}>{LangString("components.Inventory.index_new.04830e00e9df53475543f8e67c46227e")}</span>
-                                        <p>{LangString("components.Inventory.index_new.6167e544fcb14f385a8d87c6a206e0d8")}</p>
+                                        <span tabIndex={-1}>{LangString("components.Inventory.index_new.04830e00e9df53475543f8e67c46227e")}</span> // 🈶 "Confirm exchange"
+                                        <p>{LangString("components.Inventory.index_new.6167e544fcb14f385a8d87c6a206e0d8")}</p> // 🈶 "It is done"
                                     </div>
 
                                     <div tabIndex={-1} className="exchange-left-buttons__cancel" onClick={() => {
                                         CustomEvent.triggerServer("inventory::exchange::decline")
                                     }}>
                                         <img tabIndex={-1} src={svg["close"]} alt=""/>
-                                        {LangString("components.Inventory.index_new.867d30652be8c8ebd194f6059f892ffe")}
+                                        {LangString("components.Inventory.index_new.867d30652be8c8ebd194f6059f892ffe")} // 🈶 "Trash"
                                     </div>
 
                                 </div>
 
                                 <div tabIndex={-1} className="exchange-left__h1">
-                                    {LangString("components.Inventory.index_new.5a0a55272c4f5ad3818c99a405adbf08")} {this.state.exchangeData.targetData.playerName}
+                                    {LangString("components.Inventory.index_new.5a0a55272c4f5ad3818c99a405adbf08")} {this.state.exchangeData.targetData.playerName} // 🈶 "Exchange with"
                                 </div>
 
                                 <div tabIndex={-1} className="exchange-left__title">
-                                    {LangString("components.Inventory.index_new.a38ec6e09f5d5c0b25aa191df8557572")}
+                                    {LangString("components.Inventory.index_new.a38ec6e09f5d5c0b25aa191df8557572")} // 🈶 "You give"
                                 </div>
 
                                 <div tabIndex={-1} className="exchange-left-slots">
@@ -1174,14 +1174,14 @@ export class InventoryClass extends Component<{}, InventoryMainData> {
                                 <div tabIndex={-1} className="exchange-left-input">
                                     <img tabIndex={-1} src={svg["coin"]} alt=""/>
                                     <input type="number"
-                                           placeholder={LangString("components.Inventory.index_new.f00e2213aeea24e0046f02ed6d211447")}
+                                           placeholder={LangString("components.Inventory.index_new.f00e2213aeea24e0046f02ed6d211447")} // 🈶 "Enter the amount"
                                            disabled={this.state.exchangeData.myData.readyStatus !== ExchangeReadyStatus.NOT_READY}
                                            onChange={(event) => this.handleExchangeInput(event.currentTarget.value)}
                                            value={this.state.exchangeData.myData.money} />
                                 </div>
 
                                 <div tabIndex={-1} className="exchange-left__title">
-                                    {LangString("components.Inventory.index_new.4a76ac40caa640296e2f4c0825ec9475")}
+                                    {LangString("components.Inventory.index_new.4a76ac40caa640296e2f4c0825ec9475")} // 🈶 "You get"
                                 </div>
 
                                 <div tabIndex={-1} className="exchange-left-slots">
@@ -1214,7 +1214,7 @@ export class InventoryClass extends Component<{}, InventoryMainData> {
 
                         <div tabIndex={-1} className="inventory-wrapper">
                             <div tabIndex={-1} className="storage-wrap br4">
-                                <p tabIndex={-1} className="db p-16px fw500 ls-01 upper fff-06 tc">{LangString("components.Inventory.index_new.070d556ae17d41287e5edce419765ef3")}</p>
+                                <p tabIndex={-1} className="db p-16px fw500 ls-01 upper fff-06 tc">{LangString("components.Inventory.index_new.070d556ae17d41287e5edce419765ef3")}</p> // 🈶 "Your inventory"
                                 {this.drawInventoryContainerItems(OWNER_TYPES.PLAYER, CEF.id, this.myInventory.items, 5, false)}
                             </div>
 
@@ -1229,7 +1229,7 @@ export class InventoryClass extends Component<{}, InventoryMainData> {
 
                             {this.state.hotkeys ? <>
                                 <div tabIndex={-1} className="storage-wrap inventory-quick-access br4">
-                                    <p tabIndex={-1} className="db p-16px fw500 ls-01 upper fff-06 tc">{LangString("components.Inventory.index_new.7290acef17885159c0ec40d969dc983c")}</p>
+                                    <p tabIndex={-1} className="db p-16px fw500 ls-01 upper fff-06 tc">{LangString("components.Inventory.index_new.7290acef17885159c0ec40d969dc983c")}</p> // 🈶 "Quick access"
                                     <div tabIndex={-1} className="inventory-item-main-grid fr5 h80">
                                         {this.state.hotkeys.map((id, slot) => {
                                             if (!id) return this.drawEmptyItem(`hotkey_${slot}`, slot)
@@ -1267,7 +1267,7 @@ export class InventoryClass extends Component<{}, InventoryMainData> {
                             </div>
                             <div tabIndex={-1} className="num-capacity">
                                 <p tabIndex={-1} className="p-18px fw700 fff-04 ls-01 upper">{(this.myInventory.weight / 1000).toFixed(2)}</p>
-                                <p tabIndex={-1} className="p-18px fw700 fff-04 ls-01 upper">{(this.myInventory.weight_max / 1000).toFixed(0)} {LangString("components.Inventory.index_new.c467638bf901fee10111f9146832a353")}</p>
+                                <p tabIndex={-1} className="p-18px fw700 fff-04 ls-01 upper">{(this.myInventory.weight_max / 1000).toFixed(0)} {LangString("components.Inventory.index_new.c467638bf901fee10111f9146832a353")}</p> // 🈶 "kg"
                             </div>
                             <div tabIndex={-1} className="icon-backpack">
                                 <img tabIndex={-1} src={svg["backpack"]} width="24" height="24" alt=""/>

@@ -82,33 +82,33 @@ CustomEvent.registerCef("rentCar:rent", (player, shopId: number, modelName: stri
     })
 })
 
-CustomEvent.registerClient("autosalon:buyCar", async (player, itemId: number, shopId: number, primary: { r: number, g: number, b: number }, secondary: { r: number, g: number, b: number}, isFamilyMoney:boolean) => {
+CustomEvent.registerClient("autosalon:buyCar", async (player, itemId: number, shopId: number, primary: { r: number, g: number, b: number }, secondary: { r: number, g: number, b: number}, isFamilyMoney:boolean) => { // 🈶 "You can`t buy anything as long as you have the vehicle in the parking lot"
     if (!player.user) return;
     const user = player.user;
     let shop = business.get(shopId);
     if (!shop) return;
     if (shop.type !== BUSINESS_TYPE.VEHICLE_SHOP) return;
-    if(user.myVehicles.find(veh => veh.onParkingFine)) return player.notify(player.user.LangString("autosalon.f2297924e94b2f07019aae5d6e6c3de1"), "error");
+    if(user.myVehicles.find(veh => veh.onParkingFine)) return player.notify(player.user.LangString("autosalon.f2297924e94b2f07019aae5d6e6c3de1"), "error"); // 🈶 "You can`t buy anything as long as you have the vehicle in the parking lot"
     const conf = shop.catalog.find(q => q.item == itemId);
-    if (!conf || !conf.price) return player.notify(player.user.LangString("autosalon.0a3974e6e1c234fb29c28e1717f6eaac"), "error");
-    if (!conf.count) return player.notify(player.user.LangString("autosalon.7c5d22c7efb06241777bbc262010c1f4"), "error");
+    if (!conf || !conf.price) return player.notify(player.user.LangString("autosalon.0a3974e6e1c234fb29c28e1717f6eaac"), "error"); // 🈶 "This vehicle is no longer for sale"
+    if (!conf.count) return player.notify(player.user.LangString("autosalon.7c5d22c7efb06241777bbc262010c1f4"), "error"); // 🈶 "The vehicle is no longer in stock"
     // const pos = user.getFreeVehicleSlot()
     // if(!pos) return player.notify("Для покупки транспорта необходим собственный дом с свободным местом в гараже, либо свободное парковочное место", "error");
     const vehConf = getVehicleConfigById(itemId);
     if(!vehConf) return;
     if (vehConf.license && !user.haveActiveLicense(vehConf.license)) return player.notify(player.user.LangString("autosalon.9167a8c164647a1171f4e7a6f8dc50c5", vehConf.name, LicenseName[vehConf.license]), "error");
     if(isFamilyMoney){
-        if(!user.family || !user.family.canBuyMoreCar) return player.notify(player.user.LangString("autosalon.d4a8328814a75398bfd84f4e341008cb"), "error");
+        if(!user.family || !user.family.canBuyMoreCar) return player.notify(player.user.LangString("autosalon.d4a8328814a75398bfd84f4e341008cb"), "error"); // 🈶 "Your family has reached the limit for the number of vehicles you can buy."
     } else {
         if (user.myVehicles.length >= user.current_vehicle_limit) return player.notify(player.user.LangString("autosalon.033945b681cbe900d156b59a739939d8", user.current_vehicle_limit), "error");
     }
     const air = vehConf.fuel_type === VEHICLE_FUEL_TYPE.AIR;
     if(air && isFamilyMoney){
         const airVeh = Vehicle.getFamilyVehicles(user.familyId).filter(q => q.avia);
-        if(airVeh.length > 0) return player.notify(player.user.LangString("autosalon.0c36c5149c6c171ebb02178044e0abd8"), "error");
+        if(airVeh.length > 0) return player.notify(player.user.LangString("autosalon.0c36c5149c6c171ebb02178044e0abd8"), "error"); // 🈶 "Your family has a helicopter"
     }
     let place = await Vehicle.selectParkPlace(player, air, isFamilyMoney);
-    if(!place) return player.notify(player.user.LangString("autosalon.d735cfd881a2429644b823312eaabcfd"), "error");
+    if(!place) return player.notify(player.user.LangString("autosalon.d735cfd881a2429644b823312eaabcfd"), "error"); // 🈶 "When buying the vehicle, you must specify the parking lot where the vehicle should be parked"
     const getParkPos = () => {
         if (place.type === "house") {
             return houses.getFreeVehicleSlot(place.id, vehConf.fuel_type === VEHICLE_FUEL_TYPE.AIR)
@@ -122,15 +122,15 @@ CustomEvent.registerClient("autosalon:buyCar", async (player, itemId: number, sh
         saveEntity(shop);
         const pos = getParkPos();
         const {x,y,z,d,h} = pos ? pos : {x: 0, y: 0, z: 0, d: Vehicle.fineDimension, h: 0}
-        Vehicle.createNewDatabaseVehicle(player, itemId, primary, secondary, new mp.Vector3(x, y, z), h, d, conf.price, shop.donate, isFamilyMoney).then(async veh => {
+        Vehicle.createNewDatabaseVehicle(player, itemId, primary, secondary, new mp.Vector3(x, y, z), h, d, conf.price, shop.donate, isFamilyMoney).then(async veh => { // 🈶 "Pay parking"
             let points = shop.positions.filter((_, index) => index >= 3);
             let nearestvehs = Vehicle.toArray().filter(veh => veh.dimension == 0 && system.isPointInPoints(veh.position, points, 10)).map(veh => veh.position);
             let freePoint = points.find(point => !system.isPointInPoints(point, nearestvehs, 3))
             if (!freePoint) freePoint = Vehicle.findFreeParkingZone(new mp.Vector3(points[0].x, points[0].y, points[0].z), 200)
             if (pos && place.type === "parking"){
-                if (!user.tryRemoveBankMoney(PARKING_START_COST, true, user.LangString("autosalon.ea0fde185b782a43107bff3388945f85"), user.LangString("autosalon.d0eaee300263be9735b8e7cbc1dce90e", place.id)) && !user.removeMoney(PARKING_START_COST, true, user.LangString("autosalon.ea0fde185b782a43107bff3388945f85"))){
+                if (!user.tryRemoveBankMoney(PARKING_START_COST, true, user.LangString("autosalon.ea0fde185b782a43107bff3388945f85"), user.LangString("autosalon.d0eaee300263be9735b8e7cbc1dce90e", place.id)) && !user.removeMoney(PARKING_START_COST, true, user.LangString("autosalon.ea0fde185b782a43107bff3388945f85"))){ // 🈶 "Pay parking"
                     veh.moveToParkingFine(0);
-                    player.notify(player.user.LangString("autosalon.151d652849bef6d67f77c5a220f4833e"), "error", null, 15000)
+                    player.notify(player.user.LangString("autosalon.151d652849bef6d67f77c5a220f4833e"), "error", null, 15000) // 🈶 "Since you are unable to pay the parking fee, we have to send the vehicle to the impound lot. You can pick it up there once you are able to pay the original parking fee."
                     return;
                 }
             }
@@ -139,12 +139,12 @@ CustomEvent.registerClient("autosalon:buyCar", async (player, itemId: number, sh
             if (freePoint){
                 Vehicle.teleport(veh.vehicle, new mp.Vector3(freePoint.x, freePoint.y, freePoint.z), freePoint.h, 0);
                 veh.vehicle.usedAfterRespawn = true;
-                player.notify(player.user.LangString("autosalon.cc748835943da23c81b0a95168994851"), "success", player.user.LangString("autosalon.052306732e8888c2fff54e10cee3c5df"));
-                if (system.distanceToPos(shop.positions[0], freePoint) > 20) user.setWaypoint(freePoint.x, freePoint.y, freePoint.z, user.LangString("autosalon.0aa6d528ad59700a75c06a42e664a17b"), true), player.notify(player.user.LangString("autosalon.f9c55000b3b15566e2914fbad35fdb59"))
+                player.notify(player.user.LangString("autosalon.cc748835943da23c81b0a95168994851"), "success", player.user.LangString("autosalon.052306732e8888c2fff54e10cee3c5df")); // 🈶 "The transport was successfully purchased and is waiting for you in the nearest parking garage"
+                if (system.distanceToPos(shop.positions[0], freePoint) > 20) user.setWaypoint(freePoint.x, freePoint.y, freePoint.z, user.LangString("autosalon.0aa6d528ad59700a75c06a42e664a17b"), true), player.notify(player.user.LangString("autosalon.f9c55000b3b15566e2914fbad35fdb59")) // 🈶 "New vehicle"
             } else {
-                player.notify(player.user.LangString("autosalon.887fd46508bb39accb038ade1f1a8ecc"), "success", player.user.LangString("autosalon.b9c9ce56b7e07b4e8c024558f3373abb"));
+                player.notify(player.user.LangString("autosalon.887fd46508bb39accb038ade1f1a8ecc"), "success", player.user.LangString("autosalon.b9c9ce56b7e07b4e8c024558f3373abb")); // 🈶 "The vehicle was successfully purchased. Unfortunately, all parking spots are occupied and we delivered your vehicle to a parking lot."
             }
-            player.notify(player.user.LangString("autosalon.e852981b05333bff3b1e040923404a55"), "info", player.user.LangString("autosalon.2655998c86496bc0e1991df0fc5db051"));
+            player.notify(player.user.LangString("autosalon.e852981b05333bff3b1e040923404a55"), "info", player.user.LangString("autosalon.2655998c86496bc0e1991df0fc5db051")); // 🈶 "Don`t forget to register your vehicle with a license plate. Without registration, you can only drive around the city for a limited time"
         });
     }
     if(isFamilyMoney){
@@ -152,23 +152,23 @@ CustomEvent.registerClient("autosalon:buyCar", async (player, itemId: number, sh
         if(!family) return;
         if(!family.isCan(user.familyRank, "buyCar")) return;
         if(shop.donate){
-            if(family.donate < conf.price) return player.notify(player.user.LangString("autosalon.1bb9748c3c4667ab5f2b5a52830568b4"), "error");
+            if(family.donate < conf.price) return player.notify(player.user.LangString("autosalon.1bb9748c3c4667ab5f2b5a52830568b4"), "error"); // 🈶 "Your family doesn`t have enough money"
             family.removeDonateMoney(conf.price, player,player.user.LangString("autosalon.c14c517e81bf3c2e195621e0635729bc", vehConf.name))
         } else {
-            if(family.money < conf.price) return player.notify(player.user.LangString("autosalon.9898bd5b8f3b5310affc6b3bfcfa4206"), "error");
+            if(family.money < conf.price) return player.notify(player.user.LangString("autosalon.9898bd5b8f3b5310affc6b3bfcfa4206"), "error"); // 🈶 "Your family doesn`t have enough money"
             family.removeMoney(conf.price, player,player.user.LangString("autosalon.e07716f507d6d16ea4040308490a1168", vehConf.name))
         }
         success();
         writeClientRatingLog(player, shopId, conf.price, vehConf.name, 1);
     } else {
-        user.tryPayment(conf.price, shop.donate ? "donate" : "all", () => {
+        user.tryPayment(conf.price, shop.donate ? "donate" : "all", () => { // 🈶 "This vehicle is no longer for sale"
             const conf = shop.catalog.find(q => q.item == itemId);
             if (!conf || !conf.price){
-                player.notify(player.user.LangString("autosalon.f6eadd29294c5b480da6b5cf4e1c7be0"), "error");
+                player.notify(player.user.LangString("autosalon.f6eadd29294c5b480da6b5cf4e1c7be0"), "error"); // 🈶 "This vehicle is no longer for sale"
                 return false
             }
             if (!conf.count){
-                player.notify(player.user.LangString("autosalon.02d9e2557202646cc77777074d4b72d0"), "error");
+                player.notify(player.user.LangString("autosalon.02d9e2557202646cc77777074d4b72d0"), "error"); // 🈶 "The vehicle is no longer in stock"
                 return false
             }
             return !!getParkPos()
@@ -189,8 +189,8 @@ export const autosalonMenu = (player: PlayerMp, item: BusinessEntity) => {
     let sprite = "";
 
 
-    m.newItem({
-        name: langStringDefault("autosalon.3a843a15ca238162af91c9f6d8ccea08"),
+    m.newItem({ // 🈶 "Product catalog"
+        name: langStringDefault("autosalon.3a843a15ca238162af91c9f6d8ccea08"), // 🈶 "Product catalog"
         onpress: () => {
             m.close();
             openShop(player, item)
@@ -200,8 +200,8 @@ export const autosalonMenu = (player: PlayerMp, item: BusinessEntity) => {
     createBizMenuBizWarItem(user, m, item);
     
     if (user.isAdminNow(6) || item.userId === user.id) {
-        m.newItem({
-            name: langStringDefault("autosalon.780aad9dd5b2c6052010ca1cffe0273b"),
+        m.newItem({ // 🈶 "~b~Business Management"
+            name: langStringDefault("autosalon.780aad9dd5b2c6052010ca1cffe0273b"), // 🈶 "~b~Business Management"
             onpress: () => {
                 businessCatalogMenu(player, item, () => {
                     autosalonMenu(player, item)

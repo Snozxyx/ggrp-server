@@ -39,7 +39,7 @@ import HudGunGameStore from "../../stores/HudGunGame"
 
             <div className="hudGunGame-block hudGunGame-block__bottom">
                 <div className="hudGunGame-block__left">
-                    {LangString("components.HudBlock.hudGunGame.0ff92bb90c774ee0514642081ade6bd1")}
+                    {LangString("components.HudBlock.hudGunGame.0ff92bb90c774ee0514642081ade6bd1")} // 🈶 "Your statistics"
                 </div>
                 <div className="hudGunGame-block__right">
                     {this.store.myKills}

@@ -15,7 +15,7 @@ LICENCE_CENTER_LIST.map(item => {
 const checkSize = 5;
 
 
-CustomEvent.registerServer("autoschool:practice", async (exam: number, lic: number, vehicleid: number) => {
+CustomEvent.registerServer("autoschool:practice", async (exam: number, lic: number, vehicleid: number) => { // 🈶 "Go back to the vehicle learning hall"
 
     const resolve = (status: boolean) => {
         CustomEvent.triggerServer("autoschool:practice:result", status);
@@ -35,7 +35,7 @@ CustomEvent.registerServer("autoschool:practice", async (exam: number, lic: numb
     let checkBlipFinish = 4;
     user.notify("Mit der Ausführung fortfahren");
     let mapTimeBar:TextTimerBar;
-    let interval = setInterval(() => {
+    let interval = setInterval(() => { // 🈶 "Go back to the vehicle learning hall"
         if (end) {
             cdexitVeh = 30
             clearInterval(interval)
@@ -49,7 +49,7 @@ CustomEvent.registerServer("autoschool:practice", async (exam: number, lic: numb
                 mapTimeBar.hidden = false;
                 mapTimeBar.text = system.secondsToString((cdexitVeh + 1))
             } else {
-                mapTimeBar = new TextTimerBar(LangString("license.e8f7b55c334a2a6169a1a76e07186330"), system.secondsToString((cdexitVeh + 1)));
+                mapTimeBar = new TextTimerBar(LangString("license.e8f7b55c334a2a6169a1a76e07186330"), system.secondsToString((cdexitVeh + 1))); // 🈶 "Go back to the vehicle learning hall"
             }
             if (cdexitVeh == 0) {
                 resolve(false)
@@ -85,8 +85,8 @@ CustomEvent.registerServer("autoschool:practice", async (exam: number, lic: numb
             visible: true,
             dimension: player.dimension
         });
-        blip = mp.blips.new((currentCheckID == (checkpoints.length - 1)) ? 611 : 1, new mp.Vector3(checkdata.x, checkdata.y, checkdata.z), {
-            name: (!checkdataNext) ? LangString("license.46b711ea3916ac5d56d114762617de1f") : LangString("license.2176f425e7b407475ceeeca368a670fd"),
+        blip = mp.blips.new((currentCheckID == (checkpoints.length - 1)) ? 611 : 1, new mp.Vector3(checkdata.x, checkdata.y, checkdata.z), { // 🈶 "Endpoint"
+            name: (!checkdataNext) ? LangString("license.46b711ea3916ac5d56d114762617de1f") : LangString("license.2176f425e7b407475ceeeca368a670fd"), // 🈶 "Endpoint"
             color: 5,
             shortRange: false,
             dimension: player.dimension
@@ -142,7 +142,7 @@ const shootTargets = ["gr_prop_gr_target_05b", "gr_prop_gr_target_02b"];
 
 let CheckpointBar: CheckpointTimerBar;
 let checkPointCnt = 0;
-CustomEvent.registerServer("license:gun", async (examindex: number, licindex: number, weapon: string) => {
+CustomEvent.registerServer("license:gun", async (examindex: number, licindex: number, weapon: string) => { // 🈶 "Goal"
     clearObjects();
     await system.sleep(1000);
     const cfg = LICENCE_CENTER_LIST[examindex];
@@ -156,15 +156,15 @@ CustomEvent.registerServer("license:gun", async (examindex: number, licindex: nu
     mp.game.cam.setGameplayCamRelativeHeading(0);
     let timer = parseInt(`${licenseShootTimer}`);
     user.notify(LangString("license.9a037ba9c1af3eef45b01b4803d96999", timer), "success", "DIA_TARGET", 5000)
-    points.map(item => {
+    points.map(item => { // 🈶 "Goal"
         const pos = new mp.Vector3(item.x, item.y, item.z)
-        setTimeout(() => {
+        setTimeout(() => { // 🈶 "Goal"
             const obj = mp.objects.new(mp.game.joaat(system.randomArrayElement(shootTargets)), pos, {
                 dimension: player.dimension,
                 rotation: new mp.Vector3(0,0,item.h)
             });
-            setTimeout(() => {
-                objectsShoot.push([obj, system.createBlip(119, 1, pos, LangString("license.068e9bdc053b7ef97b051430b0536093"), player.dimension, false), obj.handle]);
+            setTimeout(() => { // 🈶 "Goal"
+                objectsShoot.push([obj, system.createBlip(119, 1, pos, LangString("license.068e9bdc053b7ef97b051430b0536093"), player.dimension, false), obj.handle]); // 🈶 "Goal"
             }, 100)
         }, 10)
 
@@ -173,8 +173,8 @@ CustomEvent.registerServer("license:gun", async (examindex: number, licindex: nu
     let end = false;
     mp.game.invoke("0x3EDCB0505123623B", player.handle, true, mp.game.joaat(weapon))
     player.freezePosition(false);
-    const mapTimeBar = new TextTimerBar(LangString("license.a16f3c9f72f9fdc17333e6e70bbb71c3"), system.secondsToString(timer));
-    CheckpointBar = new CheckpointTimerBar(LangString("license.97c78913ca745906494d38951bbc2863"), points.length);
+    const mapTimeBar = new TextTimerBar(LangString("license.a16f3c9f72f9fdc17333e6e70bbb71c3"), system.secondsToString(timer)); // 🈶 "Target shooting"
+    CheckpointBar = new CheckpointTimerBar(LangString("license.97c78913ca745906494d38951bbc2863"), points.length); // 🈶 "Targets"
     checkPointCnt = 0;
     while(!end){
         if (timer <= 0 || objectsShoot.length === 0) end = true;

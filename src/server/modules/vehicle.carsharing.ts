@@ -10,12 +10,12 @@ import { langStringDefault } from '../../shared/lang'
 
 class CarSharingManager {
     public init(): void {
-        colshapes.new(new mp.Vector3(CAR_SHARING_POS.x, CAR_SHARING_POS.y, CAR_SHARING_POS.z), player => player.user.LangString("vehicle.carsharing"), player => {
+        colshapes.new(new mp.Vector3(CAR_SHARING_POS.x, CAR_SHARING_POS.y, CAR_SHARING_POS.z), player => player.user.LangString("vehicle.carsharing"), player => { // 🈶 "Car sharing"
             if (!player.user) return;
             
-            const m = new MenuClass(player, player.user.LangString("vehicle.carsharing"));
-            m.newItem({
-                name: player.user.LangString("vehicle.carsharing.menu.item.1"),
+            const m = new MenuClass(player, player.user.LangString("vehicle.carsharing")); // 🈶 "Car sharing"
+            m.newItem({ // 🈶 "Rent a vehicle"
+                name: player.user.LangString("vehicle.carsharing.menu.item.1"), // 🈶 "Rent a vehicle"
                 onpress: () => {
                     if (!player.user) return
 
@@ -33,18 +33,18 @@ class CarSharingManager {
                 }
             })
             
-            m.newItem({
-                name: player.user.LangString("vehicle.carsharing.menu.item.2"),
+            m.newItem({ // 🈶 "Rent out your vehicle"
+                name: player.user.LangString("vehicle.carsharing.menu.item.2"), // 🈶 "Rent out your vehicle"
                 onpress: () => {
                     const availableToRentVehicles = player.user.myVehicles
                         ?.filter(veh => !veh.data.carSharing && veh.data.cost > 0)
                     
                     if (!availableToRentVehicles?.length)
-                        return player.notify(player.user.LangString("vehicle.carsharing.menu.item.2.err"))
+                        return player.notify(player.user.LangString("vehicle.carsharing.menu.item.2.err")) // 🈶 "You have no vehicles available for rent"
                     
-                    const m = new MenuClass(player, player.user.LangString("vehicle.carsharing.menu2.title"));
-                    availableToRentVehicles.forEach(veh => {
-                        m.newItem({
+                    const m = new MenuClass(player, player.user.LangString("vehicle.carsharing.menu2.title")); // 🈶 "Vehicle choice"
+                    availableToRentVehicles.forEach(veh => { // 🈶 "Input error"
+                        m.newItem({ // 🈶 "Input error"
                             name: `${veh.name} (${veh.number})`,
                             onpress: async () => {
                                 const maxPrice = veh.data.cost > 5000000 ? 50000 : 30000
@@ -53,7 +53,7 @@ class CarSharingManager {
                                     player.user.LangString("vehicle.carsharing.menu2.accept", maxPrice),
                                 ))
                                 if (isNaN(price) || price <= 0 || price > maxPrice)
-                                    return player.notify(player.user.LangString("vehicle.carsharing.menu2.accept.err"))
+                                    return player.notify(player.user.LangString("vehicle.carsharing.menu2.accept.err")) // 🈶 "Input error"
                                 
                                 veh.data.carSharing = {
                                     earnedMoney: 0,
@@ -69,20 +69,20 @@ class CarSharingManager {
                     m.open();
                 }
             })
-            m.newItem({
-                name: player.user.LangString("vehicle.carsharing.menu.item.3"),
+            m.newItem({ // 🈶 "Withdraw the vehicle from the lease"
+                name: player.user.LangString("vehicle.carsharing.menu.item.3"), // 🈶 "Withdraw the vehicle from the lease"
                 onpress: () => {
                     const vehicles = player.user.myVehicles?.filter(veh => veh.data.carSharing)
 
                     if (!vehicles)
-                        return player.notify(player.user.LangString("vehicle.carsharing.menu.item.3.novehs"))
+                        return player.notify(player.user.LangString("vehicle.carsharing.menu.item.3.novehs")) // 🈶 "You have no car here."
 
-                    const m = new MenuClass(player, player.user.LangString('vehicle.carsharing.menu.item.3.menu.title'));
-                    vehicles.forEach(veh => {
-                        m.newItem({
+                    const m = new MenuClass(player, player.user.LangString('vehicle.carsharing.menu.item.3.menu.title')); // 🈶 "Vehicle choice"
+                    vehicles.forEach(veh => { // 🈶 "The vehicle is in use"
+                        m.newItem({ // 🈶 "The vehicle is in use"
                             name: `${veh.name} (${veh.number})`,
                             onpress: async () => {
-                                if (veh.rentedBy) return player.notify(player.user.LangString("vehicle.carsharing.menu.item.3.menu.err"), "error")
+                                if (veh.rentedBy) return player.notify(player.user.LangString("vehicle.carsharing.menu.item.3.menu.err"), "error") // 🈶 "The vehicle is in use"
                                 await this.cancelRent(veh)
                                 m.close()
                             }
@@ -96,7 +96,7 @@ class CarSharingManager {
     }
     
     public async cancelRent(vehicle: Vehicle): Promise<void> {
-        await UserStatic.addMoney(vehicle.owner, vehicle.data.carSharing.earnedMoney, langStringDefault("vehicle.carsharing.cancel"))
+        await UserStatic.addMoney(vehicle.owner, vehicle.data.carSharing.earnedMoney, langStringDefault("vehicle.carsharing.cancel")) // 🈶 "Car shared its TC"
         vehicle.data.carSharing = null
         vehicle.respawn()
 
@@ -104,13 +104,13 @@ class CarSharingManager {
     }
 }
 
-CustomEvent.register("newHour", () => {
-    Vehicle.list.forEach(async veh => {
+CustomEvent.register("newHour", () => { // 🈶 "Payment for car sharing"
+    Vehicle.list.forEach(async veh => { // 🈶 "Payment for car sharing"
         if (veh.data?.carSharing?.sharedTime && system.timestamp > veh.data?.carSharing?.sharedTime + SHARING_DURATION * 60 * 60 * 1000) {
             veh.rentedBy = null
             await carsharingManager.cancelRent(veh)
         } else if (veh.rentedBy && veh.data?.carSharing?.sharedTime + 60 * 60 * 1000 < system.timestamp) {// Если прошел час с момента аренды
-            if (veh.rentedBy.money < veh.data.carSharing.sharingCost || !veh.rentedBy.removeMoney(veh.data.carSharing.sharingCost, true, veh.rentedBy.LangString("vehicle.carsharing.newHour"))) {
+            if (veh.rentedBy.money < veh.data.carSharing.sharingCost || !veh.rentedBy.removeMoney(veh.data.carSharing.sharingCost, true, veh.rentedBy.LangString("vehicle.carsharing.newHour"))) { // 🈶 "Payment for car sharing"
                 veh.rentedBy = null
             } else {
                 veh.data.carSharing = { ...veh.data.carSharing, earnedMoney: veh.data.carSharing.earnedMoney + veh.data.carSharing.sharingCost }
@@ -129,23 +129,23 @@ mp.events.add('playerQuit', player => {
     })
 })
 
-CustomEvent.registerCef("carSharing:rent", async (player, id: number) => {
+CustomEvent.registerCef("carSharing:rent", async (player, id: number) => { // 🈶 "The TC is already leased"
     if (!player.user) return
     const veh = Vehicle.get(id)
     
     if (!veh || veh.rentedBy || !veh.data.carSharing) {
-        return player.notify(player.user.LangString("vehicle.carsharing.rent.noveh"))
+        return player.notify(player.user.LangString("vehicle.carsharing.rent.noveh")) // 🈶 "The TC is already leased"
     }
     if (veh.rentedBy == player.user) {
-        return player.notify(player.user.LangString("vehicle.carsharing.rent.already"))
+        return player.notify(player.user.LangString("vehicle.carsharing.rent.already")) // 🈶 "This vehicle belongs to you, reopen the menu to cancel the lease"
     }
 
     if (player.user.money < veh.data.carSharing.sharingCost) {
-        return player.notify(player.user.LangString("vehicle.carsharing.rent.money"), 'error')
+        return player.notify(player.user.LangString("vehicle.carsharing.rent.money"), 'error') // 🈶 "You do not have enough money to pay"
     }
 
-    if (!player.user.removeMoney(veh.data.carSharing.sharingCost, true, player.user.LangString("vehicle.carsharing.rent.money.reason"))) {
-        return player.notify(player.user.LangString("vehicle.carsharing.rent.money.reason.notify"))
+    if (!player.user.removeMoney(veh.data.carSharing.sharingCost, true, player.user.LangString("vehicle.carsharing.rent.money.reason"))) { // 🈶 "Payment for car sharing"
+        return player.notify(player.user.LangString("vehicle.carsharing.rent.money.reason.notify")) // 🈶 "Insufficient funds"
     }
 
     player.user.setGui(null);
@@ -156,12 +156,12 @@ CustomEvent.registerCef("carSharing:rent", async (player, id: number) => {
     await veh.data.save()
 })
 
-CustomEvent.registerCef("carSharing:stopRent", async (player, id: number) => {
+CustomEvent.registerCef("carSharing:stopRent", async (player, id: number) => { // 🈶 "Impossible"
     if (!player.user) return
     const veh = Vehicle.get(id)
 
     if (!veh || veh.rentedBy != player.user) {
-        return player.notify(player.user.LangString("vehicle.carsharing.stopRent.missID"), "error")
+        return player.notify(player.user.LangString("vehicle.carsharing.stopRent.missID"), "error") // 🈶 "Impossible"
     }
 
     veh.rentedBy = null

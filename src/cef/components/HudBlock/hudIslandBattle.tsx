@@ -30,10 +30,10 @@ import {observer} from "mobx-react";
                })
            }
 
-           <span>{LangString("components.HudBlock.hudIslandBattle.e1cd2b27778ec308411bbd14f90143cc")}</span>
+           <span>{LangString("components.HudBlock.hudIslandBattle.e1cd2b27778ec308411bbd14f90143cc")}</span> // 🈶 "End in"
 
            <div className="hudIslandBattle__time">
-               {this.store.time} {LangString("components.HudBlock.hudIslandBattle.bc808bfda0c1f9b458f3eb0ec5f354a5")} <img src={watch} alt=""/>
+               {this.store.time} {LangString("components.HudBlock.hudIslandBattle.bc808bfda0c1f9b458f3eb0ec5f354a5")} <img src={watch} alt=""/> // 🈶 "min."
            </div>
 
        </div>

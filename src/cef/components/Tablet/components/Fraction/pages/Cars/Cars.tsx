@@ -54,14 +54,14 @@ export class Cars extends React.Component<{
         return <div className="tablet-fraction-body">
 
             <div className="tablet-fraction-body__title">
-                {LangString("components.Tablet.components.Fraction.pages.Cars.Cars.36119c0a54aa68cc33a798ed684a5051")}
+                {LangString("components.Tablet.components.Fraction.pages.Cars.Cars.36119c0a54aa68cc33a798ed684a5051")} // 🈶 "Faction machines"
             </div>
 
             <div className="tablet-fraction-cars">
 
-                {this.props.garages.map((garage, garageId) => {
+                {this.props.garages.map((garage, garageId) => { // 🈶 "Refund"
                     return <React.Fragment key={garageId}>
-                        {garage.cars.map((car, carId) => {
+                        {garage.cars.map((car, carId) => { // 🈶 "Refund"
                             return <div className="tablet-fraction-cars-block" key={carId}>
                                 <img src={CEF.getVehicleURL(car[0])} alt=""
                                      className="tablet-fraction-cars-block__img"/>
@@ -84,7 +84,7 @@ export class Cars extends React.Component<{
                                     </div>}
 
                                     {this.props.rights.includes(FRACTION_RIGHTS.BACK_CAR) && <div className="tablet-fraction-cars-block-flex__button" onClick={() => this.getBackCar(garage.id, car)}>
-                                        {LangString("components.Tablet.components.Fraction.pages.Cars.Cars.149257cce9f3a94670e9d1bba30e6e88")}
+                                        {LangString("components.Tablet.components.Fraction.pages.Cars.Cars.149257cce9f3a94670e9d1bba30e6e88")} // 🈶 "Refund"
                                     </div>}
                                 </div>
                             </div>

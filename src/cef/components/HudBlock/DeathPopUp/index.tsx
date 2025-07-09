@@ -148,38 +148,38 @@ export class DeathPopUp extends Component<{},
                 </div>
                 <div className="death-popup-small">
                     {this.state.type === DeathType.Murder
-                        ? LangString("components.HudBlock.DeathPopUp.index.7217fb3780a6a9dc35b86417d38dd6a8")
+                        ? LangString("components.HudBlock.DeathPopUp.index.7217fb3780a6a9dc35b86417d38dd6a8") // 🈶 "You were killed."
                         : this.state.type === DeathType.NoNameMurder
-                            ? LangString("components.HudBlock.DeathPopUp.index.7ba43c5a40a4759bb2d06d7e39b79088")
-                            : LangString("components.HudBlock.DeathPopUp.index.93de3e091238b0daff12630dd8eb087c")}
+                            ? LangString("components.HudBlock.DeathPopUp.index.7ba43c5a40a4759bb2d06d7e39b79088") // 🈶 "You were killed."
+                            : LangString("components.HudBlock.DeathPopUp.index.93de3e091238b0daff12630dd8eb087c")} // 🈶 "Cause of death"
                 </div>
                 <div className="death-popup-title death-type">
                     {this.state.type === DeathType.NoNameMurder ? (
                         <>
-                            <span style={{opacity: 0.4}}>{LangString("components.HudBlock.DeathPopUp.index.d06fbcbb7cbd30d8c81220e7d0734c3b")} </span>
+                            <span style={{opacity: 0.4}}>{LangString("components.HudBlock.DeathPopUp.index.d06fbcbb7cbd30d8c81220e7d0734c3b")} </span> // 🈶 "ID:"
                             <span>{this.state.id}</span>
                         </>
                     ) : this.state.type === DeathType.Murder ? (
                         <>
                             <div>{this.state.name}</div>
                             <div className="death-popup-subtitle">
-                                <span style={{opacity: 0.4}}>{LangString("components.HudBlock.DeathPopUp.index.1f316321cc8da410f614646d2770f985")} </span>
+                                <span style={{opacity: 0.4}}>{LangString("components.HudBlock.DeathPopUp.index.1f316321cc8da410f614646d2770f985")} </span> // 🈶 "ID:"
                                 <span>{this.state.id}</span>
                             </div>
                         </>
                     ) : (
-                        LangString("components.HudBlock.DeathPopUp.index.340c0e3b4ceb0e5664cf19914192d86f")
+                        LangString("components.HudBlock.DeathPopUp.index.340c0e3b4ceb0e5664cf19914192d86f") // 🈶 "Suicide"
                     )}
                 </div>
                 <div className="death-popup-timer-wrap">
-                    <div className="death-popup-small">{LangString("components.HudBlock.DeathPopUp.index.73af0874b980e786c255a39287b6fef8")}</div>
+                    <div className="death-popup-small">{LangString("components.HudBlock.DeathPopUp.index.73af0874b980e786c255a39287b6fef8")}</div> // 🈶 "Before resurrection"
                     <div className="death-timer">{`${system.timeStampStringTimeInMinutes(this.state.time)}`}</div>
                 </div>
                 <div className="death-popup-title">
                     {this.state.popupType === PopupType.Question
-                        ? LangString("components.HudBlock.DeathPopUp.index.d384b7f8b87c4f2b4bed5e0e985da037")
+                        ? LangString("components.HudBlock.DeathPopUp.index.d384b7f8b87c4f2b4bed5e0e985da037") // 🈶 "Shall I call an ambulance?"
                         : this.state.popupType === PopupType.ComingMedic
-                            ? LangString("components.HudBlock.DeathPopUp.index.8c9c3616bba451fa5488fad6fa49d653")
+                            ? LangString("components.HudBlock.DeathPopUp.index.8c9c3616bba451fa5488fad6fa49d653") // 🈶 "The ambulance is on the way."
                             : ""}
                 </div>
                 {this.state.popupType === PopupType.Question ? (
@@ -209,7 +209,7 @@ export class DeathPopUp extends Component<{},
                                     strokeLinejoin="round"
                                 />
                             </svg>
-                            {LangString("components.HudBlock.DeathPopUp.index.a78a468846e8abcbc1d317e79c38a5c7")}
+                            {LangString("components.HudBlock.DeathPopUp.index.a78a468846e8abcbc1d317e79c38a5c7")} // 🈶 "No"
                         </button>
                         <button className="death-popup-btn" onClick={() => {
                             this.setState({...this.state, popupType: PopupType.ComingMedic})
@@ -229,7 +229,7 @@ export class DeathPopUp extends Component<{},
                                     fill="white"
                                 />
                             </svg>
-                            {LangString("components.HudBlock.DeathPopUp.index.bb8d5bbb3984762dad14098e04fe1859")}
+                            {LangString("components.HudBlock.DeathPopUp.index.bb8d5bbb3984762dad14098e04fe1859")} // 🈶 "Yes"
                         </button>
                     </div>
                 ) : (

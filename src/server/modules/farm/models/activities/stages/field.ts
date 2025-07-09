@@ -22,7 +22,7 @@ export class Landing implements IFieldStage {
 
     private async suggestSelectSupply(player: PlayerMp): Promise<ItemEntity> {
         return new Promise(async (resolve, reject) => {
-            const m = menu.new(player, "", player.user.LangString("field.4af12d943a3c26c4b03e7be748b02981"));
+            const m = menu.new(player, "", player.user.LangString("field.4af12d943a3c26c4b03e7be748b02981")); // 🈶 "Select seeds for sowing"
             m.sprite = "farm"
             m.onclose = () => {
                 resolve(null)

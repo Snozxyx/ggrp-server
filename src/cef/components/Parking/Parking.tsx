@@ -72,7 +72,7 @@ export class Parking extends Component<{}, {
             <img src={png["lines"]} className="parking__lines" alt=""/>
             <div className="exit" onClick={() => this.close()}>
                 <div className="exit__icon"><img src={svg["closeIcon"]} alt="#"/></div>
-                <div className="exit__title">{LangString("components.Parking.Parking.b0d0f9ce17abf5ed38fa5b143cbf2077")}</div>
+                <div className="exit__title">{LangString("components.Parking.Parking.b0d0f9ce17abf5ed38fa5b143cbf2077")}</div> // 🈶 "Close"
             </div>
 
             <div className="parking-block">
@@ -84,19 +84,19 @@ export class Parking extends Component<{}, {
                         <span>{this.state.name}</span>
                     </div>
                     <div className="parking-block-left__name">
-                        {LangString("components.Parking.Parking.c4bd37cbe286acc21173b9d006a721fb")}{this.state.id}
+                        {LangString("components.Parking.Parking.c4bd37cbe286acc21173b9d006a721fb")}{this.state.id} // 🈶 "Parking №"
                     </div>
                     <div className="parking-block-left__price">
                         <img src={svg["infoIcon"]} alt=""/>
                         <div>
-                            <span>{LangString("components.Parking.Parking.64c830759135cc332b71cbc6e6fd61d5")} <p>${this.state.singlePayment}</p></span>
-                            <span>{LangString("components.Parking.Parking.379987579d41375a607ca4d7228f674f")} <p>${this.state.dailyPayment}</p></span>
+                            <span>{LangString("components.Parking.Parking.64c830759135cc332b71cbc6e6fd61d5")} <p>${this.state.singlePayment}</p></span> // 🈶 "One-time payment:"
+                            <span>{LangString("components.Parking.Parking.379987579d41375a607ca4d7228f674f")} <p>${this.state.dailyPayment}</p></span> // 🈶 "Daily fee:"
                         </div>
                     </div>
 
                     {this.state.exit !== null && <div className="parking-block-left__button" onClick={() => this.exit()}>
                         <img src={svg["exitIcon"]} alt=""/>
-                        {LangString("components.Parking.Parking.10f36382a0b39ef4c4e114759e55e0d7")}
+                        {LangString("components.Parking.Parking.10f36382a0b39ef4c4e114759e55e0d7")} // 🈶 "Exit the parking lot"
                     </div>}
 
                 </div>
@@ -105,19 +105,19 @@ export class Parking extends Component<{}, {
 
                     <div className="parking-block-right__head">
                         {this.getCurrentFloor() && <div>
-                            {LangString("components.Parking.Parking.1309b09450839bb5753431826f8818bb")}
-                            <span>{LangString("components.Parking.Parking.9409604e3800d788fd759091b6bbacb7")} {this.getCurrentFloor().serial} {LangString("components.Parking.Parking.5bc6562de3cd6b2fb9a2ae2c7e5f7c12")}</span>
+                            {LangString("components.Parking.Parking.1309b09450839bb5753431826f8818bb")} // 🈶 "OFFER"
+                            <span>{LangString("components.Parking.Parking.9409604e3800d788fd759091b6bbacb7")} {this.getCurrentFloor().serial} {LangString("components.Parking.Parking.5bc6562de3cd6b2fb9a2ae2c7e5f7c12")}</span> // 🈶 "You are on"
                         </div>}
                         {this.getCarFloor() && <div>
-                            {LangString("components.Parking.Parking.254d81199b36e14aeae3487dbea1bad6")}
-                            <span>{LangString("components.Parking.Parking.fdc972300df78715e85dd59a9a6fcfd8")} {this.getCarFloor().serial} {LangString("components.Parking.Parking.8e1b88ca94288a2a7bc6a5c2b7b4475f")}</span>
+                            {LangString("components.Parking.Parking.254d81199b36e14aeae3487dbea1bad6")} // 🈶 "Parking spot"
+                            <span>{LangString("components.Parking.Parking.fdc972300df78715e85dd59a9a6fcfd8")} {this.getCarFloor().serial} {LangString("components.Parking.Parking.8e1b88ca94288a2a7bc6a5c2b7b4475f")}</span> // 🈶 "Car in"
                         </div>}
-                        <p>{LangString("components.Parking.Parking.feea56cca1903ce8eef03df72c9f5858")}</p>
+                        <p>{LangString("components.Parking.Parking.feea56cca1903ce8eef03df72c9f5858")}</p> // 🈶 "Floors"
                     </div>
 
                     <div className="parking-block-right-content">
                         {
-                            this.state.floors.map((floor, key) => {
+                            this.state.floors.map((floor, key) => { // 🈶 "Floor."
                                 const third = key === 0 || this.isInteger(key / 3);
 
                                 return <div className={`parking-block-right-content-block 
@@ -127,17 +127,17 @@ export class Parking extends Component<{}, {
                                             onClick={() => this.toFloor(floor.dimension)}>
 
                                     <div className="parking-block-right-content-block__ellipse"/>
-                                    <div className="parking-block-right-content-block__floor">{floor.serial} {LangString("components.Parking.Parking.765e13baecfe3e084c5b19cfceeb1cfb")}</div>
+                                    <div className="parking-block-right-content-block__floor">{floor.serial} {LangString("components.Parking.Parking.765e13baecfe3e084c5b19cfceeb1cfb")}</div> // 🈶 "Floor."
                                     <div className="parking-block-right-content-block__slot">{floor.places}</div>
                                     <div className="parking-block-right-content-block__description">
-                                        { floor.freePlaces ? LangString("components.Parking.Parking.78376c0541c58bf15935cffdfb58b532") : LangString("components.Parking.Parking.28ddfc24e12c3e9a31e39d9248f1ed40") }
+                                        { floor.freePlaces ? LangString("components.Parking.Parking.78376c0541c58bf15935cffdfb58b532") : LangString("components.Parking.Parking.28ddfc24e12c3e9a31e39d9248f1ed40") } // 🈶 "Free spots"
                                     </div>
 
                                     {
                                         floor.haveCar &&
                                         <div className="parking-block-right-content-block__bar">
                                             <img src={svg["marker"]} alt=""/>
-                                            <span>{LangString("components.Parking.Parking.dee36ed35b23bc76566aeba6a05a2aa1")} <br/> {LangString("components.Parking.Parking.eb392f5f20f635b884100aa6e399075c")}</span>
+                                            <span>{LangString("components.Parking.Parking.dee36ed35b23bc76566aeba6a05a2aa1")} <br/> {LangString("components.Parking.Parking.eb392f5f20f635b884100aa6e399075c")}</span> // 🈶 "Your car"
                                         </div>
                                     }
                                 </div>

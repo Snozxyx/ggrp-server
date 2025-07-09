@@ -50,7 +50,7 @@ export class FireSquad {
         this.notify(langStringDefault("FireSquad.8913bac16410cab8d07b8be62b8a9255", player.user.name));
 
         if (this.players.length < MIN_PLAYERS_IN_SQUAD) {
-            this.notify(langStringDefault("FireSquad.f00218e6df222fadfac774ba4f37c9ca"), "warning");
+            this.notify(langStringDefault("FireSquad.f00218e6df222fadfac774ba4f37c9ca"), "warning"); // 🈶 "The team was disbanded due to lack of players"
             this.disband();
         }
     }
@@ -68,18 +68,18 @@ export class FireSquad {
             CustomEvent.triggerClient(player, "firefighter:setBlip", firespot.position);
         });
 
-        this.notify(langStringDefault("FireSquad.1776870f3ae419785312c20e2f4ec622"), "warning");
+        this.notify(langStringDefault("FireSquad.1776870f3ae419785312c20e2f4ec622"), "warning"); // 🈶 "There is a new fire report. Come to the scene as soon as possible"
     }
 
     public endExtinguishingTask(rewardPerPlayer: number) {
-        this.players.forEach(player => {
+        this.players.forEach(player => { // 🈶 "LS Fire Department"
             mp.events.call(JOB_TASK_MANAGER_EVENT, player, "firefighter")
-            player.user.addBankMoney(rewardPerPlayer, true,
-                player.user.LangString("FireSquad.a37a4b29b6ff883e09e9e72dae2e6f2a", rewardPerPlayer), player.user.LangString("FireSquad.4ad6f46cef844790d53d61287018a082"));
+            player.user.addBankMoney(rewardPerPlayer, true, // 🈶 "LS Fire Department"
+                player.user.LangString("FireSquad.a37a4b29b6ff883e09e9e72dae2e6f2a", rewardPerPlayer), player.user.LangString("FireSquad.4ad6f46cef844790d53d61287018a082")); // 🈶 "LS Fire Department"
             CustomEvent.triggerClient(player, "firefighter:deleteBlip");
         });
 
-        this.notify(langStringDefault("FireSquad.7855852cf32e11c2255d09de78a581d6"));
+        this.notify(langStringDefault("FireSquad.7855852cf32e11c2255d09de78a581d6")); // 🈶 "You have successfully extinguished the fire. Wait for the next call"
         this._taskFireSpotId = null;
     }
 

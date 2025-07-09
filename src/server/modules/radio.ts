@@ -16,18 +16,18 @@ mp.events.add('playerQuit', player => {
     quitFreq(player)
 })
 
-CustomEvent.registerClientAndCef('radio:connectToFreq', (player, freq: string, notify = true) => {
+CustomEvent.registerClientAndCef('radio:connectToFreq', (player, freq: string, notify = true) => { // 🈶 "The frequency is incorrect"
     const user = player.user;
     if (!user) return;
     if (!user.haveRadio) return quitFreq(player)
     quitFreq(player)
     const [start, end] = freq.split('.').map(q => parseInt(q))
     if(isNaN(start) || start < 0 || start > 999999) {
-        if(notify)player.notify(player.user.LangString("radio.7538869b84a083d677f1e80a5f1baf3b"), 'error');
+        if(notify)player.notify(player.user.LangString("radio.7538869b84a083d677f1e80a5f1baf3b"), 'error'); // 🈶 "The frequency is incorrect"
         return
     }
     if(start >= 2000 && start <= 3000 && !user.is_gos) {
-        if(notify)player.notify(player.user.LangString("radio.4f4f44693a7490d15fbfc38f2c794977"), 'error');
+        if(notify)player.notify(player.user.LangString("radio.4f4f44693a7490d15fbfc38f2c794977"), 'error'); // 🈶 "The range of 2000-3000 is reserved for government agencies."
         return
     }
     player.setVariable('radioVol', freq);

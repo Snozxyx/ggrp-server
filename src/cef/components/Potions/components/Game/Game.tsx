@@ -149,16 +149,16 @@ export class Game extends Component<GameProps, GameState> {
 
             <div className="exit" onClick={() => CEF.gui.close() }>
                 <div className="exit__icon"><img src={svg["closeIcon"]} alt="#"/></div>
-                <div className="exit__title">{LangString("components.Potions.components.Game.Game.3600f217afd673dca9f1690bc4a15c39")}</div>
+                <div className="exit__title">{LangString("components.Potions.components.Game.Game.3600f217afd673dca9f1690bc4a15c39")}</div> // 🈶 "Close"
             </div>
 
             <img src={png["background"]} alt="" className="potions__background"/>
 
-            <div className="potions__title">{LangString("components.Potions.components.Game.Game.88ebefecadd99c848bc546161fafb123")}</div>
+            <div className="potions__title">{LangString("components.Potions.components.Game.Game.88ebefecadd99c848bc546161fafb123")}</div> // 🈶 "Brew the potion"
 
             <div className="potions__text">
-                {LangString("components.Potions.components.Game.Game.2ad5dd8f48f435d7ae97800ee1c971be")} <br/>
-                {LangString("components.Potions.components.Game.Game.3cae137646f0d6ec038934b190869500")}
+                {LangString("components.Potions.components.Game.Game.2ad5dd8f48f435d7ae97800ee1c971be")} <br/> // 🈶 "Collect all the components in the cauldron"
+                {LangString("components.Potions.components.Game.Game.3cae137646f0d6ec038934b190869500")} // 🈶 "in the correct order"
             </div>
 
             <div className="potionsGame__red"/>
@@ -231,7 +231,7 @@ export class Game extends Component<GameProps, GameState> {
             <div className="potionsGame-kettle__drop" onPointerEnter={() => this.checkForDraggableIngredient()}/>
 
             {this.state.isFailed &&
-                <div className="potionsGame__warning">{LangString("components.Potions.components.Game.Game.6f1afaaee8c121fc51b780c2f46153f8")}</div>
+                <div className="potionsGame__warning">{LangString("components.Potions.components.Game.Game.6f1afaaee8c121fc51b780c2f46153f8")}</div> // 🈶 "You spoiled the potion!"
             }
 
         </div>

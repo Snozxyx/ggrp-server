@@ -8,7 +8,7 @@ export class RealDrop extends DropBase {
     }
     
     protected onDropActivated(player: PlayerMp): boolean {
-        player.notify(player.user.LangString("realDrop.171dfd04481e61c84abfd0a809247291"))
+        player.notify(player.user.LangString("realDrop.171dfd04481e61c84abfd0a809247291")) // 🈶 "You activated a real prize! Contact the administration for issuance"
         return true;
     };
 }

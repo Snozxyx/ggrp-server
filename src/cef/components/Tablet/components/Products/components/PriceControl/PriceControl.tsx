@@ -58,20 +58,20 @@ export class PriceControl extends Component<{
             <div className="tp-pc-info">
                 <div className="tp-pc-info-block">
                     <img src={svg["wallet"]} alt=""/>
-                    <span>{LangString("components.Tablet.components.Products.components.PriceControl.PriceControl.e5a55252ce201ccf3c200f72a7b32908")} <h1>{system.numberFormat(this.props.item.maxPrice)} {this.props.baseInfo.type === BUSINESS_TYPE.TUNING ? "%" : "$"}</h1></span>
+                    <span>{LangString("components.Tablet.components.Products.components.PriceControl.PriceControl.e5a55252ce201ccf3c200f72a7b32908")} <h1>{system.numberFormat(this.props.item.maxPrice)} {this.props.baseInfo.type === BUSINESS_TYPE.TUNING ? "%" : "$"}</h1></span> // 🈶 "Max. Cost"
                 </div>
                 <div className="tp-pc-info-block">
                     <img src={svg["box"]} alt=""/>
-                    <span>{LangString("components.Tablet.components.Products.components.PriceControl.PriceControl.b4cddf2cc0624071b6baed850fa640ac")} <h1>{this.props.item.count}/{this.props.item.maxCount}</h1></span>
+                    <span>{LangString("components.Tablet.components.Products.components.PriceControl.PriceControl.b4cddf2cc0624071b6baed850fa640ac")} <h1>{this.props.item.count}/{this.props.item.maxCount}</h1></span> // 🈶 "In stock"
                 </div>
             </div>
 
-            <div className="tp-pc__text">{LangString("components.Tablet.components.Products.components.PriceControl.PriceControl.66cfee58274d12d16638363cc7aa348f")}</div>
+            <div className="tp-pc__text">{LangString("components.Tablet.components.Products.components.PriceControl.PriceControl.66cfee58274d12d16638363cc7aa348f")}</div> // 🈶 "Current value"
 
             <div className="tp-pc-row">
                 <input type="number" value={this.state.price}
                        onChange={(event) => this.onChangePrice(event)}/>
-                <div className="tp-pc-row__button" onClick={() => this.updatePrice()}>{LangString("components.Tablet.components.Products.components.PriceControl.PriceControl.846e6785694483e4a2996258a685913f")}</div>
+                <div className="tp-pc-row__button" onClick={() => this.updatePrice()}>{LangString("components.Tablet.components.Products.components.PriceControl.PriceControl.846e6785694483e4a2996258a685913f")}</div> // 🈶 "Create"
             </div>
         </div>;
     }

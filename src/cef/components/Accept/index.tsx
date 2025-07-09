@@ -13,16 +13,16 @@ export class AcceptBlock extends Component<{}, { list: [number,JSX.Element][]}> 
         let resBlock = (<div key={id} className={`hud-alert ${type} ${img ? "" : "alert-easy"}`}>
             <i>{img ? <img src={images[img]} alt="" /> : ""}</i>
             <p style={{ paddingLeft: `${!img ? "14px" : "0"}` }}>
-                <strong>{LangString("components.Accept.index.dab9f5e46f32e02ddb7b56f5a5699f12")}</strong>
+                <strong>{LangString("components.Accept.index.dab9f5e46f32e02ddb7b56f5a5699f12")}</strong> // 🈶 "❌ MISSING"
                 {text}
                 <br />
                 <button className="cancel" onClick={e => {
                     e.preventDefault();
                     this.click(id, false);
-                }}>{LangString("components.Accept.index.242d4fcadf7d9be5e58d34319d8901ac")}</button> <button className="accept" onClick={e => {
+                }}>{LangString("components.Accept.index.242d4fcadf7d9be5e58d34319d8901ac")}</button> <button className="accept" onClick={e => { // 🈶 "❌ MISSING"
                     e.preventDefault();
                     this.click(id, true);
-                }}>{LangString("components.Accept.index.963400f13b572fcf297599c909c6e102")}</button>
+                }}>{LangString("components.Accept.index.963400f13b572fcf297599c909c6e102")}</button> // 🈶 "❌ MISSING"
             </p>
         </div>);
         let oldList = [...this.state.list];

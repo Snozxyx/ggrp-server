@@ -101,7 +101,7 @@ async function addCarry(player: PlayerMp, carryData: CarrySharedData) {
     );
 
     if (mp.players.local.remoteId === player.remoteId) {
-        user.showHelp(LangString("carry.e490a0c48c35d63ddf059710f00a2d78"));
+        user.showHelp(LangString("carry.e490a0c48c35d63ddf059710f00a2d78")); // 🈶 "Stop dragging [F10]"
         disableControls(true);
     }
 

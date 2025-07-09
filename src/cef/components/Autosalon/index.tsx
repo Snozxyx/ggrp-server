@@ -52,7 +52,7 @@ export class Autosalon extends Component<any, AutosalonState> {
       primaryColor: {r: 0, g: 0, b: 0},
       secondaryColor: {r: 255, g: 255, b: 255},
       type: "",
-      name: LangString("components.Autosalon.index.f4ccfc87d3b8bfd76757c891669393f0"),
+      name: LangString("components.Autosalon.index.f4ccfc87d3b8bfd76757c891669393f0"), // 🈶 "Elite Class"
       selectedCar: 1,
       selectPause: false,
       cars: CEF.test ? [
@@ -191,7 +191,7 @@ export class Autosalon extends Component<any, AutosalonState> {
 
               <div className="autosalon_main">
                   <div className="autosalon_left">
-                    <h1>{LangString("components.Autosalon.index.c8df05f4c0b3a3a57034a55807fa1573")}</h1>
+                    <h1>{LangString("components.Autosalon.index.c8df05f4c0b3a3a57034a55807fa1573")}</h1> // 🈶 "Car Dealership"
                     <h2>{this.state.name}</h2>
                     <div className="autosalon_items" onMouseLeave={() => this.toggleCameraZoom(true)} onMouseEnter={() => this.toggleCameraZoom(false)}>
                       {this.state.cars.map((data, index) => {
@@ -212,30 +212,30 @@ export class Autosalon extends Component<any, AutosalonState> {
                         {this.state.donate ? "" : "$"}{systemUtil.numberFormat(this.selectedCar().price)}
                       </h3>
                       <h4>{fuelTypeNames[this.selectedCar().fuel_type]}</h4>
-                      <p>{LangString("components.Autosalon.index.ec77bba30b7ab4fcf83f87164b65a393")}</p>
+                      <p>{LangString("components.Autosalon.index.ec77bba30b7ab4fcf83f87164b65a393")}</p> // 🈶 "Fuel Type"
                       <h4>{this.selectedCar().fuel_max} L</h4>
-                      <p>{LangString("components.Autosalon.index.3f5a0622f10a97febede6d3bdfc0b384")}</p>
+                      <p>{LangString("components.Autosalon.index.3f5a0622f10a97febede6d3bdfc0b384")}</p> // 🈶 "Tank Capacity"
                       <h4>{this.selectedCar().stock}</h4>
-                      <p>{LangString("components.Autosalon.index.cd334a0f3e7883877c9e641fde4c0683")}</p>
+                      <p>{LangString("components.Autosalon.index.cd334a0f3e7883877c9e641fde4c0683")}</p> // 🈶 "Boat"
                       { this.selectedCar().count ? 
 
                           <div className="autosalon_keys">
                             {this.state.type != "rent" ?
                               <div className="autosalon_key" onClick={this.testDrive}>
-                                  {LangString("components.Autosalon.index.f9cd2d919d173ecc28f79791831e1b29")}
+                                  {LangString("components.Autosalon.index.f9cd2d919d173ecc28f79791831e1b29")} // 🈶 "Test Drive"
                               </div> : null }
                             <div className="autosalon_key" onClick={this.buyCar}>
                               <img src={check}/>
-                              {this.state.type == "rent" ? LangString("components.Autosalon.index.dec4aac52d0447cceb14a506a9a66f41"):LangString("components.Autosalon.index.b512dd122347a7aadf8f94b05a85279d")} 
+                              {this.state.type == "rent" ? LangString("components.Autosalon.index.dec4aac52d0447cceb14a506a9a66f41"):LangString("components.Autosalon.index.b512dd122347a7aadf8f94b05a85279d")}  // 🈶 "Rental"
                             </div>
                             { this.state.canFamilyBuy && this.state.type != "rent" ?
                               <div className="autosalon_key" onClick={this.buyFamilyCar}>
                               <img src={check}/>
-                              {LangString("components.Autosalon.index.d63da59759306255426722a3f5f14ae7")}
+                              {LangString("components.Autosalon.index.d63da59759306255426722a3f5f14ae7")} // 🈶 "Buy for Family"
                             </div> : null 
                             }
                           </div>   : 
-                             <div className="autosalon_keys"><h1>{LangString("components.Autosalon.index.f3e6bd82754e1ee08ad55a091f9eb038")}</h1></div>
+                             <div className="autosalon_keys"><h1>{LangString("components.Autosalon.index.f3e6bd82754e1ee08ad55a091f9eb038")}</h1></div> // 🈶 "Out of Stock"
                           }                     
                       </>:null } 
                   </div>

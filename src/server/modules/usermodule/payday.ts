@@ -39,10 +39,10 @@ CustomEvent.register("newHour", () => {
 })
 
 
-CustomEvent.register("newMinute", () => {
+CustomEvent.register("newMinute", () => { // 🈶 "Reward for played time"
     const players = mp.players.toArray().filter(target => target.user && target.user.load);
     if (!getX2Param("playtime")) playTimeX2Users.data = [];
-    players.map(player => {
+    players.map(player => { // 🈶 "Reward for played time"
         try {
             const user = player.user;
             if (getX2Param("playtime")) {
@@ -55,10 +55,10 @@ CustomEvent.register("newMinute", () => {
                         q[ind].time = q[ind].time + 1;
                         if (q[ind].time === PLAYTIME_TIME * 60) {
                             if (PLAYTIME_TYPE === "donate") {
-                                player.user.addDonateMoney(PLAYTIME_MONEY, player.user.LangString("payday.13af424804652104f8a40ab229628501"))
+                                player.user.addDonateMoney(PLAYTIME_MONEY, player.user.LangString("payday.13af424804652104f8a40ab229628501")) // 🈶 "Reward for played time"
                                 player.user.account.save();
                             } else {
-                                player.user.addMoney(PLAYTIME_MONEY, true, player.user.LangString("payday.446e65bf44af454900a3f37f754fcb53"));
+                                player.user.addMoney(PLAYTIME_MONEY, true, player.user.LangString("payday.446e65bf44af454900a3f37f754fcb53")); // 🈶 "Reward for played time"
                             }
                             player.outputChatBox(player.user.LangString("payday.59c7fa94bef99a2047f1f79fae8eebb1", PLAYTIME_TIME, PLAYTIME_TYPE === "donate" ? "" : "$", system.numberFormat(PLAYTIME_MONEY), PLAYTIME_TYPE === "donate" ? DONATE_MONEY_NAMES[2] : ""));
                         }
@@ -72,8 +72,8 @@ CustomEvent.register("newMinute", () => {
                     if (user.entity.playtimecar === MIN_NEED) {
                             const cfg = Vehicle.getVehicleConfig(CAR_FOR_PLAY_REWARD_MAX)
                             if (cfg) {
-                                user.notifyBig(user.LangString("payday.07900b611695d2e867aa8ac602e5e49a"), user.LangString("payday.7072c08fdb420804b1a4ba227825f1f4"))
-                                player.outputChatBox(player.user.LangString("payday.520df2e2fe8491c375b9fe5ad27511e0"))
+                                user.notifyBig(user.LangString("payday.07900b611695d2e867aa8ac602e5e49a"), user.LangString("payday.7072c08fdb420804b1a4ba227825f1f4")) // 🈶 "Coupon received"
+                                player.outputChatBox(player.user.LangString("payday.520df2e2fe8491c375b9fe5ad27511e0")) // 🈶 "You have received a coupon that you can exchange for a car. Open the inventory and use the coupon."
                                 inventory.createItem({
                                     owner_type: OWNER_TYPES.PLAYER,
                                     owner_id: user.id,
@@ -121,7 +121,7 @@ export const clearExpiredPlayTime = () => {
 CustomEvent.register("newDay", clearExpiredPlayTime)
 
 export const payDayGlobal = (check = true) => {
-    system.debug.info(langStringDefault("payday.6de38bfff0ed084019b3b4551c429fb7"))
+    system.debug.info(langStringDefault("payday.6de38bfff0ed084019b3b4551c429fb7")) // 🈶 "----------------"
     let bonus_money = 0;
     let base_money = 0;
     let exp = 0;
@@ -148,11 +148,11 @@ export const payDayGlobal = (check = true) => {
 
     const players = mp.players.toArray().filter(target => target.user);
     system.debug.info(langStringDefault("payday.959560146878d1a45767061d08f45cd0", players.length));
-    players.map(player => {
+    players.map(player => { // 🈶 "PayDay not received, you are AFK."
         if (check && (!User.playedTime.has(player.dbid) || User.playedTime.get(player.dbid) < PAYDAY_NEED_PLAY)) {
             player.notify(player.user.LangString("payday.5f829d980abb878916dd942c7d7e3fe0", PAYDAY_NEED_PLAY), "error");
         } else if (check && player.user.afk) {
-            player.notify(player.user.LangString("payday.0732f407a30edd39a4e259bdb9642ffe"), "error");
+            player.notify(player.user.LangString("payday.0732f407a30edd39a4e259bdb9642ffe"), "error"); // 🈶 "PayDay not received, you are AFK."
         } else {
             const res = player.user.payday();
             bonus_money += res.bonus_money;
@@ -169,7 +169,7 @@ export const payDayGlobal = (check = true) => {
         system.debug.info(langStringDefault("payday.bf289980e5da18c4bcef2aceee27ac9f", system.numberFormat(donate_money)));
         system.debug.info(langStringDefault("payday.d511e886a4ff594d1d406d747f8f5517", system.numberFormat(exp)));
     }
-    system.debug.info(langStringDefault("payday.dc180d457015982a027e279ebdcfa660"))
+    system.debug.info(langStringDefault("payday.dc180d457015982a027e279ebdcfa660")) // 🈶 "----------------"
 }
 
 
@@ -187,10 +187,10 @@ export function userPayDay(user: User){
     if (cfgAdmin) {
         bonus_money += cfgAdmin.money;
         bonus_money_text.push(user.LangString("payday.29a8a1e6508849faaf6b3d26c2a8e824", system.numberFormat(cfgAdmin.money)))
-        cef_money_text.push([user.LangString("payday.c6cbff72c8ba64667a38ebd2c5744b73"), cfgAdmin.money])
+        cef_money_text.push([user.LangString("payday.c6cbff72c8ba64667a38ebd2c5744b73"), cfgAdmin.money]) // 🈶 "Administration"
         if (cfgAdmin.donate_money) donate_money += cfgAdmin.donate_money
     }
-    if (user.helper) bonus_money += HELPER_PAYDAY_MONEY[user.helper_level - 1], bonus_money_text.push(user.LangString("payday.31301a55b97d1358266ecf69ba7ed0ab", system.numberFormat(HELPER_PAYDAY_MONEY[user.helper_level - 1]))), cef_money_text.push([user.LangString("payday.65414f02ecba213aa3083ba423bfda24"), HELPER_PAYDAY_MONEY[user.helper_level - 1]]);
+    if (user.helper) bonus_money += HELPER_PAYDAY_MONEY[user.helper_level - 1], bonus_money_text.push(user.LangString("payday.31301a55b97d1358266ecf69ba7ed0ab", system.numberFormat(HELPER_PAYDAY_MONEY[user.helper_level - 1]))), cef_money_text.push([user.LangString("payday.65414f02ecba213aa3083ba423bfda24"), HELPER_PAYDAY_MONEY[user.helper_level - 1]]); // 🈶 "Assistant"
     const cfgVip = user.vipData;
     if (cfgVip) {
         if (cfgVip.payday_money) bonus_money += cfgVip.payday_money, bonus_money_text.push(`VIP: $${system.numberFormat(cfgVip.payday_money)}`), cef_money_text.push(["VIP", cfgVip.payday_money]);
@@ -222,7 +222,7 @@ export function userPayDay(user: User){
     if(!base_money){
         user.achiev.achievTickByType("noWorkMoneySum", UNEMPLOYMENT_BENEFIT)
         base_money_text.push(user.LangString("payday.c251f8497640cddfaca0b222788a1885", system.numberFormat(UNEMPLOYMENT_BENEFIT)))
-        cef_money_text.push([user.LangString("payday.18db4620482edb74e5ebdfc253354c50"), UNEMPLOYMENT_BENEFIT])
+        cef_money_text.push([user.LangString("payday.18db4620482edb74e5ebdfc253354c50"), UNEMPLOYMENT_BENEFIT]) // 🈶 "Unemployment benefits"
         base_money += UNEMPLOYMENT_BENEFIT;
     }
 
@@ -231,15 +231,15 @@ export function userPayDay(user: User){
         const tms = (base_money * PAYDAY_MONEY_PER_HOUR_MULTIPLE[tm]) - base_money
         if(tms > 0){
             base_money_text.push(user.LangString("payday.88f034d549c2bd9c7fc2da4c60f1446c", system.numberFormat(tms)))
-            cef_money_text.push([user.LangString("payday.1b678e33b996d2be52fc1eb9449c0797"), tms])
+            cef_money_text.push([user.LangString("payday.1b678e33b996d2be52fc1eb9449c0797"), tms]) // 🈶 "Activity bonus"
             base_money += tms;
         }
     }
 
 
     if (base_money > 0 || bonus_money > 0) {
-        const sender = user.LangString("payday.e64bbbee91467d1d2181d31e6fb0f6c5", base_money ? user.LangString("payday.6983fb606f376e8d6ff8308ab3c704f8") : "", base_money && bonus_money ? user.LangString("payday.4d1b12f75091e7f4b9c7a786aa79e653") : "", bonus_money ? (base_money ? user.LangString("payday.dfb469b83dbfdfdf9bf48bb5026a1a8c") : user.LangString("payday.da84a2a58fe9a4e88dbef67222a1b171")) : "");
-        const text = user.LangString("payday.a4ce1fd783b08823c3546a82e5edc8c4", base_money ? user.LangString("payday.5f5dd2badb6ea0b21863390ae665e7ce") : "", user.LangString("payday.9260bd24c67d1c682bdab80aec39eb9c", base_money_text.join("<br/>")), bonus_money ? user.LangString("payday.37b823fd65561ca3040d22311055601a") : "", bonus_money_text.join("<br/>"));
+        const sender = user.LangString("payday.e64bbbee91467d1d2181d31e6fb0f6c5", base_money ? user.LangString("payday.6983fb606f376e8d6ff8308ab3c704f8") : "", base_money && bonus_money ? user.LangString("payday.4d1b12f75091e7f4b9c7a786aa79e653") : "", bonus_money ? (base_money ? user.LangString("payday.dfb469b83dbfdfdf9bf48bb5026a1a8c") : user.LangString("payday.da84a2a58fe9a4e88dbef67222a1b171")) : ""); // 🈶 "Salary"
+        const text = user.LangString("payday.a4ce1fd783b08823c3546a82e5edc8c4", base_money ? user.LangString("payday.5f5dd2badb6ea0b21863390ae665e7ce") : "", user.LangString("payday.9260bd24c67d1c682bdab80aec39eb9c", base_money_text.join("<br/>")), bonus_money ? user.LangString("payday.37b823fd65561ca3040d22311055601a") : "", bonus_money_text.join("<br/>")); // 🈶 "Salary<br/>"
         if (user.bank_number) {
             user.addBankMoney(base_money + bonus_money, false, text, sender);
         } else {

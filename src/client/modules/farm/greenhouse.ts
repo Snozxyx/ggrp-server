@@ -20,16 +20,16 @@ export class GreenhouseFarmActivity extends FarmActivityBase {
         CustomEvent.triggerCef("farmHud:show", ActivityType.Greenhouse, this.data.stage)
         
         if (this.data.stage == GreenhouseStage.Collection) {
-            points.map((point, idx) => {
+            points.map((point, idx) => { // 🈶 "Harvest"
                 if (!point.processed) {
-                    this.workColshapes.set(idx, colshapes.new(new mp.Vector3(point.pos.x, point.pos.y, point.pos.z - 1), LangString("greenhouse.44f2d078c6bd18db0e18c5f65d3ee29f"), 
+                    this.workColshapes.set(idx, colshapes.new(new mp.Vector3(point.pos.x, point.pos.y, point.pos.z - 1), LangString("greenhouse.44f2d078c6bd18db0e18c5f65d3ee29f"),  // 🈶 "Harvest"
                             _ => CustomEvent.triggerServer("farm:workPoint:enter", idx), { type: -1, radius: 2 }))
                 }
             })
         } else if (this.data.stage == GreenhouseStage.Water) {
-            points.map((point, idx) => {
+            points.map((point, idx) => { // 🈶 "Watering"
                 if (!point.processed) {
-                    this.workColshapes.set(idx, colshapes.new(new mp.Vector3(point.pos.x, point.pos.y, point.pos.z - 1), LangString("greenhouse.25fc921f7e816a939bdac1305f83dd86"), 
+                    this.workColshapes.set(idx, colshapes.new(new mp.Vector3(point.pos.x, point.pos.y, point.pos.z - 1), LangString("greenhouse.25fc921f7e816a939bdac1305f83dd86"),  // 🈶 "Watering"
                         _ => CustomEvent.triggerServer("farm:workPoint:enter", idx), { type: -1, radius: 2 }))
                 }
             })

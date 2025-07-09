@@ -477,7 +477,7 @@ const drawAboveHead = (player: PlayerMp, x: number, y: number, distance: number,
         if (!inMask || user.isAdminNow()) {
             text += `\n${muted ? "~c~" : ""}${user.getDating(id, player)}${muted ? "~w~" : ""}\nID: ${id}`;
         } else {
-            let unknownName = LangString("user.unknownName");
+            let unknownName = LangString("user.unknownName"); // 🈶 "Stranger"
             text += `\n${muted ? "~c~" : ""}${unknownName}${muted ? "~w~" : ""}\nID: ${id}`;
         }
         const f = player.getVariable("fraction");
@@ -898,7 +898,7 @@ export const user = {
         }
         
         const data = user.myDating.find(q => q[0] === id);
-        let unknownName = LangString("user.unknownName");
+        let unknownName = LangString("user.unknownName"); // 🈶 "Stranger"
         
         return (target && target.getVariable("enabledAdmin") && target.getVariable("adminName"))
             ? target.getVariable("adminName") 
@@ -941,7 +941,7 @@ export const user = {
             user.addWaypointHistory(x, y, z, chatNotify)
         }
         if (!notify || mp.game.gameplay.getDistanceBetweenCoords(mp.players.local.position.x, mp.players.local.position.y, 0, x, y, 0, true) < 1) return;
-        user.notify(LangString("user.b6e8f5f12b033f1d188646456608b03c"), "success");
+        user.notify(LangString("user.b6e8f5f12b033f1d188646456608b03c"), "success"); // 🈶 "GPS mark set"
     },
     getWaypoint: () => {
         let pos = new mp.Vector3(0, 0, 0);

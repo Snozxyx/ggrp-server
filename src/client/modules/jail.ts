@@ -43,14 +43,14 @@ const clearJailData = () => {
 
 let block = false;
 
-setInterval(() => {
+setInterval(() => { // 🈶 "Adminska"
     if (block) return;
     if (currentJailTime <= 0 && !currentJailHash) return;
     if (currentJailHash && currentJailHash !== system.encryptCodes(currentJailTime.toString(), currentJailHashCode)){
         currentJailTime+=1000;
         currentJailHash = system.encryptCodes(currentJailTime.toString(), currentJailHashCode)
         CustomEvent.triggerServer("jail:sync", currentJailTime, currentJailAdmin);
-        user.cheatDetect("memory", LangString("jail.d369a42f3d60073511bbd49f4de7e8bd", currentJailAdmin ? LangString("jail.e9b986c7d5c5678f57fed2e403b137b7") : LangString("jail.943aac62167eb6137b1f5623a807f9d9")));
+        user.cheatDetect("memory", LangString("jail.d369a42f3d60073511bbd49f4de7e8bd", currentJailAdmin ? LangString("jail.e9b986c7d5c5678f57fed2e403b137b7") : LangString("jail.943aac62167eb6137b1f5623a807f9d9"))); // 🈶 "Adminska"
         return;
     }
     // if(user.afk) return;
@@ -66,10 +66,10 @@ setInterval(() => {
         }
         currentJailHash = system.encryptCodes(currentJailTime.toString(), currentJailHashCode)
         if (blockText && blockText.exists){
-            blockText.title = `${(currentJailAdmin ? LangString("jail.a579055404f61a51b58a8a07029e510f") : LangString("jail.e50ba51389477110078e48dadf9cb69f"))} ${currentJailReason ? `| ${currentJailReason}` : ""}`;
+            blockText.title = `${(currentJailAdmin ? LangString("jail.a579055404f61a51b58a8a07029e510f") : LangString("jail.e50ba51389477110078e48dadf9cb69f"))} ${currentJailReason ? `| ${currentJailReason}` : ""}`; // 🈶 "Demorgan"
             blockText.text = system.secondsToString(currentJailTime);
         } else {
-            blockText = new TextTimerBar(`${(currentJailAdmin ? LangString("jail.f086320959ac9f7208cfc008c1c2724a") : LangString("jail.73f350eb33f62a7849fab4d78d0b8fc2"))} ${currentJailReason ? `| ${currentJailReason}` : ""}`, system.secondsToString(currentJailTime));
+            blockText = new TextTimerBar(`${(currentJailAdmin ? LangString("jail.f086320959ac9f7208cfc008c1c2724a") : LangString("jail.73f350eb33f62a7849fab4d78d0b8fc2"))} ${currentJailReason ? `| ${currentJailReason}` : ""}`, system.secondsToString(currentJailTime)); // 🈶 "Demorgan"
         }
         if (currentJailTime % 60 === 0) CustomEvent.triggerServer("jail:sync", currentJailTime, currentJailAdmin);
     }

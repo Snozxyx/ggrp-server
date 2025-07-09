@@ -67,17 +67,17 @@ export class SnowWar extends Component<{}, {
     getRegisterButton() {
         if (this.state.battleStarted) {
             return <div className="snowWar-block-footer__button snowWar-block-footer__buttonTransparent">
-                {LangString("components.SnowWar.SnowWar.b0f24429a64984dfce939702f4ca47ff")}
+                {LangString("components.SnowWar.SnowWar.b0f24429a64984dfce939702f4ca47ff")} // 🈶 "Join"
             </div>
         } else {
             if (this.state.joined) {
                 return <div className="snowWar-block-footer__button snowWar-block-footer__buttonTransparent"
                             onClick={() => this.unregister()}>
-                    <img src={svg["closeCircle"]} alt=""/>{LangString("components.SnowWar.SnowWar.5def6bed938a538e8d2cbb304501e24c")}
+                    <img src={svg["closeCircle"]} alt=""/>{LangString("components.SnowWar.SnowWar.5def6bed938a538e8d2cbb304501e24c")} // 🈶 "Leave"
                 </div>
             }else{
                 return <div className="snowWar-block-footer__button" onClick={() => this.register()}>
-                    {LangString("components.SnowWar.SnowWar.c8488094cc91580fbb9274471b469b12")}
+                    {LangString("components.SnowWar.SnowWar.c8488094cc91580fbb9274471b469b12")} // 🈶 "Join"
                 </div>
             }
         }
@@ -113,19 +113,19 @@ export class SnowWar extends Component<{}, {
 
             <div className="exit" onClick={() => this.close()}>
                 <div className="exit__icon"><img src={svg["closeIcon"]} alt="#"/></div>
-                <div className="exit__title">{LangString("components.SnowWar.SnowWar.e23ce6bea50a5c77c45409bc0bb7d57a")}</div>
+                <div className="exit__title">{LangString("components.SnowWar.SnowWar.e23ce6bea50a5c77c45409bc0bb7d57a")}</div> // 🈶 "Close"
             </div>
 
             <div className="snowWar-block">
 
 
                 <div className="snowWar-block__title">
-                    {LangString("components.SnowWar.SnowWar.65aebc85b78de21499dd00bdd63494cf")}
+                    {LangString("components.SnowWar.SnowWar.65aebc85b78de21499dd00bdd63494cf")} // 🈶 "SNOW WAR"
                 </div>
 
                 <div className="snowWar-block__text">
-                    <span>{LangString("components.SnowWar.SnowWar.947c6e3f06990aa7f19c3d872f884d06")}</span>
-                    {LangString("components.SnowWar.SnowWar.e4048f68e9d7cb04f9658897b320af5f")}
+                    <span>{LangString("components.SnowWar.SnowWar.947c6e3f06990aa7f19c3d872f884d06")}</span> // 🈶 "Rules"
+                    {LangString("components.SnowWar.SnowWar.e4048f68e9d7cb04f9658897b320af5f")} // 🈶 "The snowball fight is a winter pastime where people are divided into two teams and fight for 10 minutes. The team with the most points wins."
                 </div>
 
                 <div className="snowWar-block__hr"/>
@@ -133,7 +133,7 @@ export class SnowWar extends Component<{}, {
                 <div className="snowWar-block-footer">
 
                     <div className="snowWar-block-footer__left">
-                        <span>{LangString("components.SnowWar.SnowWar.6e790cefa0e11c666f4a0663422b04e1")}</span>
+                        <span>{LangString("components.SnowWar.SnowWar.6e790cefa0e11c666f4a0663422b04e1")}</span> // 🈶 "Number of participants"
                         <div>
                             <img src={svg["personsIcon"]} alt=""/>
                             {this.state.players}/{this.state.maxPlayers}
@@ -154,7 +154,7 @@ export class SnowWar extends Component<{}, {
                     <div className="snowWar-block-timer__hr"/>
 
                     <div className="snowWar-block-timer__text">
-                        {this.state.battleStarted ? LangString("components.SnowWar.SnowWar.2a85e01e676ec2ce1648a85fc5198501") : LangString("components.SnowWar.SnowWar.dbe0c985f76ae0829edb371b08124742")} {LangString("components.SnowWar.SnowWar.3f76d5a3a4546e143e0a6c9cff04e294")}
+                        {this.state.battleStarted ? LangString("components.SnowWar.SnowWar.2a85e01e676ec2ce1648a85fc5198501") : LangString("components.SnowWar.SnowWar.dbe0c985f76ae0829edb371b08124742")} {LangString("components.SnowWar.SnowWar.3f76d5a3a4546e143e0a6c9cff04e294")} // 🈶 "Registration starts"
                     </div>
 
                 </div>

@@ -48,7 +48,7 @@ function handleSnowWarWeaponShot(sourcePlayer: EntityMp, position: Vector3Mp) {
     sourcePlayer.type !== "player" ||
     sourcePlayer.remoteId === mp.players.local.remoteId
   ) {
-    mp.console.logInfo(LangString("monitor.990dc570132b6202a7d97f6cf489966c"));
+    mp.console.logInfo(LangString("monitor.990dc570132b6202a7d97f6cf489966c")); // 🈶 "handleSnowWarWeaponShot: invalid sourcePlayer"
     return;
   }
 

@@ -45,7 +45,7 @@ export class GangwarGarage {
         const color = fractionCfg.getFractionColor(this._fractionId)
         const rgb = color ? system.hexToRgb(color) : {r: 255, g: 0, b: 0}
 
-        this._colshape = colshapes.new(this._config.position, player => player?.user?.LangString("gangwar.garages.6d120ffa326398715df591e6edcc45a2") ?? langStringDefault("gangwar.garages.6d120ffa326398715df591e6edcc45a2"), player => {
+        this._colshape = colshapes.new(this._config.position, player => player?.user?.LangString("gangwar.garages.6d120ffa326398715df591e6edcc45a2") ?? langStringDefault("gangwar.garages.6d120ffa326398715df591e6edcc45a2"), player => { // 🈶 "Temporary garage"
             this.openMenu(player)
         }, {
             dimension: this._dimension,
@@ -61,20 +61,20 @@ export class GangwarGarage {
     }
 
     private openMenu(player: PlayerMp): void {
-        const m = menu.new(player, "", player.user.LangString("gangwar.garages.387fc59ff78a3f9fc217137914883e9c"))
+        const m = menu.new(player, "", player.user.LangString("gangwar.garages.387fc59ff78a3f9fc217137914883e9c")) // 🈶 "Transport list"
         m.sprite = "shopui_title_ie_modgarage"
 
-        this._config.vehicleModels.forEach(vehModel => {
+        this._config.vehicleModels.forEach(vehModel => { // 🈶 "Maximum number of taken vehicles"
             const cfg = Vehicle.getVehicleConfig(vehModel)
             if (!cfg) return
 
-            m.newItem({
+            m.newItem({ // 🈶 "Maximum number of taken vehicles"
                 name: cfg.name,
                 onpress: () => {
                     m.close()
 
                     if (this._totalVehiclesTakenAmount >= this._vehiclesLimit) {
-                        return player.notify(player.user.LangString("gangwar.garages.6ab11ea0d338754b40e569da46f50ffb"), "error")
+                        return player.notify(player.user.LangString("gangwar.garages.6ab11ea0d338754b40e569da46f50ffb"), "error") // 🈶 "Maximum number of taken vehicles"
                     }
 
                     this.spawnVehicle(player, vehModel)
@@ -96,6 +96,6 @@ export class GangwarGarage {
         player.putIntoVehicle(spawnedVehicle, 0)
 
         this._totalVehiclesTakenAmount++
-        player.notify(player.user.LangString("gangwar.garages.6947a2bcaf965949066e875f8c28b5bc"), 'info')
+        player.notify(player.user.LangString("gangwar.garages.6947a2bcaf965949066e875f8c28b5bc"), 'info') // 🈶 "Leave the vehicle before the fight begins."
     }
 }

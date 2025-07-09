@@ -33,7 +33,7 @@ export class ContactsComponent extends Component<
     return (
       <div className="np-contacts">
         <div className="np-contacts-title-wrap">
-          <div className="np-contacts-title">{LangString("components.new-phone.components.contacts-page.compoents.contacts-component.contacts-component.1a1491e6cd18e713dbac79248ce96588")}</div>
+          <div className="np-contacts-title">{LangString("components.new-phone.components.contacts-page.compoents.contacts-component.contacts-component.1a1491e6cd18e713dbac79248ce96588")}</div> // 🈶 "Contacts"
           <button
             className="np-btn np-btn-icon np-btn-add-contact"
             onClick={() => this.props.setPage(ContactsPages.ADD_CONTACTS)}
@@ -77,7 +77,7 @@ export class ContactsComponent extends Component<
           </svg>
           <input
             type="text"
-            placeholder={LangString("components.new-phone.components.contacts-page.compoents.contacts-component.contacts-component.5f117552ba80ca5b728bdab1ed9f906c")}
+            placeholder={LangString("components.new-phone.components.contacts-page.compoents.contacts-component.contacts-component.5f117552ba80ca5b728bdab1ed9f906c")} // 🈶 "Search"
             onChange={(e) =>
               this.setState({ ...this.state, searchValue: e.target.value })
             }
@@ -88,7 +88,7 @@ export class ContactsComponent extends Component<
             <img src={png[this.state.userImg]} alt="" />
           </div>
           <div className="np-user-phone-wrap">
-            <p className="np-user-phone-label">{LangString("components.new-phone.components.contacts-page.compoents.contacts-component.contacts-component.eb1fd2a22d80bfbec9de4f8f0d4f51a0")}</p>
+            <p className="np-user-phone-label">{LangString("components.new-phone.components.contacts-page.compoents.contacts-component.contacts-component.eb1fd2a22d80bfbec9de4f8f0d4f51a0")}</p> // 🈶 "My phone"
             <p className="np-user-phone">{this.props.myNumber}</p>
           </div>
         </div>

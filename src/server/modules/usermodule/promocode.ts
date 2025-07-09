@@ -22,7 +22,7 @@ let enterPromoBlock = new Map<number, boolean>();
 export const promoUseMedia = async (player: PlayerMp, code: string) => {
     const user = player.user;
     if (!user) return;
-    if (enterPromoBlock.has(user.id)) return player.notify(player.user.LangString("promocode.c35f32095487e685303427d2a23492ee"));
+    if (enterPromoBlock.has(user.id)) return player.notify(player.user.LangString("promocode.c35f32095487e685303427d2a23492ee")); // 🈶 "You cannot enter a promo code so often"
     enterPromoBlock.set(user.id, true);
     const uid = user.id;
     setTimeout(() => {
@@ -31,18 +31,18 @@ export const promoUseMedia = async (player: PlayerMp, code: string) => {
     if(tempPromo.get(code.toUpperCase())){
         const promo = tempPromo.get(code.toUpperCase());
         if(!promo) return;
-        user.addMoney(promo.sum, true, user.LangString("promocode.167f740d7ce5d8150a8724ffa899d7e1"))
+        user.addMoney(promo.sum, true, user.LangString("promocode.167f740d7ce5d8150a8724ffa899d7e1")) // 🈶 "Activation of a one-time promo code"
         tempPromo.delete(code.toUpperCase())
         return;
     }
     const media = await AccountEntity.findOne({promocode_my: code.toLowerCase()});
     if (!media) return promoUse(player, code);
-    if (user.level > MEDIA_PROMOCODE.LEVEL_MAX) return player.notify(player.user.LangString("promocode.4960b8da6236f04466419c3274bad1f5"), "error");
+    if (user.level > MEDIA_PROMOCODE.LEVEL_MAX) return player.notify(player.user.LangString("promocode.4960b8da6236f04466419c3274bad1f5"), "error"); // 🈶 "Your level is too high to enter a media promo code."
     if (MEDIA_PROMOCODE.BLOCK_MULTIPLE) {
         const cnt = await PromocodeUseEntity.count({accountId: user.account.id, media: 1});
-        if (cnt) return player.notify(player.user.LangString("promocode.c40441796dde0301f468cf133e6e0a67"), "error");
+        if (cnt) return player.notify(player.user.LangString("promocode.c40441796dde0301f468cf133e6e0a67"), "error"); // 🈶 "You have already entered a media promo code on this or another character"
     }
-    if (user.account.promocode) return player.notify(player.user.LangString("promocode.03b417607f9ee26fcf4f3c9720df03ab"), "error");
+    if (user.account.promocode) return player.notify(player.user.LangString("promocode.03b417607f9ee26fcf4f3c9720df03ab"), "error"); // 🈶 "You have already entered a media promo code for this account"
 
     user.account.promocode = code.toLowerCase();
     user.account.save();
@@ -62,7 +62,7 @@ export const promoUseMedia = async (player: PlayerMp, code: string) => {
     if (!user.vip) {
         //const vip = system.randomArrayElement(VIP_TARIFS.filter(q => q.start))
         user.giveVip(PROMO_VIP_ID, VIP_PROMO_USE_DAYS);
-        player.notify(player.user.LangString("promocode.9c6f79115dfdf305faef7832260b7bf6"), "success");
+        player.notify(player.user.LangString("promocode.9c6f79115dfdf305faef7832260b7bf6"), "success"); // 🈶 "You have achieved VIP status"
     }
 
     let q = new PromocodeUseEntity()
@@ -79,10 +79,10 @@ const promoUse = async (player: PlayerMp, code: string) => {
 
     const promo = await PromocodeList.findOne({code})
 
-    if (!promo) return player.notify(player.user.LangString("promocode.ec6486892965f11dfb6526e1282f8cff"), "error");
-    if (promo.time_end && (promo.time_end == 1 || system.timestamp > promo.time_end)) return player.notify(player.user.LangString("promocode.c70c1859c9d91feb48a7e2426933c8a4"))
+    if (!promo) return player.notify(player.user.LangString("promocode.ec6486892965f11dfb6526e1282f8cff"), "error"); // 🈶 "Promo code not found"
+    if (promo.time_end && (promo.time_end == 1 || system.timestamp > promo.time_end)) return player.notify(player.user.LangString("promocode.c70c1859c9d91feb48a7e2426933c8a4")) // 🈶 "The promo code is no longer valid"
     const cnt = await PromocodeUseEntity.count({user: {id: user.id}, code});
-    if (cnt) return player.notify(player.user.LangString("promocode.064161416681d44b19340fb44831771d"), "error");
+    if (cnt) return player.notify(player.user.LangString("promocode.064161416681d44b19340fb44831771d"), "error"); // 🈶 "You have already entered this promo code"
 
     user.addMoney(promo.money, true, user.LangString("promocode.371683692ca7644bd0fd9f345627c3a0", code));
     //user.giveVip(PROMO_VIP_ID, VIP_PROMO_USE_DAYS);

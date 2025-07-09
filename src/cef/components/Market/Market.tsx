@@ -325,16 +325,16 @@ export class Market extends Component<{}, {
                 this.state.attentionRent && <div className="market-attention">
                     <img src={svg["closeIcon"]} className="market-attention__close" alt="" onClick={() => this.closeAttentionRent()}/>
 
-                    <div className="market-attention__text market-attention__bold">{LangString("components.Market.Market.726adab85878809d89caef76659ab73d")}</div>
-                    <div className="market-attention__text">{LangString("components.Market.Market.dc0f3e2cdd4f6d1c89d234cca25c4213")}</div>
+                    <div className="market-attention__text market-attention__bold">{LangString("components.Market.Market.726adab85878809d89caef76659ab73d")}</div> // 🈶 "Specify how much"
+                    <div className="market-attention__text">{LangString("components.Market.Market.dc0f3e2cdd4f6d1c89d234cca25c4213")}</div> // 🈶 "you want to extend your lease."
 
                     <input type="range" ref={this.attentionInputRef} min="0" max={this.getMaxExtendValue()} onClick={(event) => this.attentionInputChange(event)}/>
 
-                    <div className="market-attention__rangeTest">{this.state.attentionRentValue * RENT_TICK_MINUTES} {LangString("components.Market.Market.adf67d8faeccb4e806ff8554c20b3122")}</div>
+                    <div className="market-attention__rangeTest">{this.state.attentionRentValue * RENT_TICK_MINUTES} {LangString("components.Market.Market.adf67d8faeccb4e806ff8554c20b3122")}</div> // 🈶 "min"
 
                     <div className="market-attention-buttons">
                         <div className="market-attention-buttons__green" onClick={() => this.extendClick()}>
-                            {LangString("components.Market.Market.f55672dc0cf5522d6dbfe9b079854a3e")}
+                            {LangString("components.Market.Market.f55672dc0cf5522d6dbfe9b079854a3e")} // 🈶 "Extend"
                         </div>
                     </div>
                 </div>
@@ -353,10 +353,10 @@ export class Market extends Component<{}, {
 
                 <div className="market-attention-buttons">
                     <div className="market-attention-buttons__green" onClick={() => this.onClickAttention(true)}>
-                        {LangString("components.Market.Market.5c3c758ed7f3ff09e4d27239e3d4370c")}
+                        {LangString("components.Market.Market.5c3c758ed7f3ff09e4d27239e3d4370c")} // 🈶 "PAY"
                     </div>
                     <div className="market-attention-buttons__gray" onClick={() => this.onClickAttention(false)}>
-                        {LangString("components.Market.Market.a7542e38c7c615e66117f2e6de5cedd3")}
+                        {LangString("components.Market.Market.a7542e38c7c615e66117f2e6de5cedd3")} // 🈶 "CANCELLATION"
                     </div>
                 </div>
 
@@ -368,7 +368,7 @@ export class Market extends Component<{}, {
                 </div>
                 <div>
                     <span>{this.state.sellerPanel.endTime}</span>
-                    {LangString("components.Market.Market.1084b29c1cdaf222fffaa09c670c4382")}
+                    {LangString("components.Market.Market.1084b29c1cdaf222fffaa09c670c4382")} // 🈶 "until the end of the lease"
                 </div>
             </div>}
 
@@ -377,9 +377,9 @@ export class Market extends Component<{}, {
                 {this.state.type === "customer" && <div className="market-left__name market-seller__hidden">
                     <img src={svg["marketIcon"]} alt=""/>
                     <div>
-                        {LangString("components.Market.Market.35612eda86850184abca62afaad23921")}
+                        {LangString("components.Market.Market.35612eda86850184abca62afaad23921")} // 🈶 "Bank"
                         <span>
-                            {LangString("components.Market.Market.8267deacefc921661b9f17a5c90d6202")}
+                            {LangString("components.Market.Market.8267deacefc921661b9f17a5c90d6202")} // 🈶 "Seller"
                             <span>{this.state.sellerName}</span>
                         </span>
                     </div>
@@ -388,25 +388,25 @@ export class Market extends Component<{}, {
                 {this.state.type === "seller" && <div className="market-left__name market-customer__hidden">
                     <img src={svg["marketIcon"]} alt=""/>
                     <div>
-                        {LangString("components.Market.Market.d559b8d9c347e6d8787d31566d86bd79")}
-                        <p>{LangString("components.Market.Market.964d89b01ac68de8fbb42ef0c4805d15")}</p>
+                        {LangString("components.Market.Market.d559b8d9c347e6d8787d31566d86bd79")} // 🈶 "Trade"
+                        <p>{LangString("components.Market.Market.964d89b01ac68de8fbb42ef0c4805d15")}</p> // 🈶 "on the market"
                     </div>
                 </div>}
 
 
                 {this.state.type === "seller" && <>
                     <div className="market-left__description market-customer__hidden">
-                        {LangString("components.Market.Market.2550d4f99eb081349521a03272982d44")} <br/> {LangString("components.Market.Market.683fd58e255bbc1e6b54d514c2c0d48e")}
+                        {LangString("components.Market.Market.2550d4f99eb081349521a03272982d44")} <br/> {LangString("components.Market.Market.683fd58e255bbc1e6b54d514c2c0d48e")} // 🈶 "Selected items for sale,"
                     </div>
 
                     <div className="market-left__title  market-customer__hidden">
-                        {LangString("components.Market.Market.6da121fae8448febfc55ce58fff18076")}
+                        {LangString("components.Market.Market.6da121fae8448febfc55ce58fff18076")} // 🈶 "History:"
                     </div>
 
                     <div className="market-left-scroll  market-customer__hidden">
 
                         {
-                            this.state.itemsInHistory.map((el, key) => {
+                            this.state.itemsInHistory.map((el, key) => { // 🈶 "Buyer"
                                 const item = this.getInventoryItem(el.itemConfigId);
                                 if (item === null) return item;
 
@@ -419,7 +419,7 @@ export class Market extends Component<{}, {
 
                                     <div className="market-left-scroll-block__text">
                                         <div>{el.itemName}</div>
-                                        <span>{LangString("components.Market.Market.2bdfcf7c12a5129a9d30de08e146d1cf")} {el.buyerName}</span>
+                                        <span>{LangString("components.Market.Market.2bdfcf7c12a5129a9d30de08e146d1cf")} {el.buyerName}</span> // 🈶 "Buyer"
                                     </div>
 
                                     <div className="market-left-scroll-block__quantity">
@@ -436,7 +436,7 @@ export class Market extends Component<{}, {
                 {
                     this.state.isPolice && <div className="market-left__closeButton" onClick={() => this.callSeller()}>
                         <img src={svg["null"]} alt=""/>
-                        {LangString("components.Market.Market.ad63385d6b589341f4b7954c9a496aed")}
+                        {LangString("components.Market.Market.ad63385d6b589341f4b7954c9a496aed")} // 🈶 "call the owner"
                     </div>
                 }
 
@@ -447,28 +447,28 @@ export class Market extends Component<{}, {
 
                     <div className="market-right-button market-customer__hidden" onClick={() => this.applySellerChanges()}>
                         <img src={svg["cart"]} alt=""/>
-                        {LangString("components.Market.Market.f647d4dbb66bfbd7f1a4b82ea9bf812d")}
+                        {LangString("components.Market.Market.f647d4dbb66bfbd7f1a4b82ea9bf812d")} // 🈶 "APPLY CHANGES"
                     </div>
 
                     <div className="market-right-button market-right-button__blue market-customer__hidden"
                           onClick={() => this.hireSeller()}>
                         <img src={svg["add"]} alt=""/>
-                        {LangString("components.Market.Market.5e55a0f0fea29a2898af2d664da8c708")}
+                        {LangString("components.Market.Market.5e55a0f0fea29a2898af2d664da8c708")} // 🈶 "Setting up a seller"
                     </div>
 
                     <div className="market-right-button market-right-button__purple market-customer__hidden" onClick={() => this.extendRent()}>
                         <img src={svg["calendar"]} alt=""/>
-                        {LangString("components.Market.Market.885ea869db971f693af2ba2c990433c3")}
+                        {LangString("components.Market.Market.885ea869db971f693af2ba2c990433c3")} // 🈶 "Extend lease"
                     </div>
 
                     <div className="market-right-button market-right-button__red  market-customer__hidden" onClick={() => this.finishRent()}>
                         <img src={svg["null"]} alt=""/>
-                        {LangString("components.Market.Market.5f861b061373d7444c4514c283d4ca46")}
+                        {LangString("components.Market.Market.5f861b061373d7444c4514c283d4ca46")} // 🈶 "Complete the lease"
                     </div>
 
 
                     <div className="market-right-moneyBack  market-customer__hidden">
-                        {LangString("components.Market.Market.cbf18aba73c23014b54c59c110dc95de")}
+                        {LangString("components.Market.Market.cbf18aba73c23014b54c59c110dc95de")} // 🈶 "He`ll be back"
                         <span>$ {this.state.sellerPanel.backMoney.toString().replace(/\B(?<!\.\d*)(?=(\d{3})+(?!\d))/g, " ")}</span>
                     </div>
 
@@ -477,7 +477,7 @@ export class Market extends Component<{}, {
                 {this.state.type === "customer" && <div className="market-right-scroll">
 
                     {
-                        this.state.itemsForCustomer.map((el, key) => {
+                        this.state.itemsForCustomer.map((el, key) => { // 🈶 "AMOUNT"
                             const item = this.getInventoryItem(el.itemConfigId);
                             if (item === null) return item;
 
@@ -512,14 +512,14 @@ export class Market extends Component<{}, {
                                                    defaultValue={el.countToBuy}
                                                    value={el.countToBuy}
                                                    onChange={(e) => this.customerChangeCount(key, e.target.value)}/>
-                                            <span>{LangString("components.Market.Market.01f28086cb674041ee6683e88de67fbb")}</span>
+                                            <span>{LangString("components.Market.Market.01f28086cb674041ee6683e88de67fbb")}</span> // 🈶 "AMOUNT"
                                         </div>
                                     </div>
                                     <div
                                         className={`market-right-scroll-block__buyButton ${el.countToBuy > 0 ? "market-active-buyButton" : ""}`}
                                         onClick={() => this.buyItem(key)}>
                                         <img src={svg["cart"]} alt=""/>
-                                        <span>{LangString("components.Market.Market.68bac95ba42fcf6a80d2f3f00350caa4")}</span>
+                                        <span>{LangString("components.Market.Market.68bac95ba42fcf6a80d2f3f00350caa4")}</span> // 🈶 "BUY"
                                     </div>
                                 </div>
                             </div>
@@ -531,7 +531,7 @@ export class Market extends Component<{}, {
                 {this.state.type === "seller" && <div className="market-right-scroll">
 
                     {
-                        this.state.itemsForSeller.map((el, key) => {
+                        this.state.itemsForSeller.map((el, key) => { // 🈶 "COST"
                             const itemConfig = inventoryShared.get(el.itemConfigId);
                             if (itemConfig === null) return itemConfig;
 
@@ -567,14 +567,14 @@ export class Market extends Component<{}, {
                                                    defaultValue={el.price}
                                                    value={el.price}
                                                    onChange={(e) => this.sellerChangePrice(key, e.target.value)}/>
-                                            <span>{LangString("components.Market.Market.d1251645f95ce2edaf76138df6f455b7")}</span>
+                                            <span>{LangString("components.Market.Market.d1251645f95ce2edaf76138df6f455b7")}</span> // 🈶 "COST"
                                         </div>
                                         <div className="market-deActive">
                                             <input type="number"
                                                    defaultValue={el.countForSell}
                                                    value={el.countForSell}
                                                    onChange={(e) => this.sellerChangeCount(key, e.target.value)}/>
-                                            <span>{LangString("components.Market.Market.aa02d1f086702929774de2b06916c842")}</span>
+                                            <span>{LangString("components.Market.Market.aa02d1f086702929774de2b06916c842")}</span> // 🈶 "AMOUNT"
                                         </div>
                                     </div>
                                 </div>

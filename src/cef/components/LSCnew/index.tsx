@@ -109,43 +109,43 @@ export class LSC extends Component<any, LSCState> {
             lscUpgrade: [
                 {
                     id: 1,
-                    name: LangString("components.LSCnew.index.e4b5da977ac6ebf3f6ab58fa1f1e7498"),
+                    name: LangString("components.LSCnew.index.e4b5da977ac6ebf3f6ab58fa1f1e7498"), // 🈶 "Spoiler"
                     section_type: 1,
-                    elements: [{id: 0, name: LangString("components.LSCnew.index.4454d4015b18aa0df178e37108b3f637"), percent: 1000, isUsed: true}, {
+                    elements: [{id: 0, name: LangString("components.LSCnew.index.4454d4015b18aa0df178e37108b3f637"), percent: 1000, isUsed: true}, { // 🈶 "First"
                         id: 1,
-                        name: LangString("components.LSCnew.index.aacdab1d94c0e4edfb0ead188b26cf36"),
+                        name: LangString("components.LSCnew.index.aacdab1d94c0e4edfb0ead188b26cf36"), // 🈶 "Second"
                         percent: 2000
                     }],
                     color: {r: 0, g: 0, b: 0}
                 },
                 {
                     id: 2,
-                    name: LangString("components.LSCnew.index.8648bef18280780aa40f7372a84b5a6f"),
+                    name: LangString("components.LSCnew.index.8648bef18280780aa40f7372a84b5a6f"), // 🈶 "Front bumper"
                     section_type: 1,
-                    elements: [{id: 0, name: LangString("components.LSCnew.index.c5d1f993507f2dbd006388fdacb08d29"), percent: 1000}, {id: 1, name: LangString("components.LSCnew.index.db7c5632327b69edb317e55d0c627b40"), percent: 2000}]
+                    elements: [{id: 0, name: LangString("components.LSCnew.index.c5d1f993507f2dbd006388fdacb08d29"), percent: 1000}, {id: 1, name: LangString("components.LSCnew.index.db7c5632327b69edb317e55d0c627b40"), percent: 2000}] // 🈶 "First"
                 },
                 {
                     id: 3,
-                    name: LangString("components.LSCnew.index.3f8e654b6bf67c85459c921d8734cc8a"),
+                    name: LangString("components.LSCnew.index.3f8e654b6bf67c85459c921d8734cc8a"), // 🈶 "Rear bumper"
                     section_type: 1,
-                    elements: [{id: 0, name: LangString("components.LSCnew.index.978f230f2de01cf970e2796960df62e0"), percent: 1000}, {id: 1, name: LangString("components.LSCnew.index.a99f4cbb4028ab2420d97aad799d9a12"), percent: 2000}],
+                    elements: [{id: 0, name: LangString("components.LSCnew.index.978f230f2de01cf970e2796960df62e0"), percent: 1000}, {id: 1, name: LangString("components.LSCnew.index.a99f4cbb4028ab2420d97aad799d9a12"), percent: 2000}], // 🈶 "First"
                     isColor: false,
                     isWheelType: false,
                     isWheelTypeValue: false,
                     isColorMod: false
                 },
-                {id: 4, name: LangString("components.LSCnew.index.27dc13dd741680309e649730aedd6492"), section_type: 1, elements: [{id: 0, name: LangString("components.LSCnew.index.27dc13dd741680309e649730aedd6492"), percent: 1000}], isColor: true},
+                {id: 4, name: LangString("components.LSCnew.index.27dc13dd741680309e649730aedd6492"), section_type: 1, elements: [{id: 0, name: LangString("components.LSCnew.index.27dc13dd741680309e649730aedd6492"), percent: 1000}], isColor: true}, // 🈶 "Color"
                 {
                     id: 16,
-                    name: LangString("components.LSCnew.index.e8ab3bb308ae3b37360958706eefa75f"),
+                    name: LangString("components.LSCnew.index.e8ab3bb308ae3b37360958706eefa75f"), // 🈶 "Reinforcement frame"
                     section_type: 1,
-                    elements: [{id: 0, name: LangString("components.LSCnew.index.2dcee665f75b34a35a0b7d6febe159b3"), percent: 1000}, {id: 1, name: LangString("components.LSCnew.index.ea434e0322db61d3f0babf93b5cf3b21"), percent: 2000}]
+                    elements: [{id: 0, name: LangString("components.LSCnew.index.2dcee665f75b34a35a0b7d6febe159b3"), percent: 1000}, {id: 1, name: LangString("components.LSCnew.index.ea434e0322db61d3f0babf93b5cf3b21"), percent: 2000}] // 🈶 "First"
                 },
                 {
                     id: 50,
-                    name: LangString("components.LSCnew.index.dd7b4a28f1bc5034782be8286c11b7ce"),
+                    name: LangString("components.LSCnew.index.dd7b4a28f1bc5034782be8286c11b7ce"), // 🈶 "Tint"
                     section_type: 1,
-                    elements: [{id: 0, name: LangString("components.LSCnew.index.f32dfcddd0bc2358131ffe55bf355682"), percent: 1000}, {id: 1, name: LangString("components.LSCnew.index.4027c498b3bd448f434840fad0346c59"), percent: 2000}]
+                    elements: [{id: 0, name: LangString("components.LSCnew.index.f32dfcddd0bc2358131ffe55bf355682"), percent: 1000}, {id: 1, name: LangString("components.LSCnew.index.4027c498b3bd448f434840fad0346c59"), percent: 2000}] // 🈶 "First"
                 },
 
             ],
@@ -518,8 +518,8 @@ export class LSC extends Component<any, LSCState> {
                     <i className="lsc-fly-turbo animated fadeIn waiteone"><img src={png["tuning-turbo"]} alt=""/></i>
                     { this.state.repair < 0 ? 
                       <button className="lsc-repair-car disabled animated fadeInLeft">
-                          <h3>{LangString("components.LSCnew.index.ef6c1c66857603605c2174bb886006ff")}<br />{LangString("components.LSCnew.index.3353d77fcd712f648eff0f2e8ad3ffea")}</h3>
-                          <p>{LangString("components.LSCnew.index.9061c6cd0c134a83da92ac5bb490673a")}</p>
+                          <h3>{LangString("components.LSCnew.index.ef6c1c66857603605c2174bb886006ff")}<br />{LangString("components.LSCnew.index.3353d77fcd712f648eff0f2e8ad3ffea")}</h3> // 🈶 "Transport"
+                          <p>{LangString("components.LSCnew.index.9061c6cd0c134a83da92ac5bb490673a")}</p> // 🈶 "No repairs needed"
                       </button> : 
                       <button className="lsc-repair-car animated fadeInLeft" onClick={()=> {
                         /* Ремонт */
@@ -531,8 +531,8 @@ export class LSC extends Component<any, LSCState> {
                             }
                         });
                       }}>
-                            <h3>{LangString("components.LSCnew.index.4e2393c014adc2f3c30e84c92ff2cd6b")}<br />{LangString("components.LSCnew.index.724400015993786293dcd3045dfd5c7e")}</h3>
-                            <p>{LangString("components.LSCnew.index.662cc04da6a461d478c47c2b5f4285c0")}</p>
+                            <h3>{LangString("components.LSCnew.index.4e2393c014adc2f3c30e84c92ff2cd6b")}<br />{LangString("components.LSCnew.index.724400015993786293dcd3045dfd5c7e")}</h3> // 🈶 "Repair"
+                            <p>{LangString("components.LSCnew.index.662cc04da6a461d478c47c2b5f4285c0")}</p> // 🈶 "Repair the vehicle before tuning"
                             <div>${this.state.repair}</div>
                       </button>
                     }
@@ -540,7 +540,7 @@ export class LSC extends Component<any, LSCState> {
                     <button className={`lsc-repair-car lsc-tuning-car animated fadeInRight${this.state.repair >= 0 ? " disabled" : ""}`} onClick={()=> {
                       if(this.state.repair < 0) this.setState( { page: page.TUNING } );
                     }}>
-                        <h3>{LangString("components.LSCnew.index.c4a665addce34b18f252ecf29ad37fd8")}</h3>
+                        <h3>{LangString("components.LSCnew.index.c4a665addce34b18f252ecf29ad37fd8")}</h3> // 🈶 "Tuning"
                     </button>
                 </div>
               </>
@@ -551,15 +551,15 @@ export class LSC extends Component<any, LSCState> {
                           <div className="lsc-topline">
                               <div className="lsc-logo"><img src={png["lsc-logo"]} alt=""/></div>
                               <button className="lsc-buy-button" onClick={() => this.resetChipToStandard()}>
-                                  <p><strong>{LangString("components.LSCnew.index.3089744d3ac8d2fcde56131e10cb7f51")}</strong><br />{LangString("components.LSCnew.index.a16d6911f630547d21f26ea1464628f0")}</p>
+                                  <p><strong>{LangString("components.LSCnew.index.3089744d3ac8d2fcde56131e10cb7f51")}</strong><br />{LangString("components.LSCnew.index.a16d6911f630547d21f26ea1464628f0")}</p> // 🈶 "Reset"
                               </button>
                               <button className="lsc-buy-button" onClick={()=> {
                                   this.setState( { page: page.BUY } );
                               }}><img src={svg["price"]} alt=""/>
-                                  <p><strong>{LangString("components.LSCnew.index.1df8ef42346bb153c23ccc040d19230b")}</strong><br />{LangString("components.LSCnew.index.b62b5d33561e6b23e1ce62df08052028")}</p>
+                                  <p><strong>{LangString("components.LSCnew.index.1df8ef42346bb153c23ccc040d19230b")}</strong><br />{LangString("components.LSCnew.index.b62b5d33561e6b23e1ce62df08052028")}</p> // 🈶 "Go to"
                               </button>
                               <div className="lsc-count-size">
-                                  <p>{LangString("components.LSCnew.index.9d3806f25a537bb24d39db4d3d29781a")}</p>
+                                  <p>{LangString("components.LSCnew.index.9d3806f25a537bb24d39db4d3d29781a")}</p> // 🈶 "Total"
                                   <p><strong>${systemUtil.numberFormat(this.getAllPrice())}</strong></p>
                               </div>
                           </div>
@@ -597,11 +597,11 @@ export class LSC extends Component<any, LSCState> {
 
                       <div className="lsc-colorizer-wrapper animated fadeIn waitetwo">
                           <div className="lsc-mouse-info">
-                              <p><span>{LangString("components.LSCnew.index.cfa9fc53e7054409fd39bc17d9b9046a")}</span><br />{LangString("components.LSCnew.index.b215ed318186046c5f3c90ecc8fa9fbb")}</p>
+                              <p><span>{LangString("components.LSCnew.index.cfa9fc53e7054409fd39bc17d9b9046a")}</span><br />{LangString("components.LSCnew.index.b215ed318186046c5f3c90ecc8fa9fbb")}</p> // 🈶 "Hold LCM"
                               <img src={svg["mouse-LKM"]} alt=""/>
                           </div>
                           <div className="lsc-mouse-info">
-                              <p><span>{LangString("components.LSCnew.index.f381a57cb1eb9c64a96bd42dc8969b57")}</span><br />{LangString("components.LSCnew.index.8d688a389085c2bc249d292340628914")}</p>
+                              <p><span>{LangString("components.LSCnew.index.f381a57cb1eb9c64a96bd42dc8969b57")}</span><br />{LangString("components.LSCnew.index.8d688a389085c2bc249d292340628914")}</p> // 🈶 "Hold PCM"
                               <img src={svg["mouse-RKM"]} alt=""/>
                           </div>
                       </div>
@@ -618,10 +618,10 @@ export class LSC extends Component<any, LSCState> {
                           if( this.getAllPrice() < 1 ) return;
                           this.setState( { page: page.BUY } );
                         }}><img src={svg["price"]} alt=""/>
-                            <p><strong>{LangString("components.LSCnew.index.a515555bed52fedfdd2cb55c7a43dba1")}</strong><br />{LangString("components.LSCnew.index.3134e6afdab06357b862ca99e3d7d5f7")}</p>
+                            <p><strong>{LangString("components.LSCnew.index.a515555bed52fedfdd2cb55c7a43dba1")}</strong><br />{LangString("components.LSCnew.index.3134e6afdab06357b862ca99e3d7d5f7")}</p> // 🈶 "Go to"
                         </button>
                         <div className="lsc-count-size">
-                            <p>{LangString("components.LSCnew.index.9b74f82f019d2cc2de0a5c4b84f02966")}</p>
+                            <p>{LangString("components.LSCnew.index.9b74f82f019d2cc2de0a5c4b84f02966")}</p> // 🈶 "Total"
                             <p><strong>${systemUtil.numberFormat(this.getAllPrice())}</strong></p>
                         </div>
                     </div>
@@ -648,7 +648,7 @@ export class LSC extends Component<any, LSCState> {
                     </ul>
                     <div className="lsc-left-tabs-content active">
                       <div className="lsc-left-tab-inner">
-                          {this.state.lscUpgrade.map( (data, id)=> {
+                          {this.state.lscUpgrade.map( (data, id)=> { // 🈶 "Set up"
                               if( data.section_type != this.state.selectedType ) return;
                               return <div className={`lsc-list-item${id == this.state.selectedTuning ? " active":""}`} key={id} onClick={()=>{
                                       if( this.state.selectedTuning != id ) { 
@@ -678,7 +678,7 @@ export class LSC extends Component<any, LSCState> {
                                     { data.elements.length > 1 ? <div onClick={ ()=> this.elementList(id,-1)}><img src={svg["left-arrow-short"]} alt=""/></div> : null }
                                     <p>{data.elements[ this.state.lscUpgrade[id].currentElement? this.state.lscUpgrade[id].currentElement : 0 ].name}
                                        {data.elements[ this.state.lscUpgrade[id].currentElement? this.state.lscUpgrade[id].currentElement : 0 ].isUsed ? <br/> : ""}
-                                       {data.elements[ this.state.lscUpgrade[id].currentElement? this.state.lscUpgrade[id].currentElement : 0 ].isUsed ? LangString("components.LSCnew.index.55d9a5d261198f0aea4879626d316f5a") : ""}</p> 
+                                       {data.elements[ this.state.lscUpgrade[id].currentElement? this.state.lscUpgrade[id].currentElement : 0 ].isUsed ? LangString("components.LSCnew.index.55d9a5d261198f0aea4879626d316f5a") : ""}</p>  // 🈶 "Set up"
                                        { data.elements.length > 1 ? <div onClick={ ()=> this.elementList(id, 1)}><img src={svg["right-arrow-short"]} alt=""/></div> : null }
                                 </div> 
                                 :
@@ -706,7 +706,7 @@ export class LSC extends Component<any, LSCState> {
                           }}>
                               <div>
                                 <img src={svg[`tuning-item-${WHEEL_ID}`]} alt=""/>
-                                <p>{LangString("components.LSCnew.index.f5b4c0c079a9a2f7f5269a2a4a0cd4bd")}</p>
+                                <p>{LangString("components.LSCnew.index.f5b4c0c079a9a2f7f5269a2a4a0cd4bd")}</p> // 🈶 "Wheels"
                               </div>
                               <div>
                                 <div className="lsc-slide-enter" style={{marginBottom: "0.5vw"}}>
@@ -730,8 +730,8 @@ export class LSC extends Component<any, LSCState> {
                       <div className="lsc-buy-line">
                         {this.state.selectWheels[0] == this.state.currentWheelsType && this.state.selectWheels[1] == this.state.currentWheelsID ?
                           <div className="lsc-count-size">
-                            <p><strong>{LangString("components.LSCnew.index.91e5ede2ef12258bebde43ee22fb92a5")}</strong></p>
-                            <p>{LangString("components.LSCnew.index.36c4fbf4c18ef501196f3d9fe11be3fc")}</p>
+                            <p><strong>{LangString("components.LSCnew.index.91e5ede2ef12258bebde43ee22fb92a5")}</strong></p> // 🈶 "Founded"
+                            <p>{LangString("components.LSCnew.index.36c4fbf4c18ef501196f3d9fe11be3fc")}</p> // 🈶 "Wheels"
                           </div>
                         :  (
                           <>
@@ -740,17 +740,17 @@ export class LSC extends Component<any, LSCState> {
                               this.setState( { buyWheels: undefined});
                             } }>
                                <img src={svg["card-delete"]} alt=""/>
-                               <p>{LangString("components.LSCnew.index.520ad3cb49b6247a90d51be7c61f77f9")}</p>
+                               <p>{LangString("components.LSCnew.index.520ad3cb49b6247a90d51be7c61f77f9")}</p> // 🈶 "Remove from basket"
                             </button>:
                             <button className="lsc-button-orange" onClick={()=> {
                               this.setState( { buyWheels: this.state.selectWheels});
                             } }>
                                 <img src={svg["card-add"]} alt=""/>
-                                <p>{LangString("components.LSCnew.index.efcd38bda411d36faf44be4620a75556")}</p>
+                                <p>{LangString("components.LSCnew.index.efcd38bda411d36faf44be4620a75556")}</p> // 🈶 "In the basket"
                             </button> }
                             <div className="lsc-count-size">
                               <p><strong>${systemUtil.numberFormat(this.getWheelPrice( this.state.selectWheels[0] ))}</strong></p>
-                              <p>{LangString("components.LSCnew.index.fd1a17ce84619353a6a4d75e44ff25ef")}</p>
+                              <p>{LangString("components.LSCnew.index.fd1a17ce84619353a6a4d75e44ff25ef")}</p> // 🈶 "Wheels"
                             </div> 
                           </>
                           )
@@ -777,7 +777,7 @@ export class LSC extends Component<any, LSCState> {
                               CustomEvent.triggerClient("lsc:delete", this.state.lscUpgrade[ this.state.selectedTuning ].id );
                             }}>
                                 <img src={svg["card-delete"]} alt=""/>
-                                <p>{ this.state.lscUpgrade[ this.state.selectedTuning ].elements[ this.state.lscUpgrade[ this.state.selectedTuning ].currentElement | 0 ].isBuy == true  ? LangString("components.LSCnew.index.9fd428511c343af867df2654e8cc7cd9") : LangString("components.LSCnew.index.222c449e2c5d051cd04ca13564a41e34") }</p>
+                                <p>{ this.state.lscUpgrade[ this.state.selectedTuning ].elements[ this.state.lscUpgrade[ this.state.selectedTuning ].currentElement | 0 ].isBuy == true  ? LangString("components.LSCnew.index.9fd428511c343af867df2654e8cc7cd9") : LangString("components.LSCnew.index.222c449e2c5d051cd04ca13564a41e34") }</p> // 🈶 "Remove from basket"
                             </button> : null )
                             : this.state.lscUpgrade[ this.state.selectedTuning ].available
                                 ? <button className="lsc-button-orange" onClick={()=> {
@@ -792,18 +792,18 @@ export class LSC extends Component<any, LSCState> {
                                       }
                                     }}>
                                     <img src={svg["card-add"]} alt=""/>
-                                    <p>{LangString("components.LSCnew.index.50e8bae33360d7f2edef19eddf5b4465")}</p>
+                                    <p>{LangString("components.LSCnew.index.50e8bae33360d7f2edef19eddf5b4465")}</p> // 🈶 "In the basket"
                                 </button>
                              : <button className="lsc-button-gray">
                                      <img src={svg["card-add"]} alt=""/>
-                                     <p>{LangString("components.LSCnew.index.086c8a4c17cae8d1e5d16ecc349e6eec")}</p>
+                                     <p>{LangString("components.LSCnew.index.086c8a4c17cae8d1e5d16ecc349e6eec")}</p> // 🈶 "We`re out"
                              </button>
                           }
                           <div className="lsc-count-size">
                              { ( this.state.lscUpgrade[ this.state.selectedTuning ].elements[ this.state.lscUpgrade[ this.state.selectedTuning ].currentElement | 0 ].isUsed  &&
                            ( this.state.lscUpgrade[ this.state.selectedTuning ].isColorMod == undefined || ( !this.state.lscUpgrade[ this.state.selectedTuning ].selectColorMod || this.state.lscUpgrade[ this.state.selectedTuning ].selectColorMod == this.state.lscUpgrade[ this.state.selectedTuning ].colorMod )) &&
                            ( this.state.lscUpgrade[ this.state.selectedTuning ].isColor == undefined || ( !this.state.lscUpgrade[ this.state.selectedTuning ].selectColor || this.state.lscUpgrade[ this.state.selectedTuning ].selectColor == this.state.lscUpgrade[ this.state.selectedTuning ].color )) ) ? 
-                             <p><strong>{LangString("components.LSCnew.index.1dae3afec3fd204316570f98c9602215")}</strong></p>
+                             <p><strong>{LangString("components.LSCnew.index.1dae3afec3fd204316570f98c9602215")}</strong></p> // 🈶 "Founded"
                              :
                              <p><strong>${systemUtil.numberFormat( convertModCostFromCarCost(this.state.lscUpgrade[ this.state.selectedTuning ].elements[ this.state.lscUpgrade[ this.state.selectedTuning ].currentElement | 0  ].percent, this.state.vehicleCost))}</strong></p>
                             }
@@ -818,11 +818,11 @@ export class LSC extends Component<any, LSCState> {
 
                   <div className="lsc-colorizer-wrapper animated fadeIn waitetwo">
                     <div className="lsc-mouse-info">
-                        <p><span>{LangString("components.LSCnew.index.fbc706013e63430c5a495dd23202cc66")}</span><br />{LangString("components.LSCnew.index.75205692ac761781d214d861e67c2e16")}</p>
+                        <p><span>{LangString("components.LSCnew.index.fbc706013e63430c5a495dd23202cc66")}</span><br />{LangString("components.LSCnew.index.75205692ac761781d214d861e67c2e16")}</p> // 🈶 "Hold LCM"
                         <img src={svg["mouse-LKM"]} alt=""/>
                     </div>
                     <div className="lsc-mouse-info">
-                        <p><span>{LangString("components.LSCnew.index.cf9b7a2745adf15af878bd7caaf798a9")}</span><br />{LangString("components.LSCnew.index.95ea4808723a5ef30fbbfbd01e573d34")}</p>
+                        <p><span>{LangString("components.LSCnew.index.cf9b7a2745adf15af878bd7caaf798a9")}</span><br />{LangString("components.LSCnew.index.95ea4808723a5ef30fbbfbd01e573d34")}</p> // 🈶 "Hold PCM"
                         <img src={svg["mouse-RKM"]} alt=""/>
                     </div>
                     {this.state.selectedTuning >= 0 && this.state.selectedTuning != WHEEL_ID && this.state.lscUpgrade[ this.state.selectedTuning].isColorMod ?
@@ -867,7 +867,7 @@ export class LSC extends Component<any, LSCState> {
                                                     onChange={(e:any) => this.changeColor(e)} 
                                                     onChangeComplete={(e:any) => this.changeColor(e)}/>
                           <div className="inputForHex">
-                              <span>{LangString("components.LSCnew.index.7d2d7f8a7c02415fe808ba27e1be77e5")}</span>
+                              <span>{LangString("components.LSCnew.index.7d2d7f8a7c02415fe808ba27e1be77e5")}</span> // 🈶 "Enter color number"
                               <input type="text" ref={this.state.refHexInput} onChange={() => this.onChangeHexInput()}/>
                           </div>
                       </div>: null }
@@ -882,7 +882,7 @@ export class LSC extends Component<any, LSCState> {
                                 <div className="shop_paybox_box">
                                     <PayBox ref={this._child} />
                                     <div className="shop_buy" onClick={this.buyTuning} >
-                                        <img src={check}/>{LangString("components.LSCnew.index.1e96299286be8e7ba1775ec571523bcb")}
+                                        <img src={check}/>{LangString("components.LSCnew.index.1e96299286be8e7ba1775ec571523bcb")} // 🈶 "Pay"
                                     </div>
                                 </div>
                             </div>
@@ -897,13 +897,13 @@ export class LSC extends Component<any, LSCState> {
                           this.setState({page: page.TUNING});
                       }}>
                           <img src={svg["fi_package"]} alt=""/>
-                          <p>{LangString("components.LSCnew.index.cd74937156662da9a29ac8f82e299dd7")}</p>
+                          <p>{LangString("components.LSCnew.index.cd74937156662da9a29ac8f82e299dd7")}</p> // 🈶 "Back to tuning"
                       </button>
                   </div>}
                   <div className="lsc-check-list animated fadeInUp waiteone">
                       <img src={svg["price"]} alt=""/>
                       <div className="lsc-count-size">
-                          <p>{LangString("components.LSCnew.index.85d86a55f522020da6413dd2affca7c8")}</p>
+                          <p>{LangString("components.LSCnew.index.85d86a55f522020da6413dd2affca7c8")}</p> // 🈶 "Total"
                           <p><strong>${systemUtil.numberFormat(this.getAllPrice())}</strong></p>
                       </div>
                       <div className="lsc-left-tab-inner-check">
@@ -963,7 +963,7 @@ export class LSC extends Component<any, LSCState> {
                     </div>
                     <button className="lsc-button-orange" onClick={ ()=> this.setState({showPay:true})}>
                         <img src={svg["card-add"]} alt=""/>
-                        <p>{LangString("components.LSCnew.index.762a99816383c1a91dcbad5bf7436c94")}</p>
+                        <p>{LangString("components.LSCnew.index.762a99816383c1a91dcbad5bf7436c94")}</p> // 🈶 "Pay purchase"
                     </button>
                 </div>
 

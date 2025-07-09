@@ -205,13 +205,13 @@ class CargoBattle {
 
     start(x:number, y:number, z:number) {
         this.startPosition = { x, y, z }
-        this.mainBlip = mp.blips.new(9, new mp.Vector3(x, y, z), {
+        this.mainBlip = mp.blips.new(9, new mp.Vector3(x, y, z), { // 🈶 "Family Cargo"
             alpha: 150,
             dimension: 0,
             radius: FAMILY_CARGO_DISTANCE,
             shortRange: true,
             color: 2,
-            name: LangString("family.cargobattle.fb3800e3082584930620c3ef9b7d677b")
+            name: LangString("family.cargobattle.fb3800e3082584930620c3ef9b7d677b") // 🈶 "Family Cargo"
         })
 
         this.createAddBlip()

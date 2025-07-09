@@ -3,7 +3,7 @@ import {system} from "../system";
 import {IQuestFactory} from "./interfaces/IQuestFactory";
 
 export const QUESTS_ROUTE_BLIP_COLOR = 27;
-export const QUESTS_ROUTE_BLIP_NAME = langStringDefault("index.70c64f8aa3aa619df8a0543685787357");
+export const QUESTS_ROUTE_BLIP_NAME = langStringDefault("index.70c64f8aa3aa619df8a0543685787357"); // 🈶 "Quest task"
 
 const registeredFactories = new Map<string, IQuestFactory>();
 export function registerQuestFactory(questId: string, factory: IQuestFactory) {

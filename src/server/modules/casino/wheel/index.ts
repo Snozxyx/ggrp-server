@@ -18,14 +18,14 @@ class LuckyWheel {
     constructor() {
         this.wheel = new Wheel();
 
-        this.interaction = colshapes.new(WHEEL_INTERACTION_POSITION, player => player?.user?.LangString("index.33e1d9cb4126e7a1b7666b70b44bfb96") ?? langStringDefault("index.33e1d9cb4126e7a1b7666b70b44bfb96"), (player: PlayerMp) => {
-            if (this.locked) return player.notify(player.user.LangString("index.99842c6a03eb4c856feab5db6fda0676"), "warning");
+        this.interaction = colshapes.new(WHEEL_INTERACTION_POSITION, player => player?.user?.LangString("index.33e1d9cb4126e7a1b7666b70b44bfb96") ?? langStringDefault("index.33e1d9cb4126e7a1b7666b70b44bfb96"), (player: PlayerMp) => { // 🈶 "Spin the wheel"
+            if (this.locked) return player.notify(player.user.LangString("index.99842c6a03eb4c856feab5db6fda0676"), "warning"); // 🈶 "The wheel of fortune is temporarily closed, try again later"
             if (system.timestamp - player.user.account.lucky_wheel < 86400)
-                return player.notify(player.user.LangString("index.b24e217b05e179418e5b55983047f0e5"), "warning");
+                return player.notify(player.user.LangString("index.b24e217b05e179418e5b55983047f0e5"), "warning"); // 🈶 "The last spin of the wheel was less than 24 hours ago, try again later."
 
             this.checkResetOccupator();
 
-            if (this.wheel.occupator !== null) return player.notify(player.user.LangString("index.a8a5e18e4b6305986bb494f5e4a13851"), "error");
+            if (this.wheel.occupator !== null) return player.notify(player.user.LangString("index.a8a5e18e4b6305986bb494f5e4a13851"), "error"); // 🈶 "The wheel is already being spun by another player"
             this.wheel.occupator = player.user.id;
             CustomEvent.triggerClient(player, "casino:wheel:towheel");
             this.lastRoll = system.timestamp;
@@ -35,15 +35,15 @@ class LuckyWheel {
             color: [0, 0, 0, 0]
         });
 
-        gui.chat.registerCommand("luckywheel", (player) => {
-            if (!player.user.isAdminNow(7)) return player.notify(player.user.LangString("index.5176e26b6f4a5efda2e071297a8cbb95"), "error");
+        gui.chat.registerCommand("luckywheel", (player) => { // 🈶 "No access"
+            if (!player.user.isAdminNow(7)) return player.notify(player.user.LangString("index.5176e26b6f4a5efda2e071297a8cbb95"), "error"); // 🈶 "No access"
             this.locked = !this.locked;
-            player.notify(this.locked ? player.user.LangString("index.1b1c455a1eb149d01e3b768ce2eadb6c") : player.user.LangString("index.f17ffbf0fe6b59b34a9aff5c02bea7b3"), "info");
+            player.notify(this.locked ? player.user.LangString("index.1b1c455a1eb149d01e3b768ce2eadb6c") : player.user.LangString("index.f17ffbf0fe6b59b34a9aff5c02bea7b3"), "info"); // 🈶 "The wheel of fortune has been disabled"
         });
 
-        CustomEvent.registerClient("casino:wheel:readyForSpin", (player) => {
+        CustomEvent.registerClient("casino:wheel:readyForSpin", (player) => { // 🈶 "It`s currently impossible to spin the wheel"
             if (this.wheel.occupator === null || this.wheel.occupator !== player.user.id)
-                return player.notify(player.user.LangString("index.51a1adf014b9226143c207075ac67a87"));
+                return player.notify(player.user.LangString("index.51a1adf014b9226143c207075ac67a87")); // 🈶 "It`s currently impossible to spin the wheel"
 
             player.user.account.lucky_wheel = system.timestamp;
             const rand = this.getRandom();

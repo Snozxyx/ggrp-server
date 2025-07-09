@@ -14,7 +14,7 @@ import {currentMenu, MenuClass} from "./menu";
 import {furniturePlace} from "./houses/furniturePlace";
 
 const player = mp.players.local
-let _zone = LangString("gui.a3739e77b9d4e423e8bc0a291c7a1a5a");
+let _zone = LangString("gui.a3739e77b9d4e423e8bc0a291c7a1a5a"); // 🈶 "Connecting to a GPS network"
 let _street = "...";
 let pauseMenuColorArray: string[] = [];
 for (let q = 0; q < 100; q++) pauseMenuColorArray.push(system.rgbToHex(system.getRandomInt(0, 255), system.getRandomInt(0, 255), system.getRandomInt(0, 255)))

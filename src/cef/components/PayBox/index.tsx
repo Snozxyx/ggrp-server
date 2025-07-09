@@ -50,11 +50,11 @@ export class PayBlockComponent extends Component<{
                         console.log(can)
                         CustomEvent.triggerClient("server:payment:res", this.store.id, JSON.stringify(can))
                         this.store.setState({sum: 0, id: 0})
-                    }}><img src={check} />{LangString("components.PayBox.index.d94ec3e15bae9cc0465348b2e209372e")}</button>
+                    }}><img src={check} />{LangString("components.PayBox.index.d94ec3e15bae9cc0465348b2e209372e")}</button> // 🈶 "Pay"
                     <span className="easy-button shop_cancel" onClick={e => {
                         CustomEvent.triggerClient("server:payment:res", this.store.id, null)
                         this.store.setState({sum: 0, id: 0})
-                    }}><img src={close} />{LangString("components.PayBox.index.8217b3b35f58636ac52963653d9595e1")}</span>
+                    }}><img src={close} />{LangString("components.PayBox.index.8217b3b35f58636ac52963653d9595e1")}</span> // 🈶 "Cancel"
                 </div>
             </div>
         </div>

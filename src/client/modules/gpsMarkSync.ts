@@ -7,9 +7,9 @@ const player = mp.players.local
 
 
 
-mp.events.add("playerCreateWaypoint", (position: Vector3Mp) => {
+mp.events.add("playerCreateWaypoint", (position: Vector3Mp) => { // 🈶 "Forward the route to the driver?"
     if(!player.vehicle || user.isDriver) return;
-    DialogAccept(LangString("gpsMarkSync.ddcec24159d5aa1b460e349768239bb0"), "small", 15000).then(status => {
+    DialogAccept(LangString("gpsMarkSync.ddcec24159d5aa1b460e349768239bb0"), "small", 15000).then(status => { // 🈶 "Forward the route to the driver?"
         if(!status) return;
         CustomEvent.triggerServer("gpsMarkSyncRequest", position)
     })

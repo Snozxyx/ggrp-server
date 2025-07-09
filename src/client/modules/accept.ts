@@ -10,7 +10,7 @@ let DialogAcceptHandles = new Map<number,((status: boolean) => any)>()
 type deathAcceptCallback = (status: boolean) => void;
 let deathCallback: deathAcceptCallback
 
-export const DialogAccept = (text: string, type:"big"|"small", time: number = 5000, accept: string = LangString("accept.5bf52afba7744d302910b603afc96352"), cancel: string = LangString("accept.479d70dc44b0bba56d3a4c97439bcee1")):Promise<boolean> => {
+export const DialogAccept = (text: string, type:"big"|"small", time: number = 5000, accept: string = LangString("accept.5bf52afba7744d302910b603afc96352"), cancel: string = LangString("accept.479d70dc44b0bba56d3a4c97439bcee1")):Promise<boolean> => { // 🈶 "Yes"
     return new Promise((resolve) => {
         ids++;
         const id = parseInt(`${ids}`);
@@ -59,6 +59,6 @@ mp.events.add("dialog:accept:status", (id: number, status: boolean) => {
     if ([...DialogAcceptHandles].length === 0) tempCursorStatus(false);
 })
 
-CustomEvent.registerServer("dialog:accept", (text: string, type: "big" | "small", time: number = 5000, accept: string = LangString("accept.5b1861219704ba715896570d42fb4081"), cancel: string = LangString("accept.f35537e52d446554b57942463954facc")) => {
+CustomEvent.registerServer("dialog:accept", (text: string, type: "big" | "small", time: number = 5000, accept: string = LangString("accept.5b1861219704ba715896570d42fb4081"), cancel: string = LangString("accept.f35537e52d446554b57942463954facc")) => { // 🈶 "Yes"
     return DialogAccept(text, type, time, accept, cancel)
 })

@@ -47,7 +47,7 @@ import {CustomEvent} from "../../modules/custom.event";
                     <div className="interiorHud-buttonBlock">
                         <img src={svg["arrowRight"]} alt=""/>
                     </div>
-                    <div className="interiorHud-top-left-line__text">{LangString("components.InteriorHud.InteriorHud.18f6c1ae109cb96db152afa257568d4a")}</div>
+                    <div className="interiorHud-top-left-line__text">{LangString("components.InteriorHud.InteriorHud.18f6c1ae109cb96db152afa257568d4a")}</div> // 🈶 "Vector direction selection"
                 </div>
 
                 <div className="interiorHud-top-left-line">
@@ -57,7 +57,7 @@ import {CustomEvent} from "../../modules/custom.event";
                     <div className="interiorHud-buttonBlock">
                         <img src={svg["arrowDown"]} alt=""/>
                     </div>
-                    <div className="interiorHud-top-left-line__text">{LangString("components.InteriorHud.InteriorHud.6ee7d1b613d0cbb11295d0e2fb793deb")} <br/> {LangString("components.InteriorHud.InteriorHud.c41dcbe857d3323857c529aed715b14c")}</div>
+                    <div className="interiorHud-top-left-line__text">{LangString("components.InteriorHud.InteriorHud.6ee7d1b613d0cbb11295d0e2fb793deb")} <br/> {LangString("components.InteriorHud.InteriorHud.c41dcbe857d3323857c529aed715b14c")}</div> // 🈶 "Directional movement"
                 </div>
 
             </div>
@@ -65,20 +65,20 @@ import {CustomEvent} from "../../modules/custom.event";
             <div className="interiorHud-top-center">
 
                 <div className="interiorHud-buttonBlock">
-                    <span>{LangString("components.InteriorHud.InteriorHud.91f34a3787556da5a41a451655433ff7")}</span>
+                    <span>{LangString("components.InteriorHud.InteriorHud.91f34a3787556da5a41a451655433ff7")}</span> // 🈶 "Shift"
                 </div>
-                <div className="interiorHud-top-center__text">{LangString("components.InteriorHud.InteriorHud.dc8c7ed515605ce1c4ef16ef8be18c64")}</div>
+                <div className="interiorHud-top-center__text">{LangString("components.InteriorHud.InteriorHud.dc8c7ed515605ce1c4ef16ef8be18c64")}</div> // 🈶 "Faster"
 
                 <div className="interiorHud-buttonBlock">
-                    <span>{LangString("components.InteriorHud.InteriorHud.e2097663adf60d96a81c70241536de80")}</span>
+                    <span>{LangString("components.InteriorHud.InteriorHud.e2097663adf60d96a81c70241536de80")}</span> // 🈶 "Ctrl"
                 </div>
-                <div className="interiorHud-top-center__text">{LangString("components.InteriorHud.InteriorHud.f6f5da32095afc1c36093e906a5db8bd")}</div>
+                <div className="interiorHud-top-center__text">{LangString("components.InteriorHud.InteriorHud.f6f5da32095afc1c36093e906a5db8bd")}</div> // 🈶 "Slower"
 
                 <div className="interiorHud-buttonBlock">
                     <span>O</span>
                 </div>
                 <div className="interiorHud-top-center__text">
-                    {LangString("components.InteriorHud.InteriorHud.f8d2ac139993324f4f8cadbe9685809f")} <span>{LangString("components.InteriorHud.InteriorHud.d1b7019bd4e0653531a14a694ab235f6")} <br/> {LangString("components.InteriorHud.InteriorHud.d4c192b62d964ebdfd358e695e765cfb")}</span>
+                    {LangString("components.InteriorHud.InteriorHud.f8d2ac139993324f4f8cadbe9685809f")} <span>{LangString("components.InteriorHud.InteriorHud.d1b7019bd4e0653531a14a694ab235f6")} <br/> {LangString("components.InteriorHud.InteriorHud.d4c192b62d964ebdfd358e695e765cfb")}</span> // 🈶 "Change:"
                 </div>
 
             </div>
@@ -86,14 +86,14 @@ import {CustomEvent} from "../../modules/custom.event";
             <div className="interiorHud-top-right">
 
                 <div className="interiorHud-top-right-line">
-                    <div className="interiorHud-top-right-line__text">{LangString("components.InteriorHud.InteriorHud.019e41d9d687e6886481ce9d0716f5a0")}</div>
+                    <div className="interiorHud-top-right-line__text">{LangString("components.InteriorHud.InteriorHud.019e41d9d687e6886481ce9d0716f5a0")}</div> // 🈶 "Exit"
                     <div className="interiorHud-buttonBlock">
                         <span>N</span>
                     </div>
                 </div>
 
                 <div className="interiorHud-top-right-line">
-                    <div className="interiorHud-top-right-line__text">{LangString("components.InteriorHud.InteriorHud.def21b0bcea435e47dd96ed94dfc7343")}</div>
+                    <div className="interiorHud-top-right-line__text">{LangString("components.InteriorHud.InteriorHud.def21b0bcea435e47dd96ed94dfc7343")}</div> // 🈶 "Save"
                     <div className="interiorHud-buttonBlock">
                         <span>Y</span>
                     </div>
@@ -108,8 +108,8 @@ import {CustomEvent} from "../../modules/custom.event";
                 <div className="interiorHud-bottom-left-block">
                     <img src={png["move"]} alt=""/>
                     <div>
-                        <span>{LangString("components.InteriorHud.InteriorHud.9d1cbef54499d4fdd335201c90b91bfb")}</span>
-                        {this.store.moveType ? LangString("components.InteriorHud.InteriorHud.c4ac29235059349f613b7ef05cf08306") : LangString("components.InteriorHud.InteriorHud.27f0c8bd409774ac7e28dfd4f4045a63")}
+                        <span>{LangString("components.InteriorHud.InteriorHud.9d1cbef54499d4fdd335201c90b91bfb")}</span> // 🈶 "Mode"
+                        {this.store.moveType ? LangString("components.InteriorHud.InteriorHud.c4ac29235059349f613b7ef05cf08306") : LangString("components.InteriorHud.InteriorHud.27f0c8bd409774ac7e28dfd4f4045a63")} // 🈶 "Positioning"
                     </div>
                 </div>
 

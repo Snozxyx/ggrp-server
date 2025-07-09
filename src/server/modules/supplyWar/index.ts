@@ -7,13 +7,13 @@ import {SupplyWar} from "./supplyWar";
 let war: SupplyWar | null = null;
 
 function openSupplyWarMenu(player: PlayerMp, item: ISupplyWarCreate) {
-    const _menu = new MenuClass(player, player.user.LangString("index.1bdb5c8f17674743e5a93d232637817d"));
+    const _menu = new MenuClass(player, player.user.LangString("index.1bdb5c8f17674743e5a93d232637817d")); // 🈶 "Supply war"
 
     if (war === null) {
 
-        _menu.newItem({
+        _menu.newItem({ // 🈶 "Number of machines for loading"
             type: "range",
-            name: langStringDefault("index.2e81ab758fe1aec996be37eddd0e4e6f"),
+            name: langStringDefault("index.2e81ab758fe1aec996be37eddd0e4e6f"), // 🈶 "Number of machines for loading"
             rangeselect: [1, 100],
             listSelected: item.maxVehiclesLoad,
             onchange: (value) => {
@@ -21,11 +21,11 @@ function openSupplyWarMenu(player: PlayerMp, item: ISupplyWarCreate) {
             }
         });
 
-        _menu.newItem({
-            name: langStringDefault("index.3dc167ac7d28a0de40f20bafda010f05"),
-            more: item.items ? item.items : langStringDefault("index.d6bdc5b9a845fc51ec027a4496d85d18"),
+        _menu.newItem({ // 🈶 "Themes"
+            name: langStringDefault("index.3dc167ac7d28a0de40f20bafda010f05"), // 🈶 "Themes"
+            more: item.items ? item.items : langStringDefault("index.d6bdc5b9a845fc51ec027a4496d85d18"), // 🈶 "~r~You must specify"
             onpress: async () => {
-                const newItems = await menu.input(player, player.user.LangString("index.4dfcfcdc05e94a0e92255b2f3bb313d3"), item.items, 150, "text");
+                const newItems = await menu.input(player, player.user.LangString("index.4dfcfcdc05e94a0e92255b2f3bb313d3"), item.items, 150, "text"); // 🈶 "Themes"
                 if (newItems) {
                     item.items = newItems;
                 }
@@ -34,9 +34,9 @@ function openSupplyWarMenu(player: PlayerMp, item: ISupplyWarCreate) {
             }
         });
 
-        _menu.newItem({
-            name: langStringDefault("index.448f4d245dff718e017aececde3d8e20"),
-            more: item.position && item.position.x ? langStringDefault("index.08a9e026b87ea16c42169651ad33f816") : langStringDefault("index.79f0f6a47285957fbf2b0108cd3123e6"),
+        _menu.newItem({ // 🈶 "Supply war point"
+            name: langStringDefault("index.448f4d245dff718e017aececde3d8e20"), // 🈶 "Supply war point"
+            more: item.position && item.position.x ? langStringDefault("index.08a9e026b87ea16c42169651ad33f816") : langStringDefault("index.79f0f6a47285957fbf2b0108cd3123e6"), // 🈶 "~g~Specified"
             onpress: () => {
                 if (item.position && item.position.x !== 0) {
                     item.position = new mp.Vector3(0, 0, 0)
@@ -48,11 +48,11 @@ function openSupplyWarMenu(player: PlayerMp, item: ISupplyWarCreate) {
             }
         })
 
-        _menu.newItem({
-            name: langStringDefault("index.d7ad2bfc8fd192f261d055db42a2643a"),
+        _menu.newItem({ // 🈶 "~g~Create"
+            name: langStringDefault("index.d7ad2bfc8fd192f261d055db42a2643a"), // 🈶 "~g~Create"
             onpress: async () => {
                 if (!item.maxVehiclesLoad || !item.items || !item.position || item.position.x === 0) {
-                    player.notify(player.user.LangString("index.05719677c88477d610fd383c1f0479e6"));
+                    player.notify(player.user.LangString("index.05719677c88477d610fd383c1f0479e6")); // 🈶 "All data must be provided"
                     openSupplyWarMenu(player, item);
                     return;
                 }
@@ -74,10 +74,10 @@ function openSupplyWarMenu(player: PlayerMp, item: ISupplyWarCreate) {
                     })
 
                     war = new SupplyWar(item.position, item.maxVehiclesLoad, items);
-                    player.notify(player.user.LangString("index.11f8267b885d3c302a5e23c994404ae0"), "success");
+                    player.notify(player.user.LangString("index.11f8267b885d3c302a5e23c994404ae0"), "success"); // 🈶 "The supply war has begun"
                 }
                 catch (e) {
-                    player.notify(player.user.LangString("index.5e4e3e5344e6408bb4e1b5d38138dcb9"), "error");
+                    player.notify(player.user.LangString("index.5e4e3e5344e6408bb4e1b5d38138dcb9"), "error"); // 🈶 "There was an error in the themes"
                     console.log(langStringDefault("index.81aa34785a78779cc1c7913521325b93", player.user.id, e));
                 }
 
@@ -85,14 +85,14 @@ function openSupplyWarMenu(player: PlayerMp, item: ISupplyWarCreate) {
             }
         })
     } else {
-        _menu.newItem({
-            name: langStringDefault("index.e1fdd66f1b1767050bb7cd96e02c17cc"),
+        _menu.newItem({ // 🈶 "~r~Stop"
+            name: langStringDefault("index.e1fdd66f1b1767050bb7cd96e02c17cc"), // 🈶 "~r~Stop"
             onpress: async () => {
-                if (!war) return player.notify(player.user.LangString("index.7b23c0c70827d5abf1c216ab5f3d9c54"), "error");
+                if (!war) return player.notify(player.user.LangString("index.7b23c0c70827d5abf1c216ab5f3d9c54"), "error"); // 🈶 "An error occurred"
                 war.destroy();
                 war = null;
                 _menu.close();
-                player.notify(player.user.LangString("index.83d3b651c95f629c12e63fb58453be2c"), "success");
+                player.notify(player.user.LangString("index.83d3b651c95f629c12e63fb58453be2c"), "success"); // 🈶 "The supply war has been stopped"
             }
         })
     }

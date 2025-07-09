@@ -332,19 +332,19 @@ export class DeathMath {
         this.events.map(q => {
             q(winner);
         })
-        this.spectators.map(item => {
+        this.spectators.map(item => { // 🈶 "❌ MISSING"
             item.player.outputChatBox(langStringDefault("deadmatch.2adf1df3e452a1097c56e3ba4f3e55b1", winner == 1 ? this.team1_name : this.team2_name));
             CustomEvent.triggerClient(item.player, 'deathmath:stop')
-            menu.accept(item.player, langStringDefault("deadmatch.cb746e664139c722086ee7a6db2c5198"), 'small', 60000).then(status => {
+            menu.accept(item.player, langStringDefault("deadmatch.cb746e664139c722086ee7a6db2c5198"), 'small', 60000).then(status => { // 🈶 "❌ MISSING"
                 item.player.user.teleport(item.enter.x, item.enter.y, item.enter.z, item.enter.h, item.enter.d, true)
             })
         })
         if(this.exitTimeout) {
-            this.totalpool.map(item => {
+            this.totalpool.map(item => { // 🈶 "❌ MISSING"
                 const user = item.player.user;
                 if(!user) return;
                 CustomEvent.triggerClient(item.player, 'deathmath:stop', false)
-                user.drawTimer(user.LangString("deadmatch.9f8144a6cc5e77d926f7dd4216017ed6"), this.exitTimeout);
+                user.drawTimer(user.LangString("deadmatch.9f8144a6cc5e77d926f7dd4216017ed6"), this.exitTimeout); // 🈶 "❌ MISSING"
             });
             await system.sleep(this.exitTimeout * 1000)
             this.check()

@@ -57,10 +57,10 @@ GANGWAR_ZONES.map(zone => {
 
 let adminShowGangZones = false;
 
-CustomEvent.registerServer("admin:gangzones:show", () => {
+CustomEvent.registerServer("admin:gangzones:show", () => { // 🈶 "on"
     adminShowGangZones = !adminShowGangZones;
 
-    user.notify(`Bandengebiete ansehen - ${adminShowGangZones ? LangString("gangwar.a8029fa249970e926b0b4220c0674f94") : LangString("gangwar.39cfbc2459d589ea7260a82fed7bc505")}`);
+    user.notify(`Bandengebiete ansehen - ${adminShowGangZones ? LangString("gangwar.a8029fa249970e926b0b4220c0674f94") : LangString("gangwar.39cfbc2459d589ea7260a82fed7bc505")}`); // 🈶 "on"
 })
 
 
@@ -110,7 +110,7 @@ const isPlayerOusideCapture = (): boolean => {
 }
 const isDefenderInUnavailablePosition = (): boolean => !isAttackerInUnavailablePosition()
 
-CustomEvent.registerServer("deathmath:start", (data: [DeathMathPlayerBase[], DeathMathPlayerBase[], string, string, string, [number, number, number, number], number, number, string, string], spect = false, startnow = true, waitSeconds?:number, zoneId?: number) => {
+CustomEvent.registerServer("deathmath:start", (data: [DeathMathPlayerBase[], DeathMathPlayerBase[], string, string, string, [number, number, number, number], number, number, string, string], spect = false, startnow = true, waitSeconds?:number, zoneId?: number) => { // 🈶 "You were outside the area"
     if (!zoneId) return
     const player = mp.players.local
     currentZoneFight = zoneId
@@ -128,7 +128,7 @@ CustomEvent.registerServer("deathmath:start", (data: [DeathMathPlayerBase[], Dea
 
     mp.game.invoke("0xB14552383D39CE3E", blip.handle, true) // SET_BLIP_FLASHES
 
-    setTimeout(() => blips.forEach(b => {
+    setTimeout(() => blips.forEach(b => { // 🈶 "You were outside the area"
         stage = startnow ? "fight" : "prepare"
         if (stage == "prepare" && isAttacker())
             user.notify("Komm zum Kriegsschauplatz")
@@ -139,17 +139,17 @@ CustomEvent.registerServer("deathmath:start", (data: [DeathMathPlayerBase[], Dea
         if (startnow) {
             if (player.getHealth() <= 0) return;
             if (isPlayerOusideCapture()) {
-                user.notify(LangString("gangwar.9b01f5bc2650a8e988e26941823c0e1f"), "warning")
+                user.notify(LangString("gangwar.9b01f5bc2650a8e988e26941823c0e1f"), "warning") // 🈶 "You were outside the area"
                 player.setHealth(0);
             }
             else if (isAttacker() && isAttackerInUnavailablePosition()) {
-                user.notify(LangString("gangwar.bd1ded85af67e71b1cdbec25c646d2b4"), "warning")
+                user.notify(LangString("gangwar.bd1ded85af67e71b1cdbec25c646d2b4"), "warning") // 🈶 "You were in an inaccessible area"
                 player.setHealth(0);
             } else if (!isAttacker() && isDefenderInUnavailablePosition()) {
-                user.notify(LangString("gangwar.b7d84feca8f3a60b2c0e0e2fed256641"), "warning")
+                user.notify(LangString("gangwar.b7d84feca8f3a60b2c0e0e2fed256641"), "warning") // 🈶 "You were in an inaccessible area"
                 player.setHealth(0);
             } else if (mp.players.local.vehicle) {
-                user.notify(LangString("gangwar.eb4e40b861b6b1d3c98c4bc55f601744"), "warning")
+                user.notify(LangString("gangwar.eb4e40b861b6b1d3c98c4bc55f601744"), "warning") // 🈶 "You should have exited the car before the fight started"
                 player.setHealth(0);
             }
         }
@@ -165,19 +165,19 @@ const getNearestBlips = (zoneId: number): GangwarZone[] => {
     ));
 }
 
-setInterval(() => {
+setInterval(() => { // 🈶 "Caution, you are in an area not available for attack preparations. Leave the quadrant immediately!"
     if (!currentZoneFight) return;
     if (stage == "prepare") {
         if (isAttacker()) {
             if (isAttackerInUnavailablePosition())
-                user.notify(LangString("gangwar.01deb7da56e6cce516f410c9a7dd6e41"), "warning")
+                user.notify(LangString("gangwar.01deb7da56e6cce516f410c9a7dd6e41"), "warning") // 🈶 "Caution, you are in an area not available for attack preparations. Leave the quadrant immediately!"
         } else {
             if (isDefenderInUnavailablePosition())
-                user.notify(LangString("gangwar.02795bbd2d545de415b51831d90083c8"), "warning")
+                user.notify(LangString("gangwar.02795bbd2d545de415b51831d90083c8"), "warning") // 🈶 "Caution, you are in an area inaccessible for defense preparations. Return to the square immediately!"
         }
     } else if (stage == "fight") {
         if (isPlayerOusideCapture() && mp.players.local.getHealth() > 0) {
-            user.notify(LangString("gangwar.cffebcbff8a0edffb009c694a5474d51"), "warning")
+            user.notify(LangString("gangwar.cffebcbff8a0edffb009c694a5474d51"), "warning") // 🈶 "You were outside the area"
             mp.players.local.setHealth(0)
         }
     }

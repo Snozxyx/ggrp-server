@@ -16,7 +16,7 @@ import {getAudioDurationInSeconds} from 'get-audio-duration'
 export const downloadSong = (url: string): Promise<{status: boolean, res: string, id?: string, new: boolean}> => {
     if(url.includes('spotify')) return downloadSpotifySong(url);
     if(url.includes('youtube.com') || url.includes('youtu.be')) return downloadYoutubeSong(url);
-    return new Promise(resolve => {resolve({status: false, res: langStringDefault("songdownloader.243d4b3140ae130f2efdef73b1abb935"), new: false})});
+    return new Promise(resolve => {resolve({status: false, res: langStringDefault("songdownloader.243d4b3140ae130f2efdef73b1abb935"), new: false})}); // 🈶 "Spotify and YouTube links are supported"
 }
 
 export let songsBlock = new NoSQLbase<string>('songsBlock')
@@ -129,26 +129,26 @@ export const downloadYoutubeSong = (realUrl: string): Promise<{ status: boolean,
         const url = youtube_parser(realUrl);
 
         if (songsBlock.data.find(q => q.toLowerCase() == url.toLowerCase())) {
-            return resolve({
+            return resolve({ // 🈶 "This link is blocked by the project administration"
                 status: false,
-                res: langStringDefault("songdownloader.d509dffbee30c64745ee3c2a67f5f82c"),
+                res: langStringDefault("songdownloader.d509dffbee30c64745ee3c2a67f5f82c"), // 🈶 "This link is blocked by the project administration"
                 new: false
             });
         }
 
         if (blockId.has(url)) {
-            return resolve({
+            return resolve({ // 🈶 "This song is already being uploaded by another player, please wait"
                 status: false,
-                res: langStringDefault("songdownloader.6a76d92ac9e139d446abc79763363bbd"),
+                res: langStringDefault("songdownloader.6a76d92ac9e139d446abc79763363bbd"), // 🈶 "This song is already being uploaded by another player, please wait"
                 new: false
             });
         }
 
         const data = await getYoutubeVideoData(url);
         if (!data) {
-            return resolve({
+            return resolve({ // 🈶 "Data could not be retrieved from the YouTube server. Check if the link is correct"
                 status: false,
-                res: langStringDefault("songdownloader.51556982d6f84e6be236d9e0ad93c904"),
+                res: langStringDefault("songdownloader.51556982d6f84e6be236d9e0ad93c904"), // 🈶 "Data could not be retrieved from the YouTube server. Check if the link is correct"
                 new: false
             });
         }
@@ -242,17 +242,17 @@ export const downloadYoutubeSong = (realUrl: string): Promise<{ status: boolean,
                     new: true
                 });
             } else {
-                return resolve({
+                return resolve({ // 🈶 "An error occurred while loading"
                     status: false,
-                    res: result.error || langStringDefault("songdownloader.0847f72e653e32867412d86edd739846"),
+                    res: result.error || langStringDefault("songdownloader.0847f72e653e32867412d86edd739846"), // 🈶 "An error occurred while loading"
                     new: false
                 });
             }
         } catch (error) {
             system.debug.error(`Error downloading music ${error}`);
-            return resolve({
+            return resolve({ // 🈶 "An error occurred while loading"
                 status: false,
-                res: langStringDefault("songdownloader.b36a65d6e7f798e2455f9f6945d8c3e6"),
+                res: langStringDefault("songdownloader.b36a65d6e7f798e2455f9f6945d8c3e6"), // 🈶 "An error occurred while loading"
                 new: false
             });
         }
@@ -318,31 +318,31 @@ export const downloadSpotifySong = (url: string): Promise<{status: boolean, res:
         if (!fs.existsSync(SONG_FOLDER)) fs.mkdirSync(SONG_FOLDER);
         if(!url.includes('spotify.com')){
             let data = url.split(':');
-            if(data.length !== 3) return resolve({status: false, res: langStringDefault("songdownloader.2b5e277ba41291b3d3623bf6a9b77dad"), new: false});
-            if(data[0] !== 'spotify') return resolve({status: false, res: langStringDefault("songdownloader.eafc3be9cda4e5729a5ed5eb1e49ee17"), new: false});
-            if(data[1] !== 'track') return resolve({status: false, res: langStringDefault("songdownloader.403b7fb0abfb0802eb14a85d2673da46"), new: false});
+            if(data.length !== 3) return resolve({status: false, res: langStringDefault("songdownloader.2b5e277ba41291b3d3623bf6a9b77dad"), new: false}); // 🈶 "The Spotify link is incorrectly listed"
+            if(data[0] !== 'spotify') return resolve({status: false, res: langStringDefault("songdownloader.eafc3be9cda4e5729a5ed5eb1e49ee17"), new: false}); // 🈶 "The Spotify link is incorrectly listed"
+            if(data[1] !== 'track') return resolve({status: false, res: langStringDefault("songdownloader.403b7fb0abfb0802eb14a85d2673da46"), new: false}); // 🈶 "The Spotify link is incorrectly listed"
             url = `https://open.spotify.com/track/${url.split(':')[2]}`;
         } else {
-            if(url.indexOf('https://open.spotify.com/track/') !== 0) return resolve({status: false, res: langStringDefault("songdownloader.d53bbdc3b645564f095c1ff33608104b"), new: false});
+            if(url.indexOf('https://open.spotify.com/track/') !== 0) return resolve({status: false, res: langStringDefault("songdownloader.d53bbdc3b645564f095c1ff33608104b"), new: false}); // 🈶 "The Spotify link is incorrectly listed"
         }
         url = url.split('?')[0];
         let id = url.split(`/track/`)[1];
-        if(blockId.has(id)) return resolve({status: false,res: langStringDefault("songdownloader.2363eb8b7f3dca54478650f8e2d17a71"), new: false})
-        if(songsBlock.data.find(q => q.toLowerCase() == id.toLowerCase())) return resolve({status: false,res: langStringDefault("songdownloader.836cd401ebc460ac5e79980818d577c0"), new: false});
+        if(blockId.has(id)) return resolve({status: false,res: langStringDefault("songdownloader.2363eb8b7f3dca54478650f8e2d17a71"), new: false}) // 🈶 "This song is already being uploaded by another player, please wait"
+        if(songsBlock.data.find(q => q.toLowerCase() == id.toLowerCase())) return resolve({status: false,res: langStringDefault("songdownloader.836cd401ebc460ac5e79980818d577c0"), new: false}); // 🈶 "This link is blocked by the project administration"
         if(fs.existsSync(`${SONG_FOLDER}${id}.mp3`) && getSongData(id)) return resolve({status: true, res: `http://${getIp()}:${WEB_DATA_PORT_EXTERNAL}/${SONG_FOLDER_NAME}/${id}.mp3`, id, new: false})
         const targetDir = `${SONG_FOLDER}${id}`
         if (!fs.existsSync(targetDir)) fs.mkdirSync(targetDir);
         blockId.set(id, true)
-        exec(`spotifydl ${url} -o ${targetDir}`, async (err, out, res) => {
+        exec(`spotifydl ${url} -o ${targetDir}`, async (err, out, res) => { // 🈶 "Incorrect data was received while loading"
             console.log(`error: ${err}`)
             console.log(`out: ${out}`)
             console.log(`res: ${res}`)
             blockId.delete(id)
             let str = res.split('\n')
             let r = str.find(q => q.includes('Song: '));
-            if(!r) return resolve({status: false,res: langStringDefault("songdownloader.22fca0e4f6f99bf4c86687dd1125cf5b"), new: false});
+            if(!r) return resolve({status: false,res: langStringDefault("songdownloader.22fca0e4f6f99bf4c86687dd1125cf5b"), new: false}); // 🈶 "Incorrect data was received while loading"
             let name = r.split(' Song: ')[1].replace(/\\/g, '');
-            if(!name) return resolve({status: false,res: langStringDefault("songdownloader.ff91da7a3d44f4fc94f6148bf7d0217b"), new: false});
+            if(!name) return resolve({status: false,res: langStringDefault("songdownloader.ff91da7a3d44f4fc94f6148bf7d0217b"), new: false}); // 🈶 "Failed to retrieve information while booting"
             
             let fileName = name+'.mp3';
             console.log(`filename: ${fileName}`)
@@ -350,7 +350,7 @@ export const downloadSpotifySong = (url: string): Promise<{status: boolean, res:
             console.log(`newfilename: ${newFilename}`)
             const resRenFilename = fs.readdirSync(targetDir)[0];
             console.log(`resRenFilename: ${resRenFilename}`)
-            if(!resRenFilename) return resolve({status: false, res: langStringDefault("songdownloader.bebd6a341f25ac2c3ec1141d414bddf3"), new: false})
+            if(!resRenFilename) return resolve({status: false, res: langStringDefault("songdownloader.bebd6a341f25ac2c3ec1141d414bddf3"), new: false}) // 🈶 "An error occurred, please try again"
             console.log(`rename from ${targetDir}/${resRenFilename} to ${SONG_FOLDER}${newFilename}`)
             
             //fs.rename(`${targetDir}/${resRenFilename}`, `${SONG_FOLDER}${newFilename}`, async function(err) {
@@ -359,7 +359,7 @@ export const downloadSpotifySong = (url: string): Promise<{status: boolean, res:
                 }, 100)
                 if(err) {
                     system.debug.error(err);
-                    return resolve({status: false, res: langStringDefault("songdownloader.da62cdf9e11ae0598ad4941ddccec914"), new: false})
+                    return resolve({status: false, res: langStringDefault("songdownloader.da62cdf9e11ae0598ad4941ddccec914"), new: false}) // 🈶 "An error occurred, please try again"
                 }
                 let q = songsData.data.findIndex(z => z.id === id);
                 let c: typeof songsData.data[number] = {id, duration: await getSongDuration(id), name: system.filterInput(name)}

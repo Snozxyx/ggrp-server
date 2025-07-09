@@ -65,9 +65,9 @@ export class NumberPlate extends Component<{}, {
 
     buyNumber(isDonate: boolean):void {
         if (isDonate) {
-            if (this.state.numberPlate.length > 8) return CEF.alert.setAlert("error", LangString("components.NumberPlate.NumberPlate.0aa6f83ebb06f4c9d2e97779514b4b02"));
+            if (this.state.numberPlate.length > 8) return CEF.alert.setAlert("error", LangString("components.NumberPlate.NumberPlate.0aa6f83ebb06f4c9d2e97779514b4b02")); // 🈶 "Too long"
             if (!/^[a-zA-Z0-9 ]{1,8}$/.test(this.state.numberPlate)) 
-                return CEF.alert.setAlert("error", LangString("components.NumberPlate.NumberPlate.c983e800d944f9a6e0447c68bbe20eaf"));
+                return CEF.alert.setAlert("error", LangString("components.NumberPlate.NumberPlate.c983e800d944f9a6e0447c68bbe20eaf")); // 🈶 "Invalid characters in the number"
             CustomEvent.triggerServer("vehiclenumber:buyDonate", this.state.numberPlate)
         }else{
             if (this.state.activeType === 0) return; // не выбрал тип номера
@@ -86,13 +86,13 @@ export class NumberPlate extends Component<{}, {
                             <img src={exitIcon} alt="#"/>
                         </div>
                         <div className="exit__title">
-                            {LangString("components.NumberPlate.NumberPlate.8491878586e6b946c43b18dcfaa2391e")}
+                            {LangString("components.NumberPlate.NumberPlate.8491878586e6b946c43b18dcfaa2391e")} // 🈶 "Close"
                         </div>
                     </div>
                     <div className="numbers-first-left" onClick={() => this.changeFrame(1)}>
                         <img src={leftButton} alt=""/>
                         <div className="numbers-first__shadow"/>
-                        <span>{LangString("components.NumberPlate.NumberPlate.2a5f7f044ba27e9aa7b4770dd26cc345")} <br/>{LangString("components.NumberPlate.NumberPlate.cb1ddf5f9a72a7ec617746815345bf4f")}</span>
+                        <span>{LangString("components.NumberPlate.NumberPlate.2a5f7f044ba27e9aa7b4770dd26cc345")} <br/>{LangString("components.NumberPlate.NumberPlate.cb1ddf5f9a72a7ec617746815345bf4f")}</span> // 🈶 "Choose a type"
                     </div>
                     <div className="numbers-first-right" onClick={() => this.changeFrame(2)}>
                         <img src={rightButton} alt=""/>
@@ -110,31 +110,31 @@ export class NumberPlate extends Component<{}, {
                             <img src={backIcon} alt="#"/>
                         </div>
                         <div className="exit__title">
-                            {LangString("components.NumberPlate.NumberPlate.f7b8be094e0421e5d49e3687a9dec0d7")}
+                            {LangString("components.NumberPlate.NumberPlate.f7b8be094e0421e5d49e3687a9dec0d7")} // 🈶 "Back"
                         </div>
                     </div>
                     <div className="numbers-registration-content">
-                        <h1>{LangString("components.NumberPlate.NumberPlate.ec4d70a1b11e3328f7bc92769c979688")}</h1>
-                        <h2>{LangString("components.NumberPlate.NumberPlate.e44de35e613f24fe4b053b2315093510")}</h2>
+                        <h1>{LangString("components.NumberPlate.NumberPlate.ec4d70a1b11e3328f7bc92769c979688")}</h1> // 🈶 "REGISTRATION WINDOW #1"
+                        <h2>{LangString("components.NumberPlate.NumberPlate.e44de35e613f24fe4b053b2315093510")}</h2> // 🈶 "STANDARD NUMBER PLATES"
                         <div className={`numbers-registration-content-select ${this.state.activeType === 1 ? "numbers-select-active" : ""}`} onClick={() => this.changeActiveType(1)}>
-                            <span>{LangString("components.NumberPlate.NumberPlate.345d55b3d096aecc35832b8e97db5cca")} </span>
-                            <span>{LangString("components.NumberPlate.NumberPlate.073e3416c931dcd07d6f786511b0eef8")}</span>
+                            <span>{LangString("components.NumberPlate.NumberPlate.345d55b3d096aecc35832b8e97db5cca")} </span> // 🈶 "Random 8-digit number"
+                            <span>{LangString("components.NumberPlate.NumberPlate.073e3416c931dcd07d6f786511b0eef8")}</span> // 🈶 "$5,000"
                         </div>
                         <div className={`numbers-registration-content-select ${this.state.activeType === 2 ? "numbers-select-active" : ""}`} onClick={() => this.changeActiveType(2)}>
-                            <span>{LangString("components.NumberPlate.NumberPlate.a32b9b01dd5bc8cf6cc2601db14d699b")} </span>
-                            <span>{LangString("components.NumberPlate.NumberPlate.f60ef3020d6c401154d2450468189d17")}</span>
+                            <span>{LangString("components.NumberPlate.NumberPlate.a32b9b01dd5bc8cf6cc2601db14d699b")} </span> // 🈶 "Random 7-digit number"
+                            <span>{LangString("components.NumberPlate.NumberPlate.f60ef3020d6c401154d2450468189d17")}</span> // 🈶 "$10,000"
                         </div>
                         <div className={`numbers-registration-content-select ${this.state.activeType === 3 ? "numbers-select-active" : ""}`} onClick={() => this.changeActiveType(3)}>
-                            <span>{LangString("components.NumberPlate.NumberPlate.3bfc2cb926ca4bb931b37bbb58cd2186")} </span>
-                            <span>{LangString("components.NumberPlate.NumberPlate.4f511704ff66d459ea55dbee7bc303d3")}</span>
+                            <span>{LangString("components.NumberPlate.NumberPlate.3bfc2cb926ca4bb931b37bbb58cd2186")} </span> // 🈶 "Random 6-digit number"
+                            <span>{LangString("components.NumberPlate.NumberPlate.4f511704ff66d459ea55dbee7bc303d3")}</span> // 🈶 "$15,000"
                         </div>
                         <hr/>
                         <div className="numbers-registration-content-description">
                             <img src={pointIcon} alt=""/>
-                            <div>{LangString("components.NumberPlate.NumberPlate.585eadd264d48003ec1d898ac3e3bf6d")}</div>
+                            <div>{LangString("components.NumberPlate.NumberPlate.585eadd264d48003ec1d898ac3e3bf6d")}</div> // 🈶 "Purchasing a new number plate will replace the current one"
                         </div>
                         <div className={`numbers-registration-content__button ${this.state.activeType !== 0 ? "numbers-button-active" : ""}`} onClick={ () => this.buyNumber(false)}>
-                            {LangString("components.NumberPlate.NumberPlate.4983f5791268968937b4a8af566cca40")}
+                            {LangString("components.NumberPlate.NumberPlate.4983f5791268968937b4a8af566cca40")} // 🈶 "FORM"
                         </div>
                     </div>
                 </div>
@@ -147,17 +147,17 @@ export class NumberPlate extends Component<{}, {
                             <img src={backIcon} alt="#"/>
                         </div>
                         <div className="exit__title">
-                            {LangString("components.NumberPlate.NumberPlate.8e39073a62fd23148b13f1bb1b23cfd1")}
+                            {LangString("components.NumberPlate.NumberPlate.8e39073a62fd23148b13f1bb1b23cfd1")} // 🈶 "Back"
                         </div>
                     </div>
                     <div className="numbers-order-content">
                         <img src={car} className="numbers-order-content__car" alt=""/>
                         <div className="numbers-order-content__title">
-                            {LangString("components.NumberPlate.NumberPlate.f7666f67756561a00a634fde9d8fea2b")}
+                            {LangString("components.NumberPlate.NumberPlate.f7666f67756561a00a634fde9d8fea2b")} // 🈶 "ORDER NUMBER"
                         </div>
                         <div className="numbers-order-content__description">
                             <img src={pointIcon} alt=""/>
-                            {LangString("components.NumberPlate.NumberPlate.b1ee63fd920bab5332a318cb579ee4da")}
+                            {LangString("components.NumberPlate.NumberPlate.b1ee63fd920bab5332a318cb579ee4da")} // 🈶 "Purchasing a new number plate will replace the current one"
                         </div>
                         <div className="numbers-order-content-table">`
                             <img src={table} alt=""/>
@@ -165,9 +165,9 @@ export class NumberPlate extends Component<{}, {
                         </div>
                         <div className="numbers-order-content-price">
                             <img src={coin} alt=""/>
-                            <span>{LangString("components.NumberPlate.NumberPlate.e6d223883d584923afa72b84effabf63")}</span>
+                            <span>{LangString("components.NumberPlate.NumberPlate.e6d223883d584923afa72b84effabf63")}</span> // 🈶 "2,500"
                             <div className="numbers-order-content-price__button" onClick={() => this.buyNumber(true)}>
-                                {LangString("components.NumberPlate.NumberPlate.068f81d963c9bddc799fa8933dafcfad")}
+                                {LangString("components.NumberPlate.NumberPlate.068f81d963c9bddc799fa8933dafcfad")} // 🈶 "FORM"
                             </div>
                         </div>
                     </div>

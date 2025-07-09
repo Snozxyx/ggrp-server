@@ -61,10 +61,10 @@ export interface VipData {
 
 export const VIP_TARIFS: VipData[] = [
 
-    { id: "Sapfire", name: langStringDefault("vip.469677cca2c808ffecd9dfbb2a44a512"), cost:500, payday_exp: 1, healmultipler: true , afkminutes: 15 , color: "#FFFFFF", jobPaymentMultiplier: 1.2, deathScreenTime: 120000 },
-    { id: "MediaLight", name: langStringDefault("vip.44855f32f53d7b0e9883be70dd89c5d3"), media: true, vipuninvite: true, payday_money: 1000, job_skill_multipler: 20, healmultipler: true, afkminutes: 25 , color: "#FFFFFF", casino: true, deathScreenTime: 60000 },
-    { id: "MediaHard", name: langStringDefault("vip.33c5424a4d21c7cf93d6aa52c8383367"), media: true, vipuninvite: true, payday_money: 1500, job_skill_multipler: 30, payday_exp: 1, healmultipler: true, afkminutes: 35,  color: "#FFFFFF", casino: true, deathScreenTime: 60000 },
-    { id: "Ruby", name: langStringDefault("vip.ec3cf1bc7eab8e63edb10a60ba8c6672"), cost: 1000, payday_money: 800, healmultipler: true, afkminutes:30 , payday_exp: 1, color: "#A48A57", jobPaymentMultiplier: 1.5, deathScreenTime: 90000, casino: true },
+    { id: "Sapfire", name: langStringDefault("vip.469677cca2c808ffecd9dfbb2a44a512"), cost:500, payday_exp: 1, healmultipler: true , afkminutes: 15 , color: "#FFFFFF", jobPaymentMultiplier: 1.2, deathScreenTime: 120000 }, // 🈶 "Sapphire"
+    { id: "MediaLight", name: langStringDefault("vip.44855f32f53d7b0e9883be70dd89c5d3"), media: true, vipuninvite: true, payday_money: 1000, job_skill_multipler: 20, healmultipler: true, afkminutes: 25 , color: "#FFFFFF", casino: true, deathScreenTime: 60000 }, // 🈶 "Media Light"
+    { id: "MediaHard", name: langStringDefault("vip.33c5424a4d21c7cf93d6aa52c8383367"), media: true, vipuninvite: true, payday_money: 1500, job_skill_multipler: 30, payday_exp: 1, healmultipler: true, afkminutes: 35,  color: "#FFFFFF", casino: true, deathScreenTime: 60000 }, // 🈶 "Media Hard"
+    { id: "Ruby", name: langStringDefault("vip.ec3cf1bc7eab8e63edb10a60ba8c6672"), cost: 1000, payday_money: 800, healmultipler: true, afkminutes:30 , payday_exp: 1, color: "#A48A57", jobPaymentMultiplier: 1.5, deathScreenTime: 90000, casino: true }, // 🈶 "Ruby"
     { id: "Diamond", name: "Diamond", cost: 1500, payday_money: 1200,  healmultipler: true, afkminutes: 45, payday_exp: 2, popular: true , color: "#748DC3", jobPaymentMultiplier: 1.8, deathScreenTime: 60000, casino: true, taxPropertyMaxDays: 21 },
 
 ]
@@ -106,9 +106,9 @@ interface PacketData {
     class: string
 }
 export const PACKETS: PacketData[] = [
-    { id: 1, name:langStringDefault("vip.d26de74d2b1b23629f4511df3384ad8c"),  class: "beginner", price: 599, full_price: 800, items: { vip: { type:"Sapfire", time: 1}, licenses: [{id: "car", days: 30}], money: 20000}},
-    { id: 2, name:langStringDefault("vip.4f57f60ff67ce78fa97f0de16b9a08a3"),  class: "veteran", price: 899, full_price: 1250, items: { vip: { type:"Sapfire", time: 1}, licenses: [{id: "car", days: 30}, {id: "truck", days: 30},{id: "med", days: 30}], money: 50000}},
-    { id: 3, name:langStringDefault("vip.4aed6ec71b8332b709c71d35d211cf49"),    class: "rich",popular: true, price: 2499, full_price: 3770, items: { vip: { type:"Ruby", time: 1}, licenses: [{id: "car", days: 30},{id: "weapon", days: 30},{id: "med", days: 30}], money: 200000, items: [850, 851]}},
-    { id: 4, name:langStringDefault("vip.1db33160d3ffccc70e4cefddc26a84b2"),class: "millionaire", price: 4999, full_price: 5500, items: { vip: { type:"Diamond", time: 1}, licenses: [{id: "car", days: 30},{id: "weapon", days: 30},{id: "med", days: 30}], items: [850, 851], money: 400000}},
-    { id: 5, name:langStringDefault("vip.5a1efacb50a61bc603a1b022e74a175b"),  class: "veteran", price: 1499, full_price: 2000, items: { licenses: [{id:"reanimation", days:30},{id: "car", days: 30},{id: "moto", days: 30},{id: "truck", days: 30},{id: "weapon", days: 30},{id: "med", days: 30}]}},
+    { id: 1, name:langStringDefault("vip.d26de74d2b1b23629f4511df3384ad8c"),  class: "beginner", price: 599, full_price: 800, items: { vip: { type:"Sapfire", time: 1}, licenses: [{id: "car", days: 30}], money: 20000}}, // 🈶 "Newcomer"
+    { id: 2, name:langStringDefault("vip.4f57f60ff67ce78fa97f0de16b9a08a3"),  class: "veteran", price: 899, full_price: 1250, items: { vip: { type:"Sapfire", time: 1}, licenses: [{id: "car", days: 30}, {id: "truck", days: 30},{id: "med", days: 30}], money: 50000}}, // 🈶 "Oldtimer"
+    { id: 3, name:langStringDefault("vip.4aed6ec71b8332b709c71d35d211cf49"),    class: "rich",popular: true, price: 2499, full_price: 3770, items: { vip: { type:"Ruby", time: 1}, licenses: [{id: "car", days: 30},{id: "weapon", days: 30},{id: "med", days: 30}], money: 200000, items: [850, 851]}}, // 🈶 "Rich"
+    { id: 4, name:langStringDefault("vip.1db33160d3ffccc70e4cefddc26a84b2"),class: "millionaire", price: 4999, full_price: 5500, items: { vip: { type:"Diamond", time: 1}, licenses: [{id: "car", days: 30},{id: "weapon", days: 30},{id: "med", days: 30}], items: [850, 851], money: 400000}}, // 🈶 "Businessman"
+    { id: 5, name:langStringDefault("vip.5a1efacb50a61bc603a1b022e74a175b"),  class: "veteran", price: 1499, full_price: 2000, items: { licenses: [{id:"reanimation", days:30},{id: "car", days: 30},{id: "moto", days: 30},{id: "truck", days: 30},{id: "weapon", days: 30},{id: "med", days: 30}]}}, // 🈶 "Licenses"
 ]

@@ -7,7 +7,7 @@ export class PlayerSeller implements ISeller {
         private readonly position: Vector3Mp,
         private readonly player: PlayerMp
     ) {
-        player.notify(player.user.LangString("PlayerSeller.758dcd1b338e1148c947aafd69bfafeb"), "info");
+        player.notify(player.user.LangString("PlayerSeller.758dcd1b338e1148c947aafd69bfafeb"), "info"); // 🈶 "Since you sell the goods yourself, you cannot leave the marketplace"
 
         CustomEvent.triggerClient(player, "market:setSellerPosition", this.position);
     }
@@ -26,6 +26,6 @@ export class PlayerSeller implements ISeller {
 
     public callToTent(caller: PlayerMp): void {
         CustomEvent.triggerClient(this.player, "market:calledByCop");
-        caller.notify(caller.user.LangString("PlayerSeller.e96855c3b6d3d9e4d63de987674b88d6"));
+        caller.notify(caller.user.LangString("PlayerSeller.e96855c3b6d3d9e4d63de987674b88d6")); // 🈶 "The owner of the tent will contact her soon"
     }
 }

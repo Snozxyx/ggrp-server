@@ -55,7 +55,7 @@ export class CarSharing extends Component<{}, {
 
             <div className="exit" onClick={() => this.close()}>
                 <div className="exit__icon"><img src={closeIcon} alt="#"/></div>
-                <div className="exit__title">{LangString("components.CarSharing.CarSharing.b1f8c35e6c2a0f5b214cf59b8082a3b9")}</div>
+                <div className="exit__title">{LangString("components.CarSharing.CarSharing.b1f8c35e6c2a0f5b214cf59b8082a3b9")}</div> // 🈶 "Close"
             </div>
 
             <img src={tireTracksBackground} className="rentCar-tireTracksBackground" alt=""/>
@@ -63,19 +63,19 @@ export class CarSharing extends Component<{}, {
             <img src={carBackground} className="rentCar-carBackground" alt=""/>
 
             <div className="rentCar-content">
-                <div className="rentCar-content__description">{LangString("components.CarSharing.CarSharing.7503debb854118607ee5244548141dfb")}</div>
-                <div className="rentCar-content__title">{LangString("components.CarSharing.CarSharing.1ed4ddc6045472823dd75eb5e7664920")}</div>
+                <div className="rentCar-content__description">{LangString("components.CarSharing.CarSharing.7503debb854118607ee5244548141dfb")}</div> // 🈶 "STORE"
+                <div className="rentCar-content__title">{LangString("components.CarSharing.CarSharing.1ed4ddc6045472823dd75eb5e7664920")}</div> // 🈶 "CAR SHARING"
                 <div className={`rentCar-content-cars ${this.state.rentedVehicle ? "" : "rentCar__active"}`}>
 
                     {
-                        this.state.vehicles.map((el, key) => {
+                        this.state.vehicles.map((el, key) => { // 🈶 "Rental"
                             return <div className="rentCar-content-cars-block" key={key}>
                                 <img src={CEF.getVehicleURL(el.name)} className="rentCar-content-cars-block__image" alt=""/>
                                 <div className="rentCar-content-cars-block__name">{el.name}</div>
                                 <div className="rentCar-content-cars-block__button"
                                      onClick={() => this.startRent(el.id)}>
                                     <img src={keyIcon} alt=""/>
-                                    {LangString("components.CarSharing.CarSharing.11cf4c678850cb6ad2693041900501a4")}
+                                    {LangString("components.CarSharing.CarSharing.11cf4c678850cb6ad2693041900501a4")} // 🈶 "Rental"
                                 </div>
                                 <div className="rentCar-content-cars-block__price">${el.cost}</div>
                             </div>
@@ -87,16 +87,16 @@ export class CarSharing extends Component<{}, {
 
             {this.state.rentedVehicle && <div className="rentCar-notify">
                 <div className="rentCar-notify__header">
-                    {LangString("components.CarSharing.CarSharing.048faac28136ff566d510fbc8c97a1dc")} { this.state.rentedVehicle.name }
+                    {LangString("components.CarSharing.CarSharing.048faac28136ff566d510fbc8c97a1dc")} { this.state.rentedVehicle.name } // 🈶 "In Use:"
                 </div>
                 <div className="rentCar-notify__text">
-                    <span>{LangString("components.CarSharing.CarSharing.d6464eb459a8b3d81c4ce82ad8035524")}</span><br/>
-                    {LangString("components.CarSharing.CarSharing.cd44b7ca872ca5193af3878284c5351c")}
+                    <span>{LangString("components.CarSharing.CarSharing.d6464eb459a8b3d81c4ce82ad8035524")}</span><br/> // 🈶 "You have rented a car!"
+                    {LangString("components.CarSharing.CarSharing.cd44b7ca872ca5193af3878284c5351c")} // 🈶 "You cannot rent another car because you already have a rental car."
                 </div>
                 <div className="rentCar-notify__btn" onClick={
                     () => CustomEvent.triggerServer("carSharing:stopRent", this.state.rentedVehicle.id)
                 }>
-                    {LangString("components.CarSharing.CarSharing.13e8452d0d2a648fef7e4cabbb182212")}
+                    {LangString("components.CarSharing.CarSharing.13e8452d0d2a648fef7e4cabbb182212")} // 🈶 "Delivery"
                 </div>
             </div>}
         </div>

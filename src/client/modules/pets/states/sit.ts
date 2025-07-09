@@ -4,10 +4,10 @@ import { IPetState, Pet } from "../pet"
 const animationsByModel: {[k: number]: { dict: string, name: string }} = {
     [1125994524]: { dict: "creatures@pug@amb@world_dog_sitting@base", name: "base" },
     [2910340283]: { dict: "creatures@pug@amb@world_dog_sitting@base", name: "base" },
-    [1126154828]: { dict: "creatures@dog@move", name: LangString("sit.1a182108e1cb57524a922fd5c6acbe51") },
+    [1126154828]: { dict: "creatures@dog@move", name: LangString("sit.1a182108e1cb57524a922fd5c6acbe51") }, // 🈶 "sit_loop"
     [1832265812]: { dict: "creatures@pug@amb@world_dog_sitting@base", name: "base" },
-    [1318032802]: { dict: "creatures@dog@move", name: LangString("sit.5139eabc311f09b30a5465f347274f70") },
-    [351016938]: { dict: "creatures@dog@move", name: LangString("sit.8ff866f6b665f197f10ae7c32f3b220f") },
+    [1318032802]: { dict: "creatures@dog@move", name: LangString("sit.5139eabc311f09b30a5465f347274f70") }, // 🈶 "sit_loop"
+    [351016938]: { dict: "creatures@dog@move", name: LangString("sit.8ff866f6b665f197f10ae7c32f3b220f") }, // 🈶 "sit_loop"
 }
 
 export class PetSitState implements IPetState {

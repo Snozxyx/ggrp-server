@@ -57,7 +57,7 @@ class GhostsDestroyQuestStep extends QuestStep implements IQuestSavable {
 
     get hudDto(): QuestStepDto {
         return {
-            name: langStringDefault("ghosts.quest.f7c4ea4d1d1f41ab3ee8201112291b18"),
+            name: langStringDefault("ghosts.quest.f7c4ea4d1d1f41ab3ee8201112291b18"), // 🈶 "Eliminate the ghosts"
             completed: this.isComplete,
             count: this._ghostsDestroyed,
             countGoal: this._ghostsGoalCount
@@ -108,7 +108,7 @@ class GhostsDestroyQuestStep extends QuestStep implements IQuestSavable {
     }
 }
 
-registerQuestFactory(
+registerQuestFactory( // 🈶 "Find the weapon blueprint"
     HALLOWEEN_GHOSTS_QUEST_ID,
     new MultiStepQuestFactory(
         HALLOWEEN_GHOSTS_QUEST_ID,
@@ -116,21 +116,21 @@ registerQuestFactory(
         new CandyReward(2000),
         [
             new SpecificTextQuestStepWrapperFactory(
-                langStringDefault("ghosts.quest.1474453210307044cc46ce622c71cce5"),
+                langStringDefault("ghosts.quest.1474453210307044cc46ce622c71cce5"), // 🈶 "Find the weapon blueprint"
                 new TalkWithNpcQuestFactory(HALLOWEEN_GHOSTS_QUEST_NPC_ID, "halloween-quest-2-dialog-2")
             ),
 
             new TalkWithNpcQuestFactory(HALLOWEEN_GHOSTBUSTER_NPC_ID, "halloween-quest-2-dialog-3"),
 
             new SpecificTextQuestStepWrapperFactory(
-                langStringDefault("ghosts.quest.2221e48fbb247b11e419047ebfc3ff42"),
+                langStringDefault("ghosts.quest.2221e48fbb247b11e419047ebfc3ff42"), // 🈶 "Retrieve the energy module"
                 new MultiStepWrapperFactory([
                     new GetToPositionQuestStepFactory(HALLOWEEN_GHOSTS_COLLECT_MODULE_POSITION, 30),
 
                     new CollectCheckpointQuestStepFactory(
                         HALLOWEEN_GHOSTS_COLLECT_MODULE_POSITION,
                         HALLOWEEN_GHOSTS_COLLECT_MODULE_ANIMATION,
-                        langStringDefault("ghosts.quest.575fda49e741461575ae8c88a7e8aed2")
+                        langStringDefault("ghosts.quest.575fda49e741461575ae8c88a7e8aed2") // 🈶 "Collect the energy module"
                     )
                 ], 1)
             ),

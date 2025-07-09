@@ -11,81 +11,81 @@ const personage = {
     [21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 45],
   ],
   clothes:[
-    { name:LangString("components.Personage.config.f4253c34b68a360cc4504a44c9d195b2"), types:[0, 1, 2], category: 3},
-    { name: LangString("components.Personage.config.1b37824e516ce1ad95fe50ee11d20df5"), types: [0, 1, 2], category: 4 },
-    { name: LangString("components.Personage.config.97ca1a084d7bd6647a304c6234457c76"), types: [0, 1, 2], category: 6 }
+    { name:LangString("components.Personage.config.f4253c34b68a360cc4504a44c9d195b2"), types:[0, 1, 2], category: 3}, // 🈶 "Outerwear"
+    { name: LangString("components.Personage.config.1b37824e516ce1ad95fe50ee11d20df5"), types: [0, 1, 2], category: 4 }, // 🈶 "Underwear"
+    { name: LangString("components.Personage.config.97ca1a084d7bd6647a304c6234457c76"), types: [0, 1, 2], category: 6 } // 🈶 "Shoes"
   ],
   fathers: [
-    LangString("components.Personage.config.a7087aade0f618e1f5884f36ab21e2bc"),
-    LangString("components.Personage.config.2afcb2d0b1f47c22bf701b626668b709"),
-    LangString("components.Personage.config.4c3587d9f14113ac074eeaf91bc3d91d"),
-    LangString("components.Personage.config.85f1e2615c9acbee77b4ddc74ad984f0"),
-    LangString("components.Personage.config.2a85a1abeb082c614c64c07e9db6657a"),
-    LangString("components.Personage.config.fb1d4960689a993994a55d722a8ca44d"),
-    LangString("components.Personage.config.d09133c90eab692d6523e506865e6cbc"),
-    LangString("components.Personage.config.d7096d16f8325790b33e0e91c0245046"),
-    LangString("components.Personage.config.a1834a6adece1b4bfcd1b32af069666c"),
-    LangString("components.Personage.config.b6efa921381648b38502d48ecd1147d0"),
-    LangString("components.Personage.config.7919c1589a79d610628c7136874a1304"),
-    LangString("components.Personage.config.aa78788a136ab0fdee8e4318746ffc32"),
-    LangString("components.Personage.config.b1d7457f8a49e192b7ae25b061579beb"),
-    LangString("components.Personage.config.85793b53796bd13f835df18d3329cf0a"),
-    LangString("components.Personage.config.a39b09d31562d5e713bd52aa0c679dcd"),
-    LangString("components.Personage.config.ecabaa1431bf76721330401e3515a5fe"),
-    LangString("components.Personage.config.12143c39014561e1e52b495a24cfbe3d"),
-    LangString("components.Personage.config.a437fd92da670281ea8fd5673c4d9680"),
-    LangString("components.Personage.config.f820a2ce7ef05971d05f96677b8fc5e9"),
-    LangString("components.Personage.config.841d27b2d51bddf1912cc5cc1ba85fca"),
-    LangString("components.Personage.config.62543a26521474fc2a9a3f741f179f2f"),
-    LangString("components.Personage.config.a989279c7987361124f4ba091bfce7e4"),
-    LangString("components.Personage.config.230214b87d3fd284812b71d6c4b641da"),
-    LangString("components.Personage.config.ee532acf2a9ab0752d9dc6f30882e53e"),
+    LangString("components.Personage.config.a7087aade0f618e1f5884f36ab21e2bc"), // 🈶 "Benjamin"
+    LangString("components.Personage.config.2afcb2d0b1f47c22bf701b626668b709"), // 🈶 "Phillips"
+    LangString("components.Personage.config.4c3587d9f14113ac074eeaf91bc3d91d"), // 🈶 "Joey"
+    LangString("components.Personage.config.85f1e2615c9acbee77b4ddc74ad984f0"), // 🈶 "Noah"
+    LangString("components.Personage.config.2a85a1abeb082c614c64c07e9db6657a"), // 🈶 "Andre"
+    LangString("components.Personage.config.fb1d4960689a993994a55d722a8ca44d"), // 🈶 "Joan"
+    LangString("components.Personage.config.d09133c90eab692d6523e506865e6cbc"), // 🈶 "Alex"
+    LangString("components.Personage.config.d7096d16f8325790b33e0e91c0245046"), // 🈶 "Isaac"
+    LangString("components.Personage.config.a1834a6adece1b4bfcd1b32af069666c"), // 🈶 "Evon"
+    LangString("components.Personage.config.b6efa921381648b38502d48ecd1147d0"), // 🈶 "Eaton"
+    LangString("components.Personage.config.7919c1589a79d610628c7136874a1304"), // 🈶 "Vincent"
+    LangString("components.Personage.config.aa78788a136ab0fdee8e4318746ffc32"), // 🈶 "Angel"
+    LangString("components.Personage.config.b1d7457f8a49e192b7ae25b061579beb"), // 🈶 "Diego"
+    LangString("components.Personage.config.85793b53796bd13f835df18d3329cf0a"), // 🈶 "Adrian"
+    LangString("components.Personage.config.a39b09d31562d5e713bd52aa0c679dcd"), // 🈶 "Gabriel"
+    LangString("components.Personage.config.ecabaa1431bf76721330401e3515a5fe"), // 🈶 "Michael"
+    LangString("components.Personage.config.12143c39014561e1e52b495a24cfbe3d"), // 🈶 "Santiago"
+    LangString("components.Personage.config.a437fd92da670281ea8fd5673c4d9680"), // 🈶 "Kevin"
+    LangString("components.Personage.config.f820a2ce7ef05971d05f96677b8fc5e9"), // 🈶 "Louis"
+    LangString("components.Personage.config.841d27b2d51bddf1912cc5cc1ba85fca"), // 🈶 "Samuel"
+    LangString("components.Personage.config.62543a26521474fc2a9a3f741f179f2f"), // 🈶 "Anthony"
+    LangString("components.Personage.config.a989279c7987361124f4ba091bfce7e4"), // 🈶 "Clyde"
+    LangString("components.Personage.config.230214b87d3fd284812b71d6c4b641da"), // 🈶 "Nico"
+    LangString("components.Personage.config.ee532acf2a9ab0752d9dc6f30882e53e"), // 🈶 "John"
   ],
   mothers: [
-    LangString("components.Personage.config.d2d020383646b82d6d98f93abe185559"),
-    LangString("components.Personage.config.38a3a2be84e979c0093192f4d0352e54"),
-    LangString("components.Personage.config.32fee1279f008bb4d99acd4fd7511294"),
-    LangString("components.Personage.config.2ec2e9ec36f915597174e96086eaf3f9"),
-    LangString("components.Personage.config.d9780206c39243d6c6b6cf13f097c934"),
-    LangString("components.Personage.config.461f7a13c0eb31277af021349fe98313"),
-    LangString("components.Personage.config.26991fe32181cc8e592eb5e69b3275cd"),
-    LangString("components.Personage.config.a83632d70ad563b69199287ca9f5a262"),
-    LangString("components.Personage.config.74b980651883c0fa0a6ad5904c15ddfe"),
-    LangString("components.Personage.config.54afc500c48d88da6c66827763fa612c"),
-    LangString("components.Personage.config.7359b54c30725a8105141216573e1425"),
-    LangString("components.Personage.config.c73ac8205633e0747b99c6357a3c9bae"),
-    LangString("components.Personage.config.906aef611397fbca25b0e3c5d4a9a6b6"),
-    LangString("components.Personage.config.3301796587ff1a91626c4f53684da04c"),
-    LangString("components.Personage.config.f58ba93a618d41c6e258559544d85fce"),
-    LangString("components.Personage.config.3486fd982a52bd476214c595803a68c9"),
-    LangString("components.Personage.config.66c815b6bfb671b09cdcd22ae13316bf"),
-    LangString("components.Personage.config.bda502bbb7e62f185ef493db6fa21a12"),
-    LangString("components.Personage.config.85c4f285aafa9ada0bfa255cd92ddf55"),
-    LangString("components.Personage.config.3a1f062004f1f59658d8a170efdd5540"),
-    LangString("components.Personage.config.a45adfd1ad3278eb52b72d310b7bfc86"),
-    LangString("components.Personage.config.40d4ea40f58d9cb9d5f8053f627bda01"),
+    LangString("components.Personage.config.d2d020383646b82d6d98f93abe185559"), // 🈶 "Hannah"
+    LangString("components.Personage.config.38a3a2be84e979c0093192f4d0352e54"), // 🈶 "Aubrey"
+    LangString("components.Personage.config.32fee1279f008bb4d99acd4fd7511294"), // 🈶 "Jasmine"
+    LangString("components.Personage.config.2ec2e9ec36f915597174e96086eaf3f9"), // 🈶 "Giselle"
+    LangString("components.Personage.config.d9780206c39243d6c6b6cf13f097c934"), // 🈶 "Amelia"
+    LangString("components.Personage.config.461f7a13c0eb31277af021349fe98313"), // 🈶 "Isabella"
+    LangString("components.Personage.config.26991fe32181cc8e592eb5e69b3275cd"), // 🈶 "Zoe"
+    LangString("components.Personage.config.a83632d70ad563b69199287ca9f5a262"), // 🈶 "Ava"
+    LangString("components.Personage.config.74b980651883c0fa0a6ad5904c15ddfe"), // 🈶 "Camille"
+    LangString("components.Personage.config.54afc500c48d88da6c66827763fa612c"), // 🈶 "Violet"
+    LangString("components.Personage.config.7359b54c30725a8105141216573e1425"), // 🈶 "Sofia"
+    LangString("components.Personage.config.c73ac8205633e0747b99c6357a3c9bae"), // 🈶 "Eileen"
+    LangString("components.Personage.config.906aef611397fbca25b0e3c5d4a9a6b6"), // 🈶 "Nicole"
+    LangString("components.Personage.config.3301796587ff1a91626c4f53684da04c"), // 🈶 "Ashley"
+    LangString("components.Personage.config.f58ba93a618d41c6e258559544d85fce"), // 🈶 "Grace"
+    LangString("components.Personage.config.3486fd982a52bd476214c595803a68c9"), // 🈶 "Brianna"
+    LangString("components.Personage.config.66c815b6bfb671b09cdcd22ae13316bf"), // 🈶 "Natalie"
+    LangString("components.Personage.config.bda502bbb7e62f185ef493db6fa21a12"), // 🈶 "Olivia"
+    LangString("components.Personage.config.85c4f285aafa9ada0bfa255cd92ddf55"), // 🈶 "Elizabeth"
+    LangString("components.Personage.config.3a1f062004f1f59658d8a170efdd5540"), // 🈶 "Catherine"
+    LangString("components.Personage.config.a45adfd1ad3278eb52b72d310b7bfc86"), // 🈶 "Emma"
+    LangString("components.Personage.config.40d4ea40f58d9cb9d5f8053f627bda01"), // 🈶 "Foggy"
   ],
   features: [
-    LangString("components.Personage.config.65f540759f5ff10c2490bbde635e9642"),
-    LangString("components.Personage.config.d17c27eeb4225aacb1c4130888bd592f"),
-    LangString("components.Personage.config.be3cbc947024a81d3d8a9009895642bd"),
-    LangString("components.Personage.config.60cecbe7a053c91069b79e6d1aae76be"),
-    LangString("components.Personage.config.30c9d8b6f8adf7003d56c78b5204835c"),
-    LangString("components.Personage.config.74432bea69917fcb4b47982a59e12f23"),
-    LangString("components.Personage.config.2ca5188d01189fc6b09a36e1cbadd207"),
-    LangString("components.Personage.config.2e46a91638fb0630b2c5aede73951ef2"),
-    LangString("components.Personage.config.4127fc3b26b5ceda44d2c9a4de88ba6b"),
-    LangString("components.Personage.config.978d205eeaff0a8003063af4212c9e57"),
-    LangString("components.Personage.config.90aa66466c26a2d5c1528650e40ba8ba"),
-    LangString("components.Personage.config.a320def7c8b7ac13ca84f333025b1ce7"),
-    LangString("components.Personage.config.01fb076516fad236da58ee4859daeabc"),
-    LangString("components.Personage.config.35ec5ada3a8c0d543aadff54ea66ce39"),
-    LangString("components.Personage.config.3e492cc06d2a54e3b885cfd9da0c7329"),
-    LangString("components.Personage.config.139971d5a2e702c7f8182d5038f693ef"),
-    LangString("components.Personage.config.33a3dd49274c317b96882293ab220706"),
-    LangString("components.Personage.config.10a4cb992041dd6f9625df187cac7a0b"),
-    LangString("components.Personage.config.5bb548de362cd3aa6559993437c2ee86"),
-    LangString("components.Personage.config.866e34369cfb09514b92e0dc2dbe3e37"),
+    LangString("components.Personage.config.65f540759f5ff10c2490bbde635e9642"), // 🈶 "Nose width"
+    LangString("components.Personage.config.d17c27eeb4225aacb1c4130888bd592f"), // 🈶 "Nose height"
+    LangString("components.Personage.config.be3cbc947024a81d3d8a9009895642bd"), // 🈶 "Nose tip length"
+    LangString("components.Personage.config.60cecbe7a053c91069b79e6d1aae76be"), // 🈶 "Nasal profile"
+    LangString("components.Personage.config.30c9d8b6f8adf7003d56c78b5204835c"), // 🈶 "Nose tip height"
+    LangString("components.Personage.config.74432bea69917fcb4b47982a59e12f23"), // 🈶 "Nose bridge curvature"
+    LangString("components.Personage.config.2ca5188d01189fc6b09a36e1cbadd207"), // 🈶 "Forehead height"
+    LangString("components.Personage.config.2e46a91638fb0630b2c5aede73951ef2"), // 🈶 "Forehead protrusion"
+    LangString("components.Personage.config.4127fc3b26b5ceda44d2c9a4de88ba6b"), // 🈶 "Cheekbone height"
+    LangString("components.Personage.config.978d205eeaff0a8003063af4212c9e57"), // 🈶 "Cheekbone width"
+    LangString("components.Personage.config.90aa66466c26a2d5c1528650e40ba8ba"), // 🈶 "Cheek depth"
+    LangString("components.Personage.config.a320def7c8b7ac13ca84f333025b1ce7"), // 🈶 "Eye size"
+    LangString("components.Personage.config.01fb076516fad236da58ee4859daeabc"), // 🈶 "Lip thickness"
+    LangString("components.Personage.config.35ec5ada3a8c0d543aadff54ea66ce39"), // 🈶 "Jaw width"
+    LangString("components.Personage.config.3e492cc06d2a54e3b885cfd9da0c7329"), // 🈶 "Jaw shape"
+    LangString("components.Personage.config.139971d5a2e702c7f8182d5038f693ef"), // 🈶 "Chin height"
+    LangString("components.Personage.config.33a3dd49274c317b96882293ab220706"), // 🈶 "Chin depth"
+    LangString("components.Personage.config.10a4cb992041dd6f9625df187cac7a0b"), // 🈶 "Width"
+    LangString("components.Personage.config.5bb548de362cd3aa6559993437c2ee86"), // 🈶 "Chin shape"
+    LangString("components.Personage.config.866e34369cfb09514b92e0dc2dbe3e37"), // 🈶 "Neck circumference"
   ],
   hair: [
     [

@@ -27,19 +27,21 @@ export class GreenhouseOwner extends Component<{id: number}, {}> {
             </div>
 
             <div className="farm-entrance-block-content__name">
-                <div>{LangString("components.Farm.components.Entrance.components.GreenhouseOwner.GreenhouseOwner.f174b9cf0e92e4f94a46f5fa7589d6c6")}</div>
-                <span>{LangString("components.Farm.components.Entrance.components.GreenhouseOwner.GreenhouseOwner.865b93d5e411f8262de23237c7eb1615")}</span>
+                <div>{LangString("components.Farm.components.Entrance.components.GreenhouseOwner.GreenhouseOwner.f174b9cf0e92e4f94a46f5fa7589d6c6")}</div> // 🈶 "RENT"
+                <span>{LangString("components.Farm.components.Entrance.components.GreenhouseOwner.GreenhouseOwner.865b93d5e411f8262de23237c7eb1615")}</span> // 🈶 "GREENHOUSE"
             </div>
 
             <div className="farm-entrance-block-content__plan">
                 <img src={svg["check"]} alt=""/>
-                <span>{LangString("components.Farm.components.Entrance.components.GreenhouseOwner.GreenhouseOwner.0486fa131d9c9c1ec3153ff0215557fd")} <br/> {LangString("components.Farm.components.Entrance.components.GreenhouseOwner.GreenhouseOwner.6108af90720bb626f2aabb6a47b40db3")}</span>
+                <span>{LangString("components.Farm.components.Entrance.components.GreenhouseOwner.GreenhouseOwner.0486fa131d9c9c1ec3153ff0215557fd")} <br/> {LangString("components.Farm.components.Entrance.components.GreenhouseOwner.GreenhouseOwner.6108af90720bb626f2aabb6a47b40db3")}</span> // 🈶 "Rent"
                 <img src={svg["coin"]} alt=""/>
-                <span>{LangString("components.Farm.components.Entrance.components.GreenhouseOwner.GreenhouseOwner.1367b34bdf2aaa3050ded6e474fbacd2")} <br/> {LangString("components.Farm.components.Entrance.components.GreenhouseOwner.GreenhouseOwner.813c4c2d9518f0bc17a1b62de289ac27")}</span>
+                <span>{LangString("components.Farm.components.Entrance.components.GreenhouseOwner.GreenhouseOwner.1367b34bdf2aaa3050ded6e474fbacd2")} <br/> {LangString("components.Farm.components.Entrance.components.GreenhouseOwner.GreenhouseOwner.813c4c2d9518f0bc17a1b62de289ac27")}</span> // 🈶 "Get"
             </div>
 
             <div className="farm-entrance-block-content__title">
-                {LangString("components.Farm.components.Entrance.components.GreenhouseOwner.GreenhouseOwner.9a54a2c86d64fb265ed46d18002fe15e")}
+                {LangString("components.Farm.components.Entrance.components.GreenhouseOwner.GreenhouseOwner.9a54a2c86d64fb265ed46d18002fe15e")} // 🈶 "The greenhouse is a place where you can grow berries. Here you can plant strawberries, watermelons, raspberries, and blueberries.
+                Each of the plants has a different price for seeds and finished fruits. The growing process consists of: planting, watering, and harvesting.
+                Seeds can be found in a warehouse or bought in a store."
             </div>
 
             <div className="farm-entrance-block-content__button">
@@ -50,7 +52,7 @@ export class GreenhouseOwner extends Component<{id: number}, {}> {
                     $ { systemUtil.numberFormat(ACTIVITY_RENT_COST) }
                 </span>
                 <p>
-                    / { ACTIVITY_RENT_TIME_IN_HOURS }  {LangString("components.Farm.components.Entrance.components.GreenhouseOwner.GreenhouseOwner.27a2caf0a30f39bcbf2a26019c891701")}
+                    / { ACTIVITY_RENT_TIME_IN_HOURS }  {LangString("components.Farm.components.Entrance.components.GreenhouseOwner.GreenhouseOwner.27a2caf0a30f39bcbf2a26019c891701")} // 🈶 "Hours"
                 </p>
             </div>
 

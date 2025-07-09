@@ -22,7 +22,7 @@ mp.events.add("jobs::houseCracking::endMinigame", (isSuccess) => {
     }
 });
 
-CustomEvent.registerServer("jobs:houseCracking:createCrackpoint", (position: Vector3Mp) => {
+CustomEvent.registerServer("jobs:houseCracking:createCrackpoint", (position: Vector3Mp) => { // 🈶 "Robbery assignment"
     crackColshape = colshapes.new(position, undefined, () => {
         CustomEvent.triggerServer("jobs:houseCracking:enterCrackpoint");
     }, {
@@ -30,10 +30,10 @@ CustomEvent.registerServer("jobs:houseCracking:createCrackpoint", (position: Vec
         color: [255, 0, 0, 200]
     });
 
-    crackBlip = mp.blips.new(1, position, {
+    crackBlip = mp.blips.new(1, position, { // 🈶 "Robbery assignment"
         color: 1,
         shortRange: false,
-        name: LangString("index.cc3e87f58bf32e0400770deb7e5d68b6")
+        name: LangString("index.cc3e87f58bf32e0400770deb7e5d68b6") // 🈶 "Robbery assignment"
     });
 });
 
@@ -45,13 +45,13 @@ CustomEvent.registerServer("jobs:houseCracking:startMinigame", () => {
     })
 });
 
-CustomEvent.registerServer("jobs:houseCracking:createRobberyPoints",
+CustomEvent.registerServer("jobs:houseCracking:createRobberyPoints", // 🈶 "Rob"
     (interior: number, dimension: number) =>
 {
     const points = getInteriorHouseById(interior).robberyPoints;
 
-    points.forEach(point => {
-        const colshape = colshapes.new(new mp.Vector3(point.x, point.y, point.z), LangString("index.2b2cc904dd1fecab53876865ce0b5f0e"), () => {
+    points.forEach(point => { // 🈶 "Rob"
+        const colshape = colshapes.new(new mp.Vector3(point.x, point.y, point.z), LangString("index.2b2cc904dd1fecab53876865ce0b5f0e"), () => { // 🈶 "Rob"
             CustomEvent.triggerServer("jobs:houseCracking:rob");
 
             robberyColshapes.splice(robberyColshapes.indexOf(colshape), 1);

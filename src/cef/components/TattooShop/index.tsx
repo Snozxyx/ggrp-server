@@ -32,7 +32,7 @@ export class TattooShop extends Component<{ test?: boolean }, {
     this.state = {
       selectedSector: "ZONE_TORSO",
       selectedItem: 0,
-      name: LangString("components.TattooShop.index.6588c02ad73861d70f5018e48096760b"),
+      name: LangString("components.TattooShop.index.6588c02ad73861d70f5018e48096760b"), // 🈶 "Old tattoo"
       type: 0,
       tattoos: CEF.test ? [["mpbusiness_overlays", "MP_Buis_M_Chest_001"], ["mpbeach_overlays", "MP_Bea_M_Back_000"]] : null,
       data: CEF.test ? [
@@ -123,12 +123,12 @@ export class TattooShop extends Component<{ test?: boolean }, {
                         this.selectTattoo(index + 100000)}
                       }>{cfg.name}</div>
                     }) :
-                items.filter(data => tattoosShared.getTattoo(data.item_id) && !this.state.tattoos.find(s => s[0] === tattoosShared.getTattoo(data.item_id).collection && (s[1] === tattoosShared.getTattoo(data.item_id).overlay_male || s[1] === tattoosShared.getTattoo(data.item_id).overlay_female))).map((data, index) => {
+                items.filter(data => tattoosShared.getTattoo(data.item_id) && !this.state.tattoos.find(s => s[0] === tattoosShared.getTattoo(data.item_id).collection && (s[1] === tattoosShared.getTattoo(data.item_id).overlay_male || s[1] === tattoosShared.getTattoo(data.item_id).overlay_female))).map((data, index) => { // 🈶 "Old tattoo"
                       return <div key={index}
                                   className={`clothes_item ${data.item_id == this.state.selectedItem ? "clothes_item_select":""}`}
                                   onClick={()=> {
                                     this.selectTattoo(data.item_id)}
-                                  }>{tattoosShared.getTattoo(data.item_id) ? tattoosShared.getTattoo(data.item_id).name : LangString("components.TattooShop.index.1ed368cf3bee3ac469e13d068daf907d")}</div>
+                                  }>{tattoosShared.getTattoo(data.item_id) ? tattoosShared.getTattoo(data.item_id).name : LangString("components.TattooShop.index.1ed368cf3bee3ac469e13d068daf907d")}</div> // 🈶 "Old tattoo"
                    })}
                  </div>
                </div>
@@ -137,7 +137,7 @@ export class TattooShop extends Component<{ test?: boolean }, {
                    <h1>{this.state.donate ? `${DONATE_MONEY_NAMES[3]} ` : "$"}{systemUtil.numberFormat(remove ? removePrice : (this.getCurrent() ? this.getCurrent().price : 0))}</h1>
                    <p>{remove ?
                      tattoosShared.findTattoo(this.state.tattoos[this.state.selectedItem - 100000][0], this.state.tattoos[this.state.selectedItem - 100000][1]).name
-                    : tattoosShared.getTattoo(this.getCurrent().item_id) ? tattoosShared.getTattoo(this.getCurrent().item_id).name : LangString("components.TattooShop.index.f5d5f4a60a9dd05103f4137276127ac8") }</p>
+                    : tattoosShared.getTattoo(this.getCurrent().item_id) ? tattoosShared.getTattoo(this.getCurrent().item_id).name : LangString("components.TattooShop.index.f5d5f4a60a9dd05103f4137276127ac8") }</p> // 🈶 "Old tattoo"
                    <div className="clothes_buy" onClick={e => {
                       if (remove){
                         CustomEvent.triggerServer("tattoo:remove", this.state.id, this.state.selectedItem - 100000, removePrice)
@@ -146,7 +146,7 @@ export class TattooShop extends Component<{ test?: boolean }, {
                       }
                     }}>
                       <img src={check}/>
-                      {remove ? LangString("components.TattooShop.index.ff0dc87255e34eef0a393c93b555363a") : LangString("components.TattooShop.index.3d396e80b6d926aad51d889de5499c00")}
+                      {remove ? LangString("components.TattooShop.index.ff0dc87255e34eef0a393c93b555363a") : LangString("components.TattooShop.index.3d396e80b6d926aad51d889de5499c00")} // 🈶 "Consolidate"
                    </div>
                    </>:null}
                </div>
@@ -160,7 +160,7 @@ export class TattooShop extends Component<{ test?: boolean }, {
                     </div>
                  })}
                     <div className="clothes_parts">
-                    {LangString("components.TattooShop.index.0bb075eac0f831250b52e5f5fa1607a0")}
+                    {LangString("components.TattooShop.index.0bb075eac0f831250b52e5f5fa1607a0")} // 🈶 "Stuffed tattoos"
                     <img src={icons["tatto"]}
                         className={this.state.selectedSector == "used" ? "clothes_parts_select":""}
                         onClick={()=>this.selectCategory("used")}/>

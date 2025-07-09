@@ -23,7 +23,7 @@ export class Signature extends React.Component<{}, {
         this.state = {
             document: "test",
             show: CEF.test ? true : false,
-            info: LangString("components.Signature.Signature.ca16c0f781d169f92c7ee967860facb0"),
+            info: LangString("components.Signature.Signature.ca16c0f781d169f92c7ee967860facb0"), // 🈶 "Sign for the loan"
             errorText: "",
             ids: 0
         };
@@ -47,7 +47,7 @@ export class Signature extends React.Component<{}, {
     sendSign = () => {
         if ((this.refs.mySignature as any).isEmpty()) return 1;
         let result = (this.refs.mySignature as any).toDataURL();
-        if (result.length > 35000) return this.setState({ ...this.state, errorText: LangString("components.Signature.Signature.7918d9f3a2660dd6491fe5a3cbe52956") });
+        if (result.length > 35000) return this.setState({ ...this.state, errorText: LangString("components.Signature.Signature.7918d9f3a2660dd6491fe5a3cbe52956") }); // 🈶 "The signature is too large"
         this.dataUrlToFile(result, "file.png").then(d => {
             CEF.saveSignature(d, this.state.document).then(status => {
                 CustomEvent.triggerClient("signature:save", this.state.ids, status)
@@ -81,12 +81,12 @@ export class Signature extends React.Component<{}, {
             <div className="signature_grid" />
             <div className="signature_main">
                 <div className="signature_close"><img src={close} onClick={this.closeSign} /></div>
-                <h1>{LangString("components.Signature.Signature.7799d1b143c7240687a0e6722592f854")}</h1>
+                <h1>{LangString("components.Signature.Signature.7799d1b143c7240687a0e6722592f854")}</h1> // 🈶 "Leave a signature"
                 <h2 style={this.state.errorText ? { color: "#FF6E67" } : {}}>{this.state.errorText ? this.state.errorText : this.state.info}</h2>
                 <SignaturePad ref="mySignature" />
                 <div className="signature_keys">
-                    <div onClick={this.sendSign}>{LangString("components.Signature.Signature.b7c34d5b4f69fc1a518e08bebd82058f")}</div>
-                    <div onClick={this.clearSign}>{LangString("components.Signature.Signature.80f0de0a2f73bc63cda8397d7d22ae07")}</div>
+                    <div onClick={this.sendSign}>{LangString("components.Signature.Signature.b7c34d5b4f69fc1a518e08bebd82058f")}</div> // 🈶 "Save"
+                    <div onClick={this.clearSign}>{LangString("components.Signature.Signature.80f0de0a2f73bc63cda8397d7d22ae07")}</div> // 🈶 "Clear"
                 </div>
             </div>
         </>

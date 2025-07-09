@@ -96,8 +96,8 @@ export class CollectGame extends Component<{
                 }
             ],
             time: TIMEOUT_SECONDS,
-            title: LangString("components.MiniGame.CollectGame.CollectGame.46e164f3a704160344c4db01f4fcc5f2"),
-            desc: LangString("components.MiniGame.CollectGame.CollectGame.3d881a80df5c688a471ecfd0de64a80b")
+            title: LangString("components.MiniGame.CollectGame.CollectGame.46e164f3a704160344c4db01f4fcc5f2"), // 🈶 "Pack your things"
+            desc: LangString("components.MiniGame.CollectGame.CollectGame.3d881a80df5c688a471ecfd0de64a80b") // 🈶 "Take your things and pack them in your bag, you have little time left!"
         }
 
         setTimeout(() => {

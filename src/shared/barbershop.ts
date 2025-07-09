@@ -43,7 +43,7 @@ export const getCatalogIdByComponent = (component: keyof BarberData) : BarberSho
     return BarberShopItemIds.PAINT
 }
 /** Названия предметов каталога бизнеса */
-export const BarberCatalogNames = [langStringDefault("barbershop.dd001710f537752c3c065dddc59c2918"), langStringDefault("barbershop.cb6b304924c9938b58e19a3e6758fd9e"), langStringDefault("barbershop.6d5a55b04dee52fed6c746a28eed27c8")]
+export const BarberCatalogNames = [langStringDefault("barbershop.dd001710f537752c3c065dddc59c2918"), langStringDefault("barbershop.cb6b304924c9938b58e19a3e6758fd9e"), langStringDefault("barbershop.6d5a55b04dee52fed6c746a28eed27c8")] // 🈶 "Hair"
 /** Заполненость бизнеса по умолчанию */
 export const barberCatalogBase:{item: number, price: number, count: number, max_count: number}[] = [
     {item: BarberShopItemIds.HAIR, price: BarberShopCost.hair, count: 10, max_count: 10},

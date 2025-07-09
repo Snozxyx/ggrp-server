@@ -330,11 +330,11 @@ class HeistIslandMP {
 
     isPointInPolygon(x: number, y: number, polygon: number[][]) {
         if (typeof x !== "number" || typeof y !== "number") {
-            return mp.gui.chat.push(LangString("island.73166f108bbcf3024058a4210335fa0d"))
+            return mp.gui.chat.push(LangString("island.73166f108bbcf3024058a4210335fa0d")) // 🈶 "Invalid latitude or longitude. Numbers are expected"
         } else if (!polygon || !Array.isArray(polygon)) {
-            return mp.gui.chat.push(LangString("island.9fbe72466b9f182f67348072c2fc42ab"))
+            return mp.gui.chat.push(LangString("island.9fbe72466b9f182f67348072c2fc42ab")) // 🈶 "Invalid polygon. Array with locations expected"
         } else if (polygon.length === 0) {
-            return mp.gui.chat.push(LangString("island.e7741e3bf74e6e4ceee5a23a39b98c14"))
+            return mp.gui.chat.push(LangString("island.e7741e3bf74e6e4ceee5a23a39b98c14")) // 🈶 "Invalid polygon. Non-empty Array expected"
         }
 
         let inside = false

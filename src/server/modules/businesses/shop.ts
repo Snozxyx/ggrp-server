@@ -37,7 +37,7 @@ export const generateFreeSimNumber = () => {
 }
 
 
-CustomEvent.registerCef("server:item_shop:buy_item", (player, shopId: number, itemData: [number, number][], paytype: number, pin?: string) => {
+CustomEvent.registerCef("server:item_shop:buy_item", (player, shopId: number, itemData: [number, number][], paytype: number, pin?: string) => { // 🈶 "Not enough space in inventory to buy all items in the cart"
     if (!player.user) return;
     const user = player.user;
     let shop = business.get(shopId);
@@ -85,7 +85,7 @@ CustomEvent.registerCef("server:item_shop:buy_item", (player, shopId: number, it
 
 
     if ((inventory.getWeightItems(inventory.getInventory(OWNER_TYPES.PLAYER, user.id)) + weight) > inventory.getWeightInventoryMax(OWNER_TYPES.PLAYER, user.id))
-        return player.notify(player.user.LangString("shop.cb00dc0b005a4e6de608773d5fc316c0"), "error"), reloadShopData(player, shop);
+        return player.notify(player.user.LangString("shop.cb00dc0b005a4e6de608773d5fc316c0"), "error"), reloadShopData(player, shop); // 🈶 "Not enough space in inventory to buy all items in the cart"
 
     if (donate) {
         if (user.donate_money < sum)
@@ -93,12 +93,12 @@ CustomEvent.registerCef("server:item_shop:buy_item", (player, shopId: number, it
         user.removeDonateMoney(sum, user.LangString("shop.7e5bf5e813c0329f4f05737c8e6bd7b0", shop.name, shop.id))
     } else {
         if (paytype === 0) {
-            if (user.money < sum) return player.notify(player.user.LangString("shop.241750d0d63de987a81e1389fba4a934"), "error"), reloadShopData(player, shop);
+            if (user.money < sum) return player.notify(player.user.LangString("shop.241750d0d63de987a81e1389fba4a934"), "error"), reloadShopData(player, shop); // 🈶 "You don`t have enough money to pay"
             user.removeMoney(sum, true, user.LangString("shop.90de24957fb961dfd3a18908a8748bec", shop.name, shop.id))
         } else if (paytype === 1) {
             if (!user.verifyBankCardPay(pin))
-                return player.notify(player.user.LangString("shop.acbbbb5b2d21bcdc05520502328f1518"), "error"), reloadShopData(player, shop);
-            if (!user.tryRemoveBankMoney(sum, true, user.LangString("shop.e5ca939490ae52c40a9b4c25274a7a8e"), `${shop.name} ${shop.id}`)) return reloadShopData(player, shop);
+                return player.notify(player.user.LangString("shop.acbbbb5b2d21bcdc05520502328f1518"), "error"), reloadShopData(player, shop); // 🈶 "Either you entered the wrong pin code or you don`t have your bank card with you"
+            if (!user.tryRemoveBankMoney(sum, true, user.LangString("shop.e5ca939490ae52c40a9b4c25274a7a8e"), `${shop.name} ${shop.id}`)) return reloadShopData(player, shop); // 🈶 "Purchase of goods"
         } else {
             return;
         }
@@ -179,7 +179,7 @@ CustomEvent.registerCef("server:item_shop:buy_item", (player, shopId: number, it
         })
     })
 
-    player.notify(player.user.LangString("shop.b4a7d30fe806d42efdf4c4131f9f1f40"), "success");
+    player.notify(player.user.LangString("shop.b4a7d30fe806d42efdf4c4131f9f1f40"), "success"); // 🈶 "Successfully purchased goods"
     player.user.setGui(null);
     return;
 
@@ -205,7 +205,7 @@ export const shopMenu = (player: PlayerMp, item: BusinessEntity) => {
     if (!player.user) return;
     const user = player.user;
     const openShop = () => {
-        if (item.catalog.length == 0) return player.notify(player.user.LangString("shop.a24c2fa1cb66745ba66300acb7afde91"), "error");
+        if (item.catalog.length == 0) return player.notify(player.user.LangString("shop.a24c2fa1cb66745ba66300acb7afde91"), "error"); // 🈶 "The shop catalog is currently empty"
         if (item.sub_type == 5) {
             user.setGui("farm")
             CustomEvent.triggerCef(player, "farm:setComponent", "shop")
@@ -240,8 +240,8 @@ export const shopMenu = (player: PlayerMp, item: BusinessEntity) => {
     }
     m.sprite = sprite as any;
 
-    m.newItem({
-        name: langStringDefault("shop.789f69f7c75461c4f4dae98dc65b20a8"),
+    m.newItem({ // 🈶 "Product catalog"
+        name: langStringDefault("shop.789f69f7c75461c4f4dae98dc65b20a8"), // 🈶 "Product catalog"
         onpress: () => {
             m.close();
             openShop()
@@ -249,8 +249,8 @@ export const shopMenu = (player: PlayerMp, item: BusinessEntity) => {
     })
 
     if (needUnload(player, item)) {
-        m.newItem({
-            name: langStringDefault("shop.8ab6535de533faa2dd51a9dad5716ca7"),
+        m.newItem({ // 🈶 "~g~Unload order"
+            name: langStringDefault("shop.8ab6535de533faa2dd51a9dad5716ca7"), // 🈶 "~g~Unload order"
             onpress: () => {
                 m.close();
                 deliverSet(player)
@@ -261,16 +261,16 @@ export const shopMenu = (player: PlayerMp, item: BusinessEntity) => {
     createBizMenuBizWarItem(user, m, item);
 
     if (user.isAdminNow(6) || item.userId === user.id) {
-        m.newItem({
-            name: langStringDefault("shop.aaa491426f4cf8a9b2a20e882bb4fb0e"),
+        m.newItem({ // 🈶 "~b~Business management"
+            name: langStringDefault("shop.aaa491426f4cf8a9b2a20e882bb4fb0e"), // 🈶 "~b~Business management"
             onpress: () => {
                 businessCatalogMenu(player, item, () => {
                     shopMenu(player, item)
                 })
             },
         })
-        m.newItem({
-            name: langStringDefault("shop.6dbe21ebcd0a1e9a9884b5ed3d9dd060"),
+        m.newItem({ // 🈶 "~g~Product order"
+            name: langStringDefault("shop.6dbe21ebcd0a1e9a9884b5ed3d9dd060"), // 🈶 "~g~Product order"
             onpress: () => {
                 orderDeliverMenu(player, item)
             }

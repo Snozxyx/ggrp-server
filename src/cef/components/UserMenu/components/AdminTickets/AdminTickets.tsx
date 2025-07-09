@@ -96,14 +96,14 @@ export class AdminTickets extends Component<{}, {
     inputRef: React.RefObject<any> = React.createRef()
 
     sendMessage() {
-        if (this.state.inputMessage === "") return CEF.alert.setAlert(
+        if (this.state.inputMessage === "") return CEF.alert.setAlert( // 🈶 "Enter text"
             "error",
-            LangString("components.UserMenu.components.AdminTickets.AdminTickets.fe134080b95954b1e09f94be6dc4eb22")
+            LangString("components.UserMenu.components.AdminTickets.AdminTickets.fe134080b95954b1e09f94be6dc4eb22") // 🈶 "Enter text"
         )
         if (this.state.openedTicket.description.adminName != CEF.user.name) {
-            return CEF.alert.setAlert(
+            return CEF.alert.setAlert( // 🈶 "The ticket has already been answered"
                 "error",
-                LangString("components.UserMenu.components.AdminTickets.AdminTickets.b33c5c6987fe298db092c219caabe646")
+                LangString("components.UserMenu.components.AdminTickets.AdminTickets.b33c5c6987fe298db092c219caabe646") // 🈶 "The ticket has already been answered"
             )
         }
         CustomEvent.triggerServer("ticket:addMessage", this.state.openedTicket.description.id, systemUtil.filterInput(this.state.inputMessage))
@@ -166,12 +166,12 @@ export class AdminTickets extends Component<{}, {
                 <div className="adminTickets-block-left">
 
                     <div className="adminTickets-block-left-sort">
-                        {LangString("components.UserMenu.components.AdminTickets.AdminTickets.f3d2f588642fbac7d7ad44ad64e31bf1")} <img src={svg["arrows"]} alt=""/>
+                        {LangString("components.UserMenu.components.AdminTickets.AdminTickets.f3d2f588642fbac7d7ad44ad64e31bf1")} <img src={svg["arrows"]} alt=""/> // 🈶 "Newest first"
                     </div>
 
                     <div className="adminTickets-block-left-scroll">
                             {
-                                this.state.descriptions?.map((el) => {
+                                this.state.descriptions?.map((el) => { // 🈶 "Open"
                                     return <div className="adminTickets-block-left-ticket" key={el.id} onClick={() => this.selectTicket(el.id)}>
                                         <div className="adminTickets-block-left-ticket__name" style={
                                             el.creatorType === TicketCreatorType.Media
@@ -191,7 +191,7 @@ export class AdminTickets extends Component<{}, {
                                             <div className="adminTickets-block-left-ticket-footer__time">{systemUtil.timeStampString(el.createTime)}</div>
                                             <div className="adminTickets-block-left-ticket-footer__status"
                                                  style={!el.adminName ? {backgroundColor: "#F2C94C"} : {backgroundColor: "#EB5757"}}/>
-                                            <div className="adminTickets-block-left-ticket-footer__title">{el.adminName ? LangString("components.UserMenu.components.AdminTickets.AdminTickets.7d81851ad2418b4b155baf77934deffe", el.adminName) : LangString("components.UserMenu.components.AdminTickets.AdminTickets.5413d947223e88e88cdd634790185b60")}</div>
+                                            <div className="adminTickets-block-left-ticket-footer__title">{el.adminName ? LangString("components.UserMenu.components.AdminTickets.AdminTickets.7d81851ad2418b4b155baf77934deffe", el.adminName) : LangString("components.UserMenu.components.AdminTickets.AdminTickets.5413d947223e88e88cdd634790185b60")}</div> // 🈶 "Open"
                                         </div>
                                     </div>
                                 })
@@ -212,7 +212,7 @@ export class AdminTickets extends Component<{}, {
                                         if (el.key !== "Enter") return
                                         this.sendMessage()
                                     }}
-                                    type="text" placeholder={LangString("components.UserMenu.components.AdminTickets.AdminTickets.42c402aa9e34427040760e249fc8ffe9")}
+                                    type="text" placeholder={LangString("components.UserMenu.components.AdminTickets.AdminTickets.42c402aa9e34427040760e249fc8ffe9")} // 🈶 "Write a message . . ."
                                 />
                                 <img onClick={() => {
                                     this.sendMessage()
@@ -226,10 +226,10 @@ export class AdminTickets extends Component<{}, {
                                 </div>
                             </div>
 
-                            {this.state.openedTicket.answers?.map((message, key) => {
+                            {this.state.openedTicket.answers?.map((message, key) => { // 🈶 "Unknown"
                                 return <div className="adminTickets-block-center-rightMessage showMessage" key={key}>
                                         <div className="adminTickets-block-center__name">
-                                            <span style={{color: "#EB5757"}}>{this.state.openedTicket.description.adminName ?? LangString("components.UserMenu.components.AdminTickets.AdminTickets.4a0ab3bd1e5ebe965899f17e5f078190")}</span>
+                                            <span style={{color: "#EB5757"}}>{this.state.openedTicket.description.adminName ?? LangString("components.UserMenu.components.AdminTickets.AdminTickets.4a0ab3bd1e5ebe965899f17e5f078190")}</span> // 🈶 "Unknown"
                                         </div>
                                         <div className="adminTickets-block-center__message">
                                             {message}
@@ -243,18 +243,18 @@ export class AdminTickets extends Component<{}, {
                         <div className="adminTickets-block-right">
     
                             <div className="adminTickets-block-right-buttons">
-                                <div onClick={() => this.tp()}>{LangString("components.UserMenu.components.AdminTickets.AdminTickets.aafbed22e530f9dd36dadd12141d2845")}</div>
-                                <div onClick={() => this.tpm()}>{LangString("components.UserMenu.components.AdminTickets.AdminTickets.e2493c2aa230424d0ef53dabff5778f7")}</div>
-                                <div onClick={() => this.freeze()}>{LangString("components.UserMenu.components.AdminTickets.AdminTickets.c80ebb2261913f46376b4694a2063bec")}</div>
-                                <div onClick={() => this.heal()}>{LangString("components.UserMenu.components.AdminTickets.AdminTickets.2d40cf38a6348c8315128b9caee2088e")}</div>
+                                <div onClick={() => this.tp()}>{LangString("components.UserMenu.components.AdminTickets.AdminTickets.aafbed22e530f9dd36dadd12141d2845")}</div> // 🈶 "TP"
+                                <div onClick={() => this.tpm()}>{LangString("components.UserMenu.components.AdminTickets.AdminTickets.e2493c2aa230424d0ef53dabff5778f7")}</div> // 🈶 "TPM"
+                                <div onClick={() => this.freeze()}>{LangString("components.UserMenu.components.AdminTickets.AdminTickets.c80ebb2261913f46376b4694a2063bec")}</div> // 🈶 "FREEZE"
+                                <div onClick={() => this.heal()}>{LangString("components.UserMenu.components.AdminTickets.AdminTickets.2d40cf38a6348c8315128b9caee2088e")}</div> // 🈶 "EMS HEAL"
                             </div>
     
                             <div className="adminTickets-block-right-close" onClick={() => this.closeTicket()}>
-                                {LangString("components.UserMenu.components.AdminTickets.AdminTickets.e7e34080f141ccf2a8816167e093a1ca")}
+                                {LangString("components.UserMenu.components.AdminTickets.AdminTickets.e7e34080f141ccf2a8816167e093a1ca")} // 🈶 "Close ticket"
                             </div>
     
                             <div className="adminTickets-block-right__title">
-                                {LangString("components.UserMenu.components.AdminTickets.AdminTickets.7f96a9a2c0494c85524dcb6e4daba3f4")}
+                                {LangString("components.UserMenu.components.AdminTickets.AdminTickets.7f96a9a2c0494c85524dcb6e4daba3f4")} // 🈶 "Information"
                             </div>
     
                             <div className="adminTickets-block-right__information">

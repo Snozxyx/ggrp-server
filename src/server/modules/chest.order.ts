@@ -18,12 +18,12 @@ import {OrderedItem, OrderItem, OrderMenuStyle} from "../../shared/chest";
 import {fractionCfg} from "./fractions/main";
 
 const paramsName = [
-    langStringDefault("chest.order.c89ceeb05140feed22b8aa7c5395d14d"),
-    langStringDefault("chest.order.c9c2032c93e939c589bd726387e2d053"),
-    langStringDefault("chest.order.1cf1019e8a28c8889e6be81de9bbcb7d"),
-    langStringDefault("chest.order.1d3b380f1da00cef3abf969818ff3f72"),
-    langStringDefault("chest.order.7d463356b24e50b670b4b002fefa1904"),
-    langStringDefault("chest.order.ecb9e0506e905a0ceca4484eef5f505a"),
+    langStringDefault("chest.order.c89ceeb05140feed22b8aa7c5395d14d"), // 🈶 "  Quantity | Total quantity of this item in stock"
+    langStringDefault("chest.order.c9c2032c93e939c589bd726387e2d053"), // 🈶 "  Cost per unit"
+    langStringDefault("chest.order.1cf1019e8a28c8889e6be81de9bbcb7d"), // 🈶 "  Autofill for 6 hours | Every 6 hours that the server is running, this item will be automatically replenished with the amount you specified."
+    langStringDefault("chest.order.1d3b380f1da00cef3abf969818ff3f72"), // 🈶 "  Maximum quantity in stock | This parameter is needed for the automatic replenishment system and is its stopper"
+    langStringDefault("chest.order.7d463356b24e50b670b4b002fefa1904"), // 🈶 "  Quantity per order | Product orders cannot exceed this parameter."
+    langStringDefault("chest.order.ecb9e0506e905a0ceca4484eef5f505a"), // 🈶 "  Delay before a new order | If this item has been ordered, it can be ordered again after the specified time period. 0 - no delay. The timer is set in minutes"
 ];
 
 export class fractionChestOrder {
@@ -132,7 +132,7 @@ export class fractionChestOrder {
         return this.data.id
     }
     get name() {
-        return langStringDefault("chest.order.5f444e93476071b24d67e2ceecd1ca61");
+        return langStringDefault("chest.order.5f444e93476071b24d67e2ceecd1ca61"); // 🈶 "  Order goods"
     }
     save() {
         saveEntity(this.data);
@@ -227,11 +227,11 @@ export class fractionChestOrder {
 
     orderItems(player: PlayerMp, orderedItems: OrderedItem[]) {
         if (orderedItems.some(item => this.getItemAmount(item.ItemId) < item.Count)) {
-            return player.notify(player.user.LangString("chest.order.27274e9f0153ca0fb21bac40b73f589e"), "error");
+            return player.notify(player.user.LangString("chest.order.27274e9f0153ca0fb21bac40b73f589e"), "error"); // 🈶 "  The quantity of products decreased during the order period"
         }
 
         if (this.timer) {
-            return player.notify(player.user.LangString("chest.order.71e92bb5e51e5cda7a438e6402f8cafb") + this.timer + player.user.LangString("chest.order.353df236699c051f1f4933cda54f1e2a"), 'error');
+            return player.notify(player.user.LangString("chest.order.71e92bb5e51e5cda7a438e6402f8cafb") + this.timer + player.user.LangString("chest.order.353df236699c051f1f4933cda54f1e2a"), 'error'); // 🈶 "  We are one order away from being able to place a new order"
         }
 
         const orderSum = orderedItems
@@ -239,21 +239,21 @@ export class fractionChestOrder {
             .reduce((cost1, cost2) => cost1 + cost2, 0);
 
         if (orderSum && player.user.money < orderSum) {
-            return player.notify(player.user.LangString("chest.order.316742ef8b80398cedbfb788da6fd8db"), "error");
+            return player.notify(player.user.LangString("chest.order.316742ef8b80398cedbfb788da6fd8db"), "error"); // 🈶 "  You do not have enough money to pay"
         }
 
         const veh = User.getNearestVehicle(player, 10);
-        if (!veh) return player.notify(player.user.LangString("chest.order.17f3dcfed4572579143e19ad920b86e3"), "error");
-        if (this.fraction && veh.fraction !== this.fraction) return player.notify(player.user.LangString("chest.order.516e11586f55286bb92258db3812d3ca"), "error");
-        if (Vehicle.getLocked(veh)) return player.notify(player.user.LangString("chest.order.afd401ff67f9ebd7dedf20e0a323d358"), "error")
-        if (!Vehicle.isVehicleCommercial(veh)) return player.notify(player.user.LangString("chest.order.da7bc0bc44a78771cca9e312eb2708d7"), "error");
-        if (!Vehicle.isVehicleCommercialFree(veh)) return player.notify(player.user.LangString("chest.order.b67589d288499fcf4e69deb6199fd1fa"), "error");
+        if (!veh) return player.notify(player.user.LangString("chest.order.17f3dcfed4572579143e19ad920b86e3"), "error"); // 🈶 "  No vehicle detected nearby"
+        if (this.fraction && veh.fraction !== this.fraction) return player.notify(player.user.LangString("chest.order.516e11586f55286bb92258db3812d3ca"), "error"); // 🈶 "  This vehicle does not belong to your faction"
+        if (Vehicle.getLocked(veh)) return player.notify(player.user.LangString("chest.order.afd401ff67f9ebd7dedf20e0a323d358"), "error") // 🈶 "  The transport should be open"
+        if (!Vehicle.isVehicleCommercial(veh)) return player.notify(player.user.LangString("chest.order.da7bc0bc44a78771cca9e312eb2708d7"), "error"); // 🈶 "  This transport is not intended for carrying orders"
+        if (!Vehicle.isVehicleCommercialFree(veh)) return player.notify(player.user.LangString("chest.order.b67589d288499fcf4e69deb6199fd1fa"), "error"); // 🈶 "  The nearest vehicle is already transporting something. Use an available vehicle"
 
         if (orderSum) {
-            player.user.removeMoney(orderSum, true, player.user.LangString("chest.order.3f29cd90aefec23a5c3a8377b76fffe4"));
+            player.user.removeMoney(orderSum, true, player.user.LangString("chest.order.3f29cd90aefec23a5c3a8377b76fffe4")); // 🈶 "  Product order"
         }
 
-        player.notify(player.user.LangString("chest.order.36a00581eef7815b391558f4e23bb7bc"), "success");
+        player.notify(player.user.LangString("chest.order.36a00581eef7815b391558f4e23bb7bc"), "success"); // 🈶 "  The products have been loaded into the nearest transport, now they just need to be safely delivered to your warehouse"
 
         orderedItems.forEach(item => {
             this.removeItem(item.ItemId, item.Count);
@@ -281,9 +281,9 @@ export class fractionChestOrder {
 
     openOrderMenu(player: PlayerMp) {
         const user = player.user;
-        if (!this.haveAccessToOrder(player)) return player.notify(player.user.LangString("chest.order.288c074fbd30027c1824210a2004857d"), "error");
-        if (!user.hasPermission('admin:chestorder:access') && this.closed) return player.notify(player.user.LangString("chest.order.0c1584b1104771c532b5afec946a682f"), "error");
-        if (this.timer) return player.notify(player.user.LangString("chest.order.0e9ebd91496e3a62c255b43292b74f46") + this.timer + player.user.LangString("chest.order.ade35e928ad5e2a7ed12429bc9746f41"), 'error');
+        if (!this.haveAccessToOrder(player)) return player.notify(player.user.LangString("chest.order.288c074fbd30027c1824210a2004857d"), "error"); // 🈶 "  You do not have access to this warehouse"
+        if (!user.hasPermission('admin:chestorder:access') && this.closed) return player.notify(player.user.LangString("chest.order.0c1584b1104771c532b5afec946a682f"), "error"); // 🈶 "  The warehouse is temporarily closed"
+        if (this.timer) return player.notify(player.user.LangString("chest.order.0e9ebd91496e3a62c255b43292b74f46") + this.timer + player.user.LangString("chest.order.ade35e928ad5e2a7ed12429bc9746f41"), 'error'); // 🈶 "  We are one order away from being able to place a new order"
 
         user.selectedChestOrderId = this.id;
         const availableItems = this.items.map<OrderItem>(item => {
@@ -311,46 +311,46 @@ export class fractionChestOrder {
 
     menu(player: PlayerMp) {
         const user = player.user;
-        if (!this.haveAccessToOrder(player)) return player.notify(player.user.LangString("chest.order.5154486c7b388dd81340e9b87266eb63"), "error");
-        if (!user.hasPermission('admin:chestorder:access') && this.closed) return player.notify(player.user.LangString("chest.order.286a65b7528556785f158c50ca2152cf"), "error");
+        if (!this.haveAccessToOrder(player)) return player.notify(player.user.LangString("chest.order.5154486c7b388dd81340e9b87266eb63"), "error"); // 🈶 "  You do not have access to this warehouse"
+        if (!user.hasPermission('admin:chestorder:access') && this.closed) return player.notify(player.user.LangString("chest.order.286a65b7528556785f158c50ca2152cf"), "error"); // 🈶 "  The warehouse is temporarily closed"
 
         if (user.hasPermission('admin:chestorder:access')) {
             const m = menu.new(player, "", this.name);
             m.sprite = "shopui_title_gr_gunmod";
 
-            m.newItem({
-                name: player.user.LangString("chest.order.b724205df63e77e06e7a88eff8c4a95a"),
+            m.newItem({ // 🈶 "  Open order menu"
+                name: player.user.LangString("chest.order.b724205df63e77e06e7a88eff8c4a95a"), // 🈶 "  Open order menu"
                 onpress: () => {
                     this.openOrderMenu(player);
                 }
             })
 
-            m.newItem({
-                name: player.user.LangString("chest.order.e7d12d2b539c57545fe374538e5ef930"),
-                desc: player.user.LangString("chest.order.1a09e2287b08acb6e97765d38d807b7b"),
+            m.newItem({ // 🈶 "  Setting positions"
+                name: player.user.LangString("chest.order.e7d12d2b539c57545fe374538e5ef930"), // 🈶 "  Setting positions"
+                desc: player.user.LangString("chest.order.1a09e2287b08acb6e97765d38d807b7b"), // 🈶 "  In this section, you can customize the items in the warehouse"
                 onpress: () => {
                     const itemsMenu = () => {
-                        const submenu = menu.new(player, player.user.LangString("chest.order.be0d9efc2912e468893f77cfcee60ed8"), player.user.LangString("chest.order.27d1980d0661368f4e38782c30b9fa0b"));
+                        const submenu = menu.new(player, player.user.LangString("chest.order.be0d9efc2912e468893f77cfcee60ed8"), player.user.LangString("chest.order.27d1980d0661368f4e38782c30b9fa0b")); // 🈶 "  Setting positions"
                         submenu.onclose = () => { this.menu(player) }
-                        this.items.map(qs => {
-                            submenu.newItem({
+                        this.items.map(qs => { // 🈶 "  Actions on an object"
+                            submenu.newItem({ // 🈶 "  Actions on an object"
                                 name: getBaseItemNameById(qs[0]),
                                 icon: `Item_${  qs[0]}`,
                                 onpress: () => {
                                     const itemchoise = () => {
                                         const item = this.items.find(q => q[0] === qs[0]);
-                                        const itemmenu = menu.new(player, getBaseItemNameById(item[0]), player.user.LangString("chest.order.dfbaaf96fe847e908502755b349e0cf6"));
+                                        const itemmenu = menu.new(player, getBaseItemNameById(item[0]), player.user.LangString("chest.order.dfbaaf96fe847e908502755b349e0cf6")); // 🈶 "  Actions on an object"
                                         itemmenu.onclose = () => { itemsMenu() }
 
 
-                                        paramsName.map((param, i) => {
+                                        paramsName.map((param, i) => { // 🈶 "  Enter a new value for the parameter"
                                             const index = i + 1;
-                                            itemmenu.newItem({
+                                            itemmenu.newItem({ // 🈶 "  Enter a new value for the parameter"
                                                 name: param.split('|')[0],
                                                 desc: param.split('|')[1],
                                                 more: `${item[index] || 0}`,
                                                 onpress: () => {
-                                                    menu.input(player, player.user.LangString("chest.order.72048d2c1e9e508b8f62410939b697b4") + param, item[index], 6, 'int').then(val => {
+                                                    menu.input(player, player.user.LangString("chest.order.72048d2c1e9e508b8f62410939b697b4") + param, item[index], 6, 'int').then(val => { // 🈶 "  Enter a new value for the parameter"
                                                         if (typeof val !== "number") return;
                                                         const findex = this.items.findIndex(q => q[0] === item[0]);
                                                         if (findex > -1) {
@@ -358,9 +358,9 @@ export class fractionChestOrder {
                                                             items[findex][index] = val;
                                                             this.items = items;
                                                             this.save();
-                                                            player.notify(player.user.LangString("chest.order.17c863f0596eb8f0fb7026d63e938ed4"), "success")
+                                                            player.notify(player.user.LangString("chest.order.17c863f0596eb8f0fb7026d63e938ed4"), "success") // 🈶 "  Parameter successfully changed"
                                                         } else {
-                                                            player.notify(player.user.LangString("chest.order.20d543d3ec275353e7e56d69e3684480"), "error");
+                                                            player.notify(player.user.LangString("chest.order.20d543d3ec275353e7e56d69e3684480"), "error"); // 🈶 "  Error saving, we did not find this item in the catalog"
                                                         }
                                                         setTimeout(() => {
                                                             if(mp.players.exists(player)) itemchoise();
@@ -371,10 +371,10 @@ export class fractionChestOrder {
                                         })
 
 
-                                        itemmenu.newItem({
-                                            name: player.user.LangString("chest.order.d9f7565ac03b760b9086cdc9f8adedd5"),
+                                        itemmenu.newItem({ // 🈶 "  ~r~delete"
+                                            name: player.user.LangString("chest.order.d9f7565ac03b760b9086cdc9f8adedd5"), // 🈶 "  ~r~delete"
                                             onpress: () => {
-                                                menu.accept(player).then(status => {
+                                                menu.accept(player).then(status => { // 🈶 "  The item was successfully deleted"
                                                     if(!status) return;
                                                     const findex = this.items.findIndex(q => q[0] === item[0]);
                                                     if (findex > -1) {
@@ -382,9 +382,9 @@ export class fractionChestOrder {
                                                         items.splice(findex, 1)
                                                         this.items = [...items];
                                                         this.save();
-                                                        player.notify(player.user.LangString("chest.order.b2a986eb561ed2c51711b9d54f0a8b4f"), "success")
+                                                        player.notify(player.user.LangString("chest.order.b2a986eb561ed2c51711b9d54f0a8b4f"), "success") // 🈶 "  The item was successfully deleted"
                                                     } else {
-                                                        player.notify(player.user.LangString("chest.order.1e27c1728bfedcb234b7bd616d800757"), "error");
+                                                        player.notify(player.user.LangString("chest.order.1e27c1728bfedcb234b7bd616d800757"), "error"); // 🈶 "  The item is no longer in the catalog"
                                                     }
                                                     setTimeout(() => {
                                                         if(mp.players.exists(player)) itemchoise();
@@ -399,28 +399,28 @@ export class fractionChestOrder {
                                 }
                             })
                         })
-                        submenu.newItem({
-                            name: player.user.LangString("chest.order.a2ae3b76040dc28efe77946879a6ba4c"),
+                        submenu.newItem({ // 🈶 "  ~g~New item"
+                            name: player.user.LangString("chest.order.a2ae3b76040dc28efe77946879a6ba4c"), // 🈶 "  ~g~New item"
                             onpress: () => {
-                                menu.selectItem(player).then(item => {
+                                menu.selectItem(player).then(item => { // 🈶 "  Enter the quantity"
                                     if (!item) return this.menu(player);
-                                    menu.input(player, player.user.LangString("chest.order.4ccca12891272ceaa148c8c4ce330ff7"), '1', 5, 'int').then(amount => {
+                                    menu.input(player, player.user.LangString("chest.order.4ccca12891272ceaa148c8c4ce330ff7"), '1', 5, 'int').then(amount => { // 🈶 "  Enter the quantity"
                                         if (typeof amount !== 'number') return this.menu(player);
                                         if (amount < 0) return this.menu(player);
                                         this.addItem(item, amount);
                                         this.save();
                                         this.menu(player);
-                                        player.notify(player.user.LangString("chest.order.9bbaf979716fcc8a8e84013a0cb61e4d"), "success");
+                                        player.notify(player.user.LangString("chest.order.9bbaf979716fcc8a8e84013a0cb61e4d"), "success"); // 🈶 "  Item successfully added"
                                     })
 
                                 })
                             }
                         })
-                        submenu.newItem({
-                            name: player.user.LangString("chest.order.7b8ab0e92097fe6fba2b2bb68f114543"),
-                            desc: player.user.LangString("chest.order.8bb946d8c31575b83f368757caabea79"),
+                        submenu.newItem({ // 🈶 "  ~b~Data migration from the faction warehouse"
+                            name: player.user.LangString("chest.order.7b8ab0e92097fe6fba2b2bb68f114543"), // 🈶 "  ~b~Data migration from the faction warehouse"
+                            desc: player.user.LangString("chest.order.8bb946d8c31575b83f368757caabea79"), // 🈶 "  All items from the catalog will be deleted and replaced with items registered in the faction`s warehouse. If the faction has more than one warehouse, items from all warehouses will be taken. After the procedure, the catalog of the system needs to be reconfigured."
                             onpress: () => {
-                                menu.accept(player).then(status => {
+                                menu.accept(player).then(status => { // 🈶 "  Action successfully completed"
                                     if (!status) return this.menu(player);
                                     this.items = [];
 
@@ -432,7 +432,7 @@ export class fractionChestOrder {
                                         })
                                     })
 
-                                    player.notify(player.user.LangString("chest.order.891420da71a6514204686f0211898e8b"), "success");
+                                    player.notify(player.user.LangString("chest.order.891420da71a6514204686f0211898e8b"), "success"); // 🈶 "  Action successfully completed"
                                     this.save();
                                     this.menu(player);
                                 })
@@ -444,47 +444,47 @@ export class fractionChestOrder {
                 }
             })
 
-            m.newItem({
-                name: player.user.LangString("chest.order.725523f9e8d873cc41e27d98dd49943f"),
-                desc: player.user.LangString("chest.order.93d28c752f22ba925ec9b6c2d343a035"),
-                more: `${this.closed ? player.user.LangString("chest.order.84d9a774b7a52a2a131cd277f12756f7") : player.user.LangString("chest.order.00e858c336b0d944428e17b0958ae975")}`,
+            m.newItem({ // 🈶 "  Open/close a warehouse"
+                name: player.user.LangString("chest.order.725523f9e8d873cc41e27d98dd49943f"), // 🈶 "  Open/close a warehouse"
+                desc: player.user.LangString("chest.order.93d28c752f22ba925ec9b6c2d343a035"), // 🈶 "  You can temporarily close access to the warehouse"
+                more: `${this.closed ? player.user.LangString("chest.order.84d9a774b7a52a2a131cd277f12756f7") : player.user.LangString("chest.order.00e858c336b0d944428e17b0958ae975")}`, // 🈶 "  ~r~Closed"
                 onpress: () => {
                     this.closed = !this.closed;
-                    player.notify(player.user.LangString("chest.order.eec5eadae8469ab1cc2889d21f93de2c", this.closed ? player.user.LangString("chest.order.3a60247017aa61363ec5db5438a39fa2") : player.user.LangString("chest.order.e833e6902c683c52227a95502fe1e4e3")), "error");
+                    player.notify(player.user.LangString("chest.order.eec5eadae8469ab1cc2889d21f93de2c", this.closed ? player.user.LangString("chest.order.3a60247017aa61363ec5db5438a39fa2") : player.user.LangString("chest.order.e833e6902c683c52227a95502fe1e4e3")), "error"); // 🈶 "  Closed"
                     this.menu(player);
                 }
             })
-            m.newItem({
-                name: player.user.LangString("chest.order.2e8998da1ac301e2b63aa0ef8368e27d"),
+            m.newItem({ // 🈶 "Title"
+                name: player.user.LangString("chest.order.2e8998da1ac301e2b63aa0ef8368e27d"), // 🈶 "Title"
                 more: this.name
             })
 
-            m.newItem({
-                name: player.user.LangString("chest.order.7aa052b81ce0e8d765c7ae636df3d16d"),
+            m.newItem({ // 🈶 "Move to my location"
+                name: player.user.LangString("chest.order.7aa052b81ce0e8d765c7ae636df3d16d"), // 🈶 "Move to my location"
                 onpress: () => {
-                    menu.accept(player, player.user.LangString("chest.order.48ddcdbb93d79deb6497244dd6a1719e")).then(status => {
+                    menu.accept(player, player.user.LangString("chest.order.48ddcdbb93d79deb6497244dd6a1719e")).then(status => { // 🈶 "  Are you sure?"
                         if (!status) return;
                         const d = player.dimension;
                         this.pos = player.position;
-                        setTimeout(() => {
+                        setTimeout(() => { // 🈶 "  The location has been successfully updated"
                             if (this.dimension != d) this.dimension = d;
-                            setTimeout(() => {
+                            setTimeout(() => { // 🈶 "  The location has been successfully updated"
                                 if (!mp.players.exists(player)) return;
-                                player.notify(player.user.LangString("chest.order.86b2d34b93fac20f76f97d608fdbc776"), "success")
+                                player.notify(player.user.LangString("chest.order.86b2d34b93fac20f76f97d608fdbc776"), "success") // 🈶 "  The location has been successfully updated"
                                 this.menu(player);
                             }, 500)
                         }, 100)
                     })
                 }
             })
-            m.newItem({
-                name: player.user.LangString("chest.order.e233f7df117edbd10eb5d8ebbd922916"),
-                more: player.user.LangString("chest.order.d9ba07816e6671ca19dfa0d7514e5ef0"),
+            m.newItem({ // 🈶 "~r~delete"
+                name: player.user.LangString("chest.order.e233f7df117edbd10eb5d8ebbd922916"), // 🈶 "~r~delete"
+                more: player.user.LangString("chest.order.d9ba07816e6671ca19dfa0d7514e5ef0"), // 🈶 "~r~You cannot undo an action"
                 onpress: () => {
-                    menu.accept(player, player.user.LangString("chest.order.aaa2c4af13cfa5116d44fd67ff3fc882")).then(status => {
+                    menu.accept(player, player.user.LangString("chest.order.aaa2c4af13cfa5116d44fd67ff3fc882")).then(status => { // 🈶 "  Are you sure?"
                         if (!status) return;
                         this.delete();
-                        player.notify(player.user.LangString("chest.order.ab4eb77e3355344d9e92545cbb341e81"), "success");
+                        player.notify(player.user.LangString("chest.order.ab4eb77e3355344d9e92545cbb341e81"), "success"); // 🈶 "  The warehouse was successfully deleted"
                     })
                 }
             })
@@ -515,28 +515,28 @@ export class fractionChestOrder {
 const adminMenu = (player: PlayerMp) => {
     const user = player.user;
     if (!user) return;
-    if (!user.hasPermission('admin:chestorder:access')) return player.notify(player.user.LangString("chest.order.9210ac87e7507c8e1093ce8779af2b68"), "error");
-    const m = menu.new(player, player.user.LangString("chest.order.a5c68dfa842fdd793f56ab11a2a54ebc"), player.user.LangString("chest.order.62d372e9974bc115655809d5fd02b122"));
+    if (!user.hasPermission('admin:chestorder:access')) return player.notify(player.user.LangString("chest.order.9210ac87e7507c8e1093ce8779af2b68"), "error"); // 🈶 "  You do not have access"
+    const m = menu.new(player, player.user.LangString("chest.order.a5c68dfa842fdd793f56ab11a2a54ebc"), player.user.LangString("chest.order.62d372e9974bc115655809d5fd02b122")); // 🈶 "  Order warehouses"
 
-    fractionChestOrder.list.forEach(item => {
-        m.newItem({
+    fractionChestOrder.list.forEach(item => { // 🈶 "  List"
+        m.newItem({ // 🈶 "  List"
             name: item.name,
             onpress: () => {
-                const submenu = menu.new(player, item.name, player.user.LangString("chest.order.304e6287acd16000334ed3bb88144b9c"));
-                submenu.newItem({
-                    name: player.user.LangString("chest.order.d20bb12f9fbb0a4da8af829420eff167"),
+                const submenu = menu.new(player, item.name, player.user.LangString("chest.order.304e6287acd16000334ed3bb88144b9c")); // 🈶 "  List"
+                submenu.newItem({ // 🈶 "Reveal"
+                    name: player.user.LangString("chest.order.d20bb12f9fbb0a4da8af829420eff167"), // 🈶 "Reveal"
                     onpress: () => {
                         item.menu(player);
                     }
                 })
-                submenu.newItem({
-                    name: player.user.LangString("chest.order.fc423d71e73d90e3376de45f9000336f"),
+                submenu.newItem({ // 🈶 "Clone"
+                    name: player.user.LangString("chest.order.fc423d71e73d90e3376de45f9000336f"), // 🈶 "Clone"
                     onpress: () => {
-                        menu.selectFraction(player, 'all', item.fraction).then(fraction => {
+                        menu.selectFraction(player, 'all', item.fraction).then(fraction => { // 🈶 "  A warehouse has already been created for this faction"
                             if (!fraction) return;
-                            if (fractionChestOrder.getByFraction(fraction)) return player.notify(player.user.LangString("chest.order.14a60ca643577c8cc973ebf9c67b19e0"), "error");
+                            if (fractionChestOrder.getByFraction(fraction)) return player.notify(player.user.LangString("chest.order.14a60ca643577c8cc973ebf9c67b19e0"), "error"); // 🈶 "  A warehouse has already been created for this faction"
                             fractionChestOrder.create(fraction, new mp.Vector3(player.position.x, player.position.y, player.position.z - 0.9), player.dimension, item.items);
-                            player.notify(player.user.LangString("chest.order.93cd8a14d30a7b7519a53d6583727f64"), "success");
+                            player.notify(player.user.LangString("chest.order.93cd8a14d30a7b7519a53d6583727f64"), "success"); // 🈶 "  The clone was successfully created"
                         })
                     }
                 })
@@ -546,41 +546,41 @@ const adminMenu = (player: PlayerMp) => {
         })
     })
 
-    m.newItem({
-        name: player.user.LangString("chest.order.08683a53e9eb6f5e2be741ee571cbb76"),
-        desc: player.user.LangString("chest.order.9e936249bf2cc23bf19fd83359a0bc88"),
+    m.newItem({ // 🈶 "~g~Create a new one"
+        name: player.user.LangString("chest.order.08683a53e9eb6f5e2be741ee571cbb76"), // 🈶 "~g~Create a new one"
+        desc: player.user.LangString("chest.order.9e936249bf2cc23bf19fd83359a0bc88"), // 🈶 "A new item will be created at your coordinates"
         onpress: () => {
-            const submenu = menu.new(player, player.user.LangString("chest.order.811dd9c602b6602319277a6911ee0677"));
-            submenu.newItem({
-                name: player.user.LangString("chest.order.de98b227343d1382c32e6e24e83e1642"),
+            const submenu = menu.new(player, player.user.LangString("chest.order.811dd9c602b6602319277a6911ee0677")); // 🈶 "  List"
+            submenu.newItem({ // 🈶 "For the family."
+                name: player.user.LangString("chest.order.de98b227343d1382c32e6e24e83e1642"), // 🈶 "For the family."
                 onpress: () => {
-                    const subSubMenu = menu.new(player, player.user.LangString("chest.order.92fbd400e44e40e6dfb9ebecf765edd8"));
-                    subSubMenu.newItem({
-                        name: player.user.LangString("chest.order.74e993a44f4e0a27abde0e770d56a79d"),
+                    const subSubMenu = menu.new(player, player.user.LangString("chest.order.92fbd400e44e40e6dfb9ebecf765edd8")); // 🈶 "  List"
+                    subSubMenu.newItem({ // 🈶 "Crime"
+                        name: player.user.LangString("chest.order.74e993a44f4e0a27abde0e770d56a79d"), // 🈶 "Crime"
                         onpress: () => {
                             fractionChestOrder.createForFamily(FamilyReputationType.CRIME, new mp.Vector3(player.position.x, player.position.y, player.position.z - 0.9), player.dimension);
-                            player.notify(player.user.LangString("chest.order.0b94f01d8d0fb4aebb9406191064175a"), "success");
+                            player.notify(player.user.LangString("chest.order.0b94f01d8d0fb4aebb9406191064175a"), "success"); // 🈶 "  The item was successfully created"
                         }
                     })
-                    subSubMenu.newItem({
-                        name: player.user.LangString("chest.order.778e3de6f344760cae18d0ac42578a63"),
+                    subSubMenu.newItem({ // 🈶 "State"
+                        name: player.user.LangString("chest.order.778e3de6f344760cae18d0ac42578a63"), // 🈶 "State"
                         onpress: () => {
                             fractionChestOrder.createForFamily(FamilyReputationType.CIVILIAN, new mp.Vector3(player.position.x, player.position.y, player.position.z - 0.9), player.dimension);
-                            player.notify(player.user.LangString("chest.order.a96ec7ddcbabf9ea7650ad1d35d241c2"), "success");
+                            player.notify(player.user.LangString("chest.order.a96ec7ddcbabf9ea7650ad1d35d241c2"), "success"); // 🈶 "  The item was successfully created"
                         }
                     })
                     
                     subSubMenu.open();
                 }
             })
-            submenu.newItem({
-                name: player.user.LangString("chest.order.5e5d2e0da4885995e28863bc0b81247c"),
+            submenu.newItem({ // 🈶 "For the faction"
+                name: player.user.LangString("chest.order.5e5d2e0da4885995e28863bc0b81247c"), // 🈶 "For the faction"
                 onpress: () => {
-                    menu.selectFraction(player, 'all').then(fraction => {
-                        if (!fraction) return player.notify(player.user.LangString("chest.order.a6c4672d09c3297bbc02fc6edd2929a7"), 'error');
-                        if (fractionChestOrder.getByFraction(fraction)) return player.notify(player.user.LangString("chest.order.ad1cfc795d7ee3e889a068334db9c522"), "error");
+                    menu.selectFraction(player, 'all').then(fraction => { // 🈶 "  The faction has not yet been selected"
+                        if (!fraction) return player.notify(player.user.LangString("chest.order.a6c4672d09c3297bbc02fc6edd2929a7"), 'error'); // 🈶 "  The faction has not yet been selected"
+                        if (fractionChestOrder.getByFraction(fraction)) return player.notify(player.user.LangString("chest.order.ad1cfc795d7ee3e889a068334db9c522"), "error"); // 🈶 "  A warehouse has already been created for this faction"
                         fractionChestOrder.create(fraction, new mp.Vector3(player.position.x, player.position.y, player.position.z - 0.9), player.dimension);
-                        player.notify(player.user.LangString("chest.order.22390b0a43494f5ecd6df931de8f4bc2"), "success");
+                        player.notify(player.user.LangString("chest.order.22390b0a43494f5ecd6df931de8f4bc2"), "success"); // 🈶 "  The item was successfully created"
                     })
                 }
             })

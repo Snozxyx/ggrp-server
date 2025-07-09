@@ -22,7 +22,7 @@ export const spawnHuntingAnimal = (zone: number) => {
     ped.setVariable('hunting', zone);
 }
 
-CustomEvent.registerClient('interaction:huntingPed', (player: PlayerMp, pedId: number) => {
+CustomEvent.registerClient('interaction:huntingPed', (player: PlayerMp, pedId: number) => { // 🈶 "Skin"
     const user = player.user;
     if (!user) return;
     const target = mp.peds.at(pedId);
@@ -49,10 +49,10 @@ CustomEvent.registerClient('interaction:huntingPed', (player: PlayerMp, pedId: n
     let animalHunting = HUNTING_ANIMALS_MODELS.find(q => mp.joaat(q.hash) === target.model)
     const interaction = new InterractionMenu(player);
     if(animalHunting){
-        interaction.add(langStringDefault("hunting.856289b140aef08d9364a82a8ccad74a"), '', 'skinning',() => {
+        interaction.add(langStringDefault("hunting.856289b140aef08d9364a82a8ccad74a"), '', 'skinning',() => { // 🈶 "Skin"
             if(!check()) return;
 
-            user.playAnimationWithResult(["amb@medic@standing@kneel@base" ,"base"], HUNTION_SKINNING_SECONDS, user.LangString("hunting.9ffe760f5fd644f919b5eec7e2c46846")).then((status) => {
+            user.playAnimationWithResult(["amb@medic@standing@kneel@base" ,"base"], HUNTION_SKINNING_SECONDS, user.LangString("hunting.9ffe760f5fd644f919b5eec7e2c46846")).then((status) => { // 🈶 "Refreshing"
                 if(!check()) return;
                 if(!status) return;
 

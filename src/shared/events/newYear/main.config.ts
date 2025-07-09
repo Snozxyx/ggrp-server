@@ -18,6 +18,6 @@ export const NEW_YEAR_EVENT_BLIP_OPTIONS: {
 } = {
     color: 75,
     dimension: 0,
-    name: langStringDefault("events.newYear.main.config.50742392e27467dc19a0da859252d1cb"),
+    name: langStringDefault("events.newYear.main.config.50742392e27467dc19a0da859252d1cb"), // 🈶 "Santa Claus"
     shortRange: true
 };

@@ -55,7 +55,7 @@ export class HudOxygen extends Component<{}, {
 
                     <div className="hudOxygen__title">
                         <img src={balloon} alt=""/>
-                        {LangString("components.HudBlock.hudOxygen.8a41b8fc905d08874bccbbef0fdebb50")} <br/>{LangString("components.HudBlock.hudOxygen.1f4b4c50071e778f6a241708d708893f")}
+                        {LangString("components.HudBlock.hudOxygen.8a41b8fc905d08874bccbbef0fdebb50")} <br/>{LangString("components.HudBlock.hudOxygen.1f4b4c50071e778f6a241708d708893f")} // 🈶 "To be continued"
                     </div>
 
                     <div className="hudOxygen__indicator">

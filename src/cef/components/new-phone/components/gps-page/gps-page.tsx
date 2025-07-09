@@ -32,7 +32,7 @@ export class GPSPage extends Component<
   constructor(props: any) {
     super(props);
     this.state = {
-      location: LangString("components.new-phone.components.gps-page.gps-page.0dceed407fc9473203ccaa745db3555f"),
+      location: LangString("components.new-phone.components.gps-page.gps-page.0dceed407fc9473203ccaa745db3555f"), // 🈶 "Address2"
       isCategoryOpen: false,
       categories: [
         //{ icon: "weapons-shop", name: LocationCategoryEnum.Weapons_Shop },
@@ -785,7 +785,7 @@ export class GPSPage extends Component<
                 </div>
                 <div className="np-gps-page-location-info">
                   <div className="np-gps-page-location-title">
-                    {LangString("components.new-phone.components.gps-page.gps-page.63181a75a598cf48c6dc60d8f1857381")}
+                    {LangString("components.new-phone.components.gps-page.gps-page.63181a75a598cf48c6dc60d8f1857381")} // 🈶 "Location"
                   </div>
                   <div className="np-gps-page-location">
                     {this.state.location}
@@ -801,14 +801,14 @@ export class GPSPage extends Component<
                     }}
                   >
                     <div className="np-gps-page-saved-locations">
-                      {this.state.savedPoints.map((p) => {
+                      {this.state.savedPoints.map((p) => { // 🈶 "Family home"
                         return (
                           <button
                             className="np-gps-page-location-btn"
                             onClick={() => this.selectingPoint(p)}
                           >
                             {this.getSavedPointsIcon(p.icon)}
-                            {p.name === LangString("components.new-phone.components.gps-page.gps-page.9c19c1205cc9c91fed6546b5cf37638f") ? <div>{LangString("components.new-phone.components.gps-page.gps-page.489bab8ad039b81859a4b088c1938fdb")}</div> : <div>{p.name}</div>}
+                            {p.name === LangString("components.new-phone.components.gps-page.gps-page.9c19c1205cc9c91fed6546b5cf37638f") ? <div>{LangString("components.new-phone.components.gps-page.gps-page.489bab8ad039b81859a4b088c1938fdb")}</div> : <div>{p.name}</div>} // 🈶 "Family home"
                           </button>
                         );
                       })}
@@ -822,7 +822,7 @@ export class GPSPage extends Component<
                     }
                   >
                     <div className="np-gps-page-sub-title">
-                      {LangString("components.new-phone.components.gps-page.gps-page.fa2f59931824178d3dbf5e41f408f297")}
+                      {LangString("components.new-phone.components.gps-page.gps-page.fa2f59931824178d3dbf5e41f408f297")} // 🈶 "Categories"
                       {this.state.isCategoryOpen === true ? (
                         <button
                           className="np-gps-page-location-categories-close"
@@ -884,7 +884,7 @@ export class GPSPage extends Component<
                     >
                       {this.state.isCategoryOpen ? (
                         <>
-                          {LangString("components.new-phone.components.gps-page.gps-page.970f0df7c8394459769a33a43865dc5a")}
+                          {LangString("components.new-phone.components.gps-page.gps-page.970f0df7c8394459769a33a43865dc5a")} // 🈶 "Hide"
                           <svg
                             width="17"
                             height="17"
@@ -903,7 +903,7 @@ export class GPSPage extends Component<
                           </svg>
                         </>
                       ) : (
-                        LangString("components.new-phone.components.gps-page.gps-page.83463bd5ca12c6290e900e7fda47a909")
+                        LangString("components.new-phone.components.gps-page.gps-page.83463bd5ca12c6290e900e7fda47a909") // 🈶 "Show all"
                       )}
                     </button>
                   </div>

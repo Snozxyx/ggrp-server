@@ -52,25 +52,25 @@ function isPlayerHasSweetCollectorSet(player: PlayerMp): boolean {
     return inventory.getItemsCountById(player, HALLOWEEN_BASKET_ITEM_ID) > 0;
 }
 
-registerHookHandler(HOUSES_ENTER_MENU_HOOK, (player: PlayerMp, house: HouseEntity, menu: MenuClass, updateMenu: () => void) => {
+registerHookHandler(HOUSES_ENTER_MENU_HOOK, (player: PlayerMp, house: HouseEntity, menu: MenuClass, updateMenu: () => void) => { // 🈶 "~o~Collect candy"
     if (!isCollectingEnabled) {
         return;
     }
 
-    menu.newItem({
-        name: langStringDefault("sweetsCollecting.5b83e21327c7c6a1b0167d0ee6aa9780"),
+    menu.newItem({ // 🈶 "~o~Collect candy"
+        name: langStringDefault("sweetsCollecting.5b83e21327c7c6a1b0167d0ee6aa9780"), // 🈶 "~o~Collect candy"
         onpress: () => {
             const housePumpkin = housesPumpkins.find(pumpkin => pumpkin.houseId === house.id);
             if (!housePumpkin) {
-                return player.notify(player.user.LangString("sweetsCollecting.d48e94889cbcfa1343d36e88e8a721b2"), "error");
+                return player.notify(player.user.LangString("sweetsCollecting.d48e94889cbcfa1343d36e88e8a721b2"), "error"); // 🈶 "Unable to collect candy in this house"
             }
 
             if (!player.user.hasAttachment(`item_${HALLOWEEN_BASKET_ITEM_ID}`)) {
-                return player.notify(player.user.LangString("sweetsCollecting.6ac13240fd17120410244efce7901c1b"));
+                return player.notify(player.user.LangString("sweetsCollecting.6ac13240fd17120410244efce7901c1b")); // 🈶 "You need to hold a basket in your hands"
             }
 
             if (housePumpkin.sweetsTakenTime + TAKE_SWEETS_COOLDOWN_MINUTE * 60 > system.timestamp) {
-                return player.notify(player.user.LangString("sweetsCollecting.8d2d60b250dc29188f09bd7379dff377"));
+                return player.notify(player.user.LangString("sweetsCollecting.8d2d60b250dc29188f09bd7379dff377")); // 🈶 "Come back later. The candy at this house is out :("
             }
 
             housePumpkin.sweetsTakenTime = system.timestamp;
@@ -84,12 +84,12 @@ registerHookHandler(HOUSES_ENTER_MENU_HOOK, (player: PlayerMp, house: HouseEntit
     })
 });
 
-registerHookHandler(HALLOWEEN_MANAGE_MENU_HOOK, (player: PlayerMp, menu: MenuClass, updateMenu: () => void) => {
-    menu.newItem({
-        name: langStringDefault("sweetsCollecting.fa265a36f353ef2d38e33801412d3c64", isCollectingEnabled ? langStringDefault("sweetsCollecting.4794a88aabc444596a176d9cda2526af") : langStringDefault("sweetsCollecting.7c4dae213cb7698ed569e73d6587a601")),
+registerHookHandler(HALLOWEEN_MANAGE_MENU_HOOK, (player: PlayerMp, menu: MenuClass, updateMenu: () => void) => { // 🈶 "Turn off"
+    menu.newItem({ // 🈶 "Turn off"
+        name: langStringDefault("sweetsCollecting.fa265a36f353ef2d38e33801412d3c64", isCollectingEnabled ? langStringDefault("sweetsCollecting.4794a88aabc444596a176d9cda2526af") : langStringDefault("sweetsCollecting.7c4dae213cb7698ed569e73d6587a601")), // 🈶 "Turn off"
         onpress: () => {
             isCollectingEnabled = !isCollectingEnabled;
-            player.notify(player.user.LangString("sweetsCollecting.884aca42735d83dada6a0d7980ee34f2", isCollectingEnabled ? player.user.LangString("sweetsCollecting.74a8b143e2c7518fe5bae35dc02ebf48") : player.user.LangString("sweetsCollecting.f3bab7a2fb2f7ad82702030539702bf8")));
+            player.notify(player.user.LangString("sweetsCollecting.884aca42735d83dada6a0d7980ee34f2", isCollectingEnabled ? player.user.LangString("sweetsCollecting.74a8b143e2c7518fe5bae35dc02ebf48") : player.user.LangString("sweetsCollecting.f3bab7a2fb2f7ad82702030539702bf8"))); // 🈶 "turned on"
 
             updateMenu();
         }
@@ -123,38 +123,38 @@ class GiveBasketAction implements IAnswerAction {
     }
 }
 
-registerDialog({
+registerDialog({ // 🈶 "What did you want?"
     id: HALLOWEEN_SWEET_NPC_DIALOG,
     characterName: HALLOWEEN_SWEET_NPC_NAME,
     nodes: [
         {
             id: 0,
             npcReplies: [
-                { text: langStringDefault("sweetsCollecting.fd115d00e1ccb45e5b8ef6b574bdbbe0") }
+                { text: langStringDefault("sweetsCollecting.fd115d00e1ccb45e5b8ef6b574bdbbe0") } // 🈶 "What did you want?"
             ],
             answers: [
-                { text: langStringDefault("sweetsCollecting.2574bdd7ba8d7b4f610f5318839317ea"), toNode: new HasBasketCondition(1, 2) }
+                { text: langStringDefault("sweetsCollecting.2574bdd7ba8d7b4f610f5318839317ea"), toNode: new HasBasketCondition(1, 2) } // 🈶 "Candy basket"
             ]
         },
 
         {
             id: 1,
             npcReplies: [
-                { text: langStringDefault("sweetsCollecting.b5fcfa8c45b4421a2554b73ec5d37d52") }
+                { text: langStringDefault("sweetsCollecting.b5fcfa8c45b4421a2554b73ec5d37d52") } // 🈶 "You already have a basket, get lost!"
             ],
             answers: [
-                { text: langStringDefault("sweetsCollecting.803b583d935767a51637a79d8da2515c"), isExit: true }
+                { text: langStringDefault("sweetsCollecting.803b583d935767a51637a79d8da2515c"), isExit: true } // 🈶 "Got it, understood"
             ]
         },
 
         {
             id: 2,
             npcReplies: [
-                { text: langStringDefault("sweetsCollecting.93e1335129c0b16ecad384961d78760f") },
-                { text: langStringDefault("sweetsCollecting.4ff29bab58c07a6c406aae3c6f06a107") }
+                { text: langStringDefault("sweetsCollecting.93e1335129c0b16ecad384961d78760f") }, // 🈶 "Here is a basket. Now you can go around the houses and collect candy"
+                { text: langStringDefault("sweetsCollecting.4ff29bab58c07a6c406aae3c6f06a107") } // 🈶 "In some houses, candy can run out, but don`t worry, after some time the pumpkin with candy will be refilled"
             ],
             answers: [
-                { text: langStringDefault("sweetsCollecting.4176d2548fa2d06896679a96db748aae"), isExit: true, onReply: new GiveBasketAction() }
+                { text: langStringDefault("sweetsCollecting.4176d2548fa2d06896679a96db748aae"), isExit: true, onReply: new GiveBasketAction() } // 🈶 "Got it, thanks"
             ]
         }
     ]

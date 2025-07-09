@@ -87,7 +87,7 @@ export class Citizens extends React.Component<{
                     <div className="info-user-wrap-2">
                         <div className={"info-user-wanted-info-2"}>
                             <div>
-                                <span className={"title-2"}>{LangString("components.Tablet.components.Fraction.pages.Government.components.Citizens.Citizens.06be5c84f4d7240200b6197f884c393d")}</span>
+                                <span className={"title-2"}>{LangString("components.Tablet.components.Fraction.pages.Government.components.Citizens.Citizens.06be5c84f4d7240200b6197f884c393d")}</span> // 🈶 "Search level"
                                 <button className={"clear-2"} onClick={e => {
                                     e.preventDefault();
                                     if (!fractionCfg.getFraction(this.props.fractionData.id).police) return;
@@ -97,7 +97,7 @@ export class Citizens extends React.Component<{
                                     this.state.gosSearchItem.wanted_reason_new = "";
                                     this.setState({gosSearchItem: this.state.gosSearchItem})
                                     CustomEvent.triggerServer("tablet:clearWanted", this.state.gosSearchItem.id)
-                                }}>{LangString("components.Tablet.components.Fraction.pages.Government.components.Citizens.Citizens.eac768c6934ad635ea7ed2820eff823d")}
+                                }}>{LangString("components.Tablet.components.Fraction.pages.Government.components.Citizens.Citizens.eac768c6934ad635ea7ed2820eff823d")} // 🈶 "Clear"
                                 </button>
                             </div>
                             <div className={"stars-2"}>
@@ -119,7 +119,7 @@ export class Citizens extends React.Component<{
                         {typeof this.state.gosSearchItem.wanted_level_new == "number" ?
                             <div className={"info-user-wanted-info input-2"}>
                                 <div>
-                                    <input maxLength={100} placeholder={LangString("components.Tablet.components.Fraction.pages.Government.components.Citizens.Citizens.6cae61d4630f234dec0859aaf824a362")}
+                                    <input maxLength={100} placeholder={LangString("components.Tablet.components.Fraction.pages.Government.components.Citizens.Citizens.6cae61d4630f234dec0859aaf824a362")} // 🈶 "The reason for the search"
                                            value={this.state.gosSearchItem.wanted_reason_new || ""} onChange={e => {
                                         e.preventDefault();
                                         if (!fractionCfg.getFraction(this.props.fractionData.id).police) return;
@@ -143,57 +143,57 @@ export class Citizens extends React.Component<{
                     <div className="info-user-wrap-2">
                         {this.state.gosSearchItem.wanted_reason && this.state.gosSearchItem.wanted_level ?
                             <div className="info-user-item-2">
-                                <p className="mini-title-2">{LangString("components.Tablet.components.Fraction.pages.Government.components.Citizens.Citizens.0b6fa7c8907c9cb611d94437ba63bbb1")}</p>
+                                <p className="mini-title-2">{LangString("components.Tablet.components.Fraction.pages.Government.components.Citizens.Citizens.0b6fa7c8907c9cb611d94437ba63bbb1")}</p> // 🈶 "Reason for current search"
                                 <p className="name-2">{this.state.gosSearchItem.wanted_reason}</p>
                             </div> : <></>}
                         <div className="info-user-item-2">
-                            <p className="mini-title-2">{LangString("components.Tablet.components.Fraction.pages.Government.components.Citizens.Citizens.c755511f90d645531df6d46c317c3ca6")}</p>
-                            <p className="name-2">{this.state.gosSearchItem.bank || LangString("components.Tablet.components.Fraction.pages.Government.components.Citizens.Citizens.65f026de79ce195256a4d1e13c5ab7b9")}</p>
+                            <p className="mini-title-2">{LangString("components.Tablet.components.Fraction.pages.Government.components.Citizens.Citizens.c755511f90d645531df6d46c317c3ca6")}</p> // 🈶 "Bank account number"
+                            <p className="name-2">{this.state.gosSearchItem.bank || LangString("components.Tablet.components.Fraction.pages.Government.components.Citizens.Citizens.65f026de79ce195256a4d1e13c5ab7b9")}</p> // 🈶 "No bank account"
                         </div>
                         <div className="info-user-item-2">
-                            <p className="mini-title-2">{LangString("components.Tablet.components.Fraction.pages.Government.components.Citizens.Citizens.0d35c60c4a13580e0448d6133f8dc4b7")}</p>
-                            <p className="name-2">{this.state.gosSearchItem.social || LangString("components.Tablet.components.Fraction.pages.Government.components.Citizens.Citizens.be6d5564809c04433c5d3f39ab14fed5")}</p>
+                            <p className="mini-title-2">{LangString("components.Tablet.components.Fraction.pages.Government.components.Citizens.Citizens.0d35c60c4a13580e0448d6133f8dc4b7")}</p> // 🈶 "Registration number"
+                            <p className="name-2">{this.state.gosSearchItem.social || LangString("components.Tablet.components.Fraction.pages.Government.components.Citizens.Citizens.be6d5564809c04433c5d3f39ab14fed5")}</p> // 🈶 "No registration"
                         </div>
                         <div className="info-user-item-2">
-                            <p className="mini-title-2">{LangString("components.Tablet.components.Fraction.pages.Government.components.Citizens.Citizens.e238edbe7d82e15b8b73a00fa5b30ab9")}</p>
-                            <p className="nam-2e">{this.state.gosSearchItem.house || LangString("components.Tablet.components.Fraction.pages.Government.components.Citizens.Citizens.f49fb87067ddbc9d86e370de622079c4")}</p>
+                            <p className="mini-title-2">{LangString("components.Tablet.components.Fraction.pages.Government.components.Citizens.Citizens.e238edbe7d82e15b8b73a00fa5b30ab9")}</p> // 🈶 "House"
+                            <p className="nam-2e">{this.state.gosSearchItem.house || LangString("components.Tablet.components.Fraction.pages.Government.components.Citizens.Citizens.f49fb87067ddbc9d86e370de622079c4")}</p> // 🈶 "No real estate"
                         </div>
                     </div>
                     <div className="info-transport-wrapper-2">
                         <div className="info-transport-wrap-2">
-                            <p className="mini-title-2">{LangString("components.Tablet.components.Fraction.pages.Government.components.Citizens.Citizens.80254037374221a1edd7f09a2b27e3c9")}</p>
-                            {this.state.gosSearchItem.vehs.map(veh => {
+                            <p className="mini-title-2">{LangString("components.Tablet.components.Fraction.pages.Government.components.Citizens.Citizens.80254037374221a1edd7f09a2b27e3c9")}</p> // 🈶 "Transport"
+                            {this.state.gosSearchItem.vehs.map(veh => { // 🈶 "There is no number"
                                 return <div className="info-transport-item-2">
                                     <div className="text-wrap-2">
                                         <p className="title-big-2">{veh.name}</p>
                                     </div>
-                                    <div className="bage-gps-2"><p>{veh.number || LangString("components.Tablet.components.Fraction.pages.Government.components.Citizens.Citizens.c3c8c5ce1a9cfbfdf6509aeaa1db30fd")}</p></div>
+                                    <div className="bage-gps-2"><p>{veh.number || LangString("components.Tablet.components.Fraction.pages.Government.components.Citizens.Citizens.c3c8c5ce1a9cfbfdf6509aeaa1db30fd")}</p></div> // 🈶 "There is no number"
                                 </div>
                             })}
                         </div>
                     </div>
                     {this.state.gosSearchItem.licenses ? <div className="info-transport-wrapper-2">
                         <div className="info-transport-wrap-2">
-                            <p className="mini-title-2">{LangString("components.Tablet.components.Fraction.pages.Government.components.Citizens.Citizens.8f37208b5177616bb46e095ff9fe2427")}</p>
-                            {this.state.gosSearchItem.licenses.map((license, index) => {
+                            <p className="mini-title-2">{LangString("components.Tablet.components.Fraction.pages.Government.components.Citizens.Citizens.8f37208b5177616bb46e095ff9fe2427")}</p> // 🈶 "Licenses"
+                            {this.state.gosSearchItem.licenses.map((license, index) => { // 🈶 "in front of"
                                 return <div className="info-transport-item-2">
                                     <div className="text-wrap-2">
-                                        <p>{LicenseName[license[0]]} {LangString("components.Tablet.components.Fraction.pages.Government.components.Citizens.Citizens.74080a7fa349b91c3edf9b5e564c8376")} {system.timeStampString(license[1])}</p>
+                                        <p>{LicenseName[license[0]]} {LangString("components.Tablet.components.Fraction.pages.Government.components.Citizens.Citizens.74080a7fa349b91c3edf9b5e564c8376")} {system.timeStampString(license[1])}</p> // 🈶 "in front of"
                                     </div>
                                     <div className="bage-gps-2 bage-white-2" onClick={e => {
                                         e.preventDefault();
-                                        if (CEF.user.rank < REMOVE_LICENSE_RANK) return CEF.alert.setAlert("error", LangString("components.Tablet.components.Fraction.pages.Government.components.Citizens.Citizens.3e941a3690ba652ae145c24e126c0cb6"));
+                                        if (CEF.user.rank < REMOVE_LICENSE_RANK) return CEF.alert.setAlert("error", LangString("components.Tablet.components.Fraction.pages.Government.components.Citizens.Citizens.3e941a3690ba652ae145c24e126c0cb6")); // 🈶 "You do not have access to confiscate the license."
                                         CustomEvent.triggerServer("faction:removeLicense", this.state.gosSearchItem.id, license[0]);
                                         // this.state.gosSearchItem.licenses.splice(index, 1);
                                         // this.setState({gosSearchItem: this.state.gosSearchItem});
-                                    }}><p>{LangString("components.Tablet.components.Fraction.pages.Government.components.Citizens.Citizens.8f3bb51048f8760bbd06784fa209a781")}</p></div>
+                                    }}><p>{LangString("components.Tablet.components.Fraction.pages.Government.components.Citizens.Citizens.8f3bb51048f8760bbd06784fa209a781")}</p></div> // 🈶 "Revoke the license"
                                 </div>
                             })}
                         </div>
                     </div> : <></>}
                     {this.state.gosSearchItem.history ? <div className="info-transport-wrapper">
                         <div className="info-transport-wrap-2">
-                            <p className="mini-title-2">{LangString("components.Tablet.components.Fraction.pages.Government.components.Citizens.Citizens.658392e65f0952bfefa63a2b901408cc")}</p>
+                            <p className="mini-title-2">{LangString("components.Tablet.components.Fraction.pages.Government.components.Citizens.Citizens.658392e65f0952bfefa63a2b901408cc")}</p> // 🈶 "Character history"
                             {this.state.gosSearchItem.history.map((item, index) => {
                                 return <div className="info-transport-item-2">
                                     <div className="text-wrap-2">
@@ -213,27 +213,27 @@ export class Citizens extends React.Component<{
         return this.state.gosSearchItem ? this.getGosSearch() : <>
             <div className="government__title">
                 <img src={svg["user"]} alt=""/>
-                {LangString("components.Tablet.components.Fraction.pages.Government.components.Citizens.Citizens.e6c5bf13016c75d8326c7e6b37a49a69")}
+                {LangString("components.Tablet.components.Fraction.pages.Government.components.Citizens.Citizens.e6c5bf13016c75d8326c7e6b37a49a69")} // 🈶 "Citizen database"
             </div>
 
             <div className="government-citizens">
 
                 <div className="government-citizens-find">
-                    <input ref={this.nameRef} type="text" placeholder={LangString("components.Tablet.components.Fraction.pages.Government.components.Citizens.Citizens.e2d0f21358ba063268aa8040fe13797d")} onKeyDown={(e) => {
+                    <input ref={this.nameRef} type="text" placeholder={LangString("components.Tablet.components.Fraction.pages.Government.components.Citizens.Citizens.e2d0f21358ba063268aa8040fe13797d")} onKeyDown={(e) => { // 🈶 "Enter a name or ID"
                         if (e.keyCode !== 13) return;
                         this.search();
                     }}/>
                     <img src={svg["search"]} alt="" onClick={() => this.search()}/>
                 </div>
                 <div className="government-citizens-find">
-                    <input ref={this.documentRef} type="text" placeholder={LangString("components.Tablet.components.Fraction.pages.Government.components.Citizens.Citizens.55755a653563edbfadf0cc0dfd5e8ede")} onKeyDown={(e) => {
+                    <input ref={this.documentRef} type="text" placeholder={LangString("components.Tablet.components.Fraction.pages.Government.components.Citizens.Citizens.55755a653563edbfadf0cc0dfd5e8ede")} onKeyDown={(e) => { // 🈶 "Enter the receipt number"
                         if (e.keyCode !== 13) return;
                         this.search();
                     }}/>
                     <img src={svg["search"]} alt="" onClick={() => this.search()} />
                 </div>
                 <div className="government-citizens-find">
-                    <input ref={this.bankRef} type="text" placeholder={LangString("components.Tablet.components.Fraction.pages.Government.components.Citizens.Citizens.3d14ee62d314bea0bae5be6a66d8c38b")} onKeyDown={(e) => {
+                    <input ref={this.bankRef} type="text" placeholder={LangString("components.Tablet.components.Fraction.pages.Government.components.Citizens.Citizens.3d14ee62d314bea0bae5be6a66d8c38b")} onKeyDown={(e) => { // 🈶 "Enter the account number"
                         if (e.keyCode !== 13) return;
                         this.search();
                     }}/>
@@ -241,7 +241,7 @@ export class Citizens extends React.Component<{
                 </div>
 
                 {this.state.searchData.length !== 0 && <div className="government-citizens-columns">
-                    <div>{LangString("components.Tablet.components.Fraction.pages.Government.components.Citizens.Citizens.622e6a2dbb111313d48cadcfc2e5c29d")}</div>
+                    <div>{LangString("components.Tablet.components.Fraction.pages.Government.components.Citizens.Citizens.622e6a2dbb111313d48cadcfc2e5c29d")}</div> // 🈶 "ID"
                     <div>Name</div>
                 </div>}
 

@@ -54,12 +54,12 @@ class Session implements SessionInfo {
         }
 
         if (this.players.length == this.Type.MaxPlayers) {
-            player.notify(player.user.LangString("jobSessions.782516a9cebd82755ef4377062954b64"), "error");
+            player.notify(player.user.LangString("jobSessions.782516a9cebd82755ef4377062954b64"), "error"); // 🈶 "No seats in the session"
             return;
         }
 
         if (this.IsProtected && password.toUpperCase() !== this.password) {
-            player.notify(player.user.LangString("jobSessions.e0233ac7dbcd19ba29898b4e3bfd4aee"), "error");
+            player.notify(player.user.LangString("jobSessions.e0233ac7dbcd19ba29898b4e3bfd4aee"), "error"); // 🈶 "Wrong password"
             return;
         }
 
@@ -131,10 +131,10 @@ class Session implements SessionInfo {
 }
 
 
-CustomEvent.registerCef("sessions::create", (player, withPassword: boolean) => {
+CustomEvent.registerCef("sessions::create", (player, withPassword: boolean) => { // 🈶 "You cannot create a session right now"
     const session = getPlayerSession(player);
     if (session) {
-        player.notify(player.user.LangString("jobSessions.0999e3cf822366b56a82e998880e1cb9"), "error");
+        player.notify(player.user.LangString("jobSessions.0999e3cf822366b56a82e998880e1cb9"), "error"); // 🈶 "You cannot create a session right now"
         return;
     }
 

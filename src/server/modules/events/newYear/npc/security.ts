@@ -12,17 +12,17 @@ export function SpawnSecurityNPC() {
 
     const SecurityNPC = new ServerNpc(NEW_YEAR_BOLVANKA_NPC_ID, NEW_YEAR_BOLVANKA_NPC_PARAMETERS, DEFAULT_BOLVANKA_DIALOG_ID);
 
-    registerDialog({
+    registerDialog({ // 🈶 "*Snoring like a truck starting in -40*"
         id: DEFAULT_BOLVANKA_DIALOG_ID,
         characterName: NEW_YEAR_BOLVANKA_NPC_NAME,
         nodes: [
             {
                 id: 0,
                 npcReplies: [
-                    { text: langStringDefault("security.330fa3db543a6f302e7ef8e4eae80d15") }
+                    { text: langStringDefault("security.330fa3db543a6f302e7ef8e4eae80d15") } // 🈶 "*Snoring like a truck starting in -40*"
                 ],
                 answers: [
-                    { text: langStringDefault("security.82e6039fa126cbe2f56a2e0ea906bb3b"), isExit: true }
+                    { text: langStringDefault("security.82e6039fa126cbe2f56a2e0ea906bb3b"), isExit: true } // 🈶 "Looks like he`s sleeping soundly"
                 ]
             }
         ]

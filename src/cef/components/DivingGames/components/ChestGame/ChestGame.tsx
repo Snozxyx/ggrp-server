@@ -91,11 +91,11 @@ export class ChestGame extends Component<{}, {
         return <>
 
             <div className="divingGame__title">
-                {LangString("components.DivingGames.components.ChestGame.ChestGame.347a351ce80b31fdc80203af5bf3fe5f")}
+                {LangString("components.DivingGames.components.ChestGame.ChestGame.347a351ce80b31fdc80203af5bf3fe5f")} // 🈶 "Select a Code"
             </div>
 
             <div className="divingGame__text">
-                {LangString("components.DivingGames.components.ChestGame.ChestGame.c077c6e5494721132baa5c99fb028f41")}
+                {LangString("components.DivingGames.components.ChestGame.ChestGame.c077c6e5494721132baa5c99fb028f41")} // 🈶 "Drag the Runes and Select the Correct Code"
             </div>
 
             <div className="divingGame__instruction">

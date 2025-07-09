@@ -42,10 +42,10 @@ class Smoking {
         this.sendSmoke();
         AttachSystem.addLocal("bong");
 
-        playAnimationWithResult(
+        playAnimationWithResult( // 🈶 "❌ MISSING"
             ["anim@safehouse@bong", "bong_stage4"],
             5,
-            LangString("index.151a1141f3b65424ad4c657fbc9dc968")
+            LangString("index.151a1141f3b65424ad4c657fbc9dc968") // 🈶 "❌ MISSING"
         ).then(res => {
             AttachSystem.removeLocal("bong");
             this.isUsing = false;
@@ -58,10 +58,10 @@ class Smoking {
 
         this.sendSmoke();
 
-        playAnimationWithResult(
+        playAnimationWithResult( // 🈶 "❌ MISSING"
             [SMOKE_VAPE_ANIM_DICT, SMOKE_VAPE_ANIM_NAME],
             5,
-            LangString("index.6519aca6fce34a8f23e77e4f4319e9d8")
+            LangString("index.6519aca6fce34a8f23e77e4f4319e9d8") // 🈶 "❌ MISSING"
         ).then(res => {
             if (!res) return;
             this.useEffect();
@@ -109,10 +109,10 @@ class Smoking {
     useVapeHandle = () => {
         this.isUsing = true;
         this.sendSmoke();
-        playAnimationWithResult(
+        playAnimationWithResult( // 🈶 "❌ MISSING"
             [SMOKE_VAPE_ANIM_DICT, SMOKE_VAPE_ANIM_NAME],
             5,
-            LangString("index.76fdd6f0da85001e40aa51a630bf91ed")
+            LangString("index.76fdd6f0da85001e40aa51a630bf91ed") // 🈶 "❌ MISSING"
         ).then(res => {
             this.isUsing = false;
             if (!res) return;

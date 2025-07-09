@@ -28,47 +28,47 @@ CustomEvent.registerCef("pin:check", async (player, card: string, pin: string) =
     return true;
 })
 
-CustomEvent.registerCef("atm:takeCash", (player, sum: number) => {
+CustomEvent.registerCef("atm:takeCash", (player, sum: number) => { // 🈶 "Cash withdrawal"
     const user = player.user;
     if (!user) return;
-    if (user.tryRemoveBankMoney(sum, true, user.LangString("bank.c03932a0833961f4b377ee191e3417c7"), user.LangString("bank.ea6cc979ae03eb86afb1dd00f1e83e49"))){
+    if (user.tryRemoveBankMoney(sum, true, user.LangString("bank.c03932a0833961f4b377ee191e3417c7"), user.LangString("bank.ea6cc979ae03eb86afb1dd00f1e83e49"))){ // 🈶 "Cash withdrawal"
         const tax = ((sum / 100) * REMOVAL_BANK_MONEY_PERCENT);
         sum = sum - tax
-        user.addMoney(sum, false, user.LangString("bank.b37f6a60e49f3cd2fa7268babe117389"));
+        user.addMoney(sum, false, user.LangString("bank.b37f6a60e49f3cd2fa7268babe117389")); // 🈶 "Money withdrawn from a bank account"
         const mybank = user.myBank;
         if(mybank){
-            business.addMoney(mybank, tax, langStringDefault("bank.df8420f89032dfae6329a824df2743ad"))
+            business.addMoney(mybank, tax, langStringDefault("bank.df8420f89032dfae6329a824df2743ad")) // 🈶 "Cash withdrawal"
         }
     }
 })
 
-CustomEvent.registerCef("atm:changePin", (player, card: string, oldPin: string, newPin: string) => {
+CustomEvent.registerCef("atm:changePin", (player, card: string, oldPin: string, newPin: string) => { // 🈶 "You don`t have a bank account"
     const user = player.user;
     if(!user) return;
-    if(!user.bank_number) return player.notify(player.user.LangString("bank.ddd9fe9d450887cbfd267c2dcf797744"), "error");
-    if(user.bank_number != card) return player.notify(player.user.LangString("bank.09e0fd6c2529e8da85bba90cc79a4cb5"), "error");
-    if(!user.verifyBankCardPay(oldPin)) return player.notify(player.user.LangString("bank.323e3fe5d119544ebf93290417a3850b"), "error");
-    if(oldPin == newPin) return player.notify(player.user.LangString("bank.7b7219685a753edf69a3056dfb61def2"), "error");
-    player.notify(player.user.LangString("bank.2eb4f945ff73e546db0f0cdae0370070"), "success");
+    if(!user.bank_number) return player.notify(player.user.LangString("bank.ddd9fe9d450887cbfd267c2dcf797744"), "error"); // 🈶 "You don`t have a bank account"
+    if(user.bank_number != card) return player.notify(player.user.LangString("bank.09e0fd6c2529e8da85bba90cc79a4cb5"), "error"); // 🈶 "You don`t have a bank account"
+    if(!user.verifyBankCardPay(oldPin)) return player.notify(player.user.LangString("bank.323e3fe5d119544ebf93290417a3850b"), "error"); // 🈶 "The old PIN code is incorrect"
+    if(oldPin == newPin) return player.notify(player.user.LangString("bank.7b7219685a753edf69a3056dfb61def2"), "error"); // 🈶 "The new PIN code matches the old one"
+    player.notify(player.user.LangString("bank.2eb4f945ff73e546db0f0cdae0370070"), "success"); // 🈶 "PIN code successfully changed"
     user.setNewBankPassword(newPin.toString());
 })
 
-CustomEvent.registerCef("bank:changeCard", (player, newCardIdx: number) => {
+CustomEvent.registerCef("bank:changeCard", (player, newCardIdx: number) => { // 🈶 "You don`t have a bank account"
     const user = player.user;
     if (!user) return;
-    if (!user.bank_number) return player.notify(player.user.LangString("bank.e83e8145493b9bd1a33fa3f78c5629b8"), "error");
-    if (isNaN(newCardIdx) || newCardIdx < 0 || newCardIdx > 2) return player.notify(player.user.LangString("bank.da434b0ee325c7a8fbc136a66cf55b19"), "error")
+    if (!user.bank_number) return player.notify(player.user.LangString("bank.e83e8145493b9bd1a33fa3f78c5629b8"), "error"); // 🈶 "You don`t have a bank account"
+    if (isNaN(newCardIdx) || newCardIdx < 0 || newCardIdx > 2) return player.notify(player.user.LangString("bank.da434b0ee325c7a8fbc136a66cf55b19"), "error") // 🈶 "You can`t reissue this card"
     const cost = bankCardCostCreate[newCardIdx]
-    if (!cost || !user.tryRemoveBankMoney(cost, true, user.LangString("bank.ec5a93bef631b82c9bc7a481f87c423c", BANK_CARD_NAME_LIST[newCardIdx]), user.LangString("bank.018c37c0bf587309c71c96f7dc85fe57"))) 
-        return player.notify(player.user.LangString("bank.7cabcd5cfe3f34f13a4dacb060a82f00"), "error");
+    if (!cost || !user.tryRemoveBankMoney(cost, true, user.LangString("bank.ec5a93bef631b82c9bc7a481f87c423c", BANK_CARD_NAME_LIST[newCardIdx]), user.LangString("bank.018c37c0bf587309c71c96f7dc85fe57")))  // 🈶 "Bank"
+        return player.notify(player.user.LangString("bank.7cabcd5cfe3f34f13a4dacb060a82f00"), "error"); // 🈶 "You don`t have enough money to pay"
     user.bank_tarif = newCardIdx;
-    player.notify(player.user.LangString("bank.780401734056bc31dda5b92542a198b1"));
+    player.notify(player.user.LangString("bank.780401734056bc31dda5b92542a198b1")); // 🈶 "You successfully changed your card"
 })
 
-CustomEvent.registerClient("atm:load", async player => {
+CustomEvent.registerClient("atm:load", async player => { // 🈶 "You don`t have a bank account. Get one at the nearest bank"
     const user = player.user;
     if (!user) return;
-    if (!user.bank_have && mp.players.exists(player)) player.notify(player.user.LangString("bank.fc5e11c27a627c64a45163656c5be975"), "error")
+    if (!user.bank_have && mp.players.exists(player)) player.notify(player.user.LangString("bank.fc5e11c27a627c64a45163656c5be975"), "error") // 🈶 "You don`t have a bank account. Get one at the nearest bank"
     const history = await user.getBankHistory();
     if (mp.players.exists(player)) {
         user.setGui("atm")
@@ -79,11 +79,11 @@ CustomEvent.registerClient("atm:load", async player => {
 CustomEvent.registerCef("bank:transfer", (player, sum: number, number: string) => {
     User.sendMoney(player, sum, number)
 });
-CustomEvent.registerCef("bank:reissue", (player, pin: string) => {
+CustomEvent.registerCef("bank:reissue", (player, pin: string) => { // 🈶 "You don`t have enough cash on hand"
     const user = player.user;
-    if (user.money < newBankCardCost) return player.notify(player.user.LangString("bank.e3ce5e3f1020e443ebc4b02e9ca2bdab"), "error")
+    if (user.money < newBankCardCost) return player.notify(player.user.LangString("bank.e3ce5e3f1020e443ebc4b02e9ca2bdab"), "error") // 🈶 "You don`t have enough cash on hand"
 
-    user.removeMoney(newBankCardCost, true, user.LangString("bank.1b86bad64bf22f07fc0a77124239588e"));
+    user.removeMoney(newBankCardCost, true, user.LangString("bank.1b86bad64bf22f07fc0a77124239588e")); // 🈶 "Card reissued"
 
     let cardq = [...inventory.data].filter(q => q[1].serial === user.bank_number).map(it => {
         it[1].extra = null
@@ -93,43 +93,43 @@ CustomEvent.registerCef("bank:reissue", (player, pin: string) => {
     inventory.createItem({
         item_id: 801, owner_type: OWNER_TYPES.PLAYER, owner_id: user.id, serial: user.bank_number, extra: account.hashPassword(pin.toString()), advancedNumber: user.id
     });
-    player.notify(player.user.LangString("bank.a7d242fc4fe60735383b903c17a6b9a9"), "success")
+    player.notify(player.user.LangString("bank.a7d242fc4fe60735383b903c17a6b9a9"), "success") // 🈶 "The bank card has been reissued"
 });
 
-CustomEvent.registerCef("bank:witdraw", async (player, bankId: number, sum: number) => {
+CustomEvent.registerCef("bank:witdraw", async (player, bankId: number, sum: number) => { // 🈶 "The amount is incorrect"
     const user = player.user;
     const item = await BusinessEntity.findOne(bankId);
     if (!sum) return;
-    if (isNaN(sum) || sum < 0 || sum > 99999999) return player.notify(player.user.LangString("bank.922b7df25937423d07040325826fb2e8"), "error");
-    if (sum > user.bank_money) return player.notify(player.user.LangString("bank.0d37da2c58b63867d85ac87081e20be2"), "error");
-    user.removeBankMoney(sum, true, user.LangString("bank.b15908cec5230823a24727e9824d5fcd"), item.name);
+    if (isNaN(sum) || sum < 0 || sum > 99999999) return player.notify(player.user.LangString("bank.922b7df25937423d07040325826fb2e8"), "error"); // 🈶 "The amount is incorrect"
+    if (sum > user.bank_money) return player.notify(player.user.LangString("bank.0d37da2c58b63867d85ac87081e20be2"), "error"); // 🈶 "This amount exceeds the balance"
+    user.removeBankMoney(sum, true, user.LangString("bank.b15908cec5230823a24727e9824d5fcd"), item.name); // 🈶 "Withdrawal of funds at a bank branch"
     sum = sum - ((sum / 100) * REMOVAL_BANK_MONEY_PERCENT)
-    user.addMoney(sum, false, user.LangString("bank.2d224f55759a0d933a396a24b1380cfb"));
-    player.notify(player.user.LangString("bank.a99179d0047e1a9a5078d6bcf0f4c015"), "success");
+    user.addMoney(sum, false, user.LangString("bank.2d224f55759a0d933a396a24b1380cfb")); // 🈶 "Money withdrawn from a bank account"
+    player.notify(player.user.LangString("bank.a99179d0047e1a9a5078d6bcf0f4c015"), "success"); // 🈶 "The operation was successful"
 });
 
-CustomEvent.registerCef("bank:deposit", async (player, bankId: number, sum: number) => {
+CustomEvent.registerCef("bank:deposit", async (player, bankId: number, sum: number) => { // 🈶 "The amount is incorrect"
     const user = player.user;
     const item = await BusinessEntity.findOne(bankId);
     if (!sum) return;
-    if (isNaN(sum) || sum < 0 || sum > 99999999) return player.notify(player.user.LangString("bank.bac957a57de7f2ed8e5334f21a29acd2"), "error");
-    if (sum > user.money) return player.notify(player.user.LangString("bank.6a91b37f1bdfae9c36d6faea1c3380b4"), "error");
-    if (bankCardMax[user.bank_tarif] && bankCardMax[user.bank_tarif] < (user.bank_money + sum)) return player.notify(player.user.LangString("bank.c935e5f3abbe896a8be80aa42058a5ac"), "error");
-    user.removeMoney(sum, true, user.LangString("bank.8ccf258669deb98abe0736ce908a1265"));
-    user.addBankMoney(sum, true, user.LangString("bank.3dabdc37bb72268ca26b03c5f2ed7bda"), item.name);
-    player.notify(player.user.LangString("bank.99540fb83cb547967072cd236895dc20"), "success");
+    if (isNaN(sum) || sum < 0 || sum > 99999999) return player.notify(player.user.LangString("bank.bac957a57de7f2ed8e5334f21a29acd2"), "error"); // 🈶 "The amount is incorrect"
+    if (sum > user.money) return player.notify(player.user.LangString("bank.6a91b37f1bdfae9c36d6faea1c3380b4"), "error"); // 🈶 "The amount displayed exceeds your cash balance"
+    if (bankCardMax[user.bank_tarif] && bankCardMax[user.bank_tarif] < (user.bank_money + sum)) return player.notify(player.user.LangString("bank.c935e5f3abbe896a8be80aa42058a5ac"), "error"); // 🈶 "The replenishment amount with the current balance exceeds the maximum allowable amount for storage"
+    user.removeMoney(sum, true, user.LangString("bank.8ccf258669deb98abe0736ce908a1265")); // 🈶 "Money deposited into a bank account"
+    user.addBankMoney(sum, true, user.LangString("bank.3dabdc37bb72268ca26b03c5f2ed7bda"), item.name); // 🈶 "Account replenishment at a bank branch"
+    player.notify(player.user.LangString("bank.99540fb83cb547967072cd236895dc20"), "success"); // 🈶 "The operation was successful"
 });
 
-CustomEvent.registerCef("bank:closeCard", (player) => {
+CustomEvent.registerCef("bank:closeCard", (player) => { // 🈶 "Close a bank account"
     const user = player.user
 
-    if (!user.tryRemoveBankMoney(bankAccountClose, true, user.LangString("bank.397e6b077784fe57c25b0e34dad62c1a"), user.LangString("bank.971973978112bf8156cc9c80b8e589e6")))
+    if (!user.tryRemoveBankMoney(bankAccountClose, true, user.LangString("bank.397e6b077784fe57c25b0e34dad62c1a"), user.LangString("bank.971973978112bf8156cc9c80b8e589e6"))) // 🈶 "Close a bank account"
         return player.notify(player.user.LangString("bank.767b299305725dbd670dfad73af02492", bankAccountClose), "error");
 
     user.setGui(null)
-    menu.accept(player, player.user.LangString("bank.44a810afc619b56f1ce25065fbb00b16")).then(status => {
+    menu.accept(player, player.user.LangString("bank.44a810afc619b56f1ce25065fbb00b16")).then(status => { // 🈶 "Close the account?"
         if (status) {
-            if (user.bank_money) user.addMoney(user.bank_money, true, user.LangString("bank.dd71f10655cd7a1ec0fa6c60211f7088"));
+            if (user.bank_money) user.addMoney(user.bank_money, true, user.LangString("bank.dd71f10655cd7a1ec0fa6c60211f7088")); // 🈶 "The bank account closed"
             let cardq = [...inventory.data].find(q => q[1].serial === user.bank_number);
             if (cardq) {
                 let card = cardq[1];
@@ -141,12 +141,12 @@ CustomEvent.registerCef("bank:closeCard", (player) => {
             user.bank_number = "";
             user.bank_tarif = 0;
             user.bank_money = 0;
-            player.notify(player.user.LangString("bank.f0477d8eb8e5b43a2c5db87cd2f1efb4"), "error")
+            player.notify(player.user.LangString("bank.f0477d8eb8e5b43a2c5db87cd2f1efb4"), "error") // 🈶 "Account closed"
         }
     })
 });
 
-CustomEvent.registerCef("bank:payTax", async (player, id: number, taxType: keyof BankTaxes) => {
+CustomEvent.registerCef("bank:payTax", async (player, id: number, taxType: keyof BankTaxes) => { // 🈶 "The house is fully occupied"
     const user = player.user;
     switch (taxType) {
         case "houses": {
@@ -155,10 +155,10 @@ CustomEvent.registerCef("bank:payTax", async (player, id: number, taxType: keyof
 
             const withdrawAmount = house.taxMax - house.tax;
 
-            if (withdrawAmount <= 0) return player.notify(player.user.LangString("bank.cd08ab6fdd81a0740d9c61a8dc291e64"), "error");
+            if (withdrawAmount <= 0) return player.notify(player.user.LangString("bank.cd08ab6fdd81a0740d9c61a8dc291e64"), "error"); // 🈶 "The house is fully occupied"
 
-            if (!user.tryRemoveBankMoney(withdrawAmount, true, user.LangString("bank.177fc42b53a63789ea5757b07c37ec0d", house.id), user.LangString("bank.e123b660c1388d3aa0c91c57e0703a65")))
-                return player.notify(player.user.LangString("bank.a7f1cc9ce1580a75b63eb109b324ffcb"), "error");
+            if (!user.tryRemoveBankMoney(withdrawAmount, true, user.LangString("bank.177fc42b53a63789ea5757b07c37ec0d", house.id), user.LangString("bank.e123b660c1388d3aa0c91c57e0703a65"))) // 🈶 "Tax service"
+                return player.notify(player.user.LangString("bank.a7f1cc9ce1580a75b63eb109b324ffcb"), "error"); // 🈶 "Insufficient funds in the bank account"
             house.tax = house.taxMax;
             await house.save()
             break;
@@ -168,10 +168,10 @@ CustomEvent.registerCef("bank:payTax", async (player, id: number, taxType: keyof
 
             const withdrawAmount = user.business.taxMax - user.business.tax;
 
-            if (withdrawAmount <= 0) return player.notify(player.user.LangString("bank.f7dfb4c139b0bfecf6f5c5736730aa4a"), "error");
+            if (withdrawAmount <= 0) return player.notify(player.user.LangString("bank.f7dfb4c139b0bfecf6f5c5736730aa4a"), "error"); // 🈶 "The transaction was successful"
 
-            if (!user.tryRemoveBankMoney(withdrawAmount, true, user.LangString("bank.0470616e9075f7656c9ebcd8eb1778e5", user.business.id), user.LangString("bank.5ed4a2dffcb93114bb8346cc9465c5c2")))
-                return player.notify(player.user.LangString("bank.f23e533029c4ba7e501b1f9f37852b52"), "error");
+            if (!user.tryRemoveBankMoney(withdrawAmount, true, user.LangString("bank.0470616e9075f7656c9ebcd8eb1778e5", user.business.id), user.LangString("bank.5ed4a2dffcb93114bb8346cc9465c5c2"))) // 🈶 "Tax service"
+                return player.notify(player.user.LangString("bank.f23e533029c4ba7e501b1f9f37852b52"), "error"); // 🈶 "Insufficient funds in the bank account"
             user.business.tax = user.business.taxMax;
 
             await user.business.save();
@@ -182,10 +182,10 @@ CustomEvent.registerCef("bank:payTax", async (player, id: number, taxType: keyof
 
             const withdrawAmount = user.warehouseEntity.taxMax - user.warehouseEntity.tax;
 
-            if (withdrawAmount <= 0) return player.notify(player.user.LangString("bank.5dd5d22c47bd3a31ca75a67c92558000"), "error");
+            if (withdrawAmount <= 0) return player.notify(player.user.LangString("bank.5dd5d22c47bd3a31ca75a67c92558000"), "error"); // 🈶 "Warehouse fully paid"
 
-            if (!user.tryRemoveBankMoney(withdrawAmount, false, user.LangString("bank.94485cbfb6b074f8dc2e5e648e246eba", user.warehouseEntity.id), user.LangString("bank.f55d7c078446f769cb6d058445c9e698")))
-                return player.notify(player.user.LangString("bank.b7beac8d56eafa55cd47a8816034a9d8"), "error");
+            if (!user.tryRemoveBankMoney(withdrawAmount, false, user.LangString("bank.94485cbfb6b074f8dc2e5e648e246eba", user.warehouseEntity.id), user.LangString("bank.f55d7c078446f769cb6d058445c9e698"))) // 🈶 "Tax service"
+                return player.notify(player.user.LangString("bank.b7beac8d56eafa55cd47a8816034a9d8"), "error"); // 🈶 "Insufficient funds in the bank account"
 
             user.warehouseEntity.tax = user.warehouseEntity.taxMax;
             await user.warehouseEntity.save();
@@ -200,13 +200,13 @@ const getPlayerAvailableTaxes = (player: PlayerMp): BankTaxes => {
     const taxes: BankTaxes = { houses: [], businesses: [], warehouse: [] }
     
     const personalHouse = user.houseEntity;
-    if (personalHouse) taxes.houses.push({ id: personalHouse.id, name: langStringDefault("bank.b6df69b3b40f2e8e58f8953031591f82"), maxTaxAmount: personalHouse.taxMax, taxAmountLeft: personalHouse.tax, address: personalHouse.name })
+    if (personalHouse) taxes.houses.push({ id: personalHouse.id, name: langStringDefault("bank.b6df69b3b40f2e8e58f8953031591f82"), maxTaxAmount: personalHouse.taxMax, taxAmountLeft: personalHouse.tax, address: personalHouse.name }) // 🈶 "Private residence"
 
     const familyHouse = user.family?.house;
-    if (familyHouse) taxes.houses.push({ id: familyHouse.id, name: langStringDefault("bank.ec746742308ec164f1cd80184c743a60"), maxTaxAmount: familyHouse.taxMax, taxAmountLeft: familyHouse.tax, address: familyHouse.name })
+    if (familyHouse) taxes.houses.push({ id: familyHouse.id, name: langStringDefault("bank.ec746742308ec164f1cd80184c743a60"), maxTaxAmount: familyHouse.taxMax, taxAmountLeft: familyHouse.tax, address: familyHouse.name }) // 🈶 "Family home"
 
     const warehouse = user.warehouseEntity;
-    if (warehouse) taxes.warehouse.push({ id: warehouse.id, name: langStringDefault("bank.ad64a36c8d059d068dfc6f616a9347f0"), maxTaxAmount: warehouse.taxMax, taxAmountLeft: warehouse.tax })
+    if (warehouse) taxes.warehouse.push({ id: warehouse.id, name: langStringDefault("bank.ad64a36c8d059d068dfc6f616a9347f0"), maxTaxAmount: warehouse.taxMax, taxAmountLeft: warehouse.tax }) // 🈶 "Warehouse"
     
     return taxes;
 }
@@ -250,31 +250,31 @@ export const bankMenu = (player: PlayerMp, item: BusinessEntity) => {
             getPlayerAvailableTaxes(player)
         )
     } else {
-        m.newItem({
-            name: langStringDefault("bank.7ae49d2bacf5e0b030fa9f0daa375abc"),
+        m.newItem({ // 🈶 "Open an account with this bank"
+            name: langStringDefault("bank.7ae49d2bacf5e0b030fa9f0daa375abc"), // 🈶 "Open an account with this bank"
             more: "",
             onpress: () => {
                 if (haveBankAcc) {
                     menu.close(player);
-                    if (haveBankAccInSameBank) return player.notify(player.user.LangString("bank.ea5952bc05fd3d1a229602ed07a1d356"), "error");
-                    else return player.notify(player.user.LangString("bank.4cc5c2de0aa20ad3441ef9d90a96276c"), "error");
+                    if (haveBankAccInSameBank) return player.notify(player.user.LangString("bank.ea5952bc05fd3d1a229602ed07a1d356"), "error"); // 🈶 "You already have an account at another branch"
+                    else return player.notify(player.user.LangString("bank.4cc5c2de0aa20ad3441ef9d90a96276c"), "error"); // 🈶 "You already have an account with another bank"
                 }
-                let submenu = menu.new(player, "", player.user.LangString("bank.5a12b15863d134ee7570cf2a6b78c20b"));
+                let submenu = menu.new(player, "", player.user.LangString("bank.5a12b15863d134ee7570cf2a6b78c20b")); // 🈶 "Select a tariff plan"
                 submenu.sprite = sprite;
                 
-                BANK_CARD_NAME_LIST.map((q, index) => {
+                BANK_CARD_NAME_LIST.map((q, index) => { // 🈶 "It`s free"
                     let tarif = index;
                     let cost = bankCardCostCreate[index];
 
-                    submenu.newItem({
+                    submenu.newItem({ // 🈶 "It`s free"
                         name: q,
-                        desc: langStringDefault("bank.6b6527f40f0fae482650be0f2618ff76", cost ? `$${system.numberFormat(cost)}` : langStringDefault("bank.eee0db23e3c2546038c5e77d041f8ccd"), bankCardMax[tarif] ? system.numberFormat(bankCardMax[tarif]) : langStringDefault("bank.64505521a273d7e51c9ac439a11a3d4d")),
+                        desc: langStringDefault("bank.6b6527f40f0fae482650be0f2618ff76", cost ? `$${system.numberFormat(cost)}` : langStringDefault("bank.eee0db23e3c2546038c5e77d041f8ccd"), bankCardMax[tarif] ? system.numberFormat(bankCardMax[tarif]) : langStringDefault("bank.64505521a273d7e51c9ac439a11a3d4d")), // 🈶 "It`s free"
                         icon: `bank_card_${tarif + 1}`,
                         onpress: () => {
-                            menu.input(player, player.user.LangString("bank.9b7b08311edd6083dcf6cfc56633623a"), "", 4, "passwordNumber").then(pin => {
-                                if (!(/^\d+$/.test(pin))) return player.notify(player.user.LangString("bank.48b1a0c9a1f4268fd15b8710c887389f"), "error")
-                                if(pin.length !== 4) return player.notify(player.user.LangString("bank.ef55f70af0596a43d6ee864ec2eb0f8c"), "error")
-                                if (cost && user.money < cost) return player.notify(player.user.LangString("bank.eec70ad2a547e47900842a41307297a7"), "error");
+                            menu.input(player, player.user.LangString("bank.9b7b08311edd6083dcf6cfc56633623a"), "", 4, "passwordNumber").then(pin => { // 🈶 "Enter the PIN code"
+                                if (!(/^\d+$/.test(pin))) return player.notify(player.user.LangString("bank.48b1a0c9a1f4268fd15b8710c887389f"), "error") // 🈶 "Only numbers are allowed in the PIN code field"
+                                if(pin.length !== 4) return player.notify(player.user.LangString("bank.ef55f70af0596a43d6ee864ec2eb0f8c"), "error") // 🈶 "Enter 4 digits"
+                                if (cost && user.money < cost) return player.notify(player.user.LangString("bank.eec70ad2a547e47900842a41307297a7"), "error"); // 🈶 "You don`t have enough money to pay"
                                 if (cost) user.removeMoney(cost, true, user.LangString("bank.8f5f2f2ca6d1e0d5107e1f8d7be584fc", item.id))
                                 let bank_number = (`${item.sub_type + 1}A${item.id}A${tarif}A${system.getRandomInt(1000000, 9999999)}`)
                                 user.bank_number = bank_number
@@ -282,7 +282,7 @@ export const bankMenu = (player: PlayerMp, item: BusinessEntity) => {
                                 inventory.createItem({
                                     item_id: 801, owner_type: OWNER_TYPES.PLAYER, owner_id: user.id, serial: bank_number, extra: account.hashPassword(pin), advancedNumber: user.id
                                 });
-                                player.notify(player.user.LangString("bank.1b3c7795484a81cd92364fa0b583b43e"));
+                                player.notify(player.user.LangString("bank.1b3c7795484a81cd92364fa0b583b43e")); // 🈶 "You successfully opened a bank account"
                                 submenu.close();
                             })
                         }
@@ -294,8 +294,8 @@ export const bankMenu = (player: PlayerMp, item: BusinessEntity) => {
         })
     }
     if(item.userId === user.id || user.isAdminNow(6)){
-        m.newItem({
-            name: langStringDefault("bank.211d517e8ab13aad9940cc2a686ff970")
+        m.newItem({ // 🈶 "~b~Business Management"
+            name: langStringDefault("bank.211d517e8ab13aad9940cc2a686ff970") // 🈶 "~b~Business Management"
         })
         let percentList:string[] = [];
         if (item.param1 > bankMaxPercent){
@@ -303,15 +303,15 @@ export const bankMenu = (player: PlayerMp, item: BusinessEntity) => {
             item.save();
         }
         for (let q = 0; q < (bankMaxPercent + 1); q++) percentList.push(`${q}%`);
-        m.newItem({
-            name: langStringDefault("bank.059dd156df10404e7f0e9ffb5ddfb28b"),
+        m.newItem({ // 🈶 "Percentage for corporate services"
+            name: langStringDefault("bank.059dd156df10404e7f0e9ffb5ddfb28b"), // 🈶 "Percentage for corporate services"
             type: "list",
             list: percentList,
             listSelected: item.param1,
             onpress: (itm) => {
                 item.param1 = itm.listSelected;
                 item.save();
-                player.notify(player.user.LangString("bank.2adc84b29dbfe5958d4a89f27b5842e8"), "success");
+                player.notify(player.user.LangString("bank.2adc84b29dbfe5958d4a89f27b5842e8"), "success"); // 🈶 "You have set a new service fee"
             }
         })
     }

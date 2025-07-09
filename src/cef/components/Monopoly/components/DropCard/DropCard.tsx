@@ -16,7 +16,7 @@ const DropCard = (props: {firmId: number, hide: () => void}) => {
 
         <img src={svg["arrows"]} className="monopoly-dropCard__arrows" alt=""/>
 
-        <div className="monopoly-dropCard__title">{LangString("components.Monopoly.components.DropCard.DropCard.6dda3a175b62f2204e445bea5df63939")}</div>
+        <div className="monopoly-dropCard__title">{LangString("components.Monopoly.components.DropCard.DropCard.6dda3a175b62f2204e445bea5df63939")}</div> // 🈶 "You got a card!"
 
 
        <div className="monopoly-dropCard-list">
@@ -33,7 +33,7 @@ const DropCard = (props: {firmId: number, hide: () => void}) => {
 
 
         <div className="monopoly-dropCard__description">
-            {LangString("components.Monopoly.components.DropCard.DropCard.f89dcba2d36aff0c31ac4952384c0d8f")} <br/>{LangString("components.Monopoly.components.DropCard.DropCard.9159cdc73e6b6b769e88cfad8a82f5ac")}
+            {LangString("components.Monopoly.components.DropCard.DropCard.f89dcba2d36aff0c31ac4952384c0d8f")} <br/>{LangString("components.Monopoly.components.DropCard.DropCard.9159cdc73e6b6b769e88cfad8a82f5ac")} // 🈶 "Click anywhere,"
         </div>
 
     </div>

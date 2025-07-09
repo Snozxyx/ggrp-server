@@ -92,15 +92,15 @@ export class Insulator extends Component<{}, {
 
             <div className="exit" onClick={() => this.close()}>
                 <div className="exit__icon"><img src={svg["closeIcon"]} alt="#"/></div>
-                <div className="exit__title">{LangString("components.ElectricianGames.components.Insulator.Insulator.8e07356c1a9916f0ff74159318effcb1")}</div>
+                <div className="exit__title">{LangString("components.ElectricianGames.components.Insulator.Insulator.8e07356c1a9916f0ff74159318effcb1")}</div> // 🈶 "Close"
             </div>
 
 
             <img src={png["background"]} alt="" className="insulator__background"/>
 
-            <div className="insulator__title">{LangString("components.ElectricianGames.components.Insulator.Insulator.eb0ad25eed3bb92948d0a90a3ae464a1")}</div>
+            <div className="insulator__title">{LangString("components.ElectricianGames.components.Insulator.Insulator.eb0ad25eed3bb92948d0a90a3ae464a1")}</div> // 🈶 "Choose the correct part"
 
-            <div className="insulator__text">{LangString("components.ElectricianGames.components.Insulator.Insulator.72f0d31b85704967c32b2ad8070a7927")}</div>
+            <div className="insulator__text">{LangString("components.ElectricianGames.components.Insulator.Insulator.72f0d31b85704967c32b2ad8070a7927")}</div> // 🈶 "Insulator"
 
             <img src={svg["insulatorDescription"]} alt="" className="wires__description"/>
 
@@ -124,7 +124,7 @@ export class Insulator extends Component<{}, {
 
                 <div className="insulator-circuit__target">
                     <img src={svg["blueFlash"]} alt=""/>
-                    {this.state.totalWatt}{LangString("components.ElectricianGames.components.Insulator.Insulator.3d0f86e12d58fa2dbbc9ec1eb3c71d6a")}
+                    {this.state.totalWatt}{LangString("components.ElectricianGames.components.Insulator.Insulator.3d0f86e12d58fa2dbbc9ec1eb3c71d6a")} // 🈶 "W"
                 </div>
 
             </div>
@@ -132,7 +132,7 @@ export class Insulator extends Component<{}, {
 
             <div className="insulator-slots">
 
-                {this.state.insulators.map((el, key) => {
+                {this.state.insulators.map((el, key) => { // 🈶 "W"
 
                     return <Draggable
                     onStart={() => this.onStartDrag(key)}
@@ -141,7 +141,7 @@ export class Insulator extends Component<{}, {
                         <div className={`insulator-slots__${key}`} style={{pointerEvents: el.isDrag ? "none" : "auto"}}>
                         <img src={png["leftInsulator"]} alt="" className="insulator-slots__background"/>
                         <img src={svg["blueFlash"]} alt="" className="insulator-slots__flash"/>
-                        <span>{el.watt}{LangString("components.ElectricianGames.components.Insulator.Insulator.fc4e54449e4b4b1d520e115d1f9894fe")}</span>
+                        <span>{el.watt}{LangString("components.ElectricianGames.components.Insulator.Insulator.fc4e54449e4b4b1d520e115d1f9894fe")}</span> // 🈶 "W"
                     </div></Draggable>
                 })}
 

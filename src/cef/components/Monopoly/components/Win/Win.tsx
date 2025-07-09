@@ -16,8 +16,8 @@ const Win = () => {
 
         <img src={svg["arrows"]} className="monopoly-dropCard__arrows" alt=""/>
 
-        <div className="monopoly-dropCard__title">{LangString("components.Monopoly.components.Win.Win.8817693f31a4e902bfda7a2f93e5bcc2")}</div>
-        <div className="monopoly-dropCard__text">{LangString("components.Monopoly.components.Win.Win.94c572d293d1d29d04570f3d621abe10")}</div>
+        <div className="monopoly-dropCard__title">{LangString("components.Monopoly.components.Win.Win.8817693f31a4e902bfda7a2f93e5bcc2")}</div> // 🈶 "You won!"
+        <div className="monopoly-dropCard__text">{LangString("components.Monopoly.components.Win.Win.94c572d293d1d29d04570f3d621abe10")}</div> // 🈶 "Now you are a monopolist!"
 
        <div className="monopoly-dropCard-list">
 
@@ -34,7 +34,7 @@ const Win = () => {
        </div>
 
         <div className="monopoly-dropCard__description">
-            {LangString("components.Monopoly.components.Win.Win.39ac5cec79b185293d9989981df09ea6")} <br/>{LangString("components.Monopoly.components.Win.Win.94d3773852f98492dfd8368ff15e8374")}
+            {LangString("components.Monopoly.components.Win.Win.39ac5cec79b185293d9989981df09ea6")} <br/>{LangString("components.Monopoly.components.Win.Win.94d3773852f98492dfd8368ff15e8374")} // 🈶 "Click anywhere,"
         </div>
 
     </div>

@@ -11,7 +11,7 @@ export const SNOW_WAR_REGISTRATION_POSITION: Vector3Mp = new mp.Vector3(
   -2003.67,
   29.15,
 );
-export const SNOW_WAR_REGISTRATION_NAME: string = langStringDefault("snowWar.main.config.f80fc8003beb7156a70b7c84dba6da74");
+export const SNOW_WAR_REGISTRATION_NAME: string = langStringDefault("snowWar.main.config.f80fc8003beb7156a70b7c84dba6da74"); // 🈶 "Snowball fight"
 export const SNOW_WAR_REGISTRATION_OPTIONS: colshapeHandleOptions = {};
 
 export const SNOW_WAR_REGISTRATION_TIME = 60; // 600

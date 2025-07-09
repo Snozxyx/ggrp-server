@@ -34,7 +34,7 @@ class Questions extends Component<QuestionsProps, QuestionsState> {
     return (
       <div className="autoschool_question">
           <div className="autoschool_questions">
-            <h5 style={{fontWeight: 800}}>{LangString("components.DrivingSchool.Questions.6b98892602b05a8a0994fadaeae7f077")} {i + 1}/{list.length}</h5>
+            <h5 style={{fontWeight: 800}}>{LangString("components.DrivingSchool.Questions.6b98892602b05a8a0994fadaeae7f077")} {i + 1}/{list.length}</h5> // 🈶 "Question"
             <h5 style={{fontSize: "1.8vh"}}>{list[i].text}</h5>
             <div style={{marginBottom:"2vh",borderRadius: "6px", maxHeight:"18vh", width:"50vh", overflow: "hidden", display:"flex", justifyContent:"center", alignItems:"flex-start"}} >
               {list[i].img ? (
@@ -49,7 +49,7 @@ class Questions extends Component<QuestionsProps, QuestionsState> {
             })}
             <div style={{marginTop:"3vh"}} className="autoschool_key" onClick={() =>
                   this.props.confirm(this.state.ans, () => this.setState({ isNew: true, ans: null }) )
-                }>{i + 1 != list.length ? LangString("components.DrivingSchool.Questions.9f39c2156a874f840326c4dff68a46cf") : LangString("components.DrivingSchool.Questions.cdea35992a1c1f9d797810a1451ebcdf")}</div>
+                }>{i + 1 != list.length ? LangString("components.DrivingSchool.Questions.9f39c2156a874f840326c4dff68a46cf") : LangString("components.DrivingSchool.Questions.cdea35992a1c1f9d797810a1451ebcdf")}</div> // 🈶 "Next"
           </div>
       </div>
     )

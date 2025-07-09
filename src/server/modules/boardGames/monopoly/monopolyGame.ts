@@ -59,7 +59,7 @@ export class MonopolyGame {
     }
 
     private createColshape() {
-        colshapes.new(system.getVector3Mp(this._settings.pos[0]), player => player?.user?.LangString("monopolyGame.d8526499942310b5cdd4a0f3571b7ba7") ?? langStringDefault("monopolyGame.d8526499942310b5cdd4a0f3571b7ba7"), player => {
+        colshapes.new(system.getVector3Mp(this._settings.pos[0]), player => player?.user?.LangString("monopolyGame.d8526499942310b5cdd4a0f3571b7ba7") ?? langStringDefault("monopolyGame.d8526499942310b5cdd4a0f3571b7ba7"), player => { // 🈶 "Play Monopoly"
             this.addPlayer(player)
         }, {
             rotation: this._settings.pos[1],
@@ -107,7 +107,7 @@ export class MonopolyGame {
 
     public onPlayerSellFirms(playerMp: PlayerMp, firmIds: number[]) {
         const player = this.players.find(p => p.player == playerMp)
-        if (this._currentPlayer != player) return playerMp.notify(playerMp.user.LangString("monopolyGame.b88f0a02b03d8defae9916455ad71f20"), "error")
+        if (this._currentPlayer != player) return playerMp.notify(playerMp.user.LangString("monopolyGame.b88f0a02b03d8defae9916455ad71f20"), "error") // 🈶 "Now it`s the other player`s turn."
         firmIds.map(id => player.removeFirm((<FirmField>this.fields.find(f => f.id == id)).firm))
     }
 
@@ -134,7 +134,7 @@ export class MonopolyGame {
     }
 
     public addPlayer(player: PlayerMp) {
-        if (this._started) return player.notify(player.user.LangString("monopolyGame.855aa75e799866bd10f2ab4fba95a268"), "error")
+        if (this._started) return player.notify(player.user.LangString("monopolyGame.855aa75e799866bd10f2ab4fba95a268"), "error") // 🈶 "The game has already started"
         const monopolyPlayer = new MonopolyPlayer(player, this)
 
         this.players.map(p => CustomEvent.triggerCef(p.player, "monopoly:addPlayer", monopolyPlayer.getDto()))

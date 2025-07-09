@@ -498,19 +498,19 @@ export class TabletClass extends Component<{
             <div className="online-size mb24">
                 <p className="font40 fontw300 mr12">{gosSuspects.length}</p>
                 <p className="op4 font16">
-                    {LangString("components.Tablet.index.cda1c376194e3c610920a17eee3e8c43")}
+                    {LangString("components.Tablet.index.cda1c376194e3c610920a17eee3e8c43")} // 🈶 "Person"
                     <br />
-                    {this.state.gosSuspectSearch.length ? LangString("components.Tablet.index.d77b6025ae79d1719cfd7de44bfb2e43") : LangString("components.Tablet.index.8d25be38fe28fced7a123e0ee3d8aa68")}
+                    {this.state.gosSuspectSearch.length ? LangString("components.Tablet.index.d77b6025ae79d1719cfd7de44bfb2e43") : LangString("components.Tablet.index.8d25be38fe28fced7a123e0ee3d8aa68")} // 🈶 "found"
                 </p>
             </div>
 
-            {gosSuspects.map(suspect => {
+            {gosSuspects.map(suspect => { // 🈶 "Stop surveillance"
                 return <div className="item-wanted-wrapper">
                     <button className={`easy-button mini ${suspect.id == this.state.trackSuspect ? "green" : ""}`} onClick={e => {
                         CustomEvent.triggerClient("tablet:suspect:track", suspect.id == this.state.trackSuspect ? -1 : suspect.id)
                         this.setState({ trackSuspect: suspect.id == this.state.trackSuspect ? -1 : suspect.id })
                     }}>
-                        <p>{suspect.id == this.state.trackSuspect ? LangString("components.Tablet.index.471216b1e75376b24bf828fe73a85f39") : LangString("components.Tablet.index.1c649bd742c577bc3449943cc798f57f")}</p>
+                        <p>{suspect.id == this.state.trackSuspect ? LangString("components.Tablet.index.471216b1e75376b24bf828fe73a85f39") : LangString("components.Tablet.index.1c649bd742c577bc3449943cc798f57f")}</p> // 🈶 "Stop surveillance"
                     </button>
                     <div key={`suspect_${suspect.id}`} className="member-list-item item-online item-wanted" onClick={e => {
                         if(CEF.test){
@@ -570,7 +570,7 @@ export class TabletClass extends Component<{
                     <div className="info-user-wrap">
                         <div className={"info-user-wanted-info"}>
                             <div>
-                                <span className={"title"}>{LangString("components.Tablet.index.b63a967abeec5969f9cea1effeda172b")}</span>
+                                <span className={"title"}>{LangString("components.Tablet.index.b63a967abeec5969f9cea1effeda172b")}</span> // 🈶 "Search level"
                                 <button className={"clear"} onClick={e => {
                                     e.preventDefault();
                                     if(!fractionCfg.getFraction(this.state.fractionData.id).police) return;
@@ -580,7 +580,7 @@ export class TabletClass extends Component<{
                                     this.state.gosSearchItem.wanted_reason_new = "";
                                     this.setState({gosSearchItem : this.state.gosSearchItem})
                                     CustomEvent.triggerServer("tablet:clearWanted", this.state.gosSearchItem.id)
-                                }}>{LangString("components.Tablet.index.bd3dd5ae3de4d4c7e40cac3a70f2478f")}</button>
+                                }}>{LangString("components.Tablet.index.bd3dd5ae3de4d4c7e40cac3a70f2478f")}</button> // 🈶 "Clear"
                             </div>
                             <div className={"stars"}>
                                 {[...Array(MAX_WANTED_LEVEL)].map((x, iq) => {
@@ -600,7 +600,7 @@ export class TabletClass extends Component<{
                         </div>
                         {typeof this.state.gosSearchItem.wanted_level_new == "number" ? <div className={"info-user-wanted-info input"}>
                             <div>
-                                <input maxLength={100} placeholder={LangString("components.Tablet.index.728e9e7fe000ad7c7fc98a22bf09278a")} value={this.state.gosSearchItem.wanted_reason_new || ""} onChange={e => {
+                                <input maxLength={100} placeholder={LangString("components.Tablet.index.728e9e7fe000ad7c7fc98a22bf09278a")} value={this.state.gosSearchItem.wanted_reason_new || ""} onChange={e => { // 🈶 "Reason for search"
                                     e.preventDefault();
                                     if(!fractionCfg.getFraction(this.state.fractionData.id).police) return;
                                     this.state.gosSearchItem.wanted_reason_new = e.currentTarget.value;
@@ -621,57 +621,57 @@ export class TabletClass extends Component<{
                     </div>
                     <div className="info-user-wrap">
                         {this.state.gosSearchItem.wanted_reason && this.state.gosSearchItem.wanted_level ? <div className="info-user-item">
-                            <p className="mini-title">{LangString("components.Tablet.index.3d70bf5d64d7b97a3b891449a262df11")}</p>
+                            <p className="mini-title">{LangString("components.Tablet.index.3d70bf5d64d7b97a3b891449a262df11")}</p> // 🈶 "Reason for current search"
                             <p className="name">{this.state.gosSearchItem.wanted_reason}</p>
                         </div> : <></>}
                         <div className="info-user-item">
-                            <p className="mini-title">{LangString("components.Tablet.index.fce5f54e1746b961340fffdfbbf42400")}</p>
-                            <p className="name">{this.state.gosSearchItem.bank || LangString("components.Tablet.index.79a40147416e9622df855ffb1b06ae51")}</p>
+                            <p className="mini-title">{LangString("components.Tablet.index.fce5f54e1746b961340fffdfbbf42400")}</p> // 🈶 "Bank account number"
+                            <p className="name">{this.state.gosSearchItem.bank || LangString("components.Tablet.index.79a40147416e9622df855ffb1b06ae51")}</p> // 🈶 "No bank account"
                         </div>
                         <div className="info-user-item">
-                            <p className="mini-title">{LangString("components.Tablet.index.60e0f69a346d74b47410977cdc74a350")}</p>
-                            <p className="name">{this.state.gosSearchItem.social || LangString("components.Tablet.index.3236b8af1887441c0b24711dd4aa902c")}</p>
+                            <p className="mini-title">{LangString("components.Tablet.index.60e0f69a346d74b47410977cdc74a350")}</p> // 🈶 "Registration number"
+                            <p className="name">{this.state.gosSearchItem.social || LangString("components.Tablet.index.3236b8af1887441c0b24711dd4aa902c")}</p> // 🈶 "No registration"
                         </div>
                         <div className="info-user-item">
-                            <p className="mini-title">{LangString("components.Tablet.index.910b768dbc8b5ce351eb8ebf51ef6705")}</p>
-                            <p className="name">{this.state.gosSearchItem.house || LangString("components.Tablet.index.37a8a17654e73ca23250b20bee321b21")}</p>
+                            <p className="mini-title">{LangString("components.Tablet.index.910b768dbc8b5ce351eb8ebf51ef6705")}</p> // 🈶 "House"
+                            <p className="name">{this.state.gosSearchItem.house || LangString("components.Tablet.index.37a8a17654e73ca23250b20bee321b21")}</p> // 🈶 "No real estate"
                         </div>
                     </div>
                     <div className="info-transport-wrapper">
                         <div className="info-transport-wrap">
-                            <p className="mini-title">{LangString("components.Tablet.index.5e4428c74f08f760cc723d89b120297e")}</p>
-                            {this.state.gosSearchItem.vehs.map(veh => {
+                            <p className="mini-title">{LangString("components.Tablet.index.5e4428c74f08f760cc723d89b120297e")}</p> // 🈶 "Transport"
+                            {this.state.gosSearchItem.vehs.map(veh => { // 🈶 "There is no number"
                                 return <div className="info-transport-item">
                                     <div className="text-wrap">
                                         <p className="title-big">{veh.name}</p>
                                     </div>
-                                    <div className="bage-gps bage-white"><p>{veh.number || LangString("components.Tablet.index.3dcf736368dc73f3d073d3e5e202ef38")}</p></div>
+                                    <div className="bage-gps bage-white"><p>{veh.number || LangString("components.Tablet.index.3dcf736368dc73f3d073d3e5e202ef38")}</p></div> // 🈶 "There is no number"
                                 </div>
                             })}
                         </div>
                     </div>
                     {this.state.gosSearchItem.licenses ? <div className="info-transport-wrapper">
                         <div className="info-transport-wrap">
-                            <p className="mini-title">{LangString("components.Tablet.index.82402a297e5e603037d18e073f0eec3e")}</p>
-                            {this.state.gosSearchItem.licenses.map((license, index) => {
+                            <p className="mini-title">{LangString("components.Tablet.index.82402a297e5e603037d18e073f0eec3e")}</p> // 🈶 "Licenses"
+                            {this.state.gosSearchItem.licenses.map((license, index) => { // 🈶 "to"
                                 return <div className="info-transport-item">
                                     <div className="text-wrap">
-                                        <p>{LicenseName[license[0]]} {LangString("components.Tablet.index.57aa02e17b9e6dd421f8c66bfd582f7c")} {system.timeStampString(license[1])}</p>
+                                        <p>{LicenseName[license[0]]} {LangString("components.Tablet.index.57aa02e17b9e6dd421f8c66bfd582f7c")} {system.timeStampString(license[1])}</p> // 🈶 "to"
                                     </div>
                                     <div className="bage-gps bage-white" onClick={e => {
                                         e.preventDefault();
-                                        if(CEF.user.rank < REMOVE_LICENSE_RANK) return CEF.alert.setAlert("error", LangString("components.Tablet.index.2240978a9806f6b4e0e29592e8f13f2d"));
+                                        if(CEF.user.rank < REMOVE_LICENSE_RANK) return CEF.alert.setAlert("error", LangString("components.Tablet.index.2240978a9806f6b4e0e29592e8f13f2d")); // 🈶 "You do not have access to seize the license."
                                         CustomEvent.triggerServer("faction:removeLicense", this.state.gosSearchItem.id, license[0]);
                                         // this.state.gosSearchItem.licenses.splice(index, 1);
                                         // this.setState({gosSearchItem: this.state.gosSearchItem});
-                                    }}><p>{LangString("components.Tablet.index.43583195827b9652a5fd4182ac8092c2")}</p></div>
+                                    }}><p>{LangString("components.Tablet.index.43583195827b9652a5fd4182ac8092c2")}</p></div> // 🈶 "Revoke the license"
                                 </div>
                             })}
                         </div>
                     </div> : <></>}
                     {this.state.gosSearchItem.history ? <div className="info-transport-wrapper">
                         <div className="info-transport-wrap">
-                            <p className="mini-title">{LangString("components.Tablet.index.47e554d9f8690a160744bd5c4b674c70")}</p>
+                            <p className="mini-title">{LangString("components.Tablet.index.47e554d9f8690a160744bd5c4b674c70")}</p> // 🈶 "Character History"
                             {this.state.gosSearchItem.history.map((item, index) => {
                                 return <div className="info-transport-item">
                                     <div className="text-wrap">
@@ -771,7 +771,7 @@ export class TabletClass extends Component<{
                                     <path fillRule="evenodd" clipRule="evenodd" d="M9.41424 12L16.7071 19.2929L15.2929 20.7071L6.58582 12L15.2929 3.29291L16.7071 4.70712L9.41424 12Z" fill="white" />
                                 </svg>
                             </span>
-                            <p>{LangString("components.Tablet.index.f2280a3c039cbeb9d6986e7c8795ffe9")}</p>
+                            <p>{LangString("components.Tablet.index.f2280a3c039cbeb9d6986e7c8795ffe9")}</p> // 🈶 "Back"
                         </button>
 
                         <div className="title-wrap">
@@ -796,7 +796,7 @@ export class TabletClass extends Component<{
                     <ul className="extra-info-tablet-wrap">
                         <li className="extra-info-tablet-item">
                             <p className="big">{this.state.fractionData.mafiabiz?.length || 0}</p>
-                            <p className="descr">{LangString("components.Tablet.index.113aaeb9c7a8392324c90dc1b7ac4098")}</p>
+                            <p className="descr">{LangString("components.Tablet.index.113aaeb9c7a8392324c90dc1b7ac4098")}</p> // 🈶 "Businesses under control"
                         </li>
                         {/* <li className="extra-info-tablet-item">
                             <p className="big">32</p>
@@ -808,7 +808,7 @@ export class TabletClass extends Component<{
 
                 <div className="mafia-wrapper">
                     <div className="tabs-submittedads-wrapper">
-                        <p className="tablet-title-main">{LangString("components.Tablet.index.e8b77f5a5b60b041302550ede0f659ad")}</p>
+                        <p className="tablet-title-main">{LangString("components.Tablet.index.e8b77f5a5b60b041302550ede0f659ad")}</p> // 🈶 "Businesses under control"
                         {/* <div className="tabs-submittedads-caption-wrapper">
                             <ul className="tabs-submittedads-caption" id="yourDiv">
                                 <li className="active">
@@ -860,7 +860,7 @@ export class TabletClass extends Component<{
                             <div className="tabs-submittedads-content-item active">
 
                                 <div className="garage-wrap gasstation-wrap">
-                                    {this.state.fractionData.mafiabiz ? this.state.fractionData.mafiabiz.map(biz => {
+                                    {this.state.fractionData.mafiabiz ? this.state.fractionData.mafiabiz.map(biz => { // 🈶 "Income per hour"
                                         return <a href="#" className="garage-item" onClick={e => {
                                             e.preventDefault();
                                         }}>
@@ -876,7 +876,7 @@ export class TabletClass extends Component<{
                                                     <div className="bage-gps bage-price bage-white">
                                                         <p>${biz.price}</p>
                                                     </div>
-                                                    <p className="status">{LangString("components.Tablet.index.6eb20f76a07f51a180f353faea6c408a")} <span>${systemUtil.numberFormat(Math.floor((((biz.price / 100) * familyFractionPayDayRewardPercent) / 24)))}</span></p>
+                                                    <p className="status">{LangString("components.Tablet.index.6eb20f76a07f51a180f353faea6c408a")} <span>${systemUtil.numberFormat(Math.floor((((biz.price / 100) * familyFractionPayDayRewardPercent) / 24)))}</span></p> // 🈶 "Income per hour"
                                                 </div>
                                             </div>
                                         </a>
@@ -911,7 +911,7 @@ export class TabletClass extends Component<{
                                     <path fillRule="evenodd" clipRule="evenodd" d="M9.41424 12L16.7071 19.2929L15.2929 20.7071L6.58582 12L15.2929 3.29291L16.7071 4.70712L9.41424 12Z" fill="white" />
                                 </svg>
                             </span>
-                            <p>{LangString("components.Tablet.index.64f66869eb82d187fe7aa1439b2bbbec")}</p>
+                            <p>{LangString("components.Tablet.index.64f66869eb82d187fe7aa1439b2bbbec")}</p> // 🈶 "Back"
                         </button>
 
                         <div className="title-wrap">
@@ -927,7 +927,7 @@ export class TabletClass extends Component<{
                                         <path d="M24.2717 30.9949C24.5926 31.1285 24.926 31.2474 25.2693 31.3531L25.2761 38.726H36.4807L36.5681 31.0236C37.1241 30.7321 37.6408 30.3893 38.0909 29.9784C39.4553 28.8561 40.4712 27.615 41.0468 26.4987C42.2407 23.8045 43.7709 20.7577 41.3109 19.0265C38.7314 17.2102 33.7673 17.2018 30.8067 18.0443C30.4543 18.145 30.1684 18.3034 29.9413 18.5003C28.3079 19.2706 28.6744 21.5162 30.2891 21.8057C31.3692 21.9993 32.1964 21.8783 34.177 21.9508C34.1838 21.9511 36.5909 21.7329 36.5986 21.7335C35.9016 22.2864 33.2237 23.3272 32.1964 24.4862C31.9258 24.7914 31.3587 25.3226 31.0335 25.6316C29.8404 23.7342 27.1049 22.2741 25.1738 21.6671C24.0166 21.3039 21.9453 20.5487 21.2477 21.7873C19.3994 25.5365 21.0816 28.6067 24.2717 30.9949Z" fill="white"></path>
                                     </svg>
                                 </div>
-                                <p className="tablet-title-main">{LangString("components.Tablet.index.76e5902b4492659302ebde36d71abd2c")}</p>
+                                <p className="tablet-title-main">{LangString("components.Tablet.index.76e5902b4492659302ebde36d71abd2c")}</p> // 🈶 "Government functions"
                             </div>
                             <p className="op40"></p>
                         </div>
@@ -957,7 +957,7 @@ export class TabletClass extends Component<{
                                             </svg>
                                         </span>
                                     </span>
-                                    <p>{LangString("components.Tablet.index.4dc2ba1be730a1d975b6150c2cd18b8b")}</p>
+                                    <p>{LangString("components.Tablet.index.4dc2ba1be730a1d975b6150c2cd18b8b")}</p> // 🈶 "Control room"
                                 </button>
                             </li>
 
@@ -978,7 +978,7 @@ export class TabletClass extends Component<{
                                                 </svg>
                                             </span>
                                         </span>
-                                            <p>{LangString("components.Tablet.index.1204646d9806d0b204eaa57067acc2fb")}</p>
+                                            <p>{LangString("components.Tablet.index.1204646d9806d0b204eaa57067acc2fb")}</p> // 🈶 "Citizen Database"
                                         </button>
                                     </li>
                                     <li className={this.state.fractionPage === 2 ? "active" : ""} onClick={e => {
@@ -998,7 +998,7 @@ export class TabletClass extends Component<{
                                                 </svg>
                                             </span>
                                         </span>
-                                            <p>{LangString("components.Tablet.index.b266b098494fbe514c57cf3dde80f733")}</p>
+                                            <p>{LangString("components.Tablet.index.b266b098494fbe514c57cf3dde80f733")}</p> // 🈶 "Transport Base"
                                         </button>
                                     </li>
                                 </> : <></>}
@@ -1016,7 +1016,7 @@ export class TabletClass extends Component<{
                                         </svg>
                                         </span>
                                     </span>
-                                            <p>{LangString("components.Tablet.index.461eff85204d918cef288c20ad6d4b73")}</p>
+                                            <p>{LangString("components.Tablet.index.461eff85204d918cef288c20ad6d4b73")}</p> // 🈶 "Wanted"
                                         </button>
                                     </li>
                                 </> : <></> }
@@ -1071,20 +1071,20 @@ export class TabletClass extends Component<{
                         <div className="search-citizen-wrapper">
                             {!this.state.gosSearchResult && !this.state.gosSearchItem ? <div className="tablet-form-wrapper">
                                 <form className="tablet-form-wrap">
-                                    <p className="tablet-title-main">{LangString("components.Tablet.index.4840cb881466ead0745c98a06d23e9e7")}</p>
+                                    <p className="tablet-title-main">{LangString("components.Tablet.index.4840cb881466ead0745c98a06d23e9e7")}</p> // 🈶 "Citizen search"
                                     <div className="input-wrapper">
 
                                         <div className="input-wrap">
-                                            <label htmlFor="searchgosidname">{LangString("components.Tablet.index.395cc95a8568ab9196e90716921d7d18")}</label>
-                                            <input type="text" id="searchgosidname" placeholder={LangString("components.Tablet.index.3e304a0532ffe58402a9374c48639ebc")} />
+                                            <label htmlFor="searchgosidname">{LangString("components.Tablet.index.395cc95a8568ab9196e90716921d7d18")}</label> // 🈶 "Enter a name or ID"
+                                            <input type="text" id="searchgosidname" placeholder={LangString("components.Tablet.index.3e304a0532ffe58402a9374c48639ebc")} /> // 🈶 "For example, Kevin Mackalister"
                                         </div>
                                         <div className="input-wrap">
-                                            <label htmlFor="searchgosdocuments">{LangString("components.Tablet.index.cb96bdfdee0060ae9c16c87d470e2ccb")}</label>
-                                            <input type="text" id="searchgosdocuments" placeholder={LangString("components.Tablet.index.7b523fadc0f75126957ae6cfccde4c42")} />
+                                            <label htmlFor="searchgosdocuments">{LangString("components.Tablet.index.cb96bdfdee0060ae9c16c87d470e2ccb")}</label> // 🈶 "Enter document number"
+                                            <input type="text" id="searchgosdocuments" placeholder={LangString("components.Tablet.index.7b523fadc0f75126957ae6cfccde4c42")} /> // 🈶 "For example, 1111111111"
                                         </div>
                                         <div className="input-wrap">
-                                            <label htmlFor="searchgosbank">{LangString("components.Tablet.index.3ad5ec9e9f0a5e7021a3c5982e17a834")}</label>
-                                            <input type="text" id="searchgosbank" placeholder={LangString("components.Tablet.index.162c58f37e0791788f8ce654ab8a9d3e")} />
+                                            <label htmlFor="searchgosbank">{LangString("components.Tablet.index.3ad5ec9e9f0a5e7021a3c5982e17a834")}</label> // 🈶 "Enter the account number"
+                                            <input type="text" id="searchgosbank" placeholder={LangString("components.Tablet.index.162c58f37e0791788f8ce654ab8a9d3e")} /> // 🈶 "For example, 1A2A3A45678912"
                                         </div>
                                         {/* <div className="input-wrap">
                                             <label htmlFor="searchgosveh">Введите номерной знак ТС</label>
@@ -1108,12 +1108,12 @@ export class TabletClass extends Component<{
                                             this.setState({ gosSearchResult: res.data })
                                         })
                                     }}>
-                                        <p>{LangString("components.Tablet.index.9cabfd29de52497f5516791ab8aaef83")}</p>
+                                        <p>{LangString("components.Tablet.index.9cabfd29de52497f5516791ab8aaef83")}</p> // 🈶 "Search"
                                     </button>
                                 </form>
                             </div> : <></>}
                             <div className="results-wrapper" style={{ display: this.state.gosSearchResult && !this.state.gosSearchItem ? "block" : "none" }}>
-                                <p className="tablet-title-main">{LangString("components.Tablet.index.05ce53644b9e1aa14f1a6d03152a22ee")}</p>
+                                <p className="tablet-title-main">{LangString("components.Tablet.index.05ce53644b9e1aa14f1a6d03152a22ee")}</p> // 🈶 "Search results"
                                 <div className="citizen-database-wrap results-wrap">
                                     {this.state.gosSearchResult ? this.state.gosSearchResult.map(item => {
                                         return <div key={`citizen_${item.id}`} className="citizen-database-item item-online" onClick={e => {
@@ -1148,7 +1148,7 @@ export class TabletClass extends Component<{
                     {this.state.fractionPage === 2 ? <div className="tabs-tablet-content-item active">
                         <div className="transport-database-wrapper active">
                             <div className="tablet-search-wrap">
-                                <input type="text" placeholder={LangString("components.Tablet.index.91cd700358f5b8dcea208f253cdd6921")} value={this.state.gosSearchVehicle} onChange={e => {
+                                <input type="text" placeholder={LangString("components.Tablet.index.91cd700358f5b8dcea208f253cdd6921")} value={this.state.gosSearchVehicle} onChange={e => { // 🈶 "Enter a name or number you want to search for"
                                     this.setState({ gosSearchVehicle: e.currentTarget.value })
                                 }} onKeyDown={e => {
                                     if(e.keyCode === 13){
@@ -1175,7 +1175,7 @@ export class TabletClass extends Component<{
                                 </button>
                             </div>
                             <div className="garage-wrap gasstation-wrap">
-                                {this.state.gosSearchVehicleData ? this.state.gosSearchVehicleData.map((veh, ids) => {
+                                {this.state.gosSearchVehicleData ? this.state.gosSearchVehicleData.map((veh, ids) => { // 🈶 "Owner:"
                                     return <a href="#" key={`vehgos_${ids}`} className="garage-item">
                                         <div className="img-wrap">
                                             <img src={CEF.getVehicleURL(veh.model)} alt="gasoline" />
@@ -1183,11 +1183,11 @@ export class TabletClass extends Component<{
                                         <div className="info-wrap">
                                             <div className="topline">
                                                 <p className="name">{veh.name}</p>
-                                                <p className="descr">{LangString("components.Tablet.index.4fb9716542041e8d0d9929d17ac262d9")} {veh.ownername} #{veh.owner}</p>
+                                                <p className="descr">{LangString("components.Tablet.index.4fb9716542041e8d0d9929d17ac262d9")} {veh.ownername} #{veh.owner}</p> // 🈶 "Owner:"
                                             </div>
                                             <div className="downline">
                                                 <div className="bage-gps bage-price bage-white">
-                                                    <p>{veh.number || LangString("components.Tablet.index.5ab32f003b07a764321a2a7137c4507b")}</p>
+                                                    <p>{veh.number || LangString("components.Tablet.index.5ab32f003b07a764321a2a7137c4507b")}</p> // 🈶 "There is no number"
                                                 </div>
                                                 {/* <p className="status">Под контролем <span>44 дня</span></p> */}
                                             </div>
@@ -1205,14 +1205,14 @@ export class TabletClass extends Component<{
                                     <div className="tabs-fractiontag-caption-wrapper tabs-innerall-caption-wrapper">
                                         <ul className="tabs-fractiontag-caption tabs-innerall-caption">
                                             <li className={!this.state.gosPage ? "active" : ""} onClick={ (e) => {
-                                                this.setState({ gosPage: 0, gosTenCodeSelected: { value: "-1", label: <>{LangString("components.Tablet.index.f9f084b961e66ececc224d3ee03d2d23")}</> } })
+                                                this.setState({ gosPage: 0, gosTenCodeSelected: { value: "-1", label: <>{LangString("components.Tablet.index.f9f084b961e66ececc224d3ee03d2d23")}</> } }) // 🈶 "Select a code"
                                             }}>
-                                                <p>{LangString("components.Tablet.index.ac2acd9428057f8cb6ba3fb96d2d2715")}</p>
+                                                <p>{LangString("components.Tablet.index.ac2acd9428057f8cb6ba3fb96d2d2715")}</p> // 🈶 "Internal"
                                             </li>
                                             <li className={this.state.gosPage == 2 ? "active" : ""} onClick={ (e) => {
-                                                this.setState({ gosPage: 2, gosTenCodeSelected: { value: "-1", label: <>{LangString("components.Tablet.index.0c40960cd2dacc5bb6b076c3d8b1efdb")}</> } })
+                                                this.setState({ gosPage: 2, gosTenCodeSelected: { value: "-1", label: <>{LangString("components.Tablet.index.0c40960cd2dacc5bb6b076c3d8b1efdb")}</> } }) // 🈶 "Select a code"
                                             }}>
-                                                <p>{LangString("components.Tablet.index.b17baa94c73772651b8b3139bccfb47d")}</p>
+                                                <p>{LangString("components.Tablet.index.b17baa94c73772651b8b3139bccfb47d")}</p> // 🈶 "Department"
                                             </li>
                                         </ul>
                                     </div>
@@ -1236,13 +1236,13 @@ export class TabletClass extends Component<{
                                                 <button className="easy-button green" onClick={() => {
                                                     CustomEvent.triggerServer("dispatch:tencode", Number(this.state.gosTenCodeSelected.value || 0), !!this.state.gosPage)
                                                 }}>
-                                                    <p>{LangString("components.Tablet.index.babf309adc0a194ff36ec65f0c6170ec")}</p>
+                                                    <p>{LangString("components.Tablet.index.babf309adc0a194ff36ec65f0c6170ec")}</p> // 🈶 "Send code"
                                                 </button>
                                             </div>
                                             {/* Список вызовов фракции и тен-кодов от организций (выделены отдельно ниже) */}
                                             <ul className="fraction-order-list">
                                                 {
-                                                    this.state.fractionData.alerts.sort((a,b) => b.id - a.id).map(gosData => {
+                                                    this.state.fractionData.alerts.sort((a,b) => b.id - a.id).map(gosData => { // 🈶 "The call has expired"
                                                         if(gosData.type == 0 && !this.state.gosPage) {
                                                             return <li className="f-o-l-item">
                                                                 <div>
@@ -1252,19 +1252,19 @@ export class TabletClass extends Component<{
                                                                 <div className="flex-column right">
                                                                     { !gosData.actual ?
                                                                         <div>
-                                                                            <p><small>{LangString("components.Tablet.index.ef97a5cef712c9b1d388c78a082e27a7")}</small></p>
+                                                                            <p><small>{LangString("components.Tablet.index.ef97a5cef712c9b1d388c78a082e27a7")}</small></p> // 🈶 "The call has expired"
                                                                         </div> :
                                                                         <button className="easy-button mini green"
                                                                                 onClick={e => {
                                                                                     e.preventDefault();
                                                                                     CustomEvent.triggerServer("dispatch:answer", gosData.id)
                                                                                 }}>
-                                                                            <p>{LangString("components.Tablet.index.6c9d932227b71c6fbe616936c15fb3e4")}</p>
+                                                                            <p>{LangString("components.Tablet.index.6c9d932227b71c6fbe616936c15fb3e4")}</p> // 🈶 "Accept the call"
                                                                         </button>
                                                                     }
                                                                     { gosData.callAnswered ?
                                                                         <p className="take-order-f-text mt8">
-                                                                            <small>{LangString("components.Tablet.index.7978de1d2deb64c694d85bde5bc7905c")}</small> {String(gosData.callAnswered)}
+                                                                            <small>{LangString("components.Tablet.index.7978de1d2deb64c694d85bde5bc7905c")}</small> {String(gosData.callAnswered)} // 🈶 "Accepted"
                                                                         </p> :
                                                                         <></>
                                                                     }
@@ -1283,7 +1283,7 @@ export class TabletClass extends Component<{
                                                                     <button className="easy-button green" onClick={()=>{
                                                                                 CEF.setGPS( gosData.pos[0], gosData.pos[1] );
                                                                             }}>
-                                                                        <p>{LangString("components.Tablet.index.289dd410912d5ac1629f535ad31dd58a")}</p>
+                                                                        <p>{LangString("components.Tablet.index.289dd410912d5ac1629f535ad31dd58a")}</p> // 🈶 "GPS tag"
                                                                     </button>
                                                                 </div>
                                                             </li> : <></>
@@ -1305,7 +1305,7 @@ export class TabletClass extends Component<{
                         <div className="tablet-search-wrap fam-size police-search-padding">
                             <input
                             type="text"
-                            placeholder={LangString("components.Tablet.index.f593a85dd3008c06e8506f0c4da0dd76")}
+                            placeholder={LangString("components.Tablet.index.f593a85dd3008c06e8506f0c4da0dd76")} // 🈶 "Enter the name or ID to search for"
                             value={this.state.gosSuspectSearch}
                             onChange={(e) => {
                                 e.preventDefault();
@@ -1362,7 +1362,7 @@ export class TabletClass extends Component<{
                                             <path fillRule="evenodd" clipRule="evenodd" d="M9.41424 12L16.7071 19.2929L15.2929 20.7071L6.58582 12L15.2929 3.29291L16.7071 4.70712L9.41424 12Z" fill="white" />
                                         </svg>
                                     </span>
-                                    <p>{LangString("components.Tablet.index.33ebeb4d97bcaaa18a9cdeb893137c90")}</p>
+                                    <p>{LangString("components.Tablet.index.33ebeb4d97bcaaa18a9cdeb893137c90")}</p> // 🈶 "Back"
                             </button>
 
                             <div className="title-wrap">
@@ -1385,7 +1385,7 @@ export class TabletClass extends Component<{
                                                 <img src={svgs["fam-icon-1"]} alt=""/>
                                             </span>
                                         </span>
-                                        <p>{LangString("components.Tablet.index.fa32e4ccd7d3b1dbaabbad24f5a9607e")}</p>
+                                        <p>{LangString("components.Tablet.index.fa32e4ccd7d3b1dbaabbad24f5a9607e")}</p> // 🈶 "List of members"
                                     </button>
                                 </li>
                                 <li className={this.state.familyPage === 2 ? "active" : ""} onClick={e => { e.preventDefault(); this.setState({ familyPage: 2 }) }}>
@@ -1395,7 +1395,7 @@ export class TabletClass extends Component<{
                                                 <img src={svgs["fam-icon-2"]} alt=""/>
                                             </span>
                                         </span>
-                                        <p>{LangString("components.Tablet.index.462483337e5e869c9eac7e095ab377ca")}</p>
+                                        <p>{LangString("components.Tablet.index.462483337e5e869c9eac7e095ab377ca")}</p> // 🈶 "Chat"
                                     </button>
                                 </li>
                                 <li className={(this.state.familyPage >= 4 && this.state.familyPage <= 5 || this.state.familyPage >= 12 && this.state.familyPage <= 13 ) ? "active" : ""} onClick={e => { e.preventDefault(); this.setState({ familyPage: 4 }) }}>
@@ -1405,7 +1405,7 @@ export class TabletClass extends Component<{
                                                 <img src={svgs["fam-icon-3"]} alt=""/>
                                             </span>
                                         </span>
-                                        <p>{LangString("components.Tablet.index.283c8b280010ccc880a3ca9c2becbc29")}</p>
+                                        <p>{LangString("components.Tablet.index.283c8b280010ccc880a3ca9c2becbc29")}</p> // 🈶 "Assignments"
                                     </button>
                                 </li>
                                 <li className={this.state.familyPage >= 6 && this.state.familyPage  <= 10 ? "active" : ""} onClick={e => { e.preventDefault(); this.setState({ familyPage: 6 }) }}>
@@ -1415,7 +1415,7 @@ export class TabletClass extends Component<{
                                                 <img src={svgs["fam-icon-4"]} alt=""/>
                                             </span>
                                         </span>
-                                        <p>{LangString("components.Tablet.index.a291be34de75c5bc112f09368bd94c48")}</p>
+                                        <p>{LangString("components.Tablet.index.a291be34de75c5bc112f09368bd94c48")}</p> // 🈶 "Management"
                                     </button>
                                 </li>
                                 <li className={this.state.familyPage === 3 || this.state.familyPage === 21 ? "active" : ""} onClick={e => { e.preventDefault(); this.setState({ familyPage: 3, familyAccept:false }) }}>
@@ -1425,7 +1425,7 @@ export class TabletClass extends Component<{
                                                 <img src={svgs["fam-icon-5"]} alt=""/>
                                             </span>
                                         </span>
-                                        <p>{LangString("components.Tablet.index.f1f8748b83f58bf30a7999476288d2b1")}</p>
+                                        <p>{LangString("components.Tablet.index.f1f8748b83f58bf30a7999476288d2b1")}</p> // 🈶 "Information"
                                     </button>
                                 </li>
                             </ul>
@@ -1442,13 +1442,13 @@ export class TabletClass extends Component<{
                                     <div className="tabs-submittedads-caption-wrapper">
                                         <ul className="tabs-submittedads-caption fam">
                                             <li className={this.state.familyPage == 0 ? "active" : ""} onClick={e => { e.preventDefault(); this.setState({ familyPage: 0 }) }}>
-                                                <p>{LangString("components.Tablet.index.db067908cf03d9958b1505876425649a")}</p>
+                                                <p>{LangString("components.Tablet.index.db067908cf03d9958b1505876425649a")}</p> // 🈶 "Management"
                                             </li>
                                             <li className={this.state.familyPage === 1 ? "active" : ""} onClick={e => { e.preventDefault(); this.setState({ familyPage: 1 }) }} >
-                                                <p>{LangString("components.Tablet.index.68f29e3e1b94d4dbddb1baf27e096d20")}</p>
+                                                <p>{LangString("components.Tablet.index.68f29e3e1b94d4dbddb1baf27e096d20")}</p> // 🈶 "Points"
                                             </li>
                                             <li className={this.state.familyPage === 11 ? "active" : ""} onClick={e => { e.preventDefault(); this.setState({ familyPage: 11, familyData:{ ...this.state.familyData, changeRank:{ id: -1 }} }) }} >
-                                                <p>{LangString("components.Tablet.index.24ea61e65c6da6230d3c5f4664b16166")}</p>
+                                                <p>{LangString("components.Tablet.index.24ea61e65c6da6230d3c5f4664b16166")}</p> // 🈶 "Ranks"
                                             </li>
 
                                         </ul>
@@ -1459,12 +1459,12 @@ export class TabletClass extends Component<{
                                             <div className="member-list-wrap fam-size plrb30">
                                                 <div className="info-line-garage">
                                                     <img src={svgs["info"]} alt=""/>
-                                                    <p>{LangString("components.Tablet.index.bf2e19729887865595875ecef215a508")}
-                                                    <br />{LangString("components.Tablet.index.e4a7bceffc09989824889edffb07e253")} </p>
+                                                    <p>{LangString("components.Tablet.index.bf2e19729887865595875ecef215a508")} // 🈶 "You can earn family points by completing regular and special tasks. You also get +1 point every hour for each family member who is online."
+                                                    <br />{LangString("components.Tablet.index.e4a7bceffc09989824889edffb07e253")} </p> // 🈶 "Points are reset every month and monthly prizes are awarded. Follow the news on VK or Discord."
                                                 </div>
                                                 <div className="warehouse-size mb24">
                                                     <p className="font40 fontw300 mr12">{systemUtil.numberFormat( this.state.familyData.season_scores )}</p>
-                                                    <p className="op4 font16">{LangString("components.Tablet.index.42d754aa4662c73724d091a63a55546b")}<br />{LangString("components.Tablet.index.a904bd4f2b7e63c8350688403a63d0f5")}</p>
+                                                    <p className="op4 font16">{LangString("components.Tablet.index.42d754aa4662c73724d091a63a55546b")}<br />{LangString("components.Tablet.index.a904bd4f2b7e63c8350688403a63d0f5")}</p> // 🈶 "Seasonal"
                                                 </div>
                                             {system.sortArrayObjects([...this.state.familyData.members.filter(q => !this.state.familySearch || parseInt(this.state.familySearch) === q.id || q.name.toLowerCase().includes(this.state.familySearch) || this.familyGetRankName(q.rank).toLowerCase().includes(this.state.familySearch)).map(q => {
                                                     return {...q, online: !q.lastSeen}
@@ -1488,7 +1488,7 @@ export class TabletClass extends Component<{
                                         ( this.state.familyPage === 0 ?
                                         <div className="tabs-submittedads-content-item active">
                                             <div className="tablet-search-wrap tablet-search-wrap-fam-size fam-size plr30">
-                                                <input type="text" placeholder={LangString("components.Tablet.index.c33db93bcab3e537a32dc2ec41d3b1ed")} value={this.state.familySearch} onChange={e => {
+                                                <input type="text" placeholder={LangString("components.Tablet.index.c33db93bcab3e537a32dc2ec41d3b1ed")} value={this.state.familySearch} onChange={e => { // 🈶 "Enter a name or number you want to search for"
                                                     e.preventDefault();
                                                     this.setState({ familySearch: e.currentTarget.value.toLowerCase() })
                                                 }} />
@@ -1506,14 +1506,14 @@ export class TabletClass extends Component<{
                                                         checked={this.props.enableRenderFamilyPlayerBlips}
                                                     />
                                                     <label className="tablet-family-checkbox__span">
-                                                        <span>{LangString("components.Tablet.index.2865af658807ce8c2e85427c279e3e4c")} <br/> {LangString("components.Tablet.index.7523874daa9e76b4caa3af2498ffa4b8")} <br/> {LangString("components.Tablet.index.6628d901a6749fc39a79a9da51db3de8")}</span>
+                                                        <span>{LangString("components.Tablet.index.2865af658807ce8c2e85427c279e3e4c")} <br/> {LangString("components.Tablet.index.7523874daa9e76b4caa3af2498ffa4b8")} <br/> {LangString("components.Tablet.index.6628d901a6749fc39a79a9da51db3de8")}</span> // 🈶 "Display"
                                                     </label>
                                                 </div>
                                             </div>
                                             <div className="member-list-wrap fam-size-b plrb30">
                                                 <div className="online-size mb24">
                                                         <p className="font40 fontw300 mr12">{this.state.familyData.members.filter(q => q.lastSeen === 0).length} <span className="op4">/ {this.state.familyData.members.length}</span></p>
-                                                        <p className="op4 font16">{LangString("components.Tablet.index.e06a521bcd1a2058e35cfa504f7b2163")}<br />{LangString("components.Tablet.index.8e6c4e1444035992b3e14a77cfb8393d")}</p>
+                                                        <p className="op4 font16">{LangString("components.Tablet.index.e06a521bcd1a2058e35cfa504f7b2163")}<br />{LangString("components.Tablet.index.8e6c4e1444035992b3e14a77cfb8393d")}</p> // 🈶 "Person"
                                                 </div>
                                                 {system.sortArrayObjects([...this.state.familyData.members.filter(q => !this.state.familySearch || parseInt(this.state.familySearch) === q.id || q.name.toLowerCase().includes(this.state.familySearch) || this.familyGetRankName(q.rank).toLowerCase().includes(this.state.familySearch)).map(q => {
                                                     return {...q, online: !q.lastSeen}
@@ -1592,9 +1592,9 @@ export class TabletClass extends Component<{
                                                             // }
                                                             // );
                                                     }}>
-                                                        <img src={svgs["add"]} alt="" />{LangString("components.Tablet.index.a36ae8f28d0084e23d33cc8f51c2100f")}
+                                                        <img src={svgs["add"]} alt="" />{LangString("components.Tablet.index.a36ae8f28d0084e23d33cc8f51c2100f")} // 🈶 "Add rank"
                                                     </button> : null }
-                                                    {this.state.familyData.ranks.map( (data, id) => {
+                                                    {this.state.familyData.ranks.map( (data, id) => { // 🈶 "Change"
                                                             return <div className={`change-rang-box${data.id !== this.state.familyData.changeRank.id ? " success":""}`} key={data.id}>
                                                                     {data.id === this.state.familyData.changeRank.id && !data.isSoOwner && !data.isOwner ?
                                                                     <div className="rang-box-edit">
@@ -1633,9 +1633,9 @@ export class TabletClass extends Component<{
                                                                             ranks[id].rules = this.state.familyData.changeRank.rules;
                                                                             this.setState({familyData:{ ...this.state.familyData, changeRank:{ id: -1 }, ranks } });
                                                                         }
-                                                                    }}>{data.id !== this.state.familyData.changeRank.id ? LangString("components.Tablet.index.6f300f92254e3b9e2ae89436128f14a2") : LangString("components.Tablet.index.c62cd71e1fb9a3cf01af631e5b2b91ae")}</button> }
+                                                                    }}>{data.id !== this.state.familyData.changeRank.id ? LangString("components.Tablet.index.6f300f92254e3b9e2ae89436128f14a2") : LangString("components.Tablet.index.c62cd71e1fb9a3cf01af631e5b2b91ae")}</button> } // 🈶 "Change"
                                                                     {data.id === this.state.familyData.changeRank.id ?
-                                                                        <input type="text" className="rang-box-name-input" placeholder={LangString("components.Tablet.index.70bd57298f6cf750f983c40cc10ca944")} value={this.state.familyData.changeRank.name}
+                                                                        <input type="text" className="rang-box-name-input" placeholder={LangString("components.Tablet.index.70bd57298f6cf750f983c40cc10ca944")} value={this.state.familyData.changeRank.name} // 🈶 "Rank name"
                                                                                onChange={(e)=> {
                                                                                       if( e.target.value.match( /^(?!.*([\s])\1)[а-яА-ЯA-Za-z_\s-]{0,20}$/i ))
                                                                                         this.setState({familyData:{ ...this.state.familyData, changeRank:{ ...this.state.familyData.changeRank, name:e.target.value }} });
@@ -1697,7 +1697,7 @@ export class TabletClass extends Component<{
                                             {this.state.familyKickRank ?
                                                 <p>Bist du sicher, dass du den Rang löschen willst? <span>{this.state.familyData.ranks.find( d => d.id === this.state.familyKickRank ).name}?</span><br/>Teilnehmer mit diesem Rang werden einen Rang aufgerückt  <span>{this.state.familyData.ranks.find( d => d.isPermament ).name}</span></p>
                                                 :
-                                                <p>{LangString("components.Tablet.index.2e7af47e01378651a67763b644740675")} <span>{this.getFamilyMember(this.state.familyKickId).name}?</span></p>
+                                                <p>{LangString("components.Tablet.index.2e7af47e01378651a67763b644740675")} <span>{this.getFamilyMember(this.state.familyKickId).name}?</span></p> // 🈶 "Are you sure you want to"
                                             }
                                         </div>
                                         <div className="button-wrap">
@@ -1725,13 +1725,13 @@ export class TabletClass extends Component<{
                                                     this.setState({ familyKickId: null, familyData: fd })
                                                 }
                                             }}>
-                                                <p>{LangString("components.Tablet.index.5ba6e445bf1c0bd63c10f06a9f2a026a")}</p>
+                                                <p>{LangString("components.Tablet.index.5ba6e445bf1c0bd63c10f06a9f2a026a")}</p> // 🈶 "delete"
                                             </button>
                                             <button className="btn-primary gray" onClick={e => {
                                                 e.preventDefault();
                                                 this.setState({ familyKickId: null , familyKickRank: null })
                                             }}>
-                                                <p>{LangString("components.Tablet.index.72c9d3557c4703e50a12e4d654162404")}</p>
+                                                <p>{LangString("components.Tablet.index.72c9d3557c4703e50a12e4d654162404")}</p> // 🈶 "Cancellation"
                                             </button>
                                         </div>
                                     </div>
@@ -1749,11 +1749,11 @@ export class TabletClass extends Component<{
                                                 e.preventDefault();
                                                 this.setState({ familyPage: 3 })
                                             }}>
-                                                <p>{LangString("components.Tablet.index.78015f5bdcc49cd3d02727cacb0e61f2")}</p>
+                                                <p>{LangString("components.Tablet.index.78015f5bdcc49cd3d02727cacb0e61f2")}</p> // 🈶 "Level"
                                             </li>
                                             <li className={this.state.familyPage == 21 ? "active" : ""} onClick={e => { e.preventDefault();
                                                 this.setState({ familyPage: 21 }) }}>
-                                                <p>{LangString("components.Tablet.index.5d180ae17c10baa5e72741c80733683d")}</p>
+                                                <p>{LangString("components.Tablet.index.5d180ae17c10baa5e72741c80733683d")}</p> // 🈶 "Biography"
                                             </li>
                                         </ul>
                                     </div>
@@ -1771,16 +1771,16 @@ export class TabletClass extends Component<{
                                     <div className="tabs-famtasks-caption-wrapper tabs-innerall-caption-wrapper">
                                         <ul className="tabs-famtasks-caption tabs-innerall-caption">
                                             <li className={this.state.familyPage == 4 ? "active" : ""} onClick={e => { e.preventDefault(); this.setState({ familyPage: 4 }) }}>
-                                                <p>{LangString("components.Tablet.index.c06624c7cb8393ae50a65d5bd35390c5")}</p>
+                                                <p>{LangString("components.Tablet.index.c06624c7cb8393ae50a65d5bd35390c5")}</p> // 🈶 "Special"
                                             </li>
                                             <li className={this.state.familyPage == 5 ? "active" : ""} onClick={e => { e.preventDefault(); this.setState({ familyPage: 5 }) }}>
-                                                <p>{LangString("components.Tablet.index.5d37e1f0031de1a2e2f2d594af161913")}</p>
+                                                <p>{LangString("components.Tablet.index.5d37e1f0031de1a2e2f2d594af161913")}</p> // 🈶 "Ordinary"
                                             </li>
                                             <li className={this.state.familyPage == 12 ? "active" : ""} onClick={e => { e.preventDefault(); this.setState({ familyPage: 12 }) }}>
-                                                <p>{LangString("components.Tablet.index.1e7d34d9a9f92b5e0ab288f54133c60c")}</p>
+                                                <p>{LangString("components.Tablet.index.1e7d34d9a9f92b5e0ab288f54133c60c")}</p> // 🈶 "Contracts"
                                             </li>
                                             <li className={this.state.familyPage == 13 ? "active" : ""} onClick={e => { e.preventDefault(); this.setState({ familyPage: 13 }) }}>
-                                                <p>{LangString("components.Tablet.index.c920ddac1c2c5bc00cbe4f4598c1147a")}</p>
+                                                <p>{LangString("components.Tablet.index.c920ddac1c2c5bc00cbe4f4598c1147a")}</p> // 🈶 "Schedule"
                                             </li>
 
                                         </ul>
@@ -1792,21 +1792,21 @@ export class TabletClass extends Component<{
                                         <div className="plrb30">
                                             <div className="warehouse-size mb24">
                                                 <p className="font40 fontw300 mr12">{systemUtil.numberFormat( this.state.familyData.cargoData.amount)}<span className="op4"> / {systemUtil.numberFormat( this.state.familyData.cargoData.max)}</span></p>
-                                                <p className="op4 font16">{LangString("components.Tablet.index.e66fecb3946a23e9f0c1b19d4746da17")}<br />{LangString("components.Tablet.index.33fba6c021069085c8a54e565cc02f19")}</p>
+                                                <p className="op4 font16">{LangString("components.Tablet.index.e66fecb3946a23e9f0c1b19d4746da17")}<br />{LangString("components.Tablet.index.33fba6c021069085c8a54e565cc02f19")}</p> // 🈶 "Kilograms of cargo"
                                             </div>
-                                            { this.state.familyData.extraTasks.map( (data, id) => {
+                                            { this.state.familyData.extraTasks.map( (data, id) => { // 🈶 "Cargo unloading"
                                                 if( data.type === "cargoBattle")
                                                     return <div className="task-special-box" key={id}>
                                                                 <i className="task-special-box-art">
                                                                     <img src={gruz} alt=""/>
                                                                 </i>
-                                                                <p className="fontw800 font40 mb12">{LangString("components.Tablet.index.fbfa85687ae9cfd8619c41a0c060fd40")}</p>
+                                                                <p className="fontw800 font40 mb12">{LangString("components.Tablet.index.fbfa85687ae9cfd8619c41a0c060fd40")}</p> // 🈶 "Cargo unloading"
                                                                 <p className="op4 font16 fontw400 ln-1-4 task-special-box-info mb32">
-                                                                    {LangString("components.Tablet.index.1cf66a1867d94e0cc21f7231f89da087")}
+                                                                    {LangString("components.Tablet.index.1cf66a1867d94e0cc21f7231f89da087")} // 🈶 "When you take over a shipment from another family, regular tasks are activated for you, which bring you even more family points. The longer the cargo is in no one`s possession, the faster the stopping points will be awarded"
                                                                 </p>
                                                                 { data.active === 2 ? <>
                                                                     <button className="easy-button fam" onClick={()=> CustomEvent.triggerClient("family:cargoBattle:setGPS", data.id)}>
-                                                                        <p>{LangString("components.Tablet.index.80ee77e76288d2c2bc561fed036f6add")}</p>
+                                                                        <p>{LangString("components.Tablet.index.80ee77e76288d2c2bc561fed036f6add")}</p> // 🈶 "GPS tag"
                                                                     </button>
                                                                     {/* <div className="task-timer task-timer-one">
                                                                         <p className="op4 font16 fontw400 mb8">Закончится через</p>
@@ -1816,16 +1816,16 @@ export class TabletClass extends Component<{
                                                                     ( data.active === 1 ?
                                                                         <>
                                                                         <div className="task-timer task-timer-one">
-                                                                        <p className="op4 font16 fontw400 mb8">{LangString("components.Tablet.index.b59ea107c20428395764a193af293c96")}</p>
+                                                                        <p className="op4 font16 fontw400 mb8">{LangString("components.Tablet.index.b59ea107c20428395764a193af293c96")}</p> // 🈶 "Starting in"
                                                                         <p className="font40 fontw800">{systemUtil.secondsToString( data.time )}</p>
                                                                     </div></>: null)
                                                                 }
                                                            </div>
                                             }) }
                                             { !this.state.familyData.extraTasks.length ?   <div className="tc">
-                                                <p className="font16 fontw400 upper op4 ln-1-4">{LangString("components.Tablet.index.d08a37915f823470711af48cf2926ee5")}
-                                                    {this.state.familyData.cargoData.amount < 100?<><br /><br />{LangString("components.Tablet.index.cbc49b8462a85047b653e0d0e450591d")}</>:<></>}
-                                                    {this.state.familyData.cargoNeedTime>0?<><br /><br />{LangString("components.Tablet.index.272b224eb552001c8579948f626886cf")}<br />{`${Math.floor(this.state.familyData.cargoNeedTime/60)} Std. ${this.state.familyData.cargoNeedTime%60} Min..`}</>:<></>}
+                                                <p className="font16 fontw400 upper op4 ln-1-4">{LangString("components.Tablet.index.d08a37915f823470711af48cf2926ee5")} // 🈶 "No special tasks are currently available."
+                                                    {this.state.familyData.cargoData.amount < 100?<><br /><br />{LangString("components.Tablet.index.cbc49b8462a85047b653e0d0e450591d")}</>:<></>} // 🈶 "If you have an empty warehouse, you can order cargo at the port"
+                                                    {this.state.familyData.cargoNeedTime>0?<><br /><br />{LangString("components.Tablet.index.272b224eb552001c8579948f626886cf")}<br />{`${Math.floor(this.state.familyData.cargoNeedTime/60)} Std. ${this.state.familyData.cargoNeedTime%60} Min..`}</>:<></>} // 🈶 "The next shipment can only be picked up after"
                                                 </p></div> :  null }
                                         </div>
                                     </div>
@@ -1833,19 +1833,19 @@ export class TabletClass extends Component<{
                                 {this.state.familyPage == 5 ?
                                     <div className="tabs-innerall-content-item tabs-famtasks-content-item height-for-inner-tab active">
                                         <div className="plrb30">
-                                            {this.state.familyData.familyTasks.map( (data, index) => {
+                                            {this.state.familyData.familyTasks.map( (data, index) => { // 🈶 "GPS tag"
                                                 return <div className={`fam-easy-task ${data.color}`}>
                                                     <div className="fam-easy-task-left">
                                                         <p className="font24 fontw600 mb16">{data.name}</p>
                                                         <p className="op4 font16 fontw400 mb32 lh-1-4">{data.info}</p>
                                                             <button className="easy-button fam" onClick={()=> CustomEvent.triggerServer("family:tasks:setGPS", data.name)}>
-                                                            <p>{LangString("components.Tablet.index.a40a044a0cad003d233b152ddc891bfb")}</p>
+                                                            <p>{LangString("components.Tablet.index.a40a044a0cad003d233b152ddc891bfb")}</p> // 🈶 "GPS tag"
                                                             </button>
                                                     </div>
                                                     <div className="fam-easy-task-right">
                                                         <p className="op4 font16 fontw400 mb8">{data.desc}</p>
                                                             <p className="font32 fontw300 mb8">+{data.scores}</p>
-                                                        <p className="op4 font16 fontw400">{LangString("components.Tablet.index.23d034bf4260780bf374a4b5628ebed0")} <br />{LangString("components.Tablet.index.148ee7b480b5bf3485636882aab71621")}</p>
+                                                        <p className="op4 font16 fontw400">{LangString("components.Tablet.index.23d034bf4260780bf374a4b5628ebed0")} <br />{LangString("components.Tablet.index.148ee7b480b5bf3485636882aab71621")}</p> // 🈶 "Points"
                                                     </div>
                                                 </div>
                                             })}
@@ -1857,22 +1857,22 @@ export class TabletClass extends Component<{
                                             <div className="plrb30">
                                                 <div className="info-line-garage">
                                                     <img src={svgs["info"]} alt=""/>
-                                                    <p>{LangString("components.Tablet.index.6febe896f5d58e02f933ff2a0c324198")}</p>
+                                                    <p>{LangString("components.Tablet.index.6febe896f5d58e02f933ff2a0c324198")}</p> // 🈶 "Every 2 hours, a leader can sign a contract for a large task for the entire family"
                                                 </div>
                                                 {this.state.familyData.contract.length < 1 ?  <div className="tc">
-                                                <p className="font16 fontw400 upper op4 ln-1-4">{LangString("components.Tablet.index.d78aa465798ee3f0a1fe9ffbf8f8d8fb")}</p></div>
+                                                <p className="font16 fontw400 upper op4 ln-1-4">{LangString("components.Tablet.index.d78aa465798ee3f0a1fe9ffbf8f8d8fb")}</p></div> // 🈶 "No contracts are currently available"
                                                 : null }
                                                 {/* {id: 1, name:'Название 1', desc: 'Описание 1', status: -1, win: [{ type: WinTaskEnum.COINS, amount: 30 }, { type: WinTaskEnum.MONEY, amount: 5000 }, { type: 2051 }, { type: -1, desc: 'Леденец'}]}, */}
-                                                { this.state.familyData.contract.map( (data,key) => {
+                                                { this.state.familyData.contract.map( (data,key) => { // 🈶 "Koinov"
                                                     return <div className="fam-contract-box" key={data.id}>
                                                         <p className="font18 fontw600 mb8">{data.name}</p>
                                                         <p className="font16 fontw400 op4 ln-1-4 mb16">{data.desc}</p>
                                                         <div className="ach-item-gift-line">
-                                                            {data.win.map( (q, key) => {
+                                                            {data.win.map( (q, key) => { // 🈶 "Koinov"
                                                                 switch (q.type) {
-                                                                    case FamilyContractWinTypes.COINS: return <div key={key}>+{systemUtil.numberFormat(q.amount)} {LangString("components.Tablet.index.995e1cb7171646943d749555ad69ce2c")}</div>
-                                                                    case FamilyContractWinTypes.MONEY: return <div key={key}>{LangString("components.Tablet.index.acd02345274e0f3a899730d5c52edae2")}{systemUtil.numberFormat(q.amount)}</div>
-                                                                    case FamilyContractWinTypes.FAMILY_POINTS: return <div key={key}>+{systemUtil.numberFormat(q.amount)} {LangString("components.Tablet.index.762526a2a2a4c15d3b74b6141493e0de")}</div>
+                                                                    case FamilyContractWinTypes.COINS: return <div key={key}>+{systemUtil.numberFormat(q.amount)} {LangString("components.Tablet.index.995e1cb7171646943d749555ad69ce2c")}</div> // 🈶 "Koinov"
+                                                                    case FamilyContractWinTypes.MONEY: return <div key={key}>{LangString("components.Tablet.index.acd02345274e0f3a899730d5c52edae2")}{systemUtil.numberFormat(q.amount)}</div> // 🈶 "+$"
+                                                                    case FamilyContractWinTypes.FAMILY_POINTS: return <div key={key}>+{systemUtil.numberFormat(q.amount)} {LangString("components.Tablet.index.762526a2a2a4c15d3b74b6141493e0de")}</div> // 🈶 "Family Points"
                                                                     default: {
                                                                         if( q.desc ) return <div key={key}>+{q.desc}</div>
                                                                         else return <div className="ach-object" key={key}>
@@ -1895,7 +1895,7 @@ export class TabletClass extends Component<{
                                                                 <button className="easy-button green" onClick={ () => {
                                                                     CustomEvent.triggerServer("family:contract:get", data.id)
                                                                 }}>
-                                                                    <p>{LangString("components.Tablet.index.aaac0d0cb48ddd1c02fc18653d480e78")}</p>
+                                                                    <p>{LangString("components.Tablet.index.aaac0d0cb48ddd1c02fc18653d480e78")}</p> // 🈶 "Take the contract"
                                                                 </button>
                                                             </div> : <></>}
 
@@ -1905,7 +1905,7 @@ export class TabletClass extends Component<{
                                                                     CEF.gui.setGui(null)
                                                                     CustomEvent.triggerServer("family:contract:drop", data.id)
                                                                 }}>
-                                                                    <p>{LangString("components.Tablet.index.ebded785f9bfedf44b346a055063d4ae")}</p>
+                                                                    <p>{LangString("components.Tablet.index.ebded785f9bfedf44b346a055063d4ae")}</p> // 🈶 "Waste"
                                                                 </button>
                                                             </div> : <></>}
                                                     </div>
@@ -1915,10 +1915,10 @@ export class TabletClass extends Component<{
                                     {this.state.familyPage == 13 ?
                                         <div className="tabs-innerall-content-item tabs-famtasks-content-item height-for-inner-tab active">
                                             <div className="plrb30">
-                                                {Timetable.map( (data, key) =>  {
+                                                {Timetable.map( (data, key) =>  { // 🈶 "Fight for Cargo"
                                                     return <div className="schedule-time mb8" key={key}>
-                                                        <p className="font24 fontw600 ln-1-4">{LangString("components.Tablet.index.c616f74b093bf54f1e0be7558f927484")}</p>
-                                                        <p className="op7 font16">{LangString("components.Tablet.index.6a2c438db645c18a1fa765e1ce37071d")} <strong>{LangString("components.Tablet.index.839728f97be6efeba427a4c6544b0a40")}</strong></p>
+                                                        <p className="font24 fontw600 ln-1-4">{LangString("components.Tablet.index.c616f74b093bf54f1e0be7558f927484")}</p> // 🈶 "Fight for Cargo"
+                                                        <p className="op7 font16">{LangString("components.Tablet.index.6a2c438db645c18a1fa765e1ce37071d")} <strong>{LangString("components.Tablet.index.839728f97be6efeba427a4c6544b0a40")}</strong></p> // 🈶 "The family shipments will be at:"
                                                     </div>} ) }
                                             </div>
                                         </div> : null }
@@ -1931,16 +1931,16 @@ export class TabletClass extends Component<{
                                     <div className="tabs-famtasks-caption-wrapper tabs-innerall-caption-wrapper">
                                         <ul className="tabs-famtasks-caption tabs-innerall-caption" onWheel={e => e.currentTarget.scrollLeft += (e.deltaY / 3)}>
                                             <li className={this.state.familyPage == 7 || this.state.familyPage == 6 ? "active" : ""} onClick={e => { e.preventDefault(); this.setState({ familyPage: 6 }) }}>
-                                                <p>{LangString("components.Tablet.index.199a6f42b25899f885d8eea5342cd300")}</p>
+                                                <p>{LangString("components.Tablet.index.199a6f42b25899f885d8eea5342cd300")}</p> // 🈶 "Cars"
                                             </li>
                                             <li className={this.state.familyPage == 8 ? "active" : ""} onClick={e => { e.preventDefault(); this.setState({ familyPage: 8 }) }}>
-                                                <p>{LangString("components.Tablet.index.276b94e2a476d0990a45b5c1a2e089a1")}</p>
+                                                <p>{LangString("components.Tablet.index.276b94e2a476d0990a45b5c1a2e089a1")}</p> // 🈶 "Housing"
                                             </li>
                                             <li className={this.state.familyPage == 9 ? "active" : ""} onClick={e => { e.preventDefault(); this.setState({ familyPage: 9 }) }}>
-                                                <p>{LangString("components.Tablet.index.676946e883a529bdb0843813173faed9")}</p>
+                                                <p>{LangString("components.Tablet.index.676946e883a529bdb0843813173faed9")}</p> // 🈶 "Improvements"
                                             </li>
                                             <li className={this.state.familyPage == 10 ? "active" : ""} onClick={e => { e.preventDefault(); this.setState({ familyPage: 10 }) }}>
-                                                <p>{LangString("components.Tablet.index.26760c47c28999ad6d89834d341d20ba")}</p>
+                                                <p>{LangString("components.Tablet.index.26760c47c28999ad6d89834d341d20ba")}</p> // 🈶 "Balance"
                                             </li>
                                         </ul>
                                     </div>
@@ -1965,16 +1965,16 @@ export class TabletClass extends Component<{
                         <div className="fam-lvl-top tc">
                             <button className="info-button mb24"><img src={svgs["fam-question-icon"]} alt=""/>
                                 <div className="info-button-wrapper">
-                                    <p className="mb16"><strong>{LangString("components.Tablet.index.95c9481ac3574dd45c3ce76630231115")}</strong><br />{LevelInfo[0].desc}</p>
-                                    <p className="mb16"><strong>{LangString("components.Tablet.index.7de4b71c6bba490623b2f0a2c94cee7a")}</strong><br />{LevelInfo[1].desc}</p>
-                                    <p className="mb16"><strong>{LangString("components.Tablet.index.1b061856b23d98311e55fa5f86c11d86")}</strong><br />{LevelInfo[2].desc}</p>
-                                    <p><strong>{LangString("components.Tablet.index.a557841d4164b0512e7d4feb1f5d0d88")}</strong><br />{LevelInfo[3].desc}</p>
+                                    <p className="mb16"><strong>{LangString("components.Tablet.index.95c9481ac3574dd45c3ce76630231115")}</strong><br />{LevelInfo[0].desc}</p> // 🈶 "1 Level"
+                                    <p className="mb16"><strong>{LangString("components.Tablet.index.7de4b71c6bba490623b2f0a2c94cee7a")}</strong><br />{LevelInfo[1].desc}</p> // 🈶 "2 Level"
+                                    <p className="mb16"><strong>{LangString("components.Tablet.index.1b061856b23d98311e55fa5f86c11d86")}</strong><br />{LevelInfo[2].desc}</p> // 🈶 "3 Level"
+                                    <p><strong>{LangString("components.Tablet.index.a557841d4164b0512e7d4feb1f5d0d88")}</strong><br />{LevelInfo[3].desc}</p> // 🈶 "4 Level"
                                 </div>
                             </button>
-                            <p className="font40 fontw300 mb16">{this.state.familyData.level} {LangString("components.Tablet.index.63b0df3b6bc7cc2c8dc8c88adb0b9feb")}</p>
+                            <p className="font40 fontw300 mb16">{this.state.familyData.level} {LangString("components.Tablet.index.63b0df3b6bc7cc2c8dc8c88adb0b9feb")}</p> // 🈶 "Level"
                             {  this.state.familyData.level < LevelInfo.length ?
-                            <p className="font16 fontw400 upper op4 ln-1-4">{LangString("components.Tablet.index.f383d802ae80b8f5c4f6f5036e9cef20")}<br />{LangString("components.Tablet.index.dadd69f15cc10ad90da60290ac2120a4")}</p> :
-                            <p className="font16 fontw400 upper op4 ln-1-4">{LangString("components.Tablet.index.8b1807ffe4727f9da3cf5c9cbdd5d226")}</p> }
+                            <p className="font16 fontw400 upper op4 ln-1-4">{LangString("components.Tablet.index.f383d802ae80b8f5c4f6f5036e9cef20")}<br />{LangString("components.Tablet.index.dadd69f15cc10ad90da60290ac2120a4")}</p> : // 🈶 "meet the requirements"
+                            <p className="font16 fontw400 upper op4 ln-1-4">{LangString("components.Tablet.index.8b1807ffe4727f9da3cf5c9cbdd5d226")}</p> } // 🈶 "your family is at the maximum level"
 
                         </div>
                         <div className="fam-stat-info-wrap mb50">
@@ -1983,27 +1983,27 @@ export class TabletClass extends Component<{
                                     <p className="font40 fontw300 mb8">{this.state.familyData.members.length} / {this.state.familyData.upgrades[ 1 ]?(this.state.familyData.upgrades[ 1 ]*FamilyUpgrade.find(fu => fu.id == 1).amount + FamilyUpgrade.find(fu => fu.id == 1).default) : FamilyUpgrade.find(fu => fu.id == 1).default}</p> :
                                     <p className="font40 fontw300 mb8">{this.state.familyData.members.length}</p>
                                 }
-                                <p className="font16 fontw400 upper op4">{LangString("components.Tablet.index.f2242b1c81ed6f2c86ed39cf0dc1eb08")}</p>
+                                <p className="font16 fontw400 upper op4">{LangString("components.Tablet.index.f2242b1c81ed6f2c86ed39cf0dc1eb08")}</p> // 🈶 "Participants"
                             </div>
                             <div className={`fam-stat${this.state.familyData.win >= LevelInfo[ this.state.familyData.level >= LevelInfo.length ? this.state.familyData.level-1 : this.state.familyData.level ].wins ? " succesfull" : ""}`}>
                                 {  this.state.familyData.level < LevelInfo.length ?
                                     <p className="font40 fontw300 mb8">{this.state.familyData.win} / {LevelInfo[ this.state.familyData.level >= LevelInfo.length ? this.state.familyData.level-1 : this.state.familyData.level ].wins}</p>:
                                     <p className="font40 fontw300 mb8">{this.state.familyData.win}</p>
                                 }
-                                <p className="font16 fontw400 upper op4">{LangString("components.Tablet.index.2915a792c14a2765f8c1ff07b50e9465")}</p>
+                                <p className="font16 fontw400 upper op4">{LangString("components.Tablet.index.2915a792c14a2765f8c1ff07b50e9465")}</p> // 🈶 "Victories over other families"
                             </div>
                             <div className={`fam-stat${this.state.familyData.scores >= LevelInfo[ this.state.familyData.level >= LevelInfo.length ? this.state.familyData.level-1 : this.state.familyData.level ].scores ? " succesfull" : ""}`}>
                             {  this.state.familyData.level < LevelInfo.length ?
                                 <p className="font40 fontw300 mb8">{systemUtil.numberFormat(this.state.familyData.scores)} / {systemUtil.numberFormat( LevelInfo[ this.state.familyData.level >= LevelInfo.length ? this.state.familyData.level-1 : this.state.familyData.level ].scores )}</p>:
                                 <p className="font40 fontw300 mb8">{systemUtil.numberFormat(this.state.familyData.scores)}</p>
                             }
-                                <p className="font16 fontw400 upper op4">{LangString("components.Tablet.index.d104ff5b474468162010dbcd6599f3ba")}</p>
+                                <p className="font16 fontw400 upper op4">{LangString("components.Tablet.index.d104ff5b474468162010dbcd6599f3ba")}</p> // 🈶 "Earned family points"
                             </div>
                         </div>
                         <div className="flex-line center">
                         <button className="easy-button center mb8" onClick={()=> {
                             CustomEvent.triggerServer("family:leaveFamily")
-                        }} >{LangString("components.Tablet.index.a915d1b2844530305eb866aac6c437d5")}</button>
+                        }} >{LangString("components.Tablet.index.a915d1b2844530305eb866aac6c437d5")}</button> // 🈶 "Leaving the family"
                         </div>
                         {  this.state.familyData.level < LevelInfo.length && this.familySubLeader(CEF.user.familyRank) ?
                         <>
@@ -2035,7 +2035,7 @@ export class TabletClass extends Component<{
                                                         this.setState({ familyData: familyData})
                                                     });
                                             }}>
-                                                <p>{LangString("components.Tablet.index.45f41cd7dfae734710e7706f177f4a70")}</p>
+                                                <p>{LangString("components.Tablet.index.45f41cd7dfae734710e7706f177f4a70")}</p> // 🈶 "Skip requirements"
                                             </button>
                                             <div className="coin-box">
                                                 <img src={svgs["coin"]} alt=""/>
@@ -2044,7 +2044,7 @@ export class TabletClass extends Component<{
                                         </div> : null}
 
                             <div className="tc">
-                            <p className="font16 fontw400 upper op4 ln-1-4">{LangString("components.Tablet.index.19ce99c0b77a72ba19b25317a2dd0309")}</p></div></>}
+                            <p className="font16 fontw400 upper op4 ln-1-4">{LangString("components.Tablet.index.19ce99c0b77a72ba19b25317a2dd0309")}</p></div></>} // 🈶 "Coins for increasing the family level will be deducted from your personal account"
 
                         </> : null }
                     </div>
@@ -2055,7 +2055,7 @@ export class TabletClass extends Component<{
                     <div className="garage-wrapper garage-family">
                         <div className="garage-wrap">
 
-                            {this.state.familyData.vehicles.map( (vehicle, vehicleIndex) => {
+                            {this.state.familyData.vehicles.map( (vehicle, vehicleIndex) => { // 🈶 "No number"
                                 if (!vehicle) return <></>;
                                 return <div className="garage-item" key={vehicleIndex}>
                                     <div className="img-wrap">
@@ -2096,14 +2096,14 @@ export class TabletClass extends Component<{
                                         </div>
                                         <div className="downline">
                                             <div className="bage-gps bage-white">
-                                                <p>{vehicle.number || LangString("components.Tablet.index.e5853b1191a39ff52cc17cc6f2a175f7")}</p>
+                                                <p>{vehicle.number || LangString("components.Tablet.index.e5853b1191a39ff52cc17cc6f2a175f7")}</p> // 🈶 "No number"
                                             </div>
                                             <div className="rightside">
                                                 {vehicle.x || vehicle.y ? <div className="bage-gps" onClick={e => {
                                                     e.preventDefault();
                                                     CEF.setGPS(vehicle.x, vehicle.y);
                                                 }}>
-                                                    <p>{LangString("components.Tablet.index.1813364e541cc7dd12ec76c58159bf3d")}</p>
+                                                    <p>{LangString("components.Tablet.index.1813364e541cc7dd12ec76c58159bf3d")}</p> // 🈶 "GPS tag"
                                                 </div> : <div className="bage-gps" onClick={e => {
                                                     e.preventDefault();
                                                         let p: { x: number, y: number, z: number, h: number } = null;
@@ -2115,7 +2115,7 @@ export class TabletClass extends Component<{
                                                         })
                                                         CEF.setGPS(p.x, p.y);
                                                 }}>
-                                                        <p>{LangString("components.Tablet.index.cd98b847a2f4019de60ae879b20dd7d3")}</p>
+                                                        <p>{LangString("components.Tablet.index.cd98b847a2f4019de60ae879b20dd7d3")}</p> // 🈶 "GPS tag"
                                                     </div>}
 
 
@@ -2150,19 +2150,19 @@ export class TabletClass extends Component<{
                             <>
                                 <img src={famosob} className="mb32" alt=""/>
                                 <p className="font32 fontw600 mb8">{this.state.familyData.house.name}</p>
-                                <p className="font16 op4 fontw400 mb50">{(this.state.familyData.house.forTp?LangString("components.Tablet.index.48fcc157611494fd58e777901d163273"):LangString("components.Tablet.index.d6d508595eb06acb8b0a9efd1647f568"))+this.state.familyData.house.id}</p>
+                                <p className="font16 op4 fontw400 mb50">{(this.state.familyData.house.forTp?LangString("components.Tablet.index.48fcc157611494fd58e777901d163273"):LangString("components.Tablet.index.d6d508595eb06acb8b0a9efd1647f568"))+this.state.familyData.house.id}</p> // 🈶 "Flat number: "
                                 <div className="flex-line">
                                     <button className="easy-button"
                                             onClick={()=>{
                                                 CEF.setGPS( this.state.familyData.house.pos.x, this.state.familyData.house.pos.y, this.state.familyData.house.pos.z );
-                                            }}>{LangString("components.Tablet.index.fab4d3ef16408e3065d0e1c37c3884ee")}</button>
+                                            }}>{LangString("components.Tablet.index.fab4d3ef16408e3065d0e1c37c3884ee")}</button> // 🈶 "GPS tag"
                                     {/*<button className="easy-button"*/}
                                     {/*        onClick={()=>{*/}
                                     {/*            CustomEvent.triggerServer('family:sellhouse');*/}
                                     {/*        }}>Продать за ${systemUtil.numberFormat( this.state.familyData.house.price)}</button>*/}
                                 </div>
                             </> :
-                            <p className="font32 fontw600 mb8">{LangString("components.Tablet.index.8031ca9843732e9269e41a83a2ebaf47")}</p>
+                            <p className="font32 fontw600 mb8">{LangString("components.Tablet.index.8031ca9843732e9269e41a83a2ebaf47")}</p> // 🈶 "There is no family home"
                             }
                         </div>
                     </div>
@@ -2177,16 +2177,16 @@ export class TabletClass extends Component<{
                                     <div className="coin-box mb8">
                                         <p>${systemUtil.numberFormat(this.state.familyData.money)}</p>
                                     </div>
-                                    <p className="font16 op4">{LangString("components.Tablet.index.78b83a98a89c63eb4171e9d815a42519")}</p>
+                                    <p className="font16 op4">{LangString("components.Tablet.index.78b83a98a89c63eb4171e9d815a42519")}</p> // 🈶 "Family Bank"
                                 </div>
                                 <div>
                                     <div className="coin-box mb8"><img src={svgs["coin"]} alt=""/>
                                         <p>{systemUtil.numberFormat(this.state.familyData.donate)}</p>
                                     </div>
-                                    <p className="font16 op4">{LangString("components.Tablet.index.c79cdbcfded653a22be829cc341482b2")}</p>
+                                    <p className="font16 op4">{LangString("components.Tablet.index.c79cdbcfded653a22be829cc341482b2")}</p> // 🈶 "Coin balance"
                                 </div>
                             </div>
-                            {FamilyUpgrade.map( (data) => {
+                            {FamilyUpgrade.map( (data) => { // 🈶 "It is necessary to"
                                 return <>
                                     <div className={`fam-improvement-item${(this.state.familyData.upgrades[ data.id ] || 0)*data.amount + data.default >= data.max + data.default ? " success":""}`}>
                                     {/*<div className={`fam-improvement-item${ (this.state.familyData.upgrades[ data.id ] ? (this.state.familyData.upgrades[ data.id ]*data.amount + data.default) : data.default >= data.max + data.default) ? ' success':''}`}>*/}
@@ -2202,7 +2202,7 @@ export class TabletClass extends Component<{
                                         {this.state.familyData.upgrades[ data.id ]*data.amount + data.default >= data.max + data.default ? null :
                                         <div>
                                             {!this.state.familyData.house ?
-                                            <p className="font18 fontw400 tr ln-1--4">{LangString("components.Tablet.index.d244df3e99e840229e35bfdd457404d3")}<br />{LangString("components.Tablet.index.30d1e817f1210e116993415272de3b8b")}</p> :
+                                            <p className="font18 fontw400 tr ln-1--4">{LangString("components.Tablet.index.d244df3e99e840229e35bfdd457404d3")}<br />{LangString("components.Tablet.index.30d1e817f1210e116993415272de3b8b")}</p> : // 🈶 "It is necessary to"
                                             <>
                                                 <div className="flex-line right mb8">
                                                     <div className="coin-box mr16">
@@ -2213,7 +2213,7 @@ export class TabletClass extends Component<{
                                                             onClick={()=>{
                                                                 CustomEvent.triggerServer("family:upgrade", data.id, 0);
                                                                 CEF.gui.setGui(null)
-                                                            }}>{LangString("components.Tablet.index.6f35afa1238b2b5edb8e2a62085e6fc3")}</button>
+                                                            }}>{LangString("components.Tablet.index.6f35afa1238b2b5edb8e2a62085e6fc3")}</button> // 🈶 "Buy"
                                                 </div>
                                                 {data.id === 4 ? null :
                                                 <div className="flex-line right">
@@ -2224,7 +2224,7 @@ export class TabletClass extends Component<{
                                                             onClick={()=>{
                                                                 CustomEvent.triggerServer("family:upgrade", data.id, 1)
                                                                 CEF.gui.setGui(null)
-                                                            }}>{LangString("components.Tablet.index.b4709b9a027c940d2bcc5794f19320f1")}</button>
+                                                            }}>{LangString("components.Tablet.index.b4709b9a027c940d2bcc5794f19320f1")}</button> // 🈶 "Buy"
                                                 </div> }
                                             </>}
                                         </div>
@@ -2246,10 +2246,10 @@ export class TabletClass extends Component<{
                                     <div className="coin-box mb8">
                                         <p>${systemUtil.numberFormat(this.state.familyData.money)}</p>
                                     </div>
-                                    <p className="font16 op4">{LangString("components.Tablet.index.46f21905c6492b779f3c47ed4d3c67c6")}</p>
+                                    <p className="font16 op4">{LangString("components.Tablet.index.46f21905c6492b779f3c47ed4d3c67c6")}</p> // 🈶 "Money balance"
                                 </div>
                                 <div className="flex-line right">
-                                    <input className="easy-input mr8" type="number" placeholder={LangString("components.Tablet.index.43a4d9bf9b4555a16fdbe67bebafb145")} maxLength={8}
+                                    <input className="easy-input mr8" type="number" placeholder={LangString("components.Tablet.index.43a4d9bf9b4555a16fdbe67bebafb145")} maxLength={8} // 🈶 "Amount"
                                            value={this.state.familyInputPayMoney ? this.state.familyInputPayMoney : ""}
                                            onChange={(e) => {
                                                if( e.target.valueAsNumber < 0 || e.target.valueAsNumber >= 99999999 ) return;
@@ -2259,7 +2259,7 @@ export class TabletClass extends Component<{
                                         this.setState({familyInputPayMoney: 0})
                                         CustomEvent.triggerServer("family:addDonateByPlayer", this.state.familyInputPayMoney, 1)
                                         CEF.gui.setGui(null)
-                                    }}>{LangString("components.Tablet.index.a6fdab49f7cb77002850bd31c7a18922")}</button>
+                                    }}>{LangString("components.Tablet.index.a6fdab49f7cb77002850bd31c7a18922")}</button> // 🈶 "Top up"
                                 </div>
                             </div>
 
@@ -2268,10 +2268,10 @@ export class TabletClass extends Component<{
                                     <div className="coin-box mb8"><img src={svgs["coin"]} alt=""/>
                                         <p>{systemUtil.numberFormat(this.state.familyData.donate)}</p>
                                     </div>
-                                    <p className="font16 op4">{LangString("components.Tablet.index.42434cab9638ae6200221d5d99cd74d5")}</p>
+                                    <p className="font16 op4">{LangString("components.Tablet.index.42434cab9638ae6200221d5d99cd74d5")}</p> // 🈶 "Coin balance"
                                 </div>
                                 <div className="flex-line right">
-                                    <input className="easy-input mr8" type="number" placeholder={LangString("components.Tablet.index.97b0bd7f1900b598401b9551289e78cf")} maxLength={5}
+                                    <input className="easy-input mr8" type="number" placeholder={LangString("components.Tablet.index.97b0bd7f1900b598401b9551289e78cf")} maxLength={5} // 🈶 "Amount"
                                             value={this.state.familyInputPay ? this.state.familyInputPay : ""}
                                             onChange={(e) => {
                                                 if( e.target.valueAsNumber < 0 || e.target.valueAsNumber >= 999999 ) return;
@@ -2289,7 +2289,7 @@ export class TabletClass extends Component<{
                                             //     this.setState({familyInputPay: 0, familyData: fd})
                                             // }
                                         // })
-                                    }}>{LangString("components.Tablet.index.ae468c2b1a77bf5007130b52848cc3dc")}</button>
+                                    }}>{LangString("components.Tablet.index.ae468c2b1a77bf5007130b52848cc3dc")}</button> // 🈶 "Refill"
                                 </div>
                             </div>
                         </div>
@@ -2317,7 +2317,7 @@ export class TabletClass extends Component<{
                             <div className="fam-bank">
                                 <div>
                                     <div className="coin-box font32 mb8">
-                                        <p>{LangString("components.Tablet.index.2a83f952019b512a85ee90d3ec4131f9")}</p>
+                                        <p>{LangString("components.Tablet.index.2a83f952019b512a85ee90d3ec4131f9")}</p> // 🈶 "Biography"
                                     </div>
                                 </div>
                                 {/*<div>*/}
@@ -2336,7 +2336,7 @@ export class TabletClass extends Component<{
                                    }}/>
                             <button className="easy-button mt8" onClick={e => {
                                 CustomEvent.triggerServer("family:saveBio", system.filterInput(this.state.familyData.bio))
-                            }}>{LangString("components.Tablet.index.eeeae64ded921dcbd5e16d1c556baf9d")}</button>
+                            }}>{LangString("components.Tablet.index.eeeae64ded921dcbd5e16d1c556baf9d")}</button> // 🈶 "Save"
                     </div>
                </div>
             }
@@ -2349,10 +2349,10 @@ export class TabletClass extends Component<{
     getFreeFamilyCar = () => {
         let free_cars = [];
         for (let i = this.state.familyData.vehicles.length; i < ( ( this.state.familyData.upgrades[ 2 ] ? this.state.familyData.upgrades[2] : 0 )* FamilyUpgrade.find(fu => fu.id == 2).amount) + FamilyUpgrade.find(fu => fu.id == 2).default; i++) {
-            free_cars.push(
+            free_cars.push( // 🈶 "Free space"
             <div className="garage-item empty" key={i}>
                 <div className="img-wrap">
-                    <p>{LangString("components.Tablet.index.b41f1ebd55aa697495759398783d495e")} {this.state.familyData.house?"":<><br />{LangString("components.Tablet.index.af8e619f2fc8be49e518407aa235db7f")}</>}</p>
+                    <p>{LangString("components.Tablet.index.b41f1ebd55aa697495759398783d495e")} {this.state.familyData.house?"":<><br />{LangString("components.Tablet.index.af8e619f2fc8be49e518407aa235db7f")}</>}</p> // 🈶 "Free space"
                 </div>
                 <div className="info-wrap">
                     <div className="topline">
@@ -2392,7 +2392,7 @@ export class TabletClass extends Component<{
                                         <path fillRule="evenodd" clipRule="evenodd" d="M9.41424 12L16.7071 19.2929L15.2929 20.7071L6.58582 12L15.2929 3.29291L16.7071 4.70712L9.41424 12Z" fill="white" />
                                     </svg>
                                 </span>
-                                <p>{LangString("components.Tablet.index.7c887da7ca8e0dab99d3161b540e6c11")}</p>
+                                <p>{LangString("components.Tablet.index.7c887da7ca8e0dab99d3161b540e6c11")}</p> // 🈶 "Back"
                             </button>
 
                             <div className="title-wrap">
@@ -2408,7 +2408,7 @@ export class TabletClass extends Component<{
                                             <path d="M24.2717 30.9949C24.5926 31.1285 24.926 31.2474 25.2693 31.3531L25.2761 38.726H36.4807L36.5681 31.0236C37.1241 30.7321 37.6408 30.3893 38.0909 29.9784C39.4553 28.8561 40.4712 27.615 41.0468 26.4987C42.2407 23.8045 43.7709 20.7577 41.3109 19.0265C38.7314 17.2102 33.7673 17.2018 30.8067 18.0443C30.4543 18.145 30.1684 18.3034 29.9413 18.5003C28.3079 19.2706 28.6744 21.5162 30.2891 21.8057C31.3692 21.9993 32.1964 21.8783 34.177 21.9508C34.1838 21.9511 36.5909 21.7329 36.5986 21.7335C35.9016 22.2864 33.2237 23.3272 32.1964 24.4862C31.9258 24.7914 31.3587 25.3226 31.0335 25.6316C29.8404 23.7342 27.1049 22.2741 25.1738 21.6671C24.0166 21.3039 21.9453 20.5487 21.2477 21.7873C19.3994 25.5365 21.0816 28.6067 24.2717 30.9949Z" fill="white"></path>
                                         </svg>
                                     </div>
-                                    <p className="tablet-title-main">{LangString("components.Tablet.index.e5aae468ac72b6594bccf24bc5771305")}</p>
+                                    <p className="tablet-title-main">{LangString("components.Tablet.index.e5aae468ac72b6594bccf24bc5771305")}</p> // 🈶 "Faction"
                                 </div>
                                 <p className="op40"></p>
                             </div>
@@ -2426,7 +2426,7 @@ export class TabletClass extends Component<{
                                                 </svg>
                                             </span>
                                         </span>
-                                        <p>{LangString("components.Tablet.index.de429355fd57481412990db8b38cbef2")}</p>
+                                        <p>{LangString("components.Tablet.index.de429355fd57481412990db8b38cbef2")}</p> // 🈶 "List of participants"
                                     </button>
                                 </li>
                                 <li className={this.state.fractionPage === 1 ? "active" : ""} onClick={e => { e.preventDefault(); this.setState({ fractionPage: 1 }) }}>
@@ -2438,7 +2438,7 @@ export class TabletClass extends Component<{
                                                 </svg>
                                             </span>
                                         </span>
-                                        <p>{LangString("components.Tablet.index.849a55bb5491ae4d4627fe21047ed806")}</p>
+                                        <p>{LangString("components.Tablet.index.849a55bb5491ae4d4627fe21047ed806")}</p> // 🈶 "Chat"
                                     </button>
                                 </li>
                                 {fractionCfg.getFraction(this.state.fractionData.id).gos && CEF.user.rank >= 7 ? <li className={this.state.fractionPage === 3 ? "active" : ""} onClick={e => { e.preventDefault(); this.setState({ fractionPage: 3 }) }}>
@@ -2450,7 +2450,7 @@ export class TabletClass extends Component<{
                                                 </svg>
                                             </span>
                                         </span>
-                                        <p>{LangString("components.Tablet.index.fa08c6447576771464e033162850d88e")}</p>
+                                        <p>{LangString("components.Tablet.index.fa08c6447576771464e033162850d88e")}</p> // 🈶 "Government chats"
                                     </button>
                                 </li> : <></>}
                                 {fractionCfg.getFraction(this.state.fractionData.id).gos ? <li className={this.state.fractionPage === 2 ? "active" : ""} onClick={e => { e.preventDefault(); this.setState({ fractionPage: 2 }) }}>
@@ -2464,7 +2464,7 @@ export class TabletClass extends Component<{
                                                 </svg>
                                             </span>
                                         </span>
-                                        <p>{LangString("components.Tablet.index.c980d04aca586d3825f7c837a1a6490b")}</p>
+                                        <p>{LangString("components.Tablet.index.c980d04aca586d3825f7c837a1a6490b")}</p> // 🈶 "GPS tag"
                                     </button>
                                 </li> : <></>}
 
@@ -2479,7 +2479,7 @@ export class TabletClass extends Component<{
                                                 </svg>
                                             </span>
                                         </span>
-                                        <p>{LangString("components.Tablet.index.0752ccdfcf0fe4eaa441f73cf6cd427f")}</p>
+                                        <p>{LangString("components.Tablet.index.0752ccdfcf0fe4eaa441f73cf6cd427f")}</p> // 🈶 "Government functions"
                                     </button>
                                 </li> : <></>}
                                 {this.state.fractionData?.mafiabiz
@@ -2493,7 +2493,7 @@ export class TabletClass extends Component<{
                                                 </svg>
                                             </span>
                                         </span>
-                                            <p>{LangString("components.Tablet.index.cf7fe9bd4fb94ed9205c08d7231ce5d9")}</p>
+                                            <p>{LangString("components.Tablet.index.cf7fe9bd4fb94ed9205c08d7231ce5d9")}</p> // 🈶 "Businesses under control"
                                         </button>
                                     </li>
                                     : null
@@ -2519,12 +2519,12 @@ export class TabletClass extends Component<{
                                 <div className="member-list-wrap">
                                     <div className="online-size mb24">
                                         <p className="font40 fontw300 mr12">{this.state.fractionData.members.filter(q => !q.lastSeen).length} <span className="op4">/ {this.state.fractionData.members.length}</span></p>
-                                        <p className="op4 font16">{LangString("compon{LangString("components.Tablet.index.e060c086b81d214d81b653c81d1b3c73")}ts.Tablet.index.ba2cdadde96b9457e2317a1d5cd90454")}<br/>{LangString("components.Tablet.index.e060c086b81d214d81b653c81d1b3c73")}</p>
+                                        <p className="op4 font16">{LangString("compon{LangString("components.Tablet.index.e060c086b81d214d81b653c81d1b3c73")}ts.Tablet.index.ba2cdadde96b9457e2317a1d5cd90454")}<br/>{LangString("components.Tablet.index.e060c086b81d214d81b653c81d1b3c73")}</p> // 🈶 "en"
                                     </div>
 
                                     <div className="tablet-search-wrap-block">
                                         <div className="tablet-search-wrap" style={{marginLeft: 0}}>
-                                            <input type="text" placeholder={LangString("components.Tablet.index.347d62bb8481298fc02f084844a7acd1")} value={this.state.fractionSearch} onChange={e => {
+                                            <input type="text" placeholder={LangString("components.Tablet.index.347d62bb8481298fc02f084844a7acd1")} value={this.state.fractionSearch} onChange={e => { // 🈶 "Search"
                                                 e.preventDefault();
                                                 this.setState({ fractionSearch: e.currentTarget.value ? e.currentTarget.value.toLowerCase() : "" })
                                             }} />
@@ -2535,7 +2535,7 @@ export class TabletClass extends Component<{
                                             </button>
                                         </div>
                                         <div className="tablet-search-wrap">
-                                            <input type="text" placeholder={LangString("components.Tablet.index.32a63cef678fd991a23133500247d7b7")} className="tag-input" maxLength={12} value={typeof this.state.fractionTag === "string" ? this.state.fractionTag : (this.getFractionMember(CEF.id) ? (this.getFractionMember(CEF.id).tag || "") : "")} onChange={e => {
+                                            <input type="text" placeholder={LangString("components.Tablet.index.32a63cef678fd991a23133500247d7b7")} className="tag-input" maxLength={12} value={typeof this.state.fractionTag === "string" ? this.state.fractionTag : (this.getFractionMember(CEF.id) ? (this.getFractionMember(CEF.id).tag || "") : "")} onChange={e => { // 🈶 "Enter tag"
                                                 e.preventDefault();
                                                 this.setState({ fractionTag: e.currentTarget.value || "" })
                                             }} />
@@ -2626,7 +2626,7 @@ export class TabletClass extends Component<{
                                             </span>
                                         </button>
                                         <div className="text-wrap">
-                                            <p>{LangString("components.Tablet.index.23ff46899060707096d0b2b8b79919cd")} <span>{this.getFractionMember(this.state.fractionKickId).name} {LangString("components.Tablet.index.53ce1738dd5780bdd6da86da3c6e980a")}</span></p>
+                                            <p>{LangString("components.Tablet.index.23ff46899060707096d0b2b8b79919cd")} <span>{this.getFractionMember(this.state.fractionKickId).name} {LangString("components.Tablet.index.53ce1738dd5780bdd6da86da3c6e980a")}</span></p> // 🈶 "Are you sure you want to kick the person"
                                         </div>
                                         <div className="button-wrap">
                                             <button className="btn-primary" onClick={e => {
@@ -2634,13 +2634,13 @@ export class TabletClass extends Component<{
                                                 CustomEvent.triggerServer("faction:kick", this.state.fractionKickId)
                                                 this.setState({ fractionKickId: null })
                                             }}>
-                                                <p>{LangString("components.Tablet.index.47afed5025a811f671eebb56e07e1ab2")}</p>
+                                                <p>{LangString("components.Tablet.index.47afed5025a811f671eebb56e07e1ab2")}</p> // 🈶 "delete"
                                             </button>
                                             <button className="btn-primary gray" onClick={e => {
                                                 e.preventDefault();
                                                 this.setState({ fractionKickId: null })
                                             }}>
-                                                <p>{LangString("components.Tablet.index.f7fd3a984d81ce220778960cd09557bb")}</p>
+                                                <p>{LangString("components.Tablet.index.f7fd3a984d81ce220778960cd09557bb")}</p> // 🈶 "Cancel"
                                             </button>
                                         </div>
                                     </div>
@@ -2660,9 +2660,9 @@ export class TabletClass extends Component<{
                                             }} />
                                             <label htmlFor="switch"></label>
                                         </div>
-                                        <p className="title">{LangString("components.Tablet.index.6522d714008e3f92e9b39c5b093fff05")}</p>
+                                        <p className="title">{LangString("components.Tablet.index.6522d714008e3f92e9b39c5b093fff05")}</p> // 🈶 "GPS"
                                     </div>
-                                    <p className="descr">{LangString("components.Tablet.index.4f6346f2ccd45caa796bc8445b251250")}</p>
+                                    <p className="descr">{LangString("components.Tablet.index.4f6346f2ccd45caa796bc8445b251250")}</p> // 🈶 "Shows your movement to other faction members"
                                 </div>
                                 <div className="beacon-wrap">
                                     {this.state.fractionData.members.filter(q => q.tracker && CEF.id !== q.id).map((member, id) => {
@@ -2710,7 +2710,7 @@ export class TabletClass extends Component<{
                                         <path fillRule="evenodd" clipRule="evenodd" d="M9.41424 12L16.7071 19.2929L15.2929 20.7071L6.58582 12L15.2929 3.29291L16.7071 4.70712L9.41424 12Z" fill="white" />
                                     </svg>
                                 </span>
-                                <p>{LangString("components.Tablet.index.e3d8587d7dd8e4a2c35f21eb1e3ea673")}</p>
+                                <p>{LangString("components.Tablet.index.e3d8587d7dd8e4a2c35f21eb1e3ea673")}</p> // 🈶 "Back"
                             </button>
 
                             <div className="title-wrap">
@@ -2723,15 +2723,15 @@ export class TabletClass extends Component<{
                         <ul className="extra-info-tablet-wrap">
                             <li className="extra-info-tablet-item">
                                 <p className="big">${systemUtil.numberFormat(this.state.bussinessData.cost)}</p>
-                                <p className="descr">{LangString("components.Tablet.index.2f9d55b521d4e9559fca67c30b423319")}</p>
+                                <p className="descr">{LangString("components.Tablet.index.2f9d55b521d4e9559fca67c30b423319")}</p> // 🈶 "Cost"
                             </li>
                             <li className="extra-info-tablet-item">
                                 <p className="big">${systemUtil.numberFormat(this.state.bussinessData.money)}</p>
-                                <p className="descr">{LangString("components.Tablet.index.79379d41180e2cb65f1e720f4eaec915")}</p>
+                                <p className="descr">{LangString("components.Tablet.index.79379d41180e2cb65f1e720f4eaec915")}</p> // 🈶 "Balance"
                             </li>
                             <li className="extra-info-tablet-item">
                                 <p className="big">${systemUtil.numberFormat(this.state.bussinessData.tax)}</p>
-                                <p className="descr">{LangString("components.Tablet.index.916324054c73991aaaac9730073e25d2")}</p>
+                                <p className="descr">{LangString("components.Tablet.index.916324054c73991aaaac9730073e25d2")}</p> // 🈶 "Paid taxes"
                             </li>
                         </ul>
 
@@ -2739,7 +2739,7 @@ export class TabletClass extends Component<{
 
                     <div className="operations-wrapper">
                         <div className="tabs-submittedads-wrapper">
-                            <p className="tablet-title-main">{LangString("components.Tablet.index.b30d2e3ea67ea3c6065ad0b20ebc04b1")}</p>
+                            <p className="tablet-title-main">{LangString("components.Tablet.index.b30d2e3ea67ea3c6065ad0b20ebc04b1")}</p> // 🈶 "Transaction list"
                             <div className="operations-table-wrap">
                                 <table className="operations-table">
                                     <thead>
@@ -2791,7 +2791,7 @@ export class TabletClass extends Component<{
                                         <path fillRule="evenodd" clipRule="evenodd" d="M9.41424 12L16.7071 19.2929L15.2929 20.7071L6.58582 12L15.2929 3.29291L16.7071 4.70712L9.41424 12Z" fill="white" />
                                     </svg>
                                 </span>
-                                <p>{LangString("components.Tablet.index.fc0ce9857e75ffd806521fb4b7fc1924")}</p>
+                                <p>{LangString("components.Tablet.index.fc0ce9857e75ffd806521fb4b7fc1924")}</p> // 🈶 "Back"
                             </button>
 
                             <div className="title-wrap">
@@ -2803,7 +2803,7 @@ export class TabletClass extends Component<{
                                             </g></svg>
 
                                     </div>
-                                    <p className="tablet-title-main">{LangString("components.Tablet.index.48db40a530607c7eadee6533508423f7")}</p>
+                                    <p className="tablet-title-main">{LangString("components.Tablet.index.48db40a530607c7eadee6533508423f7")}</p> // 🈶 "Weazel News"
                                 </div>
                                 <p className="op40"></p>
                             </div>
@@ -2821,12 +2821,12 @@ export class TabletClass extends Component<{
                                                 </svg>
                                             </span>
                                         </span>
-                                        <p>{LangString("components.Tablet.index.344a49d1cd54a5844988ba8504285e6b")}</p>
+                                        <p>{LangString("components.Tablet.index.344a49d1cd54a5844988ba8504285e6b")}</p> // 🈶 "Submitted ads"
                                     </button>
                                 </li>
                                 <li className={this.state.lifeinvaderPage == 1 ? "active" : ""} onClick={e => {
                                     e.preventDefault();
-                                    if (!this.state.myNumbers || this.state.myNumbers.length == 0) return CEF.alert.setAlert("error", LangString("components.Tablet.index.b19c8b86248c63b0b33b4eb99b635576"))
+                                    if (!this.state.myNumbers || this.state.myNumbers.length == 0) return CEF.alert.setAlert("error", LangString("components.Tablet.index.b19c8b86248c63b0b33b4eb99b635576")) // 🈶 "To place an ad, you must have a phone with a configured SIM card"
                                     this.setState({ lifeinvaderPage: 1 })
                                 }}>
                                     <button className="btn-tablet red">
@@ -2837,7 +2837,7 @@ export class TabletClass extends Component<{
                                                 </svg>
                                             </span>
                                         </span>
-                                        <p>{LangString("components.Tablet.index.9d63833e1e7f26902e05c64d30319ca9")}</p>
+                                        <p>{LangString("components.Tablet.index.9d63833e1e7f26902e05c64d30319ca9")}</p> // 🈶 "Place an ad"
                                     </button>
                                 </li>
                                 {this.state.lifeInvaderModerate && CEF.user.fraction === 5  ? <li className={this.state.lifeinvaderPage == 2 ? "active" : ""} onClick={e => { e.preventDefault(); this.setState({ lifeinvaderPage: 2 , lifeInvaderSelect:-1}) }}>
@@ -2849,7 +2849,7 @@ export class TabletClass extends Component<{
                                                 </svg>
                                             </span>
                                         </span>
-                                        <p>{LangString("components.Tablet.index.75fb7cf44a7a0f41008fe58374fa6b68")}</p>
+                                        <p>{LangString("components.Tablet.index.75fb7cf44a7a0f41008fe58374fa6b68")}</p> // 🈶 "Moderation list"
                                     </button>
                                 </li> : <></>}
                                 <li className={this.state.lifeinvaderPage == 3 ? "active" : ""} onClick={e => { e.preventDefault(); this.setState({ lifeinvaderPage: 3 , lifeInvaderSelect:-1}) }}>
@@ -2861,7 +2861,7 @@ export class TabletClass extends Component<{
                                                 </svg>
                                             </span>
                                         </span>
-                                        <p>{LangString("components.Tablet.index.d2b4339f805aef6191e73f225d34080c")}</p>
+                                        <p>{LangString("components.Tablet.index.d2b4339f805aef6191e73f225d34080c")}</p> // 🈶 "My ads"
                                     </button>
                                 </li>
                             </ul>
@@ -2878,7 +2878,7 @@ export class TabletClass extends Component<{
                                                 e.preventDefault();
                                                 this.setState({ lifeinvaderCategory: null });
                                             }}>
-                                                <p>{LangString("components.Tablet.index.b692a6a3816cfbcefd5494cb5881bd9c")}</p>
+                                                <p>{LangString("components.Tablet.index.b692a6a3816cfbcefd5494cb5881bd9c")}</p> // 🈶 "All"
                                             </li>
                                             {NEWS_CATEGORY.map((data, i) => {
                                                 return <li key={`news_cat_${i}`} className={this.state.lifeinvaderCategory === data[0] ? "active" : ""} onClick={e => {
@@ -2911,10 +2911,10 @@ export class TabletClass extends Component<{
                         {this.state.lifeinvaderPage == 1 ? <div className="tabs-tablet-content-item active">
                             <div className="tablet-form-wrapper">
                                 <form className="tablet-form-wrap">
-                                    <p className="tablet-title-main">{LangString("components.Tablet.index.9e84615138ce35028556df819a1cf439")}</p>
+                                    <p className="tablet-title-main">{LangString("components.Tablet.index.9e84615138ce35028556df819a1cf439")}</p> // 🈶 "Place an ad"
                                     <div className="input-wrapper">
                                         <div className="input-wrap select-wrapper">
-                                            <label htmlFor="categoryads">{LangString("components.Tablet.index.5ac8dc3ee69b2bae27727c29a376b676")}</label>
+                                            <label htmlFor="categoryads">{LangString("components.Tablet.index.5ac8dc3ee69b2bae27727c29a376b676")}</label> // 🈶 "Select the category of the ad"
                                             <Select onChange={e => {
                                                 this.setState({ lifeInvaderCat: (e as any).value })
                                             }} isSearchable={false} classNamePrefix={"ads_select"} value={{ value: NEWS_CATEGORY.find(q => q[0] === this.state.lifeInvaderCat)[0], label: NEWS_CATEGORY.find(q => q[0] === this.state.lifeInvaderCat)[1] }} options={NEWS_CATEGORY.filter(q => (CEF.user.fraction && CEF.user.fractionCfg.gos && CEF.user.rank >= 7) || q[0] != "news").map((q) => {
@@ -2922,13 +2922,13 @@ export class TabletClass extends Component<{
                                             })} />
                                         </div>
                                         <div className="input-wrap">
-                                            <label htmlFor="descrads">{LangString("components.Tablet.index.e9853bdfe2cb355428760c765bda534f")}</label>
+                                            <label htmlFor="descrads">{LangString("components.Tablet.index.e9853bdfe2cb355428760c765bda534f")}</label> // 🈶 "Ad description"
                                             <textarea value={this.state.lifeInvaderText || ""} onChange={e => {
                                                 this.setState({ lifeInvaderText: e.currentTarget.value })
                                             }} id="descrads" cols={30} rows={3}></textarea>
                                         </div>
                                         <div className="input-wrap select-wrapper">
-                                            <label htmlFor="categoryads">{LangString("components.Tablet.index.0e1f99505f29162d9d8514265c02070b")}</label>
+                                            <label htmlFor="categoryads">{LangString("components.Tablet.index.0e1f99505f29162d9d8514265c02070b")}</label> // 🈶 "Select a phone number"
                                             <Select onChange={e => {
                                                 this.setState({ lifeInvaderNumber: parseInt((e as any).value) })
                                             }} isSearchable={false} classNamePrefix={"ads_select"} value={{ value: this.state.lifeInvaderNumber.toString(), label: this.state.lifeInvaderNumber.toString() }} options={this.state.myNumbers.map((q) => {
@@ -2941,20 +2941,20 @@ export class TabletClass extends Component<{
                                         if (!this.state.lifeInvaderCat) return;
                                         if (!this.state.lifeInvaderText) return;
                                         if (!this.state.lifeInvaderNumber) return;
-                                        CustomEvent.callServer("news:new", this.state.lifeInvaderCat, this.state.lifeInvaderText, this.state.lifeInvaderNumber).then((status: string) => {
+                                        CustomEvent.callServer("news:new", this.state.lifeInvaderCat, this.state.lifeInvaderText, this.state.lifeInvaderNumber).then((status: string) => { // 🈶 "The ad has been successfully sent for moderation"
                                             if (!status) {
                                                 this.setState({ lifeInvaderCat: NEWS_CATEGORY[0][0], lifeInvaderText: "", lifeInvaderNumber: this.state.myNumbers.length > 0 ? this.state.myNumbers[0] : null })
-                                                CEF.alert.setAlert("success", LangString("components.Tablet.index.e36b908efcf78a2c17ed904eb3b40d3a"));
+                                                CEF.alert.setAlert("success", LangString("components.Tablet.index.e36b908efcf78a2c17ed904eb3b40d3a")); // 🈶 "The ad has been successfully sent for moderation"
                                             } else {
                                                 CEF.alert.setAlert("error", status);
                                             }
                                         })
                                     }}>
-                                        <p>{LangString("components.Tablet.index.4ff3a7f08cd3418bf6af9bf6abb759d8")}</p>
+                                        <p>{LangString("components.Tablet.index.4ff3a7f08cd3418bf6af9bf6abb759d8")}</p> // 🈶 "Place an ad"
                                     </button>
                                     {this.state.lifeInvaderCat !== "news" ? <div className="price">
                                         <p>${systemUtil.numberFormat(NEWS_POST_COST)}</p>
-                                        <p className="descr">{LangString("components.Tablet.index.c8e796a5aa1e5229416a1a5b9a8d6edf")}</p>
+                                        <p className="descr">{LangString("components.Tablet.index.c8e796a5aa1e5229416a1a5b9a8d6edf")}</p> // 🈶 "Cost"
                                     </div> : <></>}
 
                                 </form>
@@ -2962,7 +2962,7 @@ export class TabletClass extends Component<{
                         </div> : <></>}
                         {this.state.lifeinvaderPage == 2 ? <div className="tabs-tablet-content-item active">
                             <ul className="submittedads-wrap moderation-list">
-                                {[...this.state.lifeInvaderModerate].reverse().map((item, i) => {
+                                {[...this.state.lifeInvaderModerate].reverse().map((item, i) => { // 🈶 "Accept"
                                     return <li key={`lf_${item.id}_${i}`}>
                                         <p className="text">{item.text}</p>
                                         <div className="downline">
@@ -2981,7 +2981,7 @@ export class TabletClass extends Component<{
                                                                 <path fillRule="evenodd" clipRule="evenodd" d="M6.74694 1.5C7.31115 1.02223 8.12935 0.75 9 0.75C9.87065 0.75 10.6888 1.02223 11.2531 1.5H12C12.8284 1.5 13.5 2.17157 13.5 3H14.25C15.0784 3 15.75 3.67157 15.75 4.5V15.75C15.75 16.5784 15.0784 17.25 14.25 17.25H3.75C2.92157 17.25 2.25 16.5784 2.25 15.75V4.5C2.25 3.67157 2.92157 3 3.75 3H4.5C4.5 2.17157 5.17157 1.5 6 1.5H6.74694ZM12 5.25C12.5552 5.25 13.04 4.94835 13.2993 4.5H14.25V15.75H3.75V4.5H4.70067C4.96003 4.94835 5.44479 5.25 6 5.25H12ZM11.4697 7.71968L8.24998 10.9394L6.53031 9.21968L5.46965 10.2803L8.24998 13.0607L12.5303 8.78034L11.4697 7.71968ZM7.39321 3L7.61749 2.74153C7.86389 2.45756 8.39206 2.25 9 2.25C9.60794 2.25 10.1361 2.45756 10.3825 2.74153L10.6068 3H12V3.75H6V3H7.05101H7.39321Z" fill="white"></path>
                                                             </svg>
                                                         </div>
-                                                        <p>{LangString("components.Tablet.index.e41840f029db8c052e38d80771fee457")}</p>
+                                                        <p>{LangString("components.Tablet.index.e41840f029db8c052e38d80771fee457")}</p> // 🈶 "Accept"
                                                     </button>
                                                     <button className="btn-mini orange" onClick={e => {
                                                         e.preventDefault();
@@ -3010,7 +3010,7 @@ export class TabletClass extends Component<{
                                         </div>
                                         {this.state.lifeInvaderSelect == item.ids ?
                                             <div className="reason-delete-box">
-                                                <input type="text" placeholder={ this.state.lifeInvaderSelectType === 0 ? LangString("components.Tablet.index.693ee321d39924139d3ef14aceeb1703") : LangString("components.Tablet.index.02c424481b79f3b4a9d8d1fceb748a4f")} value={this.state.lifeInvaderCancel}
+                                                <input type="text" placeholder={ this.state.lifeInvaderSelectType === 0 ? LangString("components.Tablet.index.693ee321d39924139d3ef14aceeb1703") : LangString("components.Tablet.index.02c424481b79f3b4a9d8d1fceb748a4f")} value={this.state.lifeInvaderCancel} // 🈶 "Enter reason for deviation"
                                                     onChange={e => { this.setState({...this.state, lifeInvaderCancel: e.target.value})}}/>
                                                 <button className={`btn-mini ${this.state.lifeInvaderSelectType === 0 ? "red" : "orange"}`} onClick={e => {
                                                     if( this.state.lifeInvaderCancel.length < 1 ) return;
@@ -3107,7 +3107,7 @@ export class TabletClass extends Component<{
 
                         </div>
                     </div>
-                    <p>{LangString("components.Tablet.index.a859b6b70d2872c78ce80f8f89d5c0fd")}</p>
+                    <p>{LangString("components.Tablet.index.a859b6b70d2872c78ce80f8f89d5c0fd")}</p> // 🈶 "My home"
                 </a> : <></>}
 
                 {/* <div className="menu-tablet-wrap">
@@ -3146,7 +3146,7 @@ export class TabletClass extends Component<{
 
                         </div>
                     </div>
-                    <p>{LangString("components.Tablet.index.65fb2973489cad021538ca9771d618a2")}</p>
+                    <p>{LangString("components.Tablet.index.65fb2973489cad021538ca9771d618a2")}</p> // 🈶 "Faction"
                 </div> : <></>}
 
                 {CEF.user.family ? <div className="menu-tablet-wrap" onClick={async e => {
@@ -3171,7 +3171,7 @@ export class TabletClass extends Component<{
                         </svg>
                         </div>
                     </div>
-                    <p>{LangString("components.Tablet.index.b014489239b87ce13b533e665cc35531")}</p>
+                    <p>{LangString("components.Tablet.index.b014489239b87ce13b533e665cc35531")}</p> // 🈶 "Family"
                 </div> : <></>}
 
                 <div className="menu-tablet-wrap" onClick={e => {
@@ -3186,7 +3186,7 @@ export class TabletClass extends Component<{
                                 </g></svg>
                         </div>
                     </div>
-                    <p>{LangString("components.Tablet.index.b8cdbce48e439562cc8cc860fa1fff8f")}</p>
+                    <p>{LangString("components.Tablet.index.b8cdbce48e439562cc8cc860fa1fff8f")}</p> // 🈶 "Weazel News"
                 </div>
                 {this.state.bussinessData ? <div className="menu-tablet-wrap" onClick={async e => {
                     e.preventDefault();
@@ -3206,7 +3206,7 @@ export class TabletClass extends Component<{
                             </svg>
                         </div>
                     </div>
-                    <p>{LangString("components.Tablet.index.8ac78a683a2513d996369f4802dc2147")}</p>
+                    <p>{LangString("components.Tablet.index.8ac78a683a2513d996369f4802dc2147")}</p> // 🈶 "Business"
                 </div> : <></>}
                 {this.state.vehicles && this.state.vehicles.length > 0 ? <div onClick={e => {
                     e.preventDefault();
@@ -3219,7 +3219,7 @@ export class TabletClass extends Component<{
                             </svg>
                         </div>
                     </div>
-                    <p>{LangString("components.Tablet.index.c9497a5013514f2e16544d6d2b8c96f7")}</p>
+                    <p>{LangString("components.Tablet.index.c9497a5013514f2e16544d6d2b8c96f7")}</p> // 🈶 "Transport"
                 </div> : <></>}
 
                 {/*<div className="menu-tablet-wrap">*/}
@@ -3252,7 +3252,7 @@ export class TabletClass extends Component<{
                                         <path fillRule="evenodd" clipRule="evenodd" d="M9.41424 12L16.7071 19.2929L15.2929 20.7071L6.58582 12L15.2929 3.29291L16.7071 4.70712L9.41424 12Z" fill="white" />
                                     </svg>
                                 </span>
-                                <p>{LangString("components.Tablet.index.4b9d5607a63135aed8ed18f817ee89e1")}</p>
+                                <p>{LangString("components.Tablet.index.4b9d5607a63135aed8ed18f817ee89e1")}</p> // 🈶 "Back"
                             </button>
 
                             <div className="title-wrap">
@@ -3262,7 +3262,7 @@ export class TabletClass extends Component<{
                                             <path d="M61.9753 25.0965L61.527 23.3788C61.3989 22.9334 60.7584 22.5517 60.246 22.5517L51.9836 23.1243C50.7666 22.0427 48.717 20.2614 46.2831 18.4164C42.5042 15.5534 32.5125 15.9988 31.936 16.0624C31.3596 16.0624 21.3678 15.5534 17.5889 18.4164C15.155 20.2614 13.1054 22.0427 11.8885 23.1243L3.75417 22.5517C3.24177 22.5517 2.60127 22.8698 2.47318 23.3788L2.02483 25.0965C1.89673 25.6055 2.28103 26.1145 2.79342 26.1145H5.73971C5.29136 26.6234 4.97111 27.3233 4.84301 28.1503L4.65086 29.6136C4.26657 32.3493 4.20252 35.1486 4.39467 37.8843C4.52276 39.7929 4.77896 41.7652 5.29136 43.1648V45.646C5.29136 46.9184 6.31615 48 7.6612 48H14.6426C15.7315 48 16.6281 47.3002 16.8843 46.2822L31.4877 46.9821H31.8079C31.872 46.9821 31.936 46.9821 32.0001 46.9821C32.0641 46.9821 32.1282 46.9821 32.1922 46.9821H32.5125L47.1158 46.2822C47.372 47.3002 48.3327 48 49.3575 48H56.3389C57.6199 48 58.7088 46.9821 58.7088 45.646V43.1648C59.2212 41.7652 59.4774 39.7929 59.6055 37.8843C59.7976 35.1486 59.6695 32.3493 59.3493 29.6136L59.1571 28.2139C59.029 27.3869 58.7088 26.6871 58.2604 26.1781H61.1427C61.7191 26.1145 62.1034 25.6055 61.9753 25.0965ZM15.2191 33.3036L11.312 35.4667C10.6075 35.8484 9.77484 35.5303 9.45459 34.8305L7.0207 29.2955C6.7645 28.7865 7.34095 28.2139 7.85335 28.4684L15.155 31.8403C15.7955 32.1584 15.7955 32.9855 15.2191 33.3036ZM24.7625 17.3984H26.0435C25.0827 17.9074 22.841 23.4424 22.841 23.4424H19.5104C20.7914 20.1341 24.7625 17.3984 24.7625 17.3984ZM31.8079 41.4471C31.8079 41.4471 18.0372 32.8583 17.717 32.8583L31.8079 37.1845V41.4471ZM32.2563 41.4471V37.1209L46.3472 32.7946C46.0269 32.8583 32.2563 41.4471 32.2563 41.4471ZM56.9794 29.2955L54.4815 34.8305C54.1612 35.5303 53.3286 35.8484 52.6241 35.4667L48.7811 33.3036C48.2046 32.9855 48.2046 32.0948 48.8451 31.8403L56.1468 28.4684C56.6592 28.2776 57.2356 28.7865 56.9794 29.2955Z" fill="white"></path>
                                         </svg>
                                     </div>
-                                    <p className="tablet-title-main">{LangString("components.Tablet.index.86811cb3bcf76cae39030e537a21174b")}</p>
+                                    <p className="tablet-title-main">{LangString("components.Tablet.index.86811cb3bcf76cae39030e537a21174b")}</p> // 🈶 "Vehicle Management"
                                 </div>
                             </div>
                         </div>
@@ -3270,7 +3270,7 @@ export class TabletClass extends Component<{
                         <ul className="extra-info-tablet-wrap">
                             <li className="extra-info-tablet-item">
                                 <p className="big">{this.state.vehicles.length}</p>
-                                <p className="descr">{LangString("components.Tablet.index.06befe174cb67b62f8bc21ce1fc46c95")}</p>
+                                <p className="descr">{LangString("components.Tablet.index.06befe174cb67b62f8bc21ce1fc46c95")}</p> // 🈶 "Total vehicles"
                             </li>
                             {/* <li className="extra-info-tablet-item">
                             <p className="big">1 999 992</p>
@@ -3283,7 +3283,7 @@ export class TabletClass extends Component<{
                     <div className="garage-wrapper">
                         <div className="garage-wrap">
 
-                            {this.state.vehicles.map(vehicle => {
+                            {this.state.vehicles.map(vehicle => { // 🈶 "No number"
                                 if (!vehicle) return <></>;
                                 return <div className="garage-item">
                                     <div className="img-wrap">
@@ -3296,14 +3296,14 @@ export class TabletClass extends Component<{
                                         </div>
                                         <div className="downline">
                                             <div className="bage-gps bage-white">
-                                                <p>{vehicle.number || LangString("components.Tablet.index.27bf42074df37a5d9fcf28aa2763e09d")}</p>
+                                                <p>{vehicle.number || LangString("components.Tablet.index.27bf42074df37a5d9fcf28aa2763e09d")}</p> // 🈶 "No number"
                                             </div>
                                             <div className="rightside">
                                                 {vehicle.x || vehicle.y ? <div className="bage-gps" onClick={e => {
                                                     e.preventDefault();
                                                     CEF.setGPS(vehicle.x, vehicle.y);
                                                 }}>
-                                                    <p>{LangString("components.Tablet.index.d70c21f6e8a858f077270ee17bbe8b14")}</p>
+                                                    <p>{LangString("components.Tablet.index.d70c21f6e8a858f077270ee17bbe8b14")}</p> // 🈶 "GPS tag"
                                                 </div> : <div className="bage-gps" onClick={e => {
                                                     e.preventDefault();
                                                         let p: { x: number, y: number, z: number, h: number } = null;
@@ -3315,7 +3315,7 @@ export class TabletClass extends Component<{
                                                         })
                                                         CEF.setGPS(p.x, p.y);
                                                 }}>
-                                                        <p>{LangString("components.Tablet.index.cc29aa5cc42acd6eeab7081f0d09008a")}</p>
+                                                        <p>{LangString("components.Tablet.index.cc29aa5cc42acd6eeab7081f0d09008a")}</p> // 🈶 "GPS tag"
                                                     </div>}
 
                                                 <button onClick={e => {
@@ -3363,7 +3363,7 @@ export class TabletClass extends Component<{
                                         <path fillRule="evenodd" clipRule="evenodd" d="M9.41424 12L16.7071 19.2929L15.2929 20.7071L6.58582 12L15.2929 3.29291L16.7071 4.70712L9.41424 12Z" fill="white" />
                                     </svg>
                                 </span>
-                                <p>{LangString("components.Tablet.index.586f9929fb7099fe016a6704bf7c4990")}</p>
+                                <p>{LangString("components.Tablet.index.586f9929fb7099fe016a6704bf7c4990")}</p> // 🈶 "Back"
                             </button>
 
                             <div className="title-wrap">
@@ -3373,7 +3373,7 @@ export class TabletClass extends Component<{
                                             <path d="M52.6135 35.9867V58C38.8712 58 25.1288 58 11.2147 58V35.9867L8.46626 38.9333L4 34.4267C13.2761 24.8933 22.5521 15.36 32 6L44.5399 18.6533V11.72H50.8957V25.0667L59.6564 33.9067L60 34.4267L55.5337 38.9333L52.6135 35.9867Z" fill="white" />
                                         </svg>
                                     </div>
-                                    <p>{LangString("components.Tablet.index.d68fa5c3946520aad9995e924ac2f42b")}</p>
+                                    <p>{LangString("components.Tablet.index.d68fa5c3946520aad9995e924ac2f42b")}</p> // 🈶 "My home"
                                 </div>
                                 <p className="op40">№{this.state.houseData.id}</p>
                             </div>
@@ -3385,7 +3385,7 @@ export class TabletClass extends Component<{
                                 e.preventDefault();
                                 CEF.setGPS(this.state.houseData.pos.x, this.state.houseData.pos.y)
                             }}>
-                                <p>{LangString("components.Tablet.index.693211ee98e3dd18d61f4b59e7a442a0")}</p>
+                                <p>{LangString("components.Tablet.index.693211ee98e3dd18d61f4b59e7a442a0")}</p> // 🈶 "GPS tag"
                             </div>
 
                             <li>
@@ -3397,7 +3397,7 @@ export class TabletClass extends Component<{
                                             </g>
                                         </svg>
                                     </div>
-                                    <p>{LangString("components.Tablet.index.fd2cd3be1bc6b346e6d437086c34cf16")}</p>
+                                    <p>{LangString("components.Tablet.index.fd2cd3be1bc6b346e6d437086c34cf16")}</p> // 🈶 "Address"
                                 </div>
                                 <p>{this.state.houseData.name}</p>
                             </li>
@@ -3410,7 +3410,7 @@ export class TabletClass extends Component<{
                                             </g>
                                         </svg>
                                     </div>
-                                    <p>{LangString("components.Tablet.index.eab4e357dd982efc16e5b3f4409c77e2")}</p>
+                                    <p>{LangString("components.Tablet.index.eab4e357dd982efc16e5b3f4409c77e2")}</p> // 🈶 "Owner"
                                 </div>
                                 <p>{this.state.houseData.owner}</p>
                             </li>
@@ -3423,7 +3423,7 @@ export class TabletClass extends Component<{
                                             </g>
                                         </svg>
                                     </div>
-                                    <p>{LangString("components.Tablet.index.9243a01adc072bf7106837b40abee1d0")}</p>
+                                    <p>{LangString("components.Tablet.index.9243a01adc072bf7106837b40abee1d0")}</p> // 🈶 "Cost"
                                 </div>
                                 <p>${systemUtil.numberFormat(this.state.houseData.price)}</p>
                             </li>
@@ -3437,7 +3437,7 @@ export class TabletClass extends Component<{
                                         </svg>
 
                                     </div>
-                                    <p>{LangString("components.Tablet.index.06a2207851b5e45d26cb7ae097413685")}</p>
+                                    <p>{LangString("components.Tablet.index.06a2207851b5e45d26cb7ae097413685")}</p> // 🈶 "Paid taxes"
                                 </div>
                                 <p>${systemUtil.numberFormat(this.state.houseData.tax)}</p>
                             </li>
@@ -3451,7 +3451,7 @@ export class TabletClass extends Component<{
                             {this.state.houseData.carInt ? <></> : <>
                                 <div className="garage-item empty">
                                     <div className="img-wrap">
-                                        <p>{LangString("components.Tablet.index.e739f693f3cbe4bda0b36dee7a666bb8")}</p>
+                                        <p>{LangString("components.Tablet.index.e739f693f3cbe4bda0b36dee7a666bb8")}</p> // 🈶 "No garage"
                                     </div>
                                     <div className="info-wrap">
                                         <div className="topline">
@@ -3467,7 +3467,7 @@ export class TabletClass extends Component<{
                                     </div>
                                 </div>
                             </>}
-                            {this.state.houseData.cars.map((car, id) => {
+                            {this.state.houseData.cars.map((car, id) => { // 🈶 "No number"
                                 return <div className="garage-item" key={id}>
                                     <div className="img-wrap">
                                         <img src={CEF.getVehicleURL(car.model)} alt="car" />
@@ -3478,7 +3478,7 @@ export class TabletClass extends Component<{
                                         </div>
                                         <div className="downline">
                                             <div className="bage-gps bage-white">
-                                                <p>{car.number || LangString("components.Tablet.index.0cfcb54d174a7d2dea62de7b065ba49c")}</p>
+                                                <p>{car.number || LangString("components.Tablet.index.0cfcb54d174a7d2dea62de7b065ba49c")}</p> // 🈶 "No number"
                                             </div>
                                             {/* <p className="cost">{systemUtil.numberFormat(car.price)}$</p> */}
                                         </div>
@@ -3504,9 +3504,9 @@ export class TabletClass extends Component<{
         if (count > 0) {
             let q: JSX.Element[] = []
             for (let id = 0; id < count; id++) {
-                q.push(<div className="garage-item empty" key={id}>
+                q.push(<div className="garage-item empty" key={id}> // 🈶 "Free space"
                     <div className="img-wrap">
-                        <p>{LangString("components.Tablet.index.ad4c000cee7adc5160f23283cb884927")}</p>
+                        <p>{LangString("components.Tablet.index.ad4c000cee7adc5160f23283cb884927")}</p> // 🈶 "Free space"
                     </div>
                     <div className="info-wrap">
                         <div className="topline">

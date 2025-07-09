@@ -38,7 +38,7 @@ export class TradeTent {
         this.id = TradeTent._idGenerator++;
 
         const colshapePosition = new mp.Vector3(position.x, position.y, position.z - 0.95);
-        this.interactColshape = colshapes.new(colshapePosition, player => player?.user?.LangString("TradeTent.b9c4d8f1c395c1166d2d016eb6bdab29") ?? langStringDefault("TradeTent.b9c4d8f1c395c1166d2d016eb6bdab29"), this.openMarket.bind(this), {
+        this.interactColshape = colshapes.new(colshapePosition, player => player?.user?.LangString("TradeTent.b9c4d8f1c395c1166d2d016eb6bdab29") ?? langStringDefault("TradeTent.b9c4d8f1c395c1166d2d016eb6bdab29"), this.openMarket.bind(this), { // 🈶 "Open product list"
             type: 27,
             radius: 2
         });
@@ -67,7 +67,7 @@ export class TradeTent {
     public destroy(returnCompensation: boolean = false) {
         if (returnCompensation) {
             const compensation = getMarketRentCompensation(this.timeLeftS);
-            this.owner.user.addMoney(compensation, false, this.owner.user.LangString("TradeTent.9655d4a950a12f239de974ec3bcccf0e"));
+            this.owner.user.addMoney(compensation, false, this.owner.user.LangString("TradeTent.9655d4a950a12f239de974ec3bcccf0e")); // 🈶 "Refund for early termination of tent rental"
         }
 
         this.moveItemsToStock();
@@ -94,7 +94,7 @@ export class TradeTent {
         const ownerMoney = Math.floor(money * (ownerPercents / 100));
 
         this.seller.makePayment(sellerMoney);
-        this.owner.user.addMoney(ownerMoney, true, this.owner.user.LangString("TradeTent.5f6b56cacc3aa34b74d5b46d9a4d8e43"));
+        this.owner.user.addMoney(ownerMoney, true, this.owner.user.LangString("TradeTent.5f6b56cacc3aa34b74d5b46d9a4d8e43")); // 🈶 "Selling items at the market stall"
 
         this.createHistoryItem(soldItem, soldItemAmount, ownerMoney, buyerName);
     }

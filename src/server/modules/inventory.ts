@@ -96,42 +96,42 @@ setTimeout(() => {
     }
 }, 10000)
 
-CustomEvent.registerClientCef('inventory:reload:weapon', async player => {
+CustomEvent.registerClientCef('inventory:reload:weapon', async player => { // 🈶 "Take your time"
     const user = player.user;
     if (!user) return
-    if (user.spam(500)) return player.notify(player.user.LangString("inventory.8e256db9835304e3ba059f2fc359fdea"), 'error')
+    if (user.spam(500)) return player.notify(player.user.LangString("inventory.8e256db9835304e3ba059f2fc359fdea"), 'error') // 🈶 "Take your time"
     user.reloadCurrentWeapon(false)
 })
-CustomEvent.registerClientCef('inventory:unload:weapon', player => {
-    if (player.user.spam(500)) return player.notify(player.user.LangString("inventory.60c608e10584ab7b530346af7aa58e58"), 'error')
+CustomEvent.registerClientCef('inventory:unload:weapon', player => { // 🈶 "Take your time"
+    if (player.user.spam(500)) return player.notify(player.user.LangString("inventory.60c608e10584ab7b530346af7aa58e58"), 'error') // 🈶 "Take your time"
     let currentWeapon = player.user.currentWeapon;
-    if (!currentWeapon) return player.notify(player.user.LangString("inventory.24e97f845f2298579c8a979a92534e06"), "error");
+    if (!currentWeapon) return player.notify(player.user.LangString("inventory.24e97f845f2298579c8a979a92534e06"), "error"); // 🈶 "Your weapon is not equipped"
     player.user.unloadAmmo();
     inventory.reloadInventory(player, [OWNER_TYPES.PLAYER, player.user.id])
 })
-CustomEvent.registerClientCef('inventory:unequip:weapon', player => {
-    if (player.user.spam(500)) return player.notify(player.user.LangString("inventory.d47e118a3f76c85a529187e1fcb6801a"), 'error')
+CustomEvent.registerClientCef('inventory:unequip:weapon', player => { // 🈶 "Take your time"
+    if (player.user.spam(500)) return player.notify(player.user.LangString("inventory.d47e118a3f76c85a529187e1fcb6801a"), 'error') // 🈶 "Take your time"
     let currentWeapon = player.user.currentWeapon;
-    if (!currentWeapon) return player.notify(player.user.LangString("inventory.63fc774ca99e0bce237db34e45a6989f"), "error");
+    if (!currentWeapon) return player.notify(player.user.LangString("inventory.63fc774ca99e0bce237db34e45a6989f"), "error"); // 🈶 "Your weapon is not equipped"
     player.user.removeCurrentWeapon(false, true);
     inventory.reloadInventory(player, [OWNER_TYPES.PLAYER, player.user.id])
 })
 
-CustomEvent.registerCef('player:unlock', (player, owner_type: OWNER_TYPES, owner_id: number, value: number) => {
+CustomEvent.registerCef('player:unlock', (player, owner_type: OWNER_TYPES, owner_id: number, value: number) => { // 🈶 "The password is incorrect"
     if (!player.user) return;
     if (player.user.spam(2000)) return;
-    if (value != inventory.getPassword(owner_type, owner_id)) return player.notify(player.user.LangString("inventory.f72c038f8b4e2dd73a5566a902c60fd3"), "error");
+    if (value != inventory.getPassword(owner_type, owner_id)) return player.notify(player.user.LangString("inventory.f72c038f8b4e2dd73a5566a902c60fd3"), "error"); // 🈶 "The password is incorrect"
     player.user.setSavedPassword(owner_type, owner_id, value);
-    player.notify(player.user.LangString("inventory.c0c71539ef7ecc465bb3b9f1ab1c997f"), "success");
+    player.notify(player.user.LangString("inventory.c0c71539ef7ecc465bb3b9f1ab1c997f"), "success"); // 🈶 "Password accepted"
 
 })
 
-CustomEvent.registerCef('inventory:bag:selectDisplay', (player, id: number) => {
+CustomEvent.registerCef('inventory:bag:selectDisplay', (player, id: number) => { // 🈶 "Cannot perform an action"
     if (!player.user) return;
     if (player.user.spam(1000)) return;
     
     const item = player.user.inventory.find(i => i.id === id);
-    if (!item) return player.notify(player.user.LangString("inventory.1cddc0a61da880b723a0ca87bab8be21"));
+    if (!item) return player.notify(player.user.LangString("inventory.1cddc0a61da880b723a0ca87bab8be21")); // 🈶 "Cannot perform an action"
     
     if (CONTAINERS_DATA.find(b => b.item_id === item.item_id)?.bag_sync)
         player.user.entity.selectedBag = item.item_id;
@@ -145,15 +145,15 @@ CustomEvent.registerClient('inventory:flashlight', player => {
     if (player.user.spam(2000)) return;
     player.setVariable('flashlightWeapon', !player.getVariable('flashlightWeapon'))
 })
-CustomEvent.registerCef('inventory:unequip_item', (player, id: number) => {
+CustomEvent.registerCef('inventory:unequip_item', (player, id: number) => { // 🈶 "Do not take off your clothes while wearing your work uniform"
     if (!player.user) return;
     if (player.user.spam(2000)) return;
     const user = player.user;
 
     if (id >= 949 && id <= 960) {
         if (id !== ARMOR_ITEM_ID) {
-            if (user.getJobDress) return player.notify(player.user.LangString("inventory.c653cbdef6f32e24e2d5264de27c8e2f"), 'error')
-            if (!user.mp_character) return player.notify(player.user.LangString("inventory.abd29cfe1979577cb752d2837ba16a2c"), 'error')
+            if (user.getJobDress) return player.notify(player.user.LangString("inventory.c653cbdef6f32e24e2d5264de27c8e2f"), 'error') // 🈶 "Do not take off your clothes while wearing your work uniform"
+            if (!user.mp_character) return player.notify(player.user.LangString("inventory.abd29cfe1979577cb752d2837ba16a2c"), 'error') // 🈶 "You cannot take off your clothes unless you are using a non-standard skin"
         }
 
         user.setDressValueById(id, 0, user.customArmor);
@@ -170,33 +170,33 @@ CustomEvent.registerCef('inventory:unequip_item', (player, id: number) => {
 CustomEvent.registerCef('inventory:close', (player) => player.openInventory = null)
 CustomEvent.registerClient('inventory:close', (player) => player.openInventory = null)
 CustomEvent.registerClient('inventory:open', (player, ownertype?: number, ownerid?: number) => inventory.openInventory(player, ownertype, ownerid));
-CustomEvent.registerCef('inventory:choiceItem', (player, data: InventoryChoiseItemData) => {
+CustomEvent.registerCef('inventory:choiceItem', (player, data: InventoryChoiseItemData) => { // 🈶 "Take your time"
     if (!player.user) return;
     if (!player.openInventory) return;
-    if (player.user.spam(500)) return player.notify(player.user.LangString("inventory.2180f445145c203378b9cec2d8d03998"), 'error')
+    if (player.user.spam(500)) return player.notify(player.user.LangString("inventory.2180f445145c203378b9cec2d8d03998"), 'error') // 🈶 "Take your time"
 
 
-    if ((data.owner_type === OWNER_TYPES.BUSINESS || data.target_type === OWNER_TYPES.BUSINESS) && !player.user.isAdminNow(6)) return player.notify(player.user.LangString("inventory.205ef31e9017dd3f825ea297983eb3fd"), "error");
+    if ((data.owner_type === OWNER_TYPES.BUSINESS || data.target_type === OWNER_TYPES.BUSINESS) && !player.user.isAdminNow(6)) return player.notify(player.user.LangString("inventory.205ef31e9017dd3f825ea297983eb3fd"), "error"); // 🈶 "You cannot take items from storage."
     if (data.task == "useItem") {
-        if (data.owner_type != OWNER_TYPES.PLAYER || data.owner_id != player.user.id) return player.notify(player.user.LangString("inventory.3b902a9247623e61c291bb10dadd0641"), "error");
+        if (data.owner_type != OWNER_TYPES.PLAYER || data.owner_id != player.user.id) return player.notify(player.user.LangString("inventory.3b902a9247623e61c291bb10dadd0641"), "error"); // 🈶 "The item can only be used from your inventory"
         inventory.useItem(player, data.item.id, data.owner_type, data.owner_id);
     } else if (data.task == "transfer") {
         inventory.transferItem(player, data.item.id, data.owner_type, data.owner_id, data.target_type, data.target_id);
     } else if (data.task == "drop") {
         if (data.owner_type === OWNER_TYPES.MARKET_STOCK) {
-            return player.notify(player.user.LangString("inventory.bedc14c35ed04de3a1192c9b9e16668f"), 'error');
+            return player.notify(player.user.LangString("inventory.bedc14c35ed04de3a1192c9b9e16668f"), 'error'); // 🈶 "You cannot throw goods out of the market warehouse"
         }
 
         Logs.insertInventoryLog(inventory.get(data.item.id, data.owner_type, data.owner_id), player.user.id, 0, "drop", `drop from ${data.owner_type}`)
         inventory.dropItem(player, data.item.id, data.owner_type, data.owner_id);
     } else if (data.task == "unload_hotkey") {
         player.user.setHotkey(data.owner_id, 0)
-        player.notify(player.user.LangString("inventory.e88af9b83684bdc05dc7a2fb17b2fc5d"), 'success')
+        player.notify(player.user.LangString("inventory.e88af9b83684bdc05dc7a2fb17b2fc5d"), 'success') // 🈶 "The hotkey has been deleted"
         inventory.reloadInventory(player, [OWNER_TYPES.PLAYER, player.dbid])
     } else if (data.task == "load_hotkey") {
         let item = inventory.get(data.item.id, OWNER_TYPES.PLAYER, player.dbid);
         if (!item) {
-            player.notify(player.user.LangString("inventory.1216a00fe9492526993e53e852f61c42"), 'error')
+            player.notify(player.user.LangString("inventory.1216a00fe9492526993e53e852f61c42"), 'error') // 🈶 "Hotkey assignment error"
             return;
         }
         player.user.setHotkey(data.owner_id, item.id)
@@ -205,14 +205,14 @@ CustomEvent.registerCef('inventory:choiceItem', (player, data: InventoryChoiseIt
     } else if (data.task == "split") {
 
         if (data.owner_type === OWNER_TYPES.MARKET_STOCK) {
-            return player.notify(player.user.LangString("inventory.acb5693c168ce974a5349e3463eea6ad"), 'error');
+            return player.notify(player.user.LangString("inventory.acb5693c168ce974a5349e3463eea6ad"), 'error'); // 🈶 "You cannot separate goods in the market warehouse"
         }
 
         let count = data.target_id;
-        if (!count) return player.notify(player.user.LangString("inventory.5c82c6dbdc731c2b670cde1887ebc0cc"), 'error');
+        if (!count) return player.notify(player.user.LangString("inventory.5c82c6dbdc731c2b670cde1887ebc0cc"), 'error'); // 🈶 "The amount is not correct"
 
         let item = inventory.get(data.item.id, data.owner_type, data.owner_id);
-        if (item.count - count <= 0) return player.notify(player.user.LangString("inventory.2c5310831bee007e27f5a84fbc76ee8e"), 'error');
+        if (item.count - count <= 0) return player.notify(player.user.LangString("inventory.2c5310831bee007e27f5a84fbc76ee8e"), 'error'); // 🈶 "You cannot simply divide the item. Determine the significance of less"
 
         if (data.owner_type === OWNER_TYPES.WORLD) {
             item.count -= count;
@@ -231,7 +231,7 @@ CustomEvent.registerCef('inventory:choiceItem', (player, data: InventoryChoiseIt
             })
         } else {
             if (!item) {
-                player.notify(player.user.LangString("inventory.c7f1d42780526a6ce3a86d4b319ebc57"), 'error')
+                player.notify(player.user.LangString("inventory.c7f1d42780526a6ce3a86d4b319ebc57"), 'error') // 🈶 "You do not have this item"
                 return;
             }
 
@@ -250,18 +250,18 @@ CustomEvent.registerCef('inventory:choiceItem', (player, data: InventoryChoiseIt
     }
 })
 
-CustomEvent.registerClient('inventory:hotkey:user', (player, slot: number) => {
+CustomEvent.registerClient('inventory:hotkey:user', (player, slot: number) => { // 🈶 "Take your time"
     if (!player.user) return;
     if (!player.user.canUseInventory) return;
-    if (player.user.spam(500)) return player.notify(player.user.LangString("inventory.b7383e683112763a3df68c63242c4798"), 'error')
+    if (player.user.spam(500)) return player.notify(player.user.LangString("inventory.b7383e683112763a3df68c63242c4798"), 'error') // 🈶 "Take your time"
     let id = player.user.hotkeys[slot];
-    if (!id) return player.notify(player.user.LangString("inventory.2e5e6ecd1c496831e3dcdbd8f8a8cdf5"), 'error', null, 8000);
+    if (!id) return player.notify(player.user.LangString("inventory.2e5e6ecd1c496831e3dcdbd8f8a8cdf5"), 'error', null, 8000); // 🈶 "No hotkey assigned. Open your inventory and transfer the desired item from your inventory to the hotkey slot"
     let item = inventory.get(id, OWNER_TYPES.PLAYER, player.dbid);
-    if (!item) return player.notify(player.user.LangString("inventory.91d73c28dcf743c08b3a2ba584f012b7"), 'error', null, 8000), player.user.setHotkey(slot, 0);
+    if (!item) return player.notify(player.user.LangString("inventory.91d73c28dcf743c08b3a2ba584f012b7"), 'error', null, 8000), player.user.setHotkey(slot, 0); // 🈶 "The hotkey was reset because the assigned item is no longer in your inventory"
 
     const itemCfg = inventoryShared.get(item.item_id);
     if (itemCfg.blockHotkey) {
-        player.notify(player.user.LangString("inventory.c4cceb2f94def564f26e1769f108b4a0"), 'error');
+        player.notify(player.user.LangString("inventory.c4cceb2f94def564f26e1769f108b4a0"), 'error'); // 🈶 "This item cannot be used via hotkey"
         return;
     }
 
@@ -415,14 +415,14 @@ export const inventory = {
     },
     dropItem: (player: PlayerMp, id: number, owner_type: OWNER_TYPES, owner_id: number, death = false, isSplit = false) => {
         const user = player.user;
-        if (player.vehicle) return player.notify(player.user.LangString("inventory.06f9c71e6c84201f80b5050107c5e435"), 'error')
+        if (player.vehicle) return player.notify(player.user.LangString("inventory.06f9c71e6c84201f80b5050107c5e435"), 'error') // 🈶 "Do not throw items away while sitting in a vehicle"
         let item = inventory.get(id, owner_type, owner_id);
-        if (!item) return player.notify(player.user.LangString("inventory.8f6e4e0474532ea9f6472abd5ecf5c40"), "error");
+        if (!item) return player.notify(player.user.LangString("inventory.8f6e4e0474532ea9f6472abd5ecf5c40"), "error"); // 🈶 "The item was not found"
         let itmCfg = inventoryShared.get(item.item_id);
-        if (!itmCfg) return player.notify(player.user.LangString("inventory.63467024c9180b9e6e7e0f720580416a"), "error");
-        if (itmCfg.blockMove) return player.notify(player.user.LangString("inventory.bf5e6d0d784038c4c9e3c0bc403024c2"), 'error');
-        if (isBattlePassItem(item.advancedString) || item.advancedString === 'BATTLE_PASS_CLOTHES') return player.notify(player.user.LangString("inventory.2926bf0a7b62ea9c33fb234aeff34738"), 'error');
-        if (donateStorage.isDonateItem(item)) return player.notify(player.user.LangString("inventory.820e48e644ebbfaa7e4f3397e9ac7e50"), 'error');
+        if (!itmCfg) return player.notify(player.user.LangString("inventory.63467024c9180b9e6e7e0f720580416a"), "error"); // 🈶 "The item is incorrect"
+        if (itmCfg.blockMove) return player.notify(player.user.LangString("inventory.bf5e6d0d784038c4c9e3c0bc403024c2"), 'error'); // 🈶 "This item cannot be discarded"
+        if (isBattlePassItem(item.advancedString) || item.advancedString === 'BATTLE_PASS_CLOTHES') return player.notify(player.user.LangString("inventory.2926bf0a7b62ea9c33fb234aeff34738"), 'error'); // 🈶 "This item cannot be discarded"
+        if (donateStorage.isDonateItem(item)) return player.notify(player.user.LangString("inventory.820e48e644ebbfaa7e4f3397e9ac7e50"), 'error'); // 🈶 "This item cannot be discarded"
 
         if (inventoryShared.get(item.item_id) && inventoryShared.get(item.item_id).type === ITEM_TYPE.BAGS) {
             const container = CONTAINERS_DATA.find(el => el.item_id === item.item_id)
@@ -441,30 +441,30 @@ export const inventory = {
 
 
             if (haveBattlePassItems)
-                return player.notify(player.user.LangString("inventory.f261ac1c6e8bc7502d099ec9c2343a63"), 'error');
+                return player.notify(player.user.LangString("inventory.f261ac1c6e8bc7502d099ec9c2343a63"), 'error'); // 🈶 "The bag contains an item from the battle pass, you must remove it first"
 
             if (haveDonateStorageItems)
-                return player.notify(player.user.LangString("inventory.76db246eb7946feb8fd0929b2d76d9b3"), 'error');
+                return player.notify(player.user.LangString("inventory.76db246eb7946feb8fd0929b2d76d9b3"), 'error'); // 🈶 "The bag contains a donated item, you must remove it first"
         }
 
-        if (item.owner_type == OWNER_TYPES.WORLD) return player.notify(player.user.LangString("inventory.2ba5a5cbcb053005da5ded9852ba3a12"), "error");
+        if (item.owner_type == OWNER_TYPES.WORLD) return player.notify(player.user.LangString("inventory.2ba5a5cbcb053005da5ded9852ba3a12"), "error"); // 🈶 "The item is already on the ground"
         let allNearest = inventory.getAllNearestInventory(player)
         if (!(item.owner_type == OWNER_TYPES.PLAYER && item.owner_id == user.id) && !allNearest.find(q => q.owner_type == item.owner_type && q.owner_id == item.owner_id)) {
-            return player.notify(player.user.LangString("inventory.0b3faf6fa50f6625e561ebd4c7ea40f7"), 'error');
+            return player.notify(player.user.LangString("inventory.0b3faf6fa50f6625e561ebd4c7ea40f7"), 'error'); // 🈶 "You have moved too far from the place where the item is stored"
         }
 
         if (!isSplit) {
             let nearest = inventory.getDroppedItems(player, 6);
-            if (nearest.length > 7) return player.notify(player.user.LangString("inventory.22500a6edb9e0df242a88426e2904c2b"), "error");
+            if (nearest.length > 7) return player.notify(player.user.LangString("inventory.22500a6edb9e0df242a88426e2904c2b"), "error"); // 🈶 "You cannot place anything next to you. Find a free spot"
         }
 
-        if (item.owner_type === OWNER_TYPES.WEAPON_MODS) return player.notify(player.user.LangString("inventory.5690a3f66436a42ceff6b1ddd075fdb8"), "error")
+        if (item.owner_type === OWNER_TYPES.WEAPON_MODS) return player.notify(player.user.LangString("inventory.5690a3f66436a42ceff6b1ddd075fdb8"), "error") // 🈶 "The modification must be removed first"
 
-        if (itmCfg.protect && (item.owner_type !== OWNER_TYPES.PLAYER || item.owner_id != player.user.id)) return player.notify(player.user.LangString("inventory.c06c9fff6c3cef0e2b105bc3bde494b4"), "error")
-        if (itmCfg.canFactionsTake && !itmCfg.canFactionsTake.includes(player.user.fraction)) return player.notify(player.user.LangString("inventory.ce811d11c02c5e2551d9c783fc72e858"), "error")
-        if (itmCfg.item_id === 863) return player.notify(player.user.LangString("inventory.4ef5c6c3429fd27ff5614be312eab5c3"), "error")
+        if (itmCfg.protect && (item.owner_type !== OWNER_TYPES.PLAYER || item.owner_id != player.user.id)) return player.notify(player.user.LangString("inventory.c06c9fff6c3cef0e2b105bc3bde494b4"), "error") // 🈶 "This item cannot be dropped from someone else`s inventory"
+        if (itmCfg.canFactionsTake && !itmCfg.canFactionsTake.includes(player.user.fraction)) return player.notify(player.user.LangString("inventory.ce811d11c02c5e2551d9c783fc72e858"), "error") // 🈶 "You cannot drop that"
+        if (itmCfg.item_id === 863) return player.notify(player.user.LangString("inventory.4ef5c6c3429fd27ff5614be312eab5c3"), "error") // 🈶 "You cannot drop that"
         if (itmCfg.item_id == 864) {
-            return player.notify(player.user.LangString("inventory.41199e93d6bb66f4e5d949b24db6bf98"), "error")
+            return player.notify(player.user.LangString("inventory.41199e93d6bb66f4e5d949b24db6bf98"), "error") // 🈶 "You can return this item to your inventory, your vehicle, or storage"
         }
         
         if (player.user.entity.selectedBag === item.item_id) {
@@ -529,13 +529,13 @@ export const inventory = {
         console.log(user.dead)
         if (!user || user.dead) return;
 
-        if (!inventory.canUseInCar(player, owner_type, new_owner_type)) return player.notify(player.user.LangString("inventory.3a9fcf68dffc458ee4ec151f860b03e4"), 'error');
+        if (!inventory.canUseInCar(player, owner_type, new_owner_type)) return player.notify(player.user.LangString("inventory.3a9fcf68dffc458ee4ec151f860b03e4"), 'error'); // 🈶 "Leave the vehicle"
 
         let item = inventory.get(id, owner_type, owner_id);
-        if (!item) return player.notify(player.user.LangString("inventory.52211c6222f478ab2d003f4fff2e257f"), "error");
+        if (!item) return player.notify(player.user.LangString("inventory.52211c6222f478ab2d003f4fff2e257f"), "error"); // 🈶 "Item not found"
 
         if (new_owner_type === OWNER_TYPES.MARKET_STOCK) {
-            return player.notify(player.user.LangString("inventory.942a96a97274b39c4bc36d575c2d0b3e"), 'error');
+            return player.notify(player.user.LangString("inventory.942a96a97274b39c4bc36d575c2d0b3e"), 'error'); // 🈶 "You cannot move items to the market storage"
         }
 
         const checkDistance = () => {
@@ -545,34 +545,34 @@ export const inventory = {
             }
             let allNearest = inventory.getAllNearestInventory(player)
             if (!(item.owner_type == OWNER_TYPES.PLAYER && item.owner_id == user.id) && !allNearest.find(q => q.owner_type == item.owner_type && q.owner_id == item.owner_id)) {
-                player.notify(player.user.LangString("inventory.72d77248324d4894539109d106d80c28"), 'error');
+                player.notify(player.user.LangString("inventory.72d77248324d4894539109d106d80c28"), 'error'); // 🈶 "You have moved too far from the place where the item is stored"
                 return false;
             }
 
             if (new_owner_type != 0 && !(new_owner_type == OWNER_TYPES.PLAYER && new_owner_id == user.id) && !allNearest.find(q => q.owner_type == new_owner_type && q.owner_id == new_owner_id)) {
-                player.notify(player.user.LangString("inventory.8edc926ef8b6266608ed7340baea5492"), 'error');
+                player.notify(player.user.LangString("inventory.8edc926ef8b6266608ed7340baea5492"), 'error'); // 🈶 "You have moved too far from the place where you handed over the item"
                 return false;
             }
             return true;
         }
 
         let itmCfg = inventoryShared.get(item.item_id);
-        if (!itmCfg) return player.notify(player.user.LangString("inventory.b95a03cfbbe87b6b9cae5556197ea4ed"), "error");
+        if (!itmCfg) return player.notify(player.user.LangString("inventory.b95a03cfbbe87b6b9cae5556197ea4ed"), "error"); // 🈶 "The subject is incorrect"
         if (itmCfg.item_id === 864) {
             if (new_owner_type == OWNER_TYPES.PLAYER && (owner_type == OWNER_TYPES.VEHICLE || owner_type == OWNER_TYPES.VEHICLE_TEMP || owner_type == OWNER_TYPES.FRACTION_VEHICLE)) {
-                if (user.haveItem(864)) return player.notify(player.user.LangString("inventory.d5b354975ffc122f55f2201072905b82"), 'error');
-                if (player.vehicle) return player.notify(player.user.LangString("inventory.564e8c25fa87d8f70bd52eefaa2ec957"), 'error')
+                if (user.haveItem(864)) return player.notify(player.user.LangString("inventory.d5b354975ffc122f55f2201072905b82"), 'error'); // 🈶 "You already have a box. You cannot take another one"
+                if (player.vehicle) return player.notify(player.user.LangString("inventory.564e8c25fa87d8f70bd52eefaa2ec957"), 'error') // 🈶 "You should not be in transport"
 
                 let veh: VehicleMp = null
                 if (item.owner_type == OWNER_TYPES.VEHICLE) veh = Vehicle.get(item.owner_id) ? Vehicle.get(item.owner_id).vehicle : null
                 if (item.owner_type == OWNER_TYPES.VEHICLE_TEMP) veh = Vehicle.getByTmpId(item.owner_id);
                 if (item.owner_type == OWNER_TYPES.FRACTION_VEHICLE) veh = Vehicle.getByCarageCarId(item.owner_id);
                 if (!veh) return console.log('error inventory family cargo #1')
-                if (!user.family) return player.notify(player.user.LangString("inventory.587418e307da0f9e28f4fa6969a129c1"), 'error')
-                else if (veh.familyQuestFamilyID != user.family.id) return player.notify(player.user.LangString("inventory.98972d027f52932d0450ca8e27ecd444"), 'error');
+                if (!user.family) return player.notify(player.user.LangString("inventory.587418e307da0f9e28f4fa6969a129c1"), 'error') // 🈶 "The cargo belongs to the family. You cannot take it"
+                else if (veh.familyQuestFamilyID != user.family.id) return player.notify(player.user.LangString("inventory.98972d027f52932d0450ca8e27ecd444"), 'error'); // 🈶 "The cargo belongs to another family. You cannot take it"
 
                 if (user.animation.isAnyAnimationWithResultNow) {
-                    return player.notify(player.user.LangString("inventory.854c5bc9cfab4886545e1292356a893b"), 'error');
+                    return player.notify(player.user.LangString("inventory.854c5bc9cfab4886545e1292356a893b"), 'error'); // 🈶 "You cannot do that now"
                 }
             } else if (owner_type == OWNER_TYPES.PLAYER && (new_owner_type == OWNER_TYPES.VEHICLE || new_owner_type == OWNER_TYPES.VEHICLE_TEMP || new_owner_type == OWNER_TYPES.FRACTION_VEHICLE)) {
                 let veh: VehicleMp = null
@@ -580,28 +580,28 @@ export const inventory = {
                 if (new_owner_type == OWNER_TYPES.VEHICLE_TEMP) veh = Vehicle.getByTmpId(new_owner_id);
                 if (new_owner_type == OWNER_TYPES.FRACTION_VEHICLE) veh = Vehicle.getByCarageCarId(new_owner_id);
                 if (!veh) return console.log('error inventory family cargo #2')
-                if (!veh.familyQuestFamilyID) return player.notify(player.user.LangString("inventory.f8c6a1c078402ffe1be9a9610cce924e"), 'error')
-                if (!user.family || veh.familyQuestFamilyID != user.family.id) return player.notify(player.user.LangString("inventory.5a6cecb6e102bceb61be431a63cf3df1"), 'error')
-            } else return player.notify(player.user.LangString("inventory.fb59aa648c3d5578ecc751e9f19179f4"), "error")
+                if (!veh.familyQuestFamilyID) return player.notify(player.user.LangString("inventory.f8c6a1c078402ffe1be9a9610cce924e"), 'error') // 🈶 "This vehicle is not approved for family cargo. Look for an approval mark nearby"
+                if (!user.family || veh.familyQuestFamilyID != user.family.id) return player.notify(player.user.LangString("inventory.5a6cecb6e102bceb61be431a63cf3df1"), 'error') // 🈶 "A car to load another family`s cargo. You cannot put it here"
+            } else return player.notify(player.user.LangString("inventory.fb59aa648c3d5578ecc751e9f19179f4"), "error") // 🈶 "You can return this item to your inventory, your vehicle, or storage"
 
 
             const loadingPositions = FamilyTasksLoading.find(ftl => ftl.type == 0).loadingCoords
             FamilyTasks.map(ftl => {
                 if (ftl.type == 0) ftl.importCoords.map(ic => loadingPositions.push(ic))
             })
-            if (system.isPointInPoints(player.position, loadingPositions, 10.0)) return player.notify(player.user.LangString("inventory.13222123c66fb9267a95a02a9be79b23"))
+            if (system.isPointInPoints(player.position, loadingPositions, 10.0)) return player.notify(player.user.LangString("inventory.13222123c66fb9267a95a02a9be79b23")) // 🈶 "Storage policies prohibit vehicles near the loading area"
         }
-        if (itmCfg.blockMove) return player.notify(player.user.LangString("inventory.06210ffbfa182d1195cc89e468d88f81"), 'error');
+        if (itmCfg.blockMove) return player.notify(player.user.LangString("inventory.06210ffbfa182d1195cc89e468d88f81"), 'error'); // 🈶 "This item cannot be moved"
 
         if (owner_type === OWNER_TYPES.WORLD && player.user.isInCombat) {
-            return player.notify(player.user.LangString("inventory.4fa555f0ec5c0e7ce01663d8f80d5e51"), 'error');
+            return player.notify(player.user.LangString("inventory.4fa555f0ec5c0e7ce01663d8f80d5e51"), 'error'); // 🈶 "You cannot pick up an item in battle"
         }
 
         if (new_owner_type >= OWNER_TYPES.BAG1 && new_owner_type <= OWNER_TYPES.BAG_155) {
             const bagsInInventoryCount = inventory.getItemsCountByType(player, ITEM_TYPE.BAGS);
 
             if (bagsInInventoryCount > 2) {
-                return player.notify(player.user.LangString("inventory.591e006005b8ff18133b40c8143755ab"));
+                return player.notify(player.user.LangString("inventory.591e006005b8ff18133b40c8143755ab")); // 🈶 "Only 2 bags in your inventory"
             }
         }
 
@@ -609,21 +609,21 @@ export const inventory = {
             const bagsInInventoryCount = inventory.getItemsCountByType(player, ITEM_TYPE.BAGS);
 
             if (bagsInInventoryCount >= 2) {
-                return player.notify(player.user.LangString("inventory.19addfddf86fab744ae72f84a4441d72"));
+                return player.notify(player.user.LangString("inventory.19addfddf86fab744ae72f84a4441d72")); // 🈶 "You cannot carry more than two bags in the inventory"
             }
         }
 
-        if (itmCfg.item_id === 863 && (new_owner_type !== OWNER_TYPES.PLAYER || new_owner_id !== user.id)) return player.notify(player.user.LangString("inventory.4a41efa543e5c1a7b2aea9af3b457e17"), "error")
+        if (itmCfg.item_id === 863 && (new_owner_type !== OWNER_TYPES.PLAYER || new_owner_id !== user.id)) return player.notify(player.user.LangString("inventory.4a41efa543e5c1a7b2aea9af3b457e17"), "error") // 🈶 "You can only put this item in your inventory"
         if (itmCfg.protect) {
             const isContainer = getContainerByOwnerType(owner_type)
             if (isContainer) {
                 const itemContainer = inventory.get(owner_id);
                 if (itemContainer) {
-                    if (itemContainer.owner_type !== OWNER_TYPES.PLAYER || itemContainer.owner_id !== user.id) return player.notify(player.user.LangString("inventory.625903792e01bf43574a405019eeccec"), "error")
+                    if (itemContainer.owner_type !== OWNER_TYPES.PLAYER || itemContainer.owner_id !== user.id) return player.notify(player.user.LangString("inventory.625903792e01bf43574a405019eeccec"), "error") // 🈶 "This item cannot be taken back"
                 }
-            } else if (owner_type === OWNER_TYPES.PLAYER && owner_id != user.id) return player.notify(player.user.LangString("inventory.3c9fe6e079f9c4aec2d9c6c0cbd2a4ad"), "error")
+            } else if (owner_type === OWNER_TYPES.PLAYER && owner_id != user.id) return player.notify(player.user.LangString("inventory.3c9fe6e079f9c4aec2d9c6c0cbd2a4ad"), "error") // 🈶 "This item cannot be taken back"
         }
-        if (itmCfg.canFactionsTake && owner_type === OWNER_TYPES.WORLD && !itmCfg.canFactionsTake.includes(user.fraction)) return player.notify(player.user.LangString("inventory.6df0ba058763c3a996a589a9e879522b"), "error")
+        if (itmCfg.canFactionsTake && owner_type === OWNER_TYPES.WORLD && !itmCfg.canFactionsTake.includes(user.fraction)) return player.notify(player.user.LangString("inventory.6df0ba058763c3a996a589a9e879522b"), "error") // 🈶 "You cannot take that away"
         let access = inventory.haveAccess(player, owner_type, owner_id)
         let namedesc = inventory.getInventoryNameAndDesc(owner_type, owner_id, player)
         if (!access) return player.notify(player.user.LangString("inventory.5501172187fc7a314f2e0194aa9e770b", namedesc.name), "error");
@@ -658,7 +658,7 @@ export const inventory = {
                 if (wcfg && wcfg.addons) {
 
                     const typeT = getWeaponAddonKeyByItemId(weapon.item_id, item.item_id)
-                    if (!typeT) return player.notify(player.user.LangString("inventory.0ad45ddbf58cf2dc6164c73050989ae7"), 'error')
+                    if (!typeT) return player.notify(player.user.LangString("inventory.0ad45ddbf58cf2dc6164c73050989ae7"), 'error') // 🈶 "This modification is not suitable for installation"
                     let groups: number[] = [];
                     allItems.map(q => {
                         const type = getWeaponAddonKeyByItemId(weapon.item_id, q.item_id)
@@ -666,7 +666,7 @@ export const inventory = {
                         if (ids) groups.push(ids)
                     })
                     const grT = wcfg.addons[typeT]?.group
-                    if (grT && groups.includes(grT)) return player.notify(player.user.LangString("inventory.2960101813fc5186f9d4ff1c2bd4138b"), 'error')
+                    if (grT && groups.includes(grT)) return player.notify(player.user.LangString("inventory.2960101813fc5186f9d4ff1c2bd4138b"), 'error') // 🈶 "This modification or a modification of this category is already installed"
                 }
 
 
@@ -678,9 +678,9 @@ export const inventory = {
         if (!checkDistance()) return;
         if (new_owner_type == OWNER_TYPES.PLAYER && new_owner_id !== user.id) {
             const target = User.get(new_owner_id);
-            if (!target) return player.notify(player.user.LangString("inventory.d6dd151105737b47884711b464542c63"), 'error');
-            player.notify(player.user.LangString("inventory.1501908aef55a0dd61f09cff31fdc64e"), 'success');
-            if (!(await menu.accept(target, target.user.LangString("inventory.2343c6e60fe1c07f6155dd2b255d9553", getItemName(item)), 'small'))) return user.notify(user.LangString("inventory.18bf3e42e2eb8fb3604160084aa70978"), 'error');
+            if (!target) return player.notify(player.user.LangString("inventory.d6dd151105737b47884711b464542c63"), 'error'); // 🈶 "The player has left the server"
+            player.notify(player.user.LangString("inventory.1501908aef55a0dd61f09cff31fdc64e"), 'success'); // 🈶 "Request sent"
+            if (!(await menu.accept(target, target.user.LangString("inventory.2343c6e60fe1c07f6155dd2b255d9553", getItemName(item)), 'small'))) return user.notify(user.LangString("inventory.18bf3e42e2eb8fb3604160084aa70978"), 'error'); // 🈶 "The player refused to"
             if (!checkDistance()) return;
             if (!checkWeight()) {
                 return;
@@ -725,20 +725,20 @@ export const inventory = {
         if (new_owner_type === OWNER_TYPES.FARM_STOCK && owner_type === OWNER_TYPES.PLAYER && owner_id === user.id) {
             if (!SUPPLIES_LIST.map(s => s.inventoryItemId).includes(item.item_id) &&
                 !FEED_LIST.map(s => s.inventoryItemId).includes(item.item_id))
-                return user.notify(user.LangString("inventory.b0f6dc9885f17e8cb3871bb47e4331a8"), 'error')
+                return user.notify(user.LangString("inventory.b0f6dc9885f17e8cb3871bb47e4331a8"), 'error') // 🈶 "Only seeds and feed can be brought to this storage"
         }
 
         if (owner_type == OWNER_TYPES.FARM_STOCK && new_owner_type != OWNER_TYPES.PLAYER) {
-            return user.notify(user.LangString("inventory.d1141639b744159242d07de345da8e75"), 'error')
+            return user.notify(user.LangString("inventory.d1141639b744159242d07de345da8e75"), 'error') // 🈶 "You can only take it into your personal inventory"
         }
 
         if (new_owner_type === OWNER_TYPES.PLAYER && owner_type === OWNER_TYPES.FARM_STOCK && new_owner_id === user.id) {
             if (player.farmWorker?.activity.id != owner_id)
-                return user.notify(user.LangString("inventory.1be494349c419b977dd0bdbea19fce83"), 'error')
+                return user.notify(user.LangString("inventory.1be494349c419b977dd0bdbea19fce83"), 'error') // 🈶 "You do not have access to this storage"
 
             if ((SUPPLIES_LIST.some(s => s.vegInventoryItemId == item.item_id) || item.item_id == 9000) &&
                 player.farmWorker?.activity.owner != user.id)
-                return user.notify(user.LangString("inventory.008a983800ecad60857f54655691e1bf"), 'error')
+                return user.notify(user.LangString("inventory.008a983800ecad60857f54655691e1bf"), 'error') // 🈶 "Only the owner can take it from the warehouse"
         }
 
         if (isBattlePassItem(item.advancedString) || item.advancedString === 'BATTLE_PASS_CLOTHES') {
@@ -752,7 +752,7 @@ export const inventory = {
                 blockBPTransfer = false;
             }
 
-            if (blockBPTransfer) return player.notify(player.user.LangString("inventory.d7e61900480c7e2374d1bbd08023f97c"), 'error');
+            if (blockBPTransfer) return player.notify(player.user.LangString("inventory.d7e61900480c7e2374d1bbd08023f97c"), 'error'); // 🈶 "This item cannot be moved"
         }
 
         if (donateStorage.isDonateItem(item)) {
@@ -766,7 +766,7 @@ export const inventory = {
                 blockDITransfer = false;
             }
 
-            if (blockDITransfer) return player.notify(player.user.LangString("inventory.c88c92c6344b40bb9f0577d16f0f7776"), 'error');
+            if (blockDITransfer) return player.notify(player.user.LangString("inventory.c88c92c6344b40bb9f0577d16f0f7776"), 'error'); // 🈶 "This item cannot be moved"
         }
 
         if (inventoryShared.get(item.item_id) && inventoryShared.get(item.item_id).type === ITEM_TYPE.BAGS) {
@@ -785,10 +785,10 @@ export const inventory = {
             })
 
             if (haveBattlePassItems)
-                return player.notify(player.user.LangString("inventory.c29745b6b1c3ce04e88ec7ea5e3394e0"), 'error');
+                return player.notify(player.user.LangString("inventory.c29745b6b1c3ce04e88ec7ea5e3394e0"), 'error'); // 🈶 "The bag contains an item from the battle pass, you must remove it first"
 
             if (haveDonateBlockItems)
-                return player.notify(player.user.LangString("inventory.daeffa1c189e0ad9b0fcc0abb9528d6e"), 'error');
+                return player.notify(player.user.LangString("inventory.daeffa1c189e0ad9b0fcc0abb9528d6e"), 'error'); // 🈶 "The bag contains a donated item, you must remove it first"
         }
 
         if (player.user.entity.selectedBag === item.item_id) {
@@ -812,14 +812,14 @@ export const inventory = {
     },
     useItem: async (player: PlayerMp, id: number, owner_type: OWNER_TYPES, owner_id: number) => {
         const user = player.user;
-        if (user.walkingWithObject) return user.notify(user.LangString("inventory.d4968cebe09eb2167005bda41c34abda"), 'error');
-        if (user.cuffed) return player.notify(player.user.LangString("inventory.a3b345fce25877a03467d3ee99e99358"), 'error');
-        if (user.jailSyncHave) return player.notify(player.user.LangString("inventory.a1324c8720cb097fe389dbe78da7015b"), 'error');
+        if (user.walkingWithObject) return user.notify(user.LangString("inventory.d4968cebe09eb2167005bda41c34abda"), 'error'); // 🈶 "Not available when moving an item"
+        if (user.cuffed) return player.notify(player.user.LangString("inventory.a3b345fce25877a03467d3ee99e99358"), 'error'); // 🈶 "You cannot use handcuffed items"
+        if (user.jailSyncHave) return player.notify(player.user.LangString("inventory.a1324c8720cb097fe389dbe78da7015b"), 'error'); // 🈶 "You cannot use items in prison"
         let item = inventory.get(id, owner_type, owner_id);
-        if (!item) return player.notify(player.user.LangString("inventory.6076651329ffea7037c7f5aea820d58e"), "error");
+        if (!item) return player.notify(player.user.LangString("inventory.6076651329ffea7037c7f5aea820d58e"), "error"); // 🈶 "Item not found"
         let itmCfg = inventoryShared.get(item.item_id);
-        if (!itmCfg) return player.notify(player.user.LangString("inventory.872bf1ee4b164fc5bfd7f435f004e4fe"), "error");
-        if (!canUse(item.item_id)) return player.notify(player.user.LangString("inventory.0c809b2c5def5872fc05bce2b86083ca"), "error");
+        if (!itmCfg) return player.notify(player.user.LangString("inventory.872bf1ee4b164fc5bfd7f435f004e4fe"), "error"); // 🈶 "The subject is incorrect"
+        if (!canUse(item.item_id)) return player.notify(player.user.LangString("inventory.0c809b2c5def5872fc05bce2b86083ca"), "error"); // 🈶 "The item cannot be used"
         let count = itmCfg.default_count ? itmCfg.default_count : item.count;
         const illHave = illData.filter(q => q.healItem === itmCfg.item_id);
         if (illHave.length > 0) {
@@ -847,16 +847,16 @@ export const inventory = {
 
         if (item.item_id === AUTOPILOT_ITEM_ID) {
             if (!player.vehicle) {
-                return player.notify(player.user.LangString("inventory.3293c360b0439cc0c0306f5b33e23b39"), 'error');
+                return player.notify(player.user.LangString("inventory.3293c360b0439cc0c0306f5b33e23b39"), 'error'); // 🈶 "This item can only be used in vehicles"
             }
 
             if (!player.vehicle?.entity?.data) {
-                return player.notify(player.user.LangString("inventory.b29faeeadf21c1c21a88460fdcdfbf70"), 'error');
+                return player.notify(player.user.LangString("inventory.b29faeeadf21c1c21a88460fdcdfbf70"), 'error'); // 🈶 "The autopilot system cannot be installed in this vehicle"
             }
 
             const vehicleData = player.vehicle.entity.data;
             if (vehicleData.isAutopilotInstalled) {
-                return player.notify(player.user.LangString("inventory.d1fe7c41bd6ceea5e56e4c3877f52405"), 'error');
+                return player.notify(player.user.LangString("inventory.d1fe7c41bd6ceea5e56e4c3877f52405"), 'error'); // 🈶 "The autopilot system is already installed in this vehicle"
             }
 
             vehicleData.isAutopilotInstalled = true;
@@ -864,8 +864,8 @@ export const inventory = {
 
             item.useCount(1);
 
-            player.notify(player.user.LangString("inventory.a6c1041c848d14da4ed5b320ebef63cf") +
-                player.user.LangString("inventory.5eeeb514be916406abf545f3b3c788d9"), 'success');
+            player.notify(player.user.LangString("inventory.a6c1041c848d14da4ed5b320ebef63cf") + // 🈶 "You have successfully installed an autopilot system in your vehicle"
+                player.user.LangString("inventory.5eeeb514be916406abf545f3b3c788d9"), 'success'); // 🈶 "To use it, press (O) while sitting in the driver`s seat in the car"
         }
 
         if (DivingMaps.find(el => el.itemId === item.item_id)) {
@@ -903,16 +903,16 @@ export const inventory = {
 
         if (item.item_id === AUTO_SOUND_ITEM_ID) {
             if (!player.vehicle) {
-                return player.notify(player.user.LangString("inventory.a3d83c46df46bea718dbdbb1d0da8bb1"), 'error');
+                return player.notify(player.user.LangString("inventory.a3d83c46df46bea718dbdbb1d0da8bb1"), 'error'); // 🈶 "This item can only be used in vehicles"
             }
 
             if (!player.vehicle?.entity?.data) {
-                return player.notify(player.user.LangString("inventory.ce2574fd5b8f0a6be6b1b6752f932941"), 'error');
+                return player.notify(player.user.LangString("inventory.ce2574fd5b8f0a6be6b1b6752f932941"), 'error'); // 🈶 "It is not possible to install a car sound system in this vehicle"
             }
 
             const vehicleData = player.vehicle.entity.data;
             if (vehicleData.isAutoSoundInstalled) {
-                return player.notify(player.user.LangString("inventory.aabe2e6b4218ce6555890aea88482ab9"), 'error');
+                return player.notify(player.user.LangString("inventory.aabe2e6b4218ce6555890aea88482ab9"), 'error'); // 🈶 "The sound system is already installed in this vehicle"
             }
 
             vehicleData.isAutoSoundInstalled = true;
@@ -920,8 +920,8 @@ export const inventory = {
 
             item.useCount(1);
 
-            player.notify(player.user.LangString("inventory.c7b7e284a5342536c7f20fd4081abf29") +
-                player.user.LangString("inventory.86b85d5f4e78de4fdbf34707576a7286"), 'success');
+            player.notify(player.user.LangString("inventory.c7b7e284a5342536c7f20fd4081abf29") + // 🈶 "You have successfully installed a car sound system in your vehicle"
+                player.user.LangString("inventory.86b85d5f4e78de4fdbf34707576a7286"), 'success'); // 🈶 "To use it, open the interaction menu while in the car in the driver`s seat (G)"
         }
 
 
@@ -932,11 +932,11 @@ export const inventory = {
                 CustomEvent.triggerClient(player, "drug:use", system.biggestNumber(10, count), true)
             }
             if (itmCfg.type != ITEM_TYPE.FOOD) {
-                if (user.hasAttachment('item_' + itmCfg.item_id)) return player.notify(player.user.LangString("inventory.d145e7dbd06629e3ef1dea02ffe01ffe"), "error")
+                if (user.hasAttachment('item_' + itmCfg.item_id)) return player.notify(player.user.LangString("inventory.d145e7dbd06629e3ef1dea02ffe01ffe"), "error") // 🈶 "Take time to finish drinking"
                 user.playAnimation([["mp_player_intdrink", "intro_bottle", 1], ["mp_player_intdrink", "loop_bottle", 1], ["mp_player_intdrink", "outro_bottle", 1]], true, false);
                 player.user.water += count;
             } else {
-                if (user.hasAttachment('item_' + itmCfg.item_id)) return player.notify(player.user.LangString("inventory.2503009e007ba1320dc20c2454c05a6c"), "error")
+                if (user.hasAttachment('item_' + itmCfg.item_id)) return player.notify(player.user.LangString("inventory.2503009e007ba1320dc20c2454c05a6c"), "error") // 🈶 "Take time to finish eating"
                 user.playAnimation([["mp_player_inteat@burger", "mp_player_int_eat_burger_enter", 1], ["mp_player_inteat@burger", "mp_player_int_eat_burger", 1], ["mp_player_inteat@burger", "mp_player_int_eat_burger_fp", 1], ["mp_player_inteat@burger", "mp_player_int_eat_exit_burger", 1]], true, false);
                 if (item.item_id === 30) player.user.water += count;
                 player.user.food += count;
@@ -976,14 +976,14 @@ export const inventory = {
 
         if (item.item_id === 894) {
             if (!BoxPlayer.canPlace(player))
-                return player.notify(player.user.LangString("inventory.9a0bbbcc9fcca816e1271da8897a1705"), 'error')
+                return player.notify(player.user.LangString("inventory.9a0bbbcc9fcca816e1271da8897a1705"), 'error') // 🈶 "There is already a player nearby or you are in a green zone"
             new BoxPlayer(player, item)
         }
 
         if (item.item_id === 868) {
-            if (player.dimension) return player.notify(player.user.LangString("inventory.286e7884cf9a70cdacd2de329b6df98c"), 'error')
-            if (player.vehicle) return player.notify(player.user.LangString("inventory.51f44c2d8d8f303616e99c550689e618"), 'error')
-            if (user.inSaveZone) return player.notify(player.user.LangString("inventory.bd28edc138a2a4977c05ec7b41fd0b01"), 'error')
+            if (player.dimension) return player.notify(player.user.LangString("inventory.286e7884cf9a70cdacd2de329b6df98c"), 'error') // 🈶 "Fireworks cannot be set off at this location"
+            if (player.vehicle) return player.notify(player.user.LangString("inventory.51f44c2d8d8f303616e99c550689e618"), 'error') // 🈶 "Leave the vehicle"
+            if (user.inSaveZone) return player.notify(player.user.LangString("inventory.bd28edc138a2a4977c05ec7b41fd0b01"), 'error') // 🈶 "Fireworks cannot be set off at this location"
             item.useCount(count, player)
             const targets = [...User.getNearestPlayers(player, 400), player];
             const pos = user.dropPos
@@ -994,12 +994,12 @@ export const inventory = {
             inventory.closeInventory(player);
         }
         if (item.item_id === 866) {
-            if (item.advancedNumber !== user.id) return player.notify(player.user.LangString("inventory.d64c6c883bdfa684f6fec98e1f8d0ec4"), 'error');
-            if (!item.advancedString) return player.notify(player.user.LangString("inventory.ac64fcd837959079214b0f446dd7444e"), 'error');
+            if (item.advancedNumber !== user.id) return player.notify(player.user.LangString("inventory.d64c6c883bdfa684f6fec98e1f8d0ec4"), 'error'); // 🈶 "You cannot use this coupon"
+            if (!item.advancedString) return player.notify(player.user.LangString("inventory.ac64fcd837959079214b0f446dd7444e"), 'error'); // 🈶 "The coupon is damaged"
             const [type, model] = item.advancedString.split('|');
             if (type === 'veh') {
                 const vehConf = Vehicle.getVehicleConfig(model);
-                if (!vehConf) return player.notify(player.user.LangString("inventory.fbd51daa0dd13c63423de80a2e6c3fad"), 'error');
+                if (!vehConf) return player.notify(player.user.LangString("inventory.fbd51daa0dd13c63423de80a2e6c3fad"), 'error'); // 🈶 "This coupon is temporarily non-redeemable"
                 if (vehConf.license && !user.haveActiveLicense(vehConf.license)) return player.notify(player.user.LangString("inventory.c07cac6bb1c000a9f59631a953ef1209", vehConf.name, LicenseName[vehConf.license]), "error");
                 if (user.myVehicles.length >= user.current_vehicle_limit) return player.notify(player.user.LangString("inventory.ab1d90fdabd72859ac404a6de753d773", user.current_vehicle_limit), "error");
                 Vehicle.createNewDatabaseVehicle(player, vehConf.id, {r: 0, g: 0, b: 0}, {
@@ -1009,16 +1009,16 @@ export const inventory = {
                 }, new mp.Vector3(0, 0, 0), 0, Vehicle.fineDimension, 0, 1)
                 player.outputChatBox(player.user.LangString("inventory.b80b1c230e846ca0fee5494105b118a2", vehConf.name));
             } else {
-                return player.notify(player.user.LangString("inventory.24af15c3c61af9e2b304d0993db054bb"), 'error');
+                return player.notify(player.user.LangString("inventory.24af15c3c61af9e2b304d0993db054bb"), 'error'); // 🈶 "This coupon cannot be applied"
             }
             item.useCount(1, player);
-            player.notify(player.user.LangString("inventory.bea44f66d06da8446b67d57b3f60cd90"), 'success');
+            player.notify(player.user.LangString("inventory.bea44f66d06da8446b67d57b3f60cd90"), 'success'); // 🈶 "Coupon applied"
             inventory.reloadInventory(player, [OWNER_TYPES.PLAYER, player.dbid])
             return;
         }
         if ([817, 862].includes(item.item_id)) {
             const veh = user.getNearestVehicle();
-            if (!veh) return player.notify(player.user.LangString("inventory.6f91572c1d73b52ac3724f0d594d5652"), 'error');
+            if (!veh) return player.notify(player.user.LangString("inventory.6f91572c1d73b52ac3724f0d594d5652"), 'error'); // 🈶 "No TS detected nearby"
             const cfg = Vehicle.getVehicleConfig(veh);
             if (cfg) {
                 if (cfg.fuel_type === VEHICLE_FUEL_TYPE.ELECTRO && item.item_id !== 862) return player.notify(player.user.LangString("inventory.12e284a07f8ef3b4ec27a8690b7c6e85", getBaseItemNameById(item.item_id), cfg.name), 'error');
@@ -1027,17 +1027,17 @@ export const inventory = {
             const max = Vehicle.getFuelMax(veh);
             const current = Vehicle.getFuel(veh);
             const needFuel = Math.min(item.count, max - current);
-            if (!needFuel) return player.notify(`${cfg.fuel_type === VEHICLE_FUEL_TYPE.ELECTRO ? langStringDefault("inventory.1df1d7c0789da80f8969279ca67f4a81") : langStringDefault("inventory.58fca129292f6f25bb70c3a771198a69")}`, 'error');
+            if (!needFuel) return player.notify(`${cfg.fuel_type === VEHICLE_FUEL_TYPE.ELECTRO ? langStringDefault("inventory.1df1d7c0789da80f8969279ca67f4a81") : langStringDefault("inventory.58fca129292f6f25bb70c3a771198a69")}`, 'error'); // 🈶 "The battery is full"
             item.useCount(needFuel, player)
             Vehicle.addFuel(veh, needFuel);
-            player.notify(`${cfg.fuel_type === VEHICLE_FUEL_TYPE.ELECTRO ? langStringDefault("inventory.926250c3fe384a489a3e2d5dd66b523c") : langStringDefault("inventory.0151a1cbf14810863d5ab347af2443b5")}`, 'success');
+            player.notify(`${cfg.fuel_type === VEHICLE_FUEL_TYPE.ELECTRO ? langStringDefault("inventory.926250c3fe384a489a3e2d5dd66b523c") : langStringDefault("inventory.0151a1cbf14810863d5ab347af2443b5")}`, 'success'); // 🈶 "The battery is charged"
 
         }
         if (itmCfg.type === ITEM_TYPE.DRUG) {
-            if (user.drugUse) return player.notify(player.user.LangString("inventory.2783fd769e173f93362c13817225d03b"), 'error');
+            if (user.drugUse) return player.notify(player.user.LangString("inventory.2783fd769e173f93362c13817225d03b"), 'error'); // 🈶 "You have used drugs in the recent past"
 
             if (user.isInCombat) {
-                player.notify(player.user.LangString("inventory.ee6bbae746d4c32844b65bdf8da52655"), 'error');
+                player.notify(player.user.LangString("inventory.ee6bbae746d4c32844b65bdf8da52655"), 'error'); // 🈶 "You cannot do it in battle"
                 return;
             }
 
@@ -1059,27 +1059,27 @@ export const inventory = {
         // Противоугонная система
         if (item.item_id === 865) {
             const veh = user.getNearestVehicle();
-            if (!veh) return player.notify(player.user.LangString("inventory.07ed49f0fcc4e2a098c53460d2689dd6"), 'error');
-            if (!veh.entity) return player.notify(player.user.LangString("inventory.e48ad0225115af58b318d400716fa2e1"), 'error');
-            if (veh.entity.owner && veh.entity.owner !== user.id) return player.notify(player.user.LangString("inventory.8428f722146ae19940fd406fe9c4ca66"), 'error');
-            if (veh.entity.familyOwner && veh.entity.familyOwner !== user.familyId) return player.notify(player.user.LangString("inventory.769b1da3f6a78207bcc87c49a417e9ce"), 'error');
-            if (veh.entity.data.keyProtect) return player.notify(player.user.LangString("inventory.43d199e1c2497ee763be456c342bb96a"), 'error');
+            if (!veh) return player.notify(player.user.LangString("inventory.07ed49f0fcc4e2a098c53460d2689dd6"), 'error'); // 🈶 "No vehicle detected nearby"
+            if (!veh.entity) return player.notify(player.user.LangString("inventory.e48ad0225115af58b318d400716fa2e1"), 'error'); // 🈶 "This vehicle cannot be equipped with an anti-theft system"
+            if (veh.entity.owner && veh.entity.owner !== user.id) return player.notify(player.user.LangString("inventory.8428f722146ae19940fd406fe9c4ca66"), 'error'); // 🈶 "Only the owner can install the anti-theft system"
+            if (veh.entity.familyOwner && veh.entity.familyOwner !== user.familyId) return player.notify(player.user.LangString("inventory.769b1da3f6a78207bcc87c49a417e9ce"), 'error'); // 🈶 "Only a family member can install an anti-theft system"
+            if (veh.entity.data.keyProtect) return player.notify(player.user.LangString("inventory.43d199e1c2497ee763be456c342bb96a"), 'error'); // 🈶 "This vehicle is already equipped with an anti-theft system"
             item.useCount(1, player);
             user.playAnimation([['mp_common', 'givetake2_a']], true)
             veh.entity.data.keyProtect = 1;
             veh.entity.save()
-            player.notify(player.user.LangString("inventory.ab74fef4fa49fc472c3b21765374b096"), 'success');
+            player.notify(player.user.LangString("inventory.ab74fef4fa49fc472c3b21765374b096"), 'success'); // 🈶 "The anti-theft system was successfully installed"
             inventory.reloadInventory(player, [OWNER_TYPES.PLAYER, player.dbid])
             return;
         }
         // Набор инструментов
         if (item.item_id === 815) {
-            if (player.vehicle) return player.notify(player.user.LangString("inventory.76040a7ff85de5a500dbf260f319a529"), 'error')
+            if (player.vehicle) return player.notify(player.user.LangString("inventory.76040a7ff85de5a500dbf260f319a529"), 'error') // 🈶 "You cannot repair the vehicle while you are sitting in it"
             inventory.closeInventory(player);
             const veh = user.getNearestVehicle();
-            if (!veh) return player.notify(player.user.LangString("inventory.94791f9b7af73de3e5e52e56f526e8a5"))
+            if (!veh) return player.notify(player.user.LangString("inventory.94791f9b7af73de3e5e52e56f526e8a5")) // 🈶 "No TS detected nearby"
             if (veh.getOccupants().length > 0) {
-                return player.notify(player.user.LangString("inventory.6d6badedbfa1f512599ab56a493cd4f9"));
+                return player.notify(player.user.LangString("inventory.6d6badedbfa1f512599ab56a493cd4f9")); // 🈶 "You cannot repair a vehicle while someone is sitting in it"
             }
             item.useCount(1, player)
             Vehicle.repair(veh, true);
@@ -1088,20 +1088,20 @@ export const inventory = {
         // Наручники
         if ([CUFFS_ITEM_ID, SCREWS_ITEM_ID].includes(item.item_id)) {
             const target = player.user.getNearestPlayer(2);
-            if (!target) return player.notify(player.user.LangString("inventory.c9ef95a3094fd91ac4ec0ad261f1996c"), 'error');
+            if (!target) return player.notify(player.user.LangString("inventory.c9ef95a3094fd91ac4ec0ad261f1996c"), 'error'); // 🈶 "There is no one nearby"
             user.setCuffedTarget(target, item)
         }
 
         if ([CUFFS_KEY_ITEM_ID, ...SCREWS_DESTROYER_ITEM_IDS].includes(item.item_id)) {
             const target = player.user.getNearestPlayer(2);
-            if (!target) return player.notify(player.user.LangString("inventory.9cd45dfd2e3b0c9d49b158fac41fdbeb"), 'error');
+            if (!target) return player.notify(player.user.LangString("inventory.9cd45dfd2e3b0c9d49b158fac41fdbeb"), 'error'); // 🈶 "There is no one nearby"
             user.setUncuffedTarget(target)
         }
 
         // Аптечка
         if (itmCfg.use && itmCfg.healUse) {
             if (user.isInCombat) {
-                player.notify(player.user.LangString("inventory.f6f9083d2d509c7519f50d3709b5eba8"), 'error');
+                player.notify(player.user.LangString("inventory.f6f9083d2d509c7519f50d3709b5eba8"), 'error'); // 🈶 "You cannot do it in battle"
                 return;
             }
 
@@ -1116,26 +1116,26 @@ export const inventory = {
 
             if (attach) player.user.addAttachment(attach);
 
-            user.playAnimationWithResult(["amb@prop_human_movie_studio_light@idle_a", "idle_a", true], 5, langStringDefault("inventory.6abc79edcf4bf42b806caafe4343c4b1") + itmCfg.name).then(status => {
+            user.playAnimationWithResult(["amb@prop_human_movie_studio_light@idle_a", "idle_a", true], 5, langStringDefault("inventory.6abc79edcf4bf42b806caafe4343c4b1") + itmCfg.name).then(status => { // 🈶 "Application "
                 if (attach) player.user.removeAttachment(attach);
                 if (!status) return;
                 if (!mp.players.exists(player)) return;
-                if (!user.inventory.find(q => q.id === item.id)) return player.notify(player.user.LangString("inventory.0bdad43e986d7cf6bad7978d73f8ed3e"), 'error');
+                if (!user.inventory.find(q => q.id === item.id)) return player.notify(player.user.LangString("inventory.0bdad43e986d7cf6bad7978d73f8ed3e"), 'error'); // 🈶 "You have no first aid kit"
                 player.user.health += itmCfg.healUse;
 
                 item.useCount(1, player)
-                player.notify(player.user.LangString("inventory.d17b2b8201cd3d52a27b48f448018c56"), 'success');
+                player.notify(player.user.LangString("inventory.d17b2b8201cd3d52a27b48f448018c56"), 'success'); // 🈶 "Item used"
                 if (attach) CustomEvent.triggerClient(player, 'attach:removeLocal', attach);
             })
         }
         // Документы
         if ([800, 802, 803, 824].includes(item.item_id)) {
-            if (item.item_id === 824 && !UdoData.find(q => q.id === user.fraction)) return player.notify(player.user.LangString("inventory.da39f4b0f616be7dadc9a250f6828837"), 'error');
+            if (item.item_id === 824 && !UdoData.find(q => q.id === user.fraction)) return player.notify(player.user.LangString("inventory.da39f4b0f616be7dadc9a250f6828837"), 'error'); // 🈶 "You cannot use your ID card"
             inventory.closeInventory(player);
             const show = async () => {
                 if (item.item_id == 800) {
                     let data = await getDocumentData(item)
-                    if (!data) return player.notify(player.user.LangString("inventory.036a246cbfa6d96402bdee46e61df126"), "error")
+                    if (!data) return player.notify(player.user.LangString("inventory.036a246cbfa6d96402bdee46e61df126"), "error") // 🈶 "Invalid documents"
                     // user.setGui('idcard');
                     CustomEvent.triggerCef(player, "cef:idcard:new", data)
                 } else if (item.item_id == 824) {
@@ -1147,7 +1147,7 @@ export const inventory = {
                     const [type, serial, code, timestring, userid] = item.serial.split('-')
                     const time = parseInt(timestring);
                     const userdata = await User.getData(parseInt(userid));
-                    if (!userdata) return player.notify(player.user.LangString("inventory.409cebd2669524e8ff00fc5e36c3a6aa")), inventory.deleteItem(item);
+                    if (!userdata) return player.notify(player.user.LangString("inventory.409cebd2669524e8ff00fc5e36c3a6aa")), inventory.deleteItem(item); // 🈶 "The owner of the documents has left the country"
                     CustomEvent.triggerCef(player, "license:show", {
                         type, serial: parseInt(serial), time, player: userdata.rp_name, code
                     })
@@ -1155,27 +1155,27 @@ export const inventory = {
             }
             const m = menu.new(player, "", "");
             if (!user.selectNearestPlayer()) return show();
-            m.newItem({
-                name: langStringDefault("inventory.3aca8b4b3b861ea99db87faf2915f2a4"),
+            m.newItem({ // 🈶 "View documents"
+                name: langStringDefault("inventory.3aca8b4b3b861ea99db87faf2915f2a4"), // 🈶 "View documents"
                 onpress: async () => {
                     m.close();
                     show();
                 }
             })
-            m.newItem({
-                name: langStringDefault("inventory.5c00476f90e2a5f9a53c7edadf340825"),
+            m.newItem({ // 🈶 "Present documents"
+                name: langStringDefault("inventory.5c00476f90e2a5f9a53c7edadf340825"), // 🈶 "Present documents"
                 onpress: async () => {
-                    user.selectNearestPlayer().then(target => {
+                    user.selectNearestPlayer().then(target => { // 🈶 "Do you want to read the documents"
                         m.close()
-                        menu.accept(target, target.user.LangString("inventory.79c05b8faab564ef819c2d5065293ae6"), null, 15000).then(async status => {
+                        menu.accept(target, target.user.LangString("inventory.79c05b8faab564ef819c2d5065293ae6"), null, 15000).then(async status => { // 🈶 "Do you want to read the documents"
                             if (!status) return;
                             if (!mp.players.exists(player)) return;
                             if (!mp.players.exists(target)) return;
                             if (!item) return;
-                            if (!user.getNearestPlayers(5).find(q => q.id === target.id)) return target.notify(target.user.LangString("inventory.bce23425f8d0c12fea647d9e9cd64f62"), "error");
+                            if (!user.getNearestPlayers(5).find(q => q.id === target.id)) return target.notify(target.user.LangString("inventory.bce23425f8d0c12fea647d9e9cd64f62"), "error"); // 🈶 "You have gone too far"
                             if (item.item_id == 800) {
                                 let data = await getDocumentData(item)
-                                if (!data) return player.notify(player.user.LangString("inventory.02189994cb3b12c478badb3a45ef319d"), "error")
+                                if (!data) return player.notify(player.user.LangString("inventory.02189994cb3b12c478badb3a45ef319d"), "error") // 🈶 "Invalid documents"
                                 // target.user.setGui('idcard');
                                 CustomEvent.triggerCef(target, "cef:idcard:new", data)
                             } else if (item.item_id == 824) {
@@ -1187,7 +1187,7 @@ export const inventory = {
                                 const [type, serial, code, timestring, userid] = item.serial.split('-')
                                 const time = parseInt(timestring);
                                 const userdata = await User.getData(parseInt(userid));
-                                if (!userdata) return player.notify(player.user.LangString("inventory.7b9a2409a1541b93b568769baeab2431")), inventory.deleteItem(item);
+                                if (!userdata) return player.notify(player.user.LangString("inventory.7b9a2409a1541b93b568769baeab2431")), inventory.deleteItem(item); // 🈶 "The owner of the documents has left the country"
                                 if (!mp.players.exists(target)) return;
                                 CustomEvent.triggerCef(target, "license:show", {
                                     type, serial: parseInt(serial), time, player: userdata.rp_name, code
@@ -1229,37 +1229,37 @@ export const inventory = {
             const freePhones = itemsP.filter(q => !q.advancedNumber);
             if (freePhones.length === 1) {
                 let sim = inventory.get(item.id, OWNER_TYPES.PLAYER, player.user.id);
-                if (!sim) return player.notify(player.user.LangString("inventory.d477fc9ccc99572ce1a681a6174770a8"), "error");
+                if (!sim) return player.notify(player.user.LangString("inventory.d477fc9ccc99572ce1a681a6174770a8"), "error"); // 🈶 "The selected SIM card is no longer in your inventory"
                 let phone = inventory.get(freePhones[0].id, OWNER_TYPES.PLAYER, player.user.id);
-                if (!phone) return player.notify(player.user.LangString("inventory.af5322ff2fc385687e8b7bd64cf47030"), "error");
-                if (phone.advancedNumber) return player.notify(player.user.LangString("inventory.704236c53abe493cc2720f4bdb9a1b45"), "error");
+                if (!phone) return player.notify(player.user.LangString("inventory.af5322ff2fc385687e8b7bd64cf47030"), "error"); // 🈶 "The selected phone is no longer in your inventory"
+                if (phone.advancedNumber) return player.notify(player.user.LangString("inventory.704236c53abe493cc2720f4bdb9a1b45"), "error"); // 🈶 "The SIM card is already installed in the phone"
                 phone.advancedNumber = sim.advancedNumber + 0;
                 phone.advancedString = sim.advancedString + "";
                 inventory.deleteItem(sim, OWNER_TYPES.PLAYER, player.user.id)
                 if (!phone.temp) phone.save();
-                user.notifyPhone("System", user.LangString("inventory.1ec20fdcc15472b1d3960015450454e4"), user.LangString("inventory.cfe216b86fc79d2a8f48e73ab78c0c8d"), "success")
+                user.notifyPhone("System", user.LangString("inventory.1ec20fdcc15472b1d3960015450454e4"), user.LangString("inventory.cfe216b86fc79d2a8f48e73ab78c0c8d"), "success") // 🈶 "Operator change"
                 return;
             }
-            if (itemsP.length == 0) return player.notify(player.user.LangString("inventory.c52dabcf411a832edabe1c39a8af8011"), "error");
-            let m = menu.new(player, "", player.user.LangString("inventory.f341a6e6c6b376582b3316da2f153928"));
-            itemsP.map(itemq => {
-                m.newItem({
+            if (itemsP.length == 0) return player.notify(player.user.LangString("inventory.c52dabcf411a832edabe1c39a8af8011"), "error"); // 🈶 "You don`t have a phone in your inventory, you need to buy one in the store"
+            let m = menu.new(player, "", player.user.LangString("inventory.f341a6e6c6b376582b3316da2f153928")); // 🈶 "Choose the right phone"
+            itemsP.map(itemq => { // 🈶 "~r~SIM card installed"
+                m.newItem({ // 🈶 "~r~SIM card installed"
                     name: getItemName(itemq),
                     icon: "Icon_" + itemq.item_id,
-                    more: `${itemq.advancedNumber ? langStringDefault("inventory.99364ddca3e5a1add01b5d9a62e7444b") : langStringDefault("inventory.0d2205cd77dc9dc6b40937837f77d2d4")}`,
+                    more: `${itemq.advancedNumber ? langStringDefault("inventory.99364ddca3e5a1add01b5d9a62e7444b") : langStringDefault("inventory.0d2205cd77dc9dc6b40937837f77d2d4")}`, // 🈶 "~r~SIM card installed"
                     onpress: () => {
-                        if (itemq.advancedNumber) return player.notify(player.user.LangString("inventory.2d543d10f9368cc56cdaadfeb0f2d52e"), "error");
+                        if (itemq.advancedNumber) return player.notify(player.user.LangString("inventory.2d543d10f9368cc56cdaadfeb0f2d52e"), "error"); // 🈶 "The SIM card is already installed in the phone"
                         m.close();
                         let sim = inventory.get(item.id, OWNER_TYPES.PLAYER, player.user.id);
-                        if (!sim) return player.notify(player.user.LangString("inventory.96a0a5eaaaf52595378a258d1fa5824b"), "error");
+                        if (!sim) return player.notify(player.user.LangString("inventory.96a0a5eaaaf52595378a258d1fa5824b"), "error"); // 🈶 "The selected SIM card is no longer in your inventory"
                         let phone = inventory.get(itemq.id, OWNER_TYPES.PLAYER, player.user.id);
-                        if (!phone) return player.notify(player.user.LangString("inventory.1ec9d329ba123c2599dfac48cf7b7d8d"), "error");
-                        if (phone.advancedNumber) return player.notify(player.user.LangString("inventory.3d99def02bf5853f2580bc157975f6fa"), "error");
+                        if (!phone) return player.notify(player.user.LangString("inventory.1ec9d329ba123c2599dfac48cf7b7d8d"), "error"); // 🈶 "The selected phone is no longer in your inventory"
+                        if (phone.advancedNumber) return player.notify(player.user.LangString("inventory.3d99def02bf5853f2580bc157975f6fa"), "error"); // 🈶 "The SIM card is already installed in the phone"
                         phone.advancedNumber = sim.advancedNumber + 0;
                         phone.advancedString = sim.advancedString + "";
                         inventory.deleteItem(sim, OWNER_TYPES.PLAYER, player.user.id)
                         if (!phone.temp) phone.save();
-                        user.notifyPhone("System", user.LangString("inventory.0acedf7b02174648ff12d744a48fbcb5"), user.LangString("inventory.77bec0149fdb4acb4249ec40b789e0c7"), "success")
+                        user.notifyPhone("System", user.LangString("inventory.0acedf7b02174648ff12d744a48fbcb5"), user.LangString("inventory.77bec0149fdb4acb4249ec40b789e0c7"), "success") // 🈶 "Operator change"
                     }
                 })
             })
@@ -1268,12 +1268,12 @@ export const inventory = {
         }
         if (itmCfg.type == ITEM_TYPE.CLOTH) {
             if (item.item_id !== ARMOR_ITEM_ID) {
-                if (user.getJobDress) return player.notify(player.user.LangString("inventory.b54a820a334e54abcfa415d18bf06e54"), 'error')
-                if (!user.mp_character) return player.notify(player.user.LangString("inventory.ee9ad6cedf350de0322895ce8a723cad"), 'error')
+                if (user.getJobDress) return player.notify(player.user.LangString("inventory.b54a820a334e54abcfa415d18bf06e54"), 'error') // 🈶 "You cannot use your clothes while wearing your work uniform"
+                if (!user.mp_character) return player.notify(player.user.LangString("inventory.ee9ad6cedf350de0322895ce8a723cad"), 'error') // 🈶 "You cannot use clothes unless you use a non-standard skin"
             }
 
             const dressCfg = dress.get(item.advancedNumber);
-            if (!dressCfg) return player.notify(player.user.LangString("inventory.1ec99e9edf2d973c21de2bd9abe484e4"), 'error')
+            if (!dressCfg) return player.notify(player.user.LangString("inventory.1ec99e9edf2d973c21de2bd9abe484e4"), 'error') // 🈶 "Clothes are damaged"
 
             if (item.item_id === ARMOR_ITEM_ID) {
                 // У всех бронежилетов должны быть DressEntity как для мужского, так и для женского персонажа
@@ -1284,7 +1284,7 @@ export const inventory = {
                         .id;
                 }
             } else {
-                if (dressCfg.male !== user.is_male) return player.notify(langStringDefault("inventory.5389d0860d300a496bdce2731d51542a") + (dressCfg.male ? langStringDefault("inventory.872d7140014a16f25306ec50996a0720") : langStringDefault("inventory.d54423af7cc7e9e8243e2be1e1d56115")), "error");
+                if (dressCfg.male !== user.is_male) return player.notify(langStringDefault("inventory.5389d0860d300a496bdce2731d51542a") + (dressCfg.male ? langStringDefault("inventory.872d7140014a16f25306ec50996a0720") : langStringDefault("inventory.d54423af7cc7e9e8243e2be1e1d56115")), "error"); // 🈶 "This garment is designed for "
             }
 
             user.setDressValueById(item.item_id, item.advancedNumber, user.customArmor);
@@ -1453,7 +1453,7 @@ export const inventory = {
      * @param checkAllNearest "странный" параметр, отвечающий за проверку блоков с ближайшими через getAllNearest.
      */
     reloadInventoryAdvanced: (position: Vector3Mp, range: number, dimension: number, checkAllNearest: boolean, ...blocks: [number, number][]) => {
-        setTimeout(() => {
+        setTimeout(() => { // 🈶 "Objects on the ground"
             let inventories = new Map<string, InventoryItemCef[]>();
             let weights = new Map<string, number>();
             let weightsMax = new Map<string, number>();
@@ -1473,7 +1473,7 @@ export const inventory = {
                 players.push(pl);
             });
 
-            players.map(player => {
+            players.map(player => { // 🈶 "Objects on the ground"
                 let allNearest = inventory.getAllNearestInventory(player)
                 if (player.openInventory) {
                     let ownertype = system.parseInt(player.openInventory.split('_')[1]);
@@ -1512,9 +1512,9 @@ export const inventory = {
                     })
                 })
 
-                blocksSend.push({
-                    name: langStringDefault("inventory.0a8120a6a470824d90a4533e26055cbf"),
-                    desc: langStringDefault("inventory.3b3cbf28eaf47b78e93417cdeea1c59c"),
+                blocksSend.push({ // 🈶 "Objects on the ground"
+                    name: langStringDefault("inventory.0a8120a6a470824d90a4533e26055cbf"), // 🈶 "Objects on the ground"
+                    desc: langStringDefault("inventory.3b3cbf28eaf47b78e93417cdeea1c59c"), // 🈶 "Radius: 5m"
                     owner_type: 0,
                     owner_id: 0,
                     // weight: 0,
@@ -1534,7 +1534,7 @@ export const inventory = {
     },
     reloadPersonalInventory: (player: PlayerMp) => {
         const myInventory: InventoryDataCef = {
-            name: langStringDefault("inventory.8a7dde76fa4f83fe1f980a8922ca5a6b"),
+            name: langStringDefault("inventory.8a7dde76fa4f83fe1f980a8922ca5a6b"), // 🈶 "Your inventory"
             desc: player.user.name,
             owner_id: player.dbid,
             owner_type: OWNER_TYPES.PLAYER,
@@ -1555,17 +1555,17 @@ export const inventory = {
         myitems.map(item => {
             myinventory.push([item.id, item.item_id, item.count, item.serial, item.extra])
         })
-        blocks.push({
-            name: langStringDefault("inventory.a421e2b8f0d0263ccfdbf1628c9f3fb2"),
+        blocks.push({ // 🈶 "Your inventory"
+            name: langStringDefault("inventory.a421e2b8f0d0263ccfdbf1628c9f3fb2"), // 🈶 "Your inventory"
             desc: player.user.name,
             owner_id: myid,
             owner_type: OWNER_TYPES.PLAYER,
             weight_max: inventory.getWeightInventoryMax(OWNER_TYPES.PLAYER, myid),
             items: myinventory
         })
-        blocks.push({
-            name: langStringDefault("inventory.cdb41345275f4df2a259fdf1cd54260a"),
-            desc: langStringDefault("inventory.0b2ca04e63aec9602126bc375fb2be56"),
+        blocks.push({ // 🈶 "Objects on the ground"
+            name: langStringDefault("inventory.cdb41345275f4df2a259fdf1cd54260a"), // 🈶 "Objects on the ground"
+            desc: langStringDefault("inventory.0b2ca04e63aec9602126bc375fb2be56"), // 🈶 "Radius: 5m"
             owner_type: 0,
             owner_id: 0,
             weight_max: 0,
@@ -1671,12 +1671,12 @@ export const inventory = {
             if (biz) {
                 return {
                     name: biz.name,
-                    desc: langStringDefault("inventory.6654910562e3c2305bb086fc12c62530"),
+                    desc: langStringDefault("inventory.6654910562e3c2305bb086fc12c62530"), // 🈶 "Product storage"
                 }
             }
         } else if (owner_type == OWNER_TYPES.PLAYER && player.user.id == owner_id) {
             return {
-                name: langStringDefault("inventory.d71e28c358b840dba7987dd69f6b1574"),
+                name: langStringDefault("inventory.d71e28c358b840dba7987dd69f6b1574"), // 🈶 "Your inventory"
                 desc: player.user.name,
             }
         } else if (owner_type == OWNER_TYPES.PLAYER) {
@@ -1715,7 +1715,7 @@ export const inventory = {
                 const cfg = veh.config;
                 if (cfg) {
                     return {
-                        name: langStringDefault("inventory.5462583aac565be1f60d9fecf39bebcd") + cfg.name,
+                        name: langStringDefault("inventory.5462583aac565be1f60d9fecf39bebcd") + cfg.name, // 🈶 "Trunk "
                         desc: veh.number ? veh.number : `ID: ${veh.id}`,
                     }
                 }
@@ -1726,7 +1726,7 @@ export const inventory = {
                 const cfg = Vehicle.getVehicleConfig(veh);
                 if (cfg) {
                     return {
-                        name: langStringDefault("inventory.b3ac368f59d5e81b54bd39efdb40f900") + cfg.name,
+                        name: langStringDefault("inventory.b3ac368f59d5e81b54bd39efdb40f900") + cfg.name, // 🈶 "Trunk "
                         desc: veh.numberPlate ? veh.numberPlate : `ID: ${owner_id}`,
                     }
                 }
@@ -1751,17 +1751,17 @@ export const inventory = {
             }
         } else if (owner_type === OWNER_TYPES.MARKET_STOCK) {
             return {
-                name: langStringDefault("inventory.cc8776c3178db2f300aabacd5ae4980d"),
-                desc: langStringDefault("inventory.0d8e6d7322aaf556f119ced29a0518ae")
+                name: langStringDefault("inventory.cc8776c3178db2f300aabacd5ae4980d"), // 🈶 "Market safe"
+                desc: langStringDefault("inventory.0d8e6d7322aaf556f119ced29a0518ae") // 🈶 "Items will be stored for up to 24 hours"
             }
         } else if (owner_type === OWNER_TYPES.FARM_STOCK) {
             return {
-                name: langStringDefault("inventory.1d9f13059d0b33fabfa906e0631e4bc8"),
-                desc: langStringDefault("inventory.037cabec7bc6fd1e6c9f63af1c2715a9")
+                name: langStringDefault("inventory.1d9f13059d0b33fabfa906e0631e4bc8"), // 🈶 "Farmer`s warehouse"
+                desc: langStringDefault("inventory.037cabec7bc6fd1e6c9f63af1c2715a9") // 🈶 "Seeds and feed"
             }
         }
         return {
-            name: langStringDefault("inventory.0ce2197cd45c7e99f251c408fa46ad47"),
+            name: langStringDefault("inventory.0ce2197cd45c7e99f251c408fa46ad47"), // 🈶 "Repository"
             desc: "Nummer " + owner_id
         }
     },
@@ -1945,12 +1945,12 @@ export const inventory = {
     load: () => {
         return new Promise<void>((resolve, reject) => {
             let countRemoved = 0;
-            console.time(langStringDefault("inventory.bef6a73820f45770d98bd117b453f8a4"))
+            console.time(langStringDefault("inventory.bef6a73820f45770d98bd117b453f8a4")) // 🈶 "Inventory loading complete"
             inventory.inventory_blocks.set(`0_0`, [])
-            ItemEntity.delete({owner_type: In([OWNER_TYPES.WORLD, OWNER_TYPES.TEMP, OWNER_TYPES.VEHICLE_TEMP])}).then((del) => {                if (typeof del.affected === "number") countRemoved += del.affected;
-                ItemEntity.delete({temp: 1}).then((del) => {
+            ItemEntity.delete({owner_type: In([OWNER_TYPES.WORLD, OWNER_TYPES.TEMP, OWNER_TYPES.VEHICLE_TEMP])}).then((del) => {                if (typeof del.affected === "number") countRemoved += del.affected; // 🈶 "Inventory loading complete"
+                ItemEntity.delete({temp: 1}).then((del) => { // 🈶 "Inventory loading complete"
                     if (typeof del.affected === "number") countRemoved += del.affected;
-                    ItemEntity.find().then(list => {
+                    ItemEntity.find().then(list => { // 🈶 "Inventory loading complete"
                         system.debug.info(langStringDefault("inventory.8f06b500d552128e3c3a35372e454edc", list.length));
                         list.map(item => {
                             if (item.owner_type === OWNER_TYPES.PLAYER_TEMP) {
@@ -1965,9 +1965,9 @@ export const inventory = {
                             }
                         })
                         system.debug.info('---------------')
-                        console.timeEnd(langStringDefault("inventory.bef6a73820f45770d98bd117b453f8a4"))
-                        system.debug.info(langStringDefault("inventory.82a4a0bc205b2ecc94cbd0ab391f91fb"), list.length)
-                        system.debug.info(langStringDefault("inventory.6f05d5ba51a905b8738328c00480549e"), countRemoved)
+                        console.timeEnd(langStringDefault("inventory.bef6a73820f45770d98bd117b453f8a4")) // 🈶 "Inventory loading complete"
+                        system.debug.info(langStringDefault("inventory.82a4a0bc205b2ecc94cbd0ab391f91fb"), list.length) // 🈶 "Number of items"
+                        system.debug.info(langStringDefault("inventory.6f05d5ba51a905b8738328c00480549e"), countRemoved) // 🈶 "Number of items removed"
                         system.debug.info('---------------')
                         resolve()
                     })

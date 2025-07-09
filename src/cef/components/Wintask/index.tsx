@@ -25,8 +25,8 @@ export class WinTask extends Component<{}, {
         super(props);
 
         this.state = {
-            taskInfo: [LangString("components.Wintask.index.9646663c619b12c3e4e5bb3964fae4be"), LangString("components.Wintask.index.18cc8ed88cee9ff4197f013bfcc7265c")],
-            taskName: LangString("components.Wintask.index.896fe6717b457cc6c811da6ac6c14fbf"),
+            taskInfo: [LangString("components.Wintask.index.9646663c619b12c3e4e5bb3964fae4be"), LangString("components.Wintask.index.18cc8ed88cee9ff4197f013bfcc7265c")], // 🈶 "Task"
+            taskName: LangString("components.Wintask.index.896fe6717b457cc6c811da6ac6c14fbf"), // 🈶 "Deliver the bag"
             item: [
                 // {type: WinTaskEnum.MONEY, ammount: 100},
                 // {type: WinTaskEnum.COINS, ammount: 100},
@@ -63,18 +63,18 @@ export class WinTask extends Component<{}, {
                     </div>
 
                     <div className="win-task-wrapper">
-                        <p className="p-big">{LangString("components.Wintask.index.8bb72438521890e26c43c1d393512294")}</p>
+                        <p className="p-big">{LangString("components.Wintask.index.8bb72438521890e26c43c1d393512294")}</p> // 🈶 "Congratulations!"
                         <p className="p-descr">{this.state.taskInfo[0]} <span>“{this.state.taskName}”</span> {this.state.taskInfo[1]}</p>
                         <div className="win-task-rewards-wrapper">
                             {this.state.item.length > 0 ?
-                                <p className="p-title">{this.state.item.length > 1 ? LangString("components.Wintask.index.36743ff5642a839c803d3a3949d33103") : LangString("components.Wintask.index.da2ef6d74257c05eb67543ff06ef1d1a")}{this.state.item.length < 1 ? LangString("components.Wintask.index.5e7522260b7dfdaef9dd22605c8b2a19") : ""}</p>
+                                <p className="p-title">{this.state.item.length > 1 ? LangString("components.Wintask.index.36743ff5642a839c803d3a3949d33103") : LangString("components.Wintask.index.da2ef6d74257c05eb67543ff06ef1d1a")}{this.state.item.length < 1 ? LangString("components.Wintask.index.5e7522260b7dfdaef9dd22605c8b2a19") : ""}</p> // 🈶 "Awards"
                                 :null
                             }
                             <div className="win-task-rewards-wrap">
-                                { this.state.item.map( ( data, index) => {
+                                { this.state.item.map( ( data, index) => { // 🈶 "Money"
                                 return ( data.type === WinTaskEnum.MONEY || data.type == WinTaskEnum.COINS ) ? 
                                     <div className="win-task-rewards-item" key={index}>
-                                        <p className="p-mini-title">{ data.type === WinTaskEnum.MONEY ? LangString("components.Wintask.index.e8adc9277bdf10ad4d58ceb466db6c3b") : LangString("components.Wintask.index.ed6a4bc1b37ab9fc188049b43b662949") }</p>
+                                        <p className="p-mini-title">{ data.type === WinTaskEnum.MONEY ? LangString("components.Wintask.index.e8adc9277bdf10ad4d58ceb466db6c3b") : LangString("components.Wintask.index.ed6a4bc1b37ab9fc188049b43b662949") }</p> // 🈶 "Money"
                                         <p className="p-value">
                                             { data.type === WinTaskEnum.COINS ? <img src={coin} alt=""/> : null }
                                             { data.type === WinTaskEnum.MONEY ? `$${data.ammount}`:`${data.ammount}`}
@@ -94,7 +94,7 @@ export class WinTask extends Component<{}, {
                             </div>
                         </div>
                         <button className="win-task-btn" onClick={this.closeTask}>
-                            <p>{LangString("components.Wintask.index.62cec8c3c1515e22dff7ab5aeeb05b0c")}</p>
+                            <p>{LangString("components.Wintask.index.62cec8c3c1515e22dff7ab5aeeb05b0c")}</p> // 🈶 "Close"
                         </button>
                     </div>
                     </div>

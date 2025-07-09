@@ -14,7 +14,7 @@ import {system} from "./system";
 import {FISHING_TASK_MANAGER_EVENT} from "./battlePass/tasks/fishingTaskManager";
 import { writeSpecialLog } from './specialLogs'
 
-CustomEvent.registerClient('fish:catch:start', (player, id: number, throwLength: number) => {
+CustomEvent.registerClient('fish:catch:start', (player, id: number, throwLength: number) => { // 🈶 "A license is required to fish at this location"
     let conf = FISH_POS[id];
     if (!conf) return false;
     const user = player.user;
@@ -26,11 +26,11 @@ CustomEvent.registerClient('fish:catch:start', (player, id: number, throwLength:
     }, FishAnimTime)
 
     if (conf.needLicense && !user.haveActiveLicense('fishrod')){
-        player.notify(player.user.LangString("fish.6f9aea88323ef6d62f17016811cdec3b"), "error")
+        player.notify(player.user.LangString("fish.6f9aea88323ef6d62f17016811cdec3b"), "error") // 🈶 "A license is required to fish at this location"
         return false
     }
     if (!user.haveFishRod) {
-        player.notify(player.user.LangString("fish.060d8fde67371772e081c333a114e5ea"), "error");
+        player.notify(player.user.LangString("fish.060d8fde67371772e081c333a114e5ea"), "error"); // 🈶 "You don`t have a fishing rod"
         return false
     }
 

@@ -53,11 +53,11 @@ export class SendGift extends Component<{}, {
 
     send() {
         if (isNaN(this.state.userId) || this.state.userId == 0) {
-            return CEF.alert.setAlert("warning", LangString("components.NewYearsGift.components.SendGift.SendGift.a116ccb3e11b0e36660487725d64f0c4"))
+            return CEF.alert.setAlert("warning", LangString("components.NewYearsGift.components.SendGift.SendGift.a116ccb3e11b0e36660487725d64f0c4")) // 🈶 "Incorrect player ID specified"
         }
 
         if (isNaN(this.state.selectedItemId) || this.state.selectedItemId <= 0) {
-            return CEF.alert.setAlert("warning", LangString("components.NewYearsGift.components.SendGift.SendGift.e39e554e1766a6d8a4736ae39da3aca1"))
+            return CEF.alert.setAlert("warning", LangString("components.NewYearsGift.components.SendGift.SendGift.e39e554e1766a6d8a4736ae39da3aca1")) // 🈶 "Incorrect item selected"
         }
         
         CustomEvent.triggerServer("newYearsGift:send", this.state.selectedItemId, this.state.userId)
@@ -108,10 +108,10 @@ export class SendGift extends Component<{}, {
                 <img src={png["background"]} alt="" className="giftSend-left__background"/>
 
                 <textarea wrap="soft" onChange={(event) => this.updateLetter(event.target.value, event.target.value.length)}
-                          maxLength={130} placeholder={LangString("components.NewYearsGift.components.SendGift.SendGift.53bae69f60e5ac2e7048f9535fbdafd5")} className="giftSend-left__text"/>
+                          maxLength={130} placeholder={LangString("components.NewYearsGift.components.SendGift.SendGift.53bae69f60e5ac2e7048f9535fbdafd5")} className="giftSend-left__text"/> // 🈶 "Enter text"
 
                 <div className="giftSend-left__maxLength">
-                    {this.state.letterLength}{LangString("components.NewYearsGift.components.SendGift.SendGift.b740aef3aa3379e3ac79050d47a2bab1")}
+                    {this.state.letterLength}{LangString("components.NewYearsGift.components.SendGift.SendGift.b740aef3aa3379e3ac79050d47a2bab1")} // 🈶 "/130"
                 </div>
 
                 <div className="giftSend-left__itemSlot">
@@ -126,7 +126,7 @@ export class SendGift extends Component<{}, {
 
                         <input type="number" maxLength={7}
                                onChange={(event) => this.updateUserId(event.target.valueAsNumber, event.target.value.length)}
-                               placeholder={LangString("components.NewYearsGift.components.SendGift.SendGift.661f0c1c7ad3815c137d6d00502b34f6")} name="" id=""/>
+                               placeholder={LangString("components.NewYearsGift.components.SendGift.SendGift.661f0c1c7ad3815c137d6d00502b34f6")} name="" id=""/> // 🈶 "Specify recipient ID"
 
                     </div>
 
@@ -138,7 +138,7 @@ export class SendGift extends Component<{}, {
 
                         <img src={svg["box"]} className="giftSend-left-address-button__box" alt=""/>
 
-                        <span>{LangString("components.NewYearsGift.components.SendGift.SendGift.47b112ea3d866170e644970eb9ec9f23")}</span>
+                        <span>{LangString("components.NewYearsGift.components.SendGift.SendGift.47b112ea3d866170e644970eb9ec9f23")}</span> // 🈶 "Send"
 
                     </div>
 
@@ -149,7 +149,7 @@ export class SendGift extends Component<{}, {
             <div className="giftSend-right">
 
                 <div className="giftSend-right__title">
-                    {LangString("components.NewYearsGift.components.SendGift.SendGift.7f877b3f7a7661a9a7cc4618f5815d20")}
+                    {LangString("components.NewYearsGift.components.SendGift.SendGift.7f877b3f7a7661a9a7cc4618f5815d20")} // 🈶 "YOUR INVENTORY"
                 </div>
 
                 <div className="giftSend-right-inventory">

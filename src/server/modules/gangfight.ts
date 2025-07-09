@@ -40,7 +40,7 @@ export const gangfight = {
             dimension: cfg.d
         })
 
-        let int = setInterval(() => {
+        let int = setInterval(() => { // 🈶 "You cannot open this container"
             timer--;
             if (mp.labels.exists(label)) label.text = text()
             if (!timer) {
@@ -49,10 +49,10 @@ export const gangfight = {
 
 
 
-                const colshape = colshapes.new(new mp.Vector3(cfg.x, cfg.y, cfg.z), cfg.name, player => {
+                const colshape = colshapes.new(new mp.Vector3(cfg.x, cfg.y, cfg.z), cfg.name, player => { // 🈶 "You cannot open this container"
                     const user = player.user;
                     if(!user) return;
-                    if(!cfg.factions.includes(user.fraction)) return player.notify(player.user.LangString("gangfight.ab1611ed5ff500c693cd65fd4aa401e5"), 'error');
+                    if(!cfg.factions.includes(user.fraction)) return player.notify(player.user.LangString("gangfight.ab1611ed5ff500c693cd65fd4aa401e5"), 'error'); // 🈶 "You cannot open this container"
                     inventory.openInventory(player);
                 }, {
                     radius: 2,
@@ -61,7 +61,7 @@ export const gangfight = {
                 })
 
                 clearInterval(int);
-                if (mp.labels.exists(label)) label.text = langStringDefault("gangfight.a415a5260b0006ca69d6f22c2340e619");
+                if (mp.labels.exists(label)) label.text = langStringDefault("gangfight.a415a5260b0006ca69d6f22c2340e619"); // 🈶 "The container is open"
                 let items: typeof cfg['items'] = [];
                 while (items.length < cfg.itemsCount) {
                     let pool: typeof cfg['items'] = [...cfg.items];

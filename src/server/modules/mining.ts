@@ -53,10 +53,10 @@ export const calculatePowerForCoin = () => {
     currentPowerForCoin = (res / MINING_TF_INDEX_BASE_COIN) || 100
 }
 
-interriors.map(int => {
+interriors.map(int => { // 🈶 "Crypto farm"
     if(int.type !== 'house') return;
     if(!int.mining) return;
-    colshapes.new(new mp.Vector3(int.mining.x, int.mining.y, int.mining.z), player => player?.user?.LangString("mining.8b468f709665e520cb8c028cc6cd6484") ?? langStringDefault("mining.8b468f709665e520cb8c028cc6cd6484"), player => {
+    colshapes.new(new mp.Vector3(int.mining.x, int.mining.y, int.mining.z), player => player?.user?.LangString("mining.8b468f709665e520cb8c028cc6cd6484") ?? langStringDefault("mining.8b468f709665e520cb8c028cc6cd6484"), player => { // 🈶 "Crypto farm"
         if(!player.dimension) return;
         const item = houses.get(player.dimension)
         if(!item) return;
@@ -83,7 +83,7 @@ export const getMiningCefData = (player: PlayerMp, item: HouseEntity) => {
     return JSON.stringify({...item.miningData, items})
 }
 
-CustomEvent.registerCef('mining:component:insert', (player, id: number, upgradeComponent: "videocards" | "cpu" | "powers" | "alghoritm" | "rams", itemid: number) => {
+CustomEvent.registerCef('mining:component:insert', (player, id: number, upgradeComponent: "videocards" | "cpu" | "powers" | "alghoritm" | "rams", itemid: number) => { // 🈶 "Remove the old component before installing the new one"
     const user = player.user;
     if(!user) return;
     const item = houses.get(id);
@@ -91,11 +91,11 @@ CustomEvent.registerCef('mining:component:insert', (player, id: number, upgradeC
     let data = item.miningData;
     if(!data) return;
     const cfg = getMiningLevel(data.level)
-    if(upgradeComponent === "cpu" && data.cpu) return player.notify(player.user.LangString("mining.22f806f5d84b7c50dae3319d89e8a28d"), 'error')
-    if(upgradeComponent === "alghoritm" && data.algorithm) return player.notify(player.user.LangString("mining.c9417d8a3841fe4e96acff80f75022fe"), 'error')
-    if(upgradeComponent === "videocards" && data.cards.filter(q => q).length >= cfg.max_cards) return player.notify(player.user.LangString("mining.954968e567588bfc4388800e40f506b7"), 'error')
-    if(upgradeComponent === "powers" && data.powers.filter(q => q).length >= cfg.max_additional_power_blocks) return player.notify(player.user.LangString("mining.b76efd294041925f552d1333f880237b"), 'error')
-    if(upgradeComponent === "rams" && data.ram.filter(q => q).length >= cfg.max_ram_count) return player.notify(player.user.LangString("mining.31fe5e64205f43686d73446bf31907c7"), 'error')
+    if(upgradeComponent === "cpu" && data.cpu) return player.notify(player.user.LangString("mining.22f806f5d84b7c50dae3319d89e8a28d"), 'error') // 🈶 "Remove the old component before installing the new one"
+    if(upgradeComponent === "alghoritm" && data.algorithm) return player.notify(player.user.LangString("mining.c9417d8a3841fe4e96acff80f75022fe"), 'error') // 🈶 "Remove the old component before installing the new one"
+    if(upgradeComponent === "videocards" && data.cards.filter(q => q).length >= cfg.max_cards) return player.notify(player.user.LangString("mining.954968e567588bfc4388800e40f506b7"), 'error') // 🈶 "All slots are occupied"
+    if(upgradeComponent === "powers" && data.powers.filter(q => q).length >= cfg.max_additional_power_blocks) return player.notify(player.user.LangString("mining.b76efd294041925f552d1333f880237b"), 'error') // 🈶 "All slots are occupied"
+    if(upgradeComponent === "rams" && data.ram.filter(q => q).length >= cfg.max_ram_count) return player.notify(player.user.LangString("mining.31fe5e64205f43686d73446bf31907c7"), 'error') // 🈶 "All slots are occupied"
     let filterList: number[] = []
     if(upgradeComponent === 'cpu') filterList = MINING_CPUS.map(q => q.item)
     if(upgradeComponent === 'alghoritm') filterList = MINING_ALGORITHMS_LEVELS.map(q => q.item)
@@ -103,8 +103,8 @@ CustomEvent.registerCef('mining:component:insert', (player, id: number, upgradeC
     if(upgradeComponent === 'powers') filterList = MINING_POWERSS.map(q => q.item)
     if(upgradeComponent === 'rams') filterList = MINING_RAMS.map(q => q.item)
     const itm = user.allMyItems.find(q => q.id === itemid);
-    if(!itm) return player.notify(player.user.LangString("mining.c15b5505cc0f0f89e813d8afd1f15f7e"), 'error');
-    if(!filterList.includes(itm.item_id)) return player.notify(player.user.LangString("mining.f9c49beb586d37ad1cee78fd1c2f6c41"), 'error');
+    if(!itm) return player.notify(player.user.LangString("mining.c15b5505cc0f0f89e813d8afd1f15f7e"), 'error'); // 🈶 "The selected item is not in your inventory"
+    if(!filterList.includes(itm.item_id)) return player.notify(player.user.LangString("mining.f9c49beb586d37ad1cee78fd1c2f6c41"), 'error'); // 🈶 "The selected item is not suitable for installation"
     if(upgradeComponent === 'cpu') data.cpu = itm.item_id;
     if(upgradeComponent === 'alghoritm') data.algorithm = itm.item_id;
     if(upgradeComponent === 'videocards') data.cards.push(itm.item_id);
@@ -124,7 +124,7 @@ const fireSocket = (item: HouseEntity) =>
         SocketSyncWeb.fireTarget(player, `mining_${item.id}`, getMiningCefData(player, item)))
 
 
-CustomEvent.registerCef('mining:component:remove', async (player, id: number, upgradeComponent: "videocards" | "cpu" | "powers" | "alghoritm" | "rams", index: number) => {
+CustomEvent.registerCef('mining:component:remove', async (player, id: number, upgradeComponent: "videocards" | "cpu" | "powers" | "alghoritm" | "rams", index: number) => { // 🈶 "The slot is empty"
     const user = player.user;
     if(!user) return;
     const item = houses.get(id);
@@ -132,11 +132,11 @@ CustomEvent.registerCef('mining:component:remove', async (player, id: number, up
     let data = item.miningData;
     if(!data) return;
     const cfg = getMiningLevel(data.level)
-    if(upgradeComponent === "cpu" && !data.cpu) return player.notify(player.user.LangString("mining.c9c3c53024f092216572722c3f83ee06"), 'error')
-    if(upgradeComponent === "alghoritm" && !data.algorithm) return player.notify(player.user.LangString("mining.66e5735774e4999b76f3784c7982137a"), 'error')
-    if(upgradeComponent === "videocards" && !data.cards[index]) return player.notify(player.user.LangString("mining.b87018bb7e0a2c98e05c19c5eaa53722"), 'error')
-    if(upgradeComponent === "powers" && !data.powers[index]) return player.notify(player.user.LangString("mining.9a6dec2dc3e3cb3bf3f434b8a6939efa"), 'error')
-    if(upgradeComponent === "rams" && !data.ram[index]) return player.notify(player.user.LangString("mining.e39ec9e741c9fe96eada55e24285f41d"), 'error')
+    if(upgradeComponent === "cpu" && !data.cpu) return player.notify(player.user.LangString("mining.c9c3c53024f092216572722c3f83ee06"), 'error') // 🈶 "The slot is empty"
+    if(upgradeComponent === "alghoritm" && !data.algorithm) return player.notify(player.user.LangString("mining.66e5735774e4999b76f3784c7982137a"), 'error') // 🈶 "The slot is empty"
+    if(upgradeComponent === "videocards" && !data.cards[index]) return player.notify(player.user.LangString("mining.b87018bb7e0a2c98e05c19c5eaa53722"), 'error') // 🈶 "The slot is empty"
+    if(upgradeComponent === "powers" && !data.powers[index]) return player.notify(player.user.LangString("mining.9a6dec2dc3e3cb3bf3f434b8a6939efa"), 'error') // 🈶 "The slot is empty"
+    if(upgradeComponent === "rams" && !data.ram[index]) return player.notify(player.user.LangString("mining.e39ec9e741c9fe96eada55e24285f41d"), 'error') // 🈶 "The slot is empty"
     let itemid: number;
 
     if(upgradeComponent === "cpu") itemid = data.cpu;
@@ -174,12 +174,12 @@ CustomEvent.registerCef('mining:component:remove', async (player, id: number, up
     await user.giveItem(itemid);
 })
 
-CustomEvent.registerCef('mining:sell', (player) => {
+CustomEvent.registerCef('mining:sell', (player) => { // 🈶 "Empty balance"
     const user = player.user;
     if (!user) return;
     if (!player.user.house) return;
     if (!player.user.houseEntity.miningData) return;
-    if (!player.user.houseEntity.miningData.amount) return player.notify(player.user.LangString("mining.9c7c7d557c19526579637d0efa90444d"), 'error');
+    if (!player.user.houseEntity.miningData.amount) return player.notify(player.user.LangString("mining.9c7c7d557c19526579637d0efa90444d"), 'error'); // 🈶 "Empty balance"
 
     const house: HouseEntity = player.user.houseEntity;
     const interiorConfig = getInteriorHouseById(house.interrior);
@@ -192,7 +192,7 @@ CustomEvent.registerCef('mining:sell', (player) => {
 
     const taxNoticeText = (electricityTax > 0) ? player.user.LangString("mining.80aefc75c5c7399fd5f47343b745406f", electricityTax) : '';
     user.setGui(null)
-    menu.accept(player, player.user.LangString("mining.2bd94ffe1adbd66fddf6b73136f0d1a9", player.user.houseEntity.miningData.amount, taxNoticeText))
+    menu.accept(player, player.user.LangString("mining.2bd94ffe1adbd66fddf6b73136f0d1a9", player.user.houseEntity.miningData.amount, taxNoticeText)) // 🈶 "Withdraw from the mining operation"
         .then(status => {
             if (!user) return;
             if (!player.user.house) return;
@@ -203,10 +203,10 @@ CustomEvent.registerCef('mining:sell', (player) => {
                 player.user.houseEntity.miningData.amount = 0;
                 if (!user.crypto_number) user.newCryptoNumber();
                 
-                user.addCryptoMoney(amountToWithdraw - electricityTax, true, user.LangString("mining.ac4983eb65b7ba1fc37792150b85a2af"));
+                user.addCryptoMoney(amountToWithdraw - electricityTax, true, user.LangString("mining.ac4983eb65b7ba1fc37792150b85a2af")); // 🈶 "Withdraw from the mining operation"
                 player.user.houseEntity.miningData = {...player.user.houseEntity.miningData, amount: 0};
                 saveEntity(player.user.houseEntity);
-                player.notify(player.user.LangString("mining.51a3b1293d297b293c967258c6eb767b"), 'success');
+                player.notify(player.user.LangString("mining.51a3b1293d297b293c967258c6eb767b"), 'success'); // 🈶 "You have successfully withdrawn cryptocurrency from the farm"
             }
     });
 })
@@ -220,17 +220,17 @@ CustomEvent.registerCef('mining:exchange', async (player, amount: number, type: 
     CustomEvent.triggerCef(player, 'mining:updateAmount', cryptoData)
 })
 
-CustomEvent.registerCef('mining:update', (player, id: number) => {
+CustomEvent.registerCef('mining:update', (player, id: number) => { // 🈶 "The mining farm is not yet installed"
     const user = player.user;
     if(!user) return;
     const item = houses.get(id);
     if(!item) return;
-    if (!item.miningData) return player.notify(player.user.LangString("mining.acc0f0e048e6019654688acac2b3cd3e"), 'error');
-    if (!(user.isAdminNow(6) || item.userId == user.id)) return player.notify(player.user.LangString("mining.96a949ab42feff46219ff96c20a76e9d"), 'error');
+    if (!item.miningData) return player.notify(player.user.LangString("mining.acc0f0e048e6019654688acac2b3cd3e"), 'error'); // 🈶 "The mining farm is not yet installed"
+    if (!(user.isAdminNow(6) || item.userId == user.id)) return player.notify(player.user.LangString("mining.96a949ab42feff46219ff96c20a76e9d"), 'error'); // 🈶 "You cannot install a mining farm"
     const cfg = getMiningLevel(item.miningData.level);
     if (!cfg) return;
     const nextLevel = cfg.next;
-    if (!nextLevel) return player.notify(player.user.LangString("mining.2599fb3f963f6ea5f9491c8828a73ba5"), 'error');
+    if (!nextLevel) return player.notify(player.user.LangString("mining.2599fb3f963f6ea5f9491c8828a73ba5"), 'error'); // 🈶 "There is no further improvement"
     const cfgNext = getMiningLevel(nextLevel);
     if (!cfgNext) return;
     if (cfgNext.requireMoney && user.money < cfgNext.requireMoney) return player.notify(player.user.LangString("mining.8e28f0923b7f2e2b5024a7619aae8d6e", system.numberFormat(cfgNext.requireMoney)), 'error')
@@ -242,7 +242,7 @@ CustomEvent.registerCef('mining:update', (player, id: number) => {
         }
     })
     if (!allhave) return;
-    if (cfgNext.requireMoney) user.removeMoney(cfgNext.requireMoney, true, user.LangString("mining.17972a53384f0943b86d1a186fec01f9"));
+    if (cfgNext.requireMoney) user.removeMoney(cfgNext.requireMoney, true, user.LangString("mining.17972a53384f0943b86d1a186fec01f9")); // 🈶 "Improvement of the mining operation"
     let items: ItemEntity[] = []
     if (cfgNext.requireItems) cfgNext.requireItems.map(q => {
         const itemq = user.haveItem(q)
@@ -251,21 +251,21 @@ CustomEvent.registerCef('mining:update', (player, id: number) => {
     if (items.length > 0) inventory.deleteItems(...items);
     item.miningData = {...item.miningData, level: nextLevel};
     item.save();
-    player.notify(player.user.LangString("mining.6f7e482baf7b492e608dd77b3a92db24"), 'success');
+    player.notify(player.user.LangString("mining.6f7e482baf7b492e608dd77b3a92db24"), 'success'); // 🈶 "The farm has been improved"
 
     fireSocket(item)
 })
 
 export const miningMenu = (player: PlayerMp, item: HouseEntity) => {
     const user = player.user;
-    if (!item.userId || (!user.isAdminNow(6) && item.userId != user.id)) return player.notify(player.user.LangString("mining.1b3f1cebad23745e35d3907b49c1e543"))
+    if (!item.userId || (!user.isAdminNow(6) && item.userId != user.id)) return player.notify(player.user.LangString("mining.1b3f1cebad23745e35d3907b49c1e543")) // 🈶 "Information about the mining operation is not available"
     if (!item.miningData) {
-        const m = menu.new(player, player.user.LangString("mining.3c3aadb7e71a2b319b50e444ae602828"), `${item.name} №${item.id}`)
-        m.newItem({
-            name: langStringDefault("mining.e35a59fa51101aa56ed1aad84470d275"),
+        const m = menu.new(player, player.user.LangString("mining.3c3aadb7e71a2b319b50e444ae602828"), `${item.name} №${item.id}`) // 🈶 "Mining farm"
+        m.newItem({ // 🈶 "Build a mining farm"
+            name: langStringDefault("mining.e35a59fa51101aa56ed1aad84470d275"), // 🈶 "Build a mining farm"
             onpress: async () => {
-                if (item.miningData) return player.notify(player.user.LangString("mining.92fa4dafdac1bfdbf6a604e9ad53ff6f"), 'error');
-                if (!(user.isAdminNow(6) || item.userId == user.id)) return player.notify(player.user.LangString("mining.b44207eb0345e623ac7a6c678b374c5d"), 'error');
+                if (item.miningData) return player.notify(player.user.LangString("mining.92fa4dafdac1bfdbf6a604e9ad53ff6f"), 'error'); // 🈶 "The mining farm is already installed"
+                if (!(user.isAdminNow(6) || item.userId == user.id)) return player.notify(player.user.LangString("mining.b44207eb0345e623ac7a6c678b374c5d"), 'error'); // 🈶 "You cannot install a mining farm"
                 
                 let canInstall = true;
                 const usersInAccount = await UserEntity.find({ account: player.user.account });
@@ -273,7 +273,7 @@ export const miningMenu = (player: PlayerMp, item: HouseEntity) => {
                     const house = houses.getByOwner(u.id);
                     if (house && house.miningData) canInstall = false;
                 });
-                if (!canInstall) return player.notify(player.user.LangString("mining.ada5b4acb74e864c3ea532d77236571b"), 'error');
+                if (!canInstall) return player.notify(player.user.LangString("mining.ada5b4acb74e864c3ea532d77236571b"), 'error'); // 🈶 "You already have a mining farm on another character"
                 
                 const itemInt = user.haveItem(3001)
                 if (!itemInt) return player.notify(player.user.LangString("mining.b1028affe503095a0e4eb74c19e9e4de", getBaseItemNameById(3001)), 'error');
@@ -281,7 +281,7 @@ export const miningMenu = (player: PlayerMp, item: HouseEntity) => {
                 itemInt.useCount(1, player);
                 item.miningData = {...MiningHouseDefault};
                 item.save();
-                player.notify(player.user.LangString("mining.117866067a3dbc7847877772d21d116d"), 'success');
+                player.notify(player.user.LangString("mining.117866067a3dbc7847877772d21d116d"), 'success'); // 🈶 "The mining farm is installed"
                 miningMenu(player, item)
             }
         })
@@ -307,10 +307,10 @@ const sellCrypto = (player: PlayerMp, amount: number) => {
     const user = player.user;
     if (!user) return;
     if (!amount || amount < 0 || amount > 999999) return;
-    if (amount > user.crypto) return player.notify(player.user.LangString("mining.076cba8f62d1527e9b7d28e8c638357c"), 'error');
+    if (amount > user.crypto) return player.notify(player.user.LangString("mining.076cba8f62d1527e9b7d28e8c638357c"), 'error'); // 🈶 "You do not have enough cryptocurrency"
     const cost = amount * MINING_SELL_COEFFICIENT;
-    user.removeCryptoMoney(amount, true, user.LangString("mining.e27eaa9f6d9d871b8faec02e22b9c8c9"));
-    user.addMoney(cost, true, user.LangString("mining.0f491bee2556cea914f224e77423e779"));
+    user.removeCryptoMoney(amount, true, user.LangString("mining.e27eaa9f6d9d871b8faec02e22b9c8c9")); // 🈶 "Sell cryptocurrency"
+    user.addMoney(cost, true, user.LangString("mining.0f491bee2556cea914f224e77423e779")); // 🈶 "Sell cryptocurrency"
     menu.close(player);
 }
 
@@ -318,9 +318,9 @@ const buyCrypto = async (player: PlayerMp, amount: number) => {
     const user = player.user;
     if (!user) return;
     const cost = amount * cryptoCost;
-    const status = await user.tryPayment(cost, 'all', () => true, user.LangString("mining.fe245bd74bd36492a13dd8c7c5aa67d3"), user.LangString("mining.8b2e6d67c1a5256ed1382b07ab3fddfb"));
+    const status = await user.tryPayment(cost, 'all', () => true, user.LangString("mining.fe245bd74bd36492a13dd8c7c5aa67d3"), user.LangString("mining.8b2e6d67c1a5256ed1382b07ab3fddfb")); // 🈶 "Buy cryptocurrency"
     if (!status) return;
-    user.addCryptoMoney(amount, true, user.LangString("mining.485044e9d72b728c6c4f23f2ac5c6ad8"));
+    user.addCryptoMoney(amount, true, user.LangString("mining.485044e9d72b728c6c4f23f2ac5c6ad8")); // 🈶 "Buy cryptocurrency"
 }
 
 setTimeout(() => {
@@ -333,36 +333,36 @@ setInterval(() => {
 let currentPowerForCoin = 100;
 
 
-colshapes.new(COIN_SELL_POS, player => player?.user?.LangString("mining.cf6d1e412d42e448a46626ee60ea3541") ?? langStringDefault("mining.cf6d1e412d42e448a46626ee60ea3541"), player => {
+colshapes.new(COIN_SELL_POS, player => player?.user?.LangString("mining.cf6d1e412d42e448a46626ee60ea3541") ?? langStringDefault("mining.cf6d1e412d42e448a46626ee60ea3541"), player => { // 🈶 "Cryptocurrency exchange"
     const user = player.user;
     if(!user) return;
     if(!user.crypto_number) user.newCryptoNumber()
-    const m = menu.new(player, player.user.LangString("mining.97a1940b070cb3f20797387fa6ba09bf"));
-    m.newItem({
-        name: langStringDefault("mining.80bd33fadb6e8236f770868b75679e5f"),
+    const m = menu.new(player, player.user.LangString("mining.97a1940b070cb3f20797387fa6ba09bf")); // 🈶 "Exchange"
+    m.newItem({ // 🈶 "Your current balance"
+        name: langStringDefault("mining.80bd33fadb6e8236f770868b75679e5f"), // 🈶 "Your current balance"
         more: `${system.numberFormat(user.crypto)}`,
     })
-    m.newItem({
-        name: langStringDefault("mining.d08213a0519d9e7bd14127eb5fc66717"),
+    m.newItem({ // 🈶 "Purchase rate"
+        name: langStringDefault("mining.d08213a0519d9e7bd14127eb5fc66717"), // 🈶 "Purchase rate"
         more: langStringDefault("mining.3f60a7edc9b20f68e178112822dc9095", system.numberFormat(cryptoCost)),
     })
-    m.newItem({
-        name: langStringDefault("mining.ed20b3e53fbf666ad8e7f4352a4cec11"),
+    m.newItem({ // 🈶 "Selling rate"
+        name: langStringDefault("mining.ed20b3e53fbf666ad8e7f4352a4cec11"), // 🈶 "Selling rate"
         more: langStringDefault("mining.2f75468fc208f3a4cedab9b58799395a", MINING_SELL_COEFFICIENT),
-        desc: langStringDefault("mining.ad6664f54e58397a49e44ed050c6ba33")
+        desc: langStringDefault("mining.ad6664f54e58397a49e44ed050c6ba33") // 🈶 "The rate changes dynamically depending on the amount of cryptocurrency in the state"
     })
-    m.newItem({
-        name: langStringDefault("mining.d477f72b3c03cbffa9e287177dbb0981"),
+    m.newItem({ // 🈶 "Buy cryptocurrency"
+        name: langStringDefault("mining.d477f72b3c03cbffa9e287177dbb0981"), // 🈶 "Buy cryptocurrency"
         onpress: () => {
-            menu.input(player, player.user.LangString("mining.64e6d0bd08c74c7995d5146f691aef53"), '', 6, 'int').then(sum => {
+            menu.input(player, player.user.LangString("mining.64e6d0bd08c74c7995d5146f691aef53"), '', 6, 'int').then(sum => { // 🈶 "Enter the amount"
                 buyCrypto(player, sum)
             })
         }
     })
-    m.newItem({
-        name: langStringDefault("mining.b15699dc01633f26c2ee1d9674c4c7e5"),
+    m.newItem({ // 🈶 "Sell cryptocurrency"
+        name: langStringDefault("mining.b15699dc01633f26c2ee1d9674c4c7e5"), // 🈶 "Sell cryptocurrency"
         onpress: () => {
-            menu.input(player, player.user.LangString("mining.144424d3cc15f5626fca78b40c1f6767"), '', 6, 'int').then(sum => {
+            menu.input(player, player.user.LangString("mining.144424d3cc15f5626fca78b40c1f6767"), '', 6, 'int').then(sum => { // 🈶 "Enter the amount"
                 sellCrypto(player, sum);
             })
         }

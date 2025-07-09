@@ -17,10 +17,10 @@ export interface BankHistoryItem {
 }
 
 export const ATM_BUTTONS: {id: number, name: string, icon: string}[] = [
-    {id: 0, icon: "wallet", name: langStringDefault("atm.162d11192eb905c3713c48993c5a30dd")},
-    {id: 1, icon: "creditcard-income", name: langStringDefault("atm.00fbab62c6e91c3f0f2adb2486efb98a")},
-    {id: 2, icon: "table", name: langStringDefault("atm.b53d054c0ec1c92b088334d45d11d46b")},
-    {id: 3, icon: "command", name: langStringDefault("atm.7ebc53df469e42436c6b935be63285f4")},
+    {id: 0, icon: "wallet", name: langStringDefault("atm.162d11192eb905c3713c48993c5a30dd")}, // 🈶 "Cash withdrawal"
+    {id: 1, icon: "creditcard-income", name: langStringDefault("atm.00fbab62c6e91c3f0f2adb2486efb98a")}, // 🈶 "Transfer to another account"
+    {id: 2, icon: "table", name: langStringDefault("atm.b53d054c0ec1c92b088334d45d11d46b")}, // 🈶 "Transaction history"
+    {id: 3, icon: "command", name: langStringDefault("atm.7ebc53df469e42436c6b935be63285f4")}, // 🈶 "Pin change"
 ]
 
 export interface BankTax {

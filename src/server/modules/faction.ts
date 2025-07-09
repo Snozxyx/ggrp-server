@@ -15,7 +15,7 @@ import {invokeDispatchCode} from './dispatch'
 import {fraction, fractionCfg} from "./fractions/main";
 import {FRACTION_RIGHTS} from "../../shared/fractions/ranks";
 
-CustomEvent.registerClient('cuffTarget', (player, targetId: number) => {
+CustomEvent.registerClient('cuffTarget', (player, targetId: number) => { // 🈶 "You can`t use this in handcuffs"
     const user = player.user
     const target = mp.players.at(targetId)
     
@@ -23,12 +23,12 @@ CustomEvent.registerClient('cuffTarget', (player, targetId: number) => {
         return
 
     if (user.cuffed) {
-        return player.notify(player.user.LangString("faction.086382ad82944f0b99b8e525addb5f74"), 'error');
+        return player.notify(player.user.LangString("faction.086382ad82944f0b99b8e525addb5f74"), 'error'); // 🈶 "You can`t use this in handcuffs"
     }
 
     const firstCuffsOrScrewsInInventory = user.inventory.find(i => i.item_id == SCREWS_ITEM_ID || i.item_id == CUFFS_ITEM_ID)
     if (!firstCuffsOrScrewsInInventory)
-        return player.notify(player.user.LangString("faction.54a16c7a7a695e85ee4ca9ef3dda03b0"))
+        return player.notify(player.user.LangString("faction.54a16c7a7a695e85ee4ca9ef3dda03b0")) // 🈶 "You don`t have handcuffs or zip ties."
     
     user.setCuffedTarget(target, firstCuffsOrScrewsInInventory)
 });
@@ -43,7 +43,7 @@ CustomEvent.registerClient('uncuffTarget', (player, targetId: number) => {
     user.setUncuffedTarget(target)
 });
 
-CustomEvent.registerClient('followTarget', (player, targetId: number) => {
+CustomEvent.registerClient('followTarget', (player, targetId: number) => { // 🈶 "You can`t use this in handcuffs"
     const user = player.user
     const target = mp.players.at(targetId)
 
@@ -51,7 +51,7 @@ CustomEvent.registerClient('followTarget', (player, targetId: number) => {
         return
 
     if (user.cuffed) {
-        return player.notify(player.user.LangString("faction.8f811f9278a319d6c3ee4166929a6080"), 'error');
+        return player.notify(player.user.LangString("faction.8f811f9278a319d6c3ee4166929a6080"), 'error'); // 🈶 "You can`t use this in handcuffs"
     }
 
     user.setFollowTarget(target)
@@ -92,7 +92,7 @@ CustomEvent.registerCef('faction:kick', (player, id: number) => {
         });
     })
 })
-CustomEvent.registerCef('faction:database:search', async (player, id: number, name: string, social: string, bank: string, veh: string) => {
+CustomEvent.registerCef('faction:database:search', async (player, id: number, name: string, social: string, bank: string, veh: string) => { // 🈶 "There is no person with the specified ID in the state"
     const user = player.user;
     if (!user) return;
     if (!user.fraction) return;
@@ -100,7 +100,7 @@ CustomEvent.registerCef('faction:database:search', async (player, id: number, na
     let data: {id: number, name: string}[] = [];
     if (id && typeof id === "number" && !isNaN(id) && id > 0 && id < 99999999){
         const dataq = await User.getData(id);
-        if (!dataq) return {status: langStringDefault("faction.5079b013f11dd5a165b938daf26dc9b9")};
+        if (!dataq) return {status: langStringDefault("faction.5079b013f11dd5a165b938daf26dc9b9")}; // 🈶 "There is no person with the specified ID in the state"
         data = [{ id, name: dataq.rp_name}];
         return { data };
     }
@@ -141,7 +141,7 @@ CustomEvent.registerCef('faction:database:search', async (player, id: number, na
     }
 
     if(data.length === 0){
-        return { status: langStringDefault("faction.601dea8033c2ccb909b8431f4047b3af") }; 
+        return { status: langStringDefault("faction.601dea8033c2ccb909b8431f4047b3af") };  // 🈶 "The search yielded no results"
     }
     return { data };
 })
@@ -243,7 +243,7 @@ CustomEvent.registerCef('faction:setGpsTrackerWatch', (player, id: number, statu
     if (user.hasGpsTracking(id) && !status) user.removeGpsTracking(id)
     else if (!user.hasGpsTracking(id) && status) user.addGpsTracking(id)
 })
-CustomEvent.registerCef('faction:setRank', async (player, id: number, rank: number) => {
+CustomEvent.registerCef('faction:setRank', async (player, id: number, rank: number) => { // 🈶 "You can`t have more than 3 deputies"
     const user = player.user;
     if (!user) return;
     if (!user.fraction) return;
@@ -256,7 +256,7 @@ CustomEvent.registerCef('faction:setRank', async (player, id: number, rank: numb
             }
         })
 
-        if (res.length >= 3) return player.notify(player.user.LangString("faction.ccd758c72873ee9db07e88dc93461a81"), "error");
+        if (res.length >= 3) return player.notify(player.user.LangString("faction.ccd758c72873ee9db07e88dc93461a81"), "error"); // 🈶 "You can`t have more than 3 deputies"
     }
 
     const target = User.get(id);
@@ -269,7 +269,7 @@ CustomEvent.registerCef('faction:setRank', async (player, id: number, rank: numb
         data.rank = rank
         return;
     } else {
-        if(user.is_police && rank >= 6) return player.notify(player.user.LangString("faction.827db6145e5367b065bb26cd48cd87f7"), 'error')
+        if(user.is_police && rank >= 6) return player.notify(player.user.LangString("faction.827db6145e5367b065bb26cd48cd87f7"), 'error') // 🈶 "To set rank 6 and higher, a member of the organization must be online"
     }
     User.getData(id).then(data => {
         if(!data) return;
@@ -287,12 +287,12 @@ CustomEvent.registerCef('faction:setRank', async (player, id: number, rank: numb
 let removeLicense = new Map<number, boolean>();
 
 
-CustomEvent.registerCef('faction:removeLicense', (player, id: number, license: LicenceType) => {
+CustomEvent.registerCef('faction:removeLicense', (player, id: number, license: LicenceType) => { // 🈶 "The license was not revoked, you recently had your license revoked"
     const user = player.user;
     if(!user) return;
     if(user.fraction !== 1 && !user.is_police) return;
     if(user.rank < REMOVE_LICENSE_RANK) return;
-    if(removeLicense.has(user.id)) return player.notify(player.user.LangString("faction.bc15c421ed765411830598dc228b6312"), 'error')
+    if(removeLicense.has(user.id)) return player.notify(player.user.LangString("faction.bc15c421ed765411830598dc228b6312"), 'error') // 🈶 "The license was not revoked, you recently had your license revoked"
     User.getData(id).then((data) => {
         if(!data) return;
         const q = [...data.licenses];
@@ -341,7 +341,7 @@ gui.chat.registerCommand("m1", (player) => {
     })
 });
 
-gui.chat.registerCommand("wh", (player, targetIdStr: string, ...messagearr: string[]) => {
+gui.chat.registerCommand("wh", (player, targetIdStr: string, ...messagearr: string[]) => { // 🈶 "The player is too far away from you"
     const user = player.user;
     if (!user) return;
     
@@ -355,7 +355,7 @@ gui.chat.registerCommand("wh", (player, targetIdStr: string, ...messagearr: stri
     if (!message) return;
 
     if (player.dist(target.position) > gui.chat.whisperChatRange) {
-        player.notify(player.user.LangString("faction.b26b31ba985575af9ffcf4ea56ffc54b"), 'error');
+        player.notify(player.user.LangString("faction.b26b31ba985575af9ffcf4ea56ffc54b"), 'error'); // 🈶 "The player is too far away from you"
         return;
     }
 
@@ -391,7 +391,7 @@ gui.chat.registerCommand("mark", (player, codeStr) => {
     invokeDispatchCode(player, code)
 });
 
-gui.chat.registerCommand("dep", (player, ...messagearr: string[]) => {
+gui.chat.registerCommand("dep", (player, ...messagearr: string[]) => { // 🈶 "Not accurate enough"
     const user = player.user;
     if(!user) return;
     const fractionId = user.fraction;
@@ -404,13 +404,13 @@ gui.chat.registerCommand("dep", (player, ...messagearr: string[]) => {
     if(!message) return;
 
     if (!fraction.getRightsForRank(user.fraction, user.rank).includes(FRACTION_RIGHTS.DEPARTMENT))
-        return player.notify(player.user.LangString("faction.aae990a2406962b50960bab4ebc6c37f"));
+        return player.notify(player.user.LangString("faction.aae990a2406962b50960bab4ebc6c37f")); // 🈶 "Not accurate enough"
 
     mp.players.toArray().filter(q => q.user && q.user.exists && q.user.fraction && q.user.is_gos).map(target =>
         target.outputChatBox(target.user.LangString("faction.3329552b79560b964cb6d11388171c04", fractionName, user.rankName, user.name, user.dbid, message)))
 });
 
-gui.chat.registerCommand("gov", (player, ...messagearr: string[]) => {
+gui.chat.registerCommand("gov", (player, ...messagearr: string[]) => { // 🈶 "No access"
     const user = player.user;
     if(!user) return;
     const fractionId = user.fraction;
@@ -423,13 +423,13 @@ gui.chat.registerCommand("gov", (player, ...messagearr: string[]) => {
     if (!user.is_gos) return;
 
     if (!fraction.getRightsForRank(user.fraction, user.rank).includes(FRACTION_RIGHTS.GOVERNMENT))
-        return player.notify(player.user.LangString("faction.ef367fd4a9fd0524fbd05870201ab59c"));
+        return player.notify(player.user.LangString("faction.ef367fd4a9fd0524fbd05870201ab59c")); // 🈶 "No access"
 
     mp.players.toArray().filter(q => q.user && q.user.exists).map(target =>
         target.outputChatBox(target.user.LangString("faction.a500aaa9bf716e7ba86997747e3277eb", fractionName, user.name, user.dbid, message)))
 });
 
-gui.chat.registerCommand("f", (player, ...messagearr: string[]) => {
+gui.chat.registerCommand("f", (player, ...messagearr: string[]) => { // 🈶 "said something into the walkie-talkie"
     const user = player.user;
     if(!user) return;
     const fraction = user.fraction;
@@ -441,7 +441,7 @@ gui.chat.registerCommand("f", (player, ...messagearr: string[]) => {
     mp.players.toArray().filter(q => q.user && q.user.exists && q.user.fraction === fraction).map(target =>
         target.outputChatBox(target.user.LangString("faction.243036fc7e5f3109db76b8fb51c4b8f4", name, user.rankName, user.name, user.id, message)))
 
-    gui.chat.sendMeCommand(player, player.user.LangString("faction.108a6feadd4bbef36d93c9161f6fc16d"));
+    gui.chat.sendMeCommand(player, player.user.LangString("faction.108a6feadd4bbef36d93c9161f6fc16d")); // 🈶 "said something into the walkie-talkie"
 })
 
 

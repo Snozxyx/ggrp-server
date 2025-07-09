@@ -83,7 +83,7 @@ import {CloseButton} from "../CloseButton";
                 <div className="furnitureStore-left-catalog">
 
                     <div className="furnitureStore-left-catalog__title">
-                        {LangString("components.FurnitureStore.FurnitureStore.7a94de89c61c63830051777ea7d59d1b")}
+                        {LangString("components.FurnitureStore.FurnitureStore.7a94de89c61c63830051777ea7d59d1b")} // 🈶 "Catalog"
                     </div>
 
                     <div className="furnitureStore-left-catalog-list">
@@ -104,7 +104,7 @@ import {CloseButton} from "../CloseButton";
                 <div className="furnitureStore-left-items">
 
                     <div className="furnitureStore-left-items-name">
-                        <h1>{LangString("components.FurnitureStore.FurnitureStore.fe472a90eb57d71fa6d95631b2cd10f9")}</h1>
+                        <h1>{LangString("components.FurnitureStore.FurnitureStore.fe472a90eb57d71fa6d95631b2cd10f9")}</h1> // 🈶 "Category"
                         <span>{this.getCategoryName(this.store.cat)}</span>
                     </div>
 
@@ -130,12 +130,12 @@ import {CloseButton} from "../CloseButton";
 
             <div className="furnitureStore-center">
 
-                <div className="furnitureStore-center__name">{LangString("components.FurnitureStore.FurnitureStore.22e15f4affe087a431305e4f82e09646")}</div>
-                <div className="furnitureStore-center__title">{LangString("components.FurnitureStore.FurnitureStore.2c998a5191663ffb7a64d39aa58edddb")}</div>
+                <div className="furnitureStore-center__name">{LangString("components.FurnitureStore.FurnitureStore.22e15f4affe087a431305e4f82e09646")}</div> // 🈶 "Furniture Store"
+                <div className="furnitureStore-center__title">{LangString("components.FurnitureStore.FurnitureStore.2c998a5191663ffb7a64d39aa58edddb")}</div> // 🈶 "Subject: Preview"
 
                 <div className="furnitureStore-center-description">
                     <div className="furnitureStore-center-description__image"><img src={svg["move"]} alt=""/></div>
-                    <span>{LangString("components.FurnitureStore.FurnitureStore.446ff5ece5a19bf0afd612338a99b5de")}</span>
+                    <span>{LangString("components.FurnitureStore.FurnitureStore.446ff5ece5a19bf0afd612338a99b5de")}</span> // 🈶 "Move the item to view it from all sides"
                 </div>
 
             </div>
@@ -146,7 +146,7 @@ import {CloseButton} from "../CloseButton";
 
                 <div className="furnitureStore-right__button" onClick={() => this.buy()}>
                     <img src={svg["mark"]} alt=""/>
-                    <span>{LangString("components.FurnitureStore.FurnitureStore.f45850dea8b9bbd4ab843ea08b5518cb")}</span>
+                    <span>{LangString("components.FurnitureStore.FurnitureStore.f45850dea8b9bbd4ab843ea08b5518cb")}</span> // 🈶 "Buy"
                 </div>
             </div>}
 

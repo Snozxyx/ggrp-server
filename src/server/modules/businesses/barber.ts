@@ -14,7 +14,7 @@ import {getAchievConfigBiz} from "../../../shared/achievements";
 import {canUserStartBizWar, createBizMenuBizWarItem, startBizWar} from "../bizwar";
 
 export const loadData = (player: PlayerMp, item: BusinessEntity) => {
-    if(!player.user.mp_character) return player.notify(player.user.LangString("barber.416eff6e9c1abc4b946683a2a088ca70"), "error")
+    if(!player.user.mp_character) return player.notify(player.user.LangString("barber.416eff6e9c1abc4b946683a2a088ca70"), "error") // 🈶 "You can only use the barbershop if you`re using a non-standard skin."
     player.dimension = player.id + 1;
     player.user.reloadSkin()
     CustomEvent.triggerClient(player, "barber:load", player.user.barbershopData, item.positions[0], item.catalog.map(q => {
@@ -28,14 +28,14 @@ CustomEvent.registerClient("barber:close", player => {
     player.user.reloadSkin()
 })
 
-CustomEvent.registerCef("barbershop:buy", (player, data:Partial<BarberData>, id: number) => {
+CustomEvent.registerCef("barbershop:buy", (player, data:Partial<BarberData>, id: number) => { // 🈶 "Payment for barber services"
     const user = player.user;
     if(!user) return;
     const item = business.get(id);
     if(!item) return;
     if(!player.dimension) return;
     const cost = finalySum(data, item);
-    user.tryPayment(cost[0], "all", () => true, user.LangString("barber.341137903ae1cba9e71b1bea1971f4c2"), user.LangString("barber.dfe522c8bc5b8c9a280bc180f16aa8fc", item.id)).then(q => {
+    user.tryPayment(cost[0], "all", () => true, user.LangString("barber.341137903ae1cba9e71b1bea1971f4c2"), user.LangString("barber.dfe522c8bc5b8c9a280bc180f16aa8fc", item.id)).then(q => { // 🈶 "Payment for barber services"
         if(q){
             user.barbershopData = {...user.barbershopData, ...data};
             if(cost[1] > 0){
@@ -100,21 +100,21 @@ export const barberMenu = (player: PlayerMp, item: BusinessEntity) => {
             m.sprite = "shopui_title_barber4";
             break;
         default:
-            m.title = player.user.LangString("barber.ab60a607d1ef2ae7ca4ec08a384cebe0")
+            m.title = player.user.LangString("barber.ab60a607d1ef2ae7ca4ec08a384cebe0") // 🈶 "Barbershop"
             break;
     }
     m.sprite = sprite as any;
 
-    m.newItem({
-        name: langStringDefault("barber.5040e90fd9798c25879452c4014f300b"),
+    m.newItem({ // 🈶 "Product catalog"
+        name: langStringDefault("barber.5040e90fd9798c25879452c4014f300b"), // 🈶 "Product catalog"
         onpress: () => {
             m.close();
             openShop()
         },
     })
     if (needUnload(player, item)){
-        m.newItem({
-            name: langStringDefault("barber.bc348cf967af1188a3ceabc7e41b60d4"),
+        m.newItem({ // 🈶 "~g~Order unload"
+            name: langStringDefault("barber.bc348cf967af1188a3ceabc7e41b60d4"), // 🈶 "~g~Order unload"
             onpress: () => {
                 m.close();
                 deliverSet(player)
@@ -125,16 +125,16 @@ export const barberMenu = (player: PlayerMp, item: BusinessEntity) => {
     createBizMenuBizWarItem(user, m, item);
     
     if (user.isAdminNow(6) || item.userId === user.id) {
-        m.newItem({
-            name: langStringDefault("barber.460584eb69d486ef1e0dbc629137abca"),
+        m.newItem({ // 🈶 "~b~Business Management"
+            name: langStringDefault("barber.460584eb69d486ef1e0dbc629137abca"), // 🈶 "~b~Business Management"
             onpress: () => {
                 businessCatalogMenu(player, item, () => {
                     barberMenu(player, item)
                 })
             }
         })
-        m.newItem({
-            name: langStringDefault("barber.9699e4f0cc5d1021262559aec43f838c"),
+        m.newItem({ // 🈶 "~g~Product order"
+            name: langStringDefault("barber.9699e4f0cc5d1021262559aec43f838c"), // 🈶 "~g~Product order"
             onpress: () => {
                 orderDeliverMenu(player, item)
             }

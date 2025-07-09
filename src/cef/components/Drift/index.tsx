@@ -60,18 +60,18 @@ export class DriftCounterScreen extends Component<{}, {status: boolean, score: n
                 }}>
                     {this.state.data ? <div className="drift-reputation">
                         <div className="drift-reputation-box first-large">
-                            <p className="drift-r-title">{LangString("components.Drift.index.9ab40ba9c2b93a384d49fcfa20378eb1")} <strong>{LangString("components.Drift.index.2c6485cf6313121f8ef1f4fe7912d0db")}</strong></p>
+                            <p className="drift-r-title">{LangString("components.Drift.index.9ab40ba9c2b93a384d49fcfa20378eb1")} <strong>{LangString("components.Drift.index.2c6485cf6313121f8ef1f4fe7912d0db")}</strong></p> // 🈶 "My"
                             <div className="drift-r-text"><p>{CEF.user.name}</p><img src={svg["star"]} alt="" /></div>
-                            <div className="drift-r-text"><div className="bage"><small>{LangString("components.Drift.index.7286676c2d15932300476b2375b79123")}</small> {system.numberFormat(this.state.data.my[1])}</div><div className="bage ml18"><small>{LangString("components.Drift.index.819170505b7c3fa1157d4fcf40a9fda1")}</small> {system.numberFormat(this.state.data.my[0])}</div></div>
+                            <div className="drift-r-text"><div className="bage"><small>{LangString("components.Drift.index.7286676c2d15932300476b2375b79123")}</small> {system.numberFormat(this.state.data.my[1])}</div><div className="bage ml18"><small>{LangString("components.Drift.index.819170505b7c3fa1157d4fcf40a9fda1")}</small> {system.numberFormat(this.state.data.my[0])}</div></div> // 🈶 "All the time"
                         </div>
                         <div className="drift-reputation-box">
-                            <p className="drift-r-title">{LangString("components.Drift.index.1e5350bfcc80bd7fd072343b309a62f9")} <strong>{LangString("components.Drift.index.bf08ae8722a8a332edbe8fdb254110f6")}</strong></p>
+                            <p className="drift-r-title">{LangString("components.Drift.index.1e5350bfcc80bd7fd072343b309a62f9")} <strong>{LangString("components.Drift.index.bf08ae8722a8a332edbe8fdb254110f6")}</strong></p> // 🈶 "Top 5"
                             {this.state.data.today.map((q, i) => {
                                 return <div key={`today_${i}`} className="drift-r-text"><p>{q.name}</p><div className="bage">{system.numberFormat(q.score)}</div></div>
                             })}
                         </div>
                         <div className="drift-reputation-box">
-                            <p className="drift-r-title">{LangString("components.Drift.index.414e52610ead2671736a1e7941650b22")} <strong>{LangString("components.Drift.index.0adfd3bd7cb3607d68a31c8574a22e0f")}</strong></p>
+                            <p className="drift-r-title">{LangString("components.Drift.index.414e52610ead2671736a1e7941650b22")} <strong>{LangString("components.Drift.index.0adfd3bd7cb3607d68a31c8574a22e0f")}</strong></p> // 🈶 "Top 5"
                             {this.state.data.alltime.map((q, i) => {
                                 return <div key={`all_${i}`} className="drift-r-text"><p>{q[0]}</p><div className="bage">{system.numberFormat(q[1])}</div></div>
                             })}
@@ -144,7 +144,7 @@ export class DriftScreen extends Component<{}, {block: boolean, show: boolean, i
                 this.setState({show: false})
                 CEF.gui.disableCusrsor()
             }}><img src={svgClose} alt="" /></i>
-            <h2 id={"driftHeader"}>{LangString("components.Drift.index.29b3d7d41281eb188064b07b83adfbe5")}<br />{LangString("components.Drift.index.0a7847aa1016e4ce1170da62c16dc36e")}</h2>
+            <h2 id={"driftHeader"}>{LangString("components.Drift.index.29b3d7d41281eb188064b07b83adfbe5")}<br />{LangString("components.Drift.index.0a7847aa1016e4ce1170da62c16dc36e")}</h2> // 🈶 "Personalization"
             <div className="switch-wrapper flex-line mb16">
                 <div className="switch-wrap">
                     <input type="checkbox" id="switchCheck" checked={!!this.state.status} onChange={e => {
@@ -161,7 +161,7 @@ export class DriftScreen extends Component<{}, {block: boolean, show: boolean, i
                     <label htmlFor="switchCheck" />
                 </div>
                 <p className="title ml8">
-                    <span style={{whiteSpace: "nowrap"}}>{LangString("components.Drift.index.570339c0eae6de648a4d249dce452d34")}</span>
+                    <span style={{whiteSpace: "nowrap"}}>{LangString("components.Drift.index.570339c0eae6de648a4d249dce452d34")}</span> // 🈶 "Enable"
                 </p>
             </div>
             <div className="driftmod-buttons flex-line">
@@ -169,11 +169,11 @@ export class DriftScreen extends Component<{}, {block: boolean, show: boolean, i
                 <div><img src={svg["arrow-mini-white-bottom"]} alt="" /></div>
                 <div><img src={svg["arrow-mini-white-left"]} alt="" /></div>
                 <div><img src={svg["arrow-mini-white-right"]} alt="" /></div>
-                <p>{LangString("components.Drift.index.e746d33caee177c390ac71afbb9c3d17")}</p>
+                <p>{LangString("components.Drift.index.e746d33caee177c390ac71afbb9c3d17")}</p> // 🈶 "Setting"
             </div>
             <div className="drift-grid-wrap">
-                <p>{LangString("components.Drift.index.16c501bad050b1e37daf6449a0e1cd9c")}</p>
-                <p>{LangString("components.Drift.index.a3136c3b97236c549663554c62374398")}</p>
+                <p>{LangString("components.Drift.index.16c501bad050b1e37daf6449a0e1cd9c")}</p> // 🈶 "Corner"
+                <p>{LangString("components.Drift.index.a3136c3b97236c549663554c62374398")}</p> // 🈶 "Speed"
                 <div className="drift-grid">
                     <div className="drift-mod-regulator" style={{
                         bottom: `${this.state.angle}%`,

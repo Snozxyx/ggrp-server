@@ -67,13 +67,13 @@ export const playAnimationWithResult = (task: string | [string, string, boolean?
         else user.playAnim([[task[0], task[1]]], !!task[2], true);
         let timer = seconds;
         let block = hudBar.timer(text, seconds);
-        setTimeout(() => {
-            let int = setInterval(async () => {
+        setTimeout(() => { // 🈶 "You interrupted the action"
+            let int = setInterval(async () => { // 🈶 "You interrupted the action"
                 timer--;
                 if (timer <= 0 || player.dimension !== startD || mp.players.local.getHealth() <= 0 || (typeof task === "string" ? !player.isUsingScenario(task) : !player.isPlayingAnim(task[0], task[1], 3))) {
                     clearInterval(int);
                     if (timer > 0) {
-                        user.notify(LangString("anim.651b0ca596552a20bde1c75860d60ef1"), "error");
+                        user.notify(LangString("anim.651b0ca596552a20bde1c75860d60ef1"), "error"); // 🈶 "You interrupted the action"
                         resolve(false)
                     } else {
                         if(minigame && !(await MinigamePlay(minigame))) resolve(false);
@@ -110,14 +110,14 @@ export const waitTimer = (distance: number, seconds: number, text: string, anim?
         if(anim) user.playAnim([[anim[0], anim[1]]], !anim[2], true);
         let timer = seconds;
         let block = hudBar.timer(text, seconds);
-        setTimeout(() => {
-            let int = setInterval(async () => {
+        setTimeout(() => { // 🈶 "You interrupted the animation"
+            let int = setInterval(async () => { // 🈶 "You interrupted the animation"
                 timer--;
                 if (timer <= 0 || !nearest() || !anims()) {
                     clearInterval(int);
                     if (timer > 0) {
-                        if(!anims()) user.notify(LangString("anim.7bb0adaba6d1300702fcfd103aa9454d"), "error");
-                        if(!nearest()) user.notify(LangString("anim.894880856d88b9cb95b7c6db3b01d498"), "error");
+                        if(!anims()) user.notify(LangString("anim.7bb0adaba6d1300702fcfd103aa9454d"), "error"); // 🈶 "You interrupted the animation"
+                        if(!nearest()) user.notify(LangString("anim.894880856d88b9cb95b7c6db3b01d498"), "error"); // 🈶 "You went too far"
                         resolve(false)
                     } else {
                         resolve(true)
@@ -170,9 +170,9 @@ mp.events.add("anim:play", (animId: string) => {
     }
 })
 
-CustomEvent.registerServer("user:playAnimCustomEv", (targetID:number, scenarioORSeq: string | [string, string, number?][], song?: string, attach?: AnimParam["prop"]) => {
+CustomEvent.registerServer("user:playAnimCustomEv", (targetID:number, scenarioORSeq: string | [string, string, number?][], song?: string, attach?: AnimParam["prop"]) => { // 🈶 "target not found"
     const target = mp.players.atRemoteId(targetID);
-    if(!target) return mp.console.logError(LangString("anim.0dd11537ec54295ad1e1c5d01f570077"));
+    if(!target) return mp.console.logError(LangString("anim.0dd11537ec54295ad1e1c5d01f570077")); // 🈶 "target not found"
     let songActive: ReturnType<typeof sound.playSoundEntityLoop>;
     if(song){
         const songCFG = ANIM_SONGS[song]
@@ -181,7 +181,7 @@ CustomEvent.registerServer("user:playAnimCustomEv", (targetID:number, scenarioOR
         }
     }
     let attachObjects: ObjectMp[] = [];
-    mp.console.logInfo(attach ? LangString("anim.2182115de069a830459595bcfeaa325e") : LangString("anim.d16f04b973d85568eb412b685fc2209d"))
+    mp.console.logInfo(attach ? LangString("anim.2182115de069a830459595bcfeaa325e") : LangString("anim.d16f04b973d85568eb412b685fc2209d")) // 🈶 "ATTACH OK"
     if(attach){
         mp.console.logInfo(JSON.stringify(attach))
         attach.forEach(async cfg => {

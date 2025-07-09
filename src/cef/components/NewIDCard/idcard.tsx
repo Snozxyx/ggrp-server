@@ -11,7 +11,7 @@ export const IdCard = () => {
         } );
     }
     return <>
-        <h1>{LangString("components.NewIDCard.idcard.708ff8cf8ecfce7fd5f806e4efbfd06c")}</h1>    
-        <div onClick={clilckKey}> {LangString("components.NewIDCard.idcard.c4b708caa4ed3cee135da2a659c5f64d")}</div>
+        <h1>{LangString("components.NewIDCard.idcard.708ff8cf8ecfce7fd5f806e4efbfd06c")}</h1>     // 🈶 "ONYX ID Card"
+        <div onClick={clilckKey}> {LangString("components.NewIDCard.idcard.c4b708caa4ed3cee135da2a659c5f64d")}</div> // 🈶 "Press"
     </>
 }

@@ -7,11 +7,11 @@ import {weather} from "../../weather";
 export const HALLOWEEN_MANAGE_MENU_HOOK = "halloween-manage-menu";
 
 export function openHalloweenManageMenu(player: PlayerMp) {
-    const _menu = menu.new(player, player.user.LangString("adminPanel.9c386ffa0d83cc7ef5e2816972083e3b"));
+    const _menu = menu.new(player, player.user.LangString("adminPanel.9c386ffa0d83cc7ef5e2816972083e3b")); // 🈶 "Halloween Management"
     invokeHook(HALLOWEEN_MANAGE_MENU_HOOK, player, _menu, () => openHalloweenManageMenu(player));
 
-    _menu.newItem({
-        name: langStringDefault("adminPanel.12e84a01ef643d0d30e71f640add1bdf"),
+    _menu.newItem({ // 🈶 "Turn Helsinki weather on/off"
+        name: langStringDefault("adminPanel.12e84a01ef643d0d30e71f640add1bdf"), // 🈶 "Turn Helsinki weather on/off"
         onpress: () => {
             weather.halloweenEnabled = !weather.halloweenEnabled;
             weather.setWeather(weather.halloweenEnabled ? "HALLOWEEN" : "EXTRASUNNY")

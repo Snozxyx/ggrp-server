@@ -4,12 +4,12 @@ import {FACTION_ID} from "../../../shared/fractions";
 
 const NEWS_COMMAND_MIN_RANK = 6;
 
-gui.chat.registerCommand("w", (player, ...args) => {
+gui.chat.registerCommand("w", (player, ...args) => { // 🈶 "No access"
     if (!player.user) return;
 
     if (player.user.fraction !== FACTION_ID.LIFEINVADER) return;
     if (player.user.rank < NEWS_COMMAND_MIN_RANK) {
-        player.notify(player.user.LangString("lifeInvader.47d2d35a1131f261a34d062b31644e4e"), "error");
+        player.notify(player.user.LangString("lifeInvader.47d2d35a1131f261a34d062b31644e4e"), "error"); // 🈶 "No access"
         return;
     }
 

@@ -59,19 +59,19 @@ export class SupplyWar implements ISupplyWar {
     }
 
     private createFractionsInteractions() {
-        this.fractions.forEach(el => {
-            const shape = colshapes.new(
+        this.fractions.forEach(el => { // 🈶 "Unload"
+            const shape = colshapes.new( // 🈶 "Unload"
                 el.position,
-                player => player?.user?.LangString("supplyWar.d893e840deacb28df51d8bcf4a93ac9e") ?? langStringDefault("supplyWar.d893e840deacb28df51d8bcf4a93ac9e"),
+                player => player?.user?.LangString("supplyWar.d893e840deacb28df51d8bcf4a93ac9e") ?? langStringDefault("supplyWar.d893e840deacb28df51d8bcf4a93ac9e"), // 🈶 "Unload"
                 (player: PlayerMp) => {
                     if (!player.vehicle)
-                        return player.notify(player.user.LangString("supplyWar.74897df355ad4c224ba73f82ec1958b4"), "error");
+                        return player.notify(player.user.LangString("supplyWar.74897df355ad4c224ba73f82ec1958b4"), "error"); // 🈶 "You must be in the car"
 
                     if (!player.vehicle.fraction || player.vehicle.fraction !== el.id)
-                        return player.notify(player.user.LangString("supplyWar.7173d30ad9af80f76539b3752941b430"), "error");
+                        return player.notify(player.user.LangString("supplyWar.7173d30ad9af80f76539b3752941b430"), "error"); // 🈶 "You cannot unload this vehicle here"
 
                     if (!player.vehicle.supplyWarCargo)
-                        return player.notify(player.user.LangString("supplyWar.0468fc0f6ebf29d1a3e868ce32a7971f"), "error");
+                        return player.notify(player.user.LangString("supplyWar.0468fc0f6ebf29d1a3e868ce32a7971f"), "error"); // 🈶 "There is no load in the car"
 
                     const cargo = [...player.vehicle.supplyWarCargo],
                         chest = fractionChest.getByFraction(el.id);
@@ -84,7 +84,7 @@ export class SupplyWar implements ISupplyWar {
                     })
 
                     player.vehicle.supplyWarCargo = undefined;
-                    player.notify(player.user.LangString("supplyWar.a73df2479a7c6fdfc5d045e7c5992e81"), "success");
+                    player.notify(player.user.LangString("supplyWar.a73df2479a7c6fdfc5d045e7c5992e81"), "success"); // 🈶 "You have successfully unloaded the vehicle"
                 },
                 SUPPLY_WAR_INTERACTION_OPTIONS
             )
@@ -98,19 +98,19 @@ export class SupplyWar implements ISupplyWar {
         if (!player.user) return;
 
         if (!player.vehicle)
-            return player.notify(player.user.LangString("supplyWar.39d0f3aaf566545ea363331563a53f5f"), "error");
+            return player.notify(player.user.LangString("supplyWar.39d0f3aaf566545ea363331563a53f5f"), "error"); // 🈶 "You must be in the car"
 
         if (this.vehiclesLoaded >= this.maxVehiclesLoad)
-            return player.notify(player.user.LangString("supplyWar.12d63ada1437a691a89861ebe405b879"), "warning");
+            return player.notify(player.user.LangString("supplyWar.12d63ada1437a691a89861ebe405b879"), "warning"); // 🈶 "There is no more load"
 
         if (!player.vehicle.fraction || this.fractions.find(el => player.vehicle.fraction === el.id) === undefined)
-            return player.notify(player.user.LangString("supplyWar.73b15a19c00a296f85ce83e55bc2015d"), "error");
+            return player.notify(player.user.LangString("supplyWar.73b15a19c00a296f85ce83e55bc2015d"), "error"); // 🈶 "Unsuitable transport for loading"
 
         if (!player.vehicle.modelname || this._allowVehicleModels.find(el => player.vehicle.modelname === el) === undefined)
-            return player.notify(player.user.LangString("supplyWar.5d4b5677863befebacf41d61f3995f59"), "error");
+            return player.notify(player.user.LangString("supplyWar.5d4b5677863befebacf41d61f3995f59"), "error"); // 🈶 "Unsuitable transport for loading"
 
         if (player.vehicle.supplyWarCargo)
-            return player.notify(player.user.LangString("supplyWar.34bf3b93239be93629d171ebc4ab00e6"), "error");
+            return player.notify(player.user.LangString("supplyWar.34bf3b93239be93629d171ebc4ab00e6"), "error"); // 🈶 "You already have a load"
 
         CustomEvent.triggerClient(player, "supplyWar:startLoading", player.vehicle.id);
     }
@@ -119,21 +119,21 @@ export class SupplyWar implements ISupplyWar {
         if (!player.user) return;
 
         if (!player.vehicle)
-            return player.notify(player.user.LangString("supplyWar.86eff934789c21f28094da559b379f90"), "error");
+            return player.notify(player.user.LangString("supplyWar.86eff934789c21f28094da559b379f90"), "error"); // 🈶 "You have left the vehicle"
 
         if (this.vehiclesLoaded >= this.maxVehiclesLoad)
-            return player.notify(player.user.LangString("supplyWar.63586f3426fcbc4e3a05543296056eab"), "warning");
+            return player.notify(player.user.LangString("supplyWar.63586f3426fcbc4e3a05543296056eab"), "warning"); // 🈶 "There is no more load"
 
-        if (player.vehicle.id !== vehId) return player.notify(player.user.LangString("supplyWar.66700519dd3884f4d55aed375fb08220"));
+        if (player.vehicle.id !== vehId) return player.notify(player.user.LangString("supplyWar.66700519dd3884f4d55aed375fb08220")); // 🈶 "Loading failed"
 
         if (system.distanceToPos(player.position, this._pos) > 3.5)
-            return player.notify(player.user.LangString("supplyWar.ef70e21f9d9eafb02123722d0f7992d8"), "error");
+            return player.notify(player.user.LangString("supplyWar.ef70e21f9d9eafb02123722d0f7992d8"), "error"); // 🈶 "You have left the loading ramp"
 
 
 
         this.vehiclesLoaded += 1;
         player.vehicle.supplyWarCargo = this._cargoItems;
-        player.notify(player.user.LangString("supplyWar.7055352e60e2f5761c589f7870dd2fb5"), "success");
+        player.notify(player.user.LangString("supplyWar.7055352e60e2f5761c589f7870dd2fb5"), "success"); // 🈶 "You have successfully loaded the materials and are bringing them to your warehouse"
 
     }
 
@@ -149,12 +149,12 @@ export class SupplyWar implements ISupplyWar {
             SUPPLY_WAR_INTERACTION_OPTIONS
         );
 
-        mp.players.forEach(p => {
+        mp.players.forEach(p => { // 🈶 "The event has begun!"
             if (!p.user) return;
             if (p.user.fraction === 0) return;
             if (!this.fractionExistInList(p.user.fraction)) return;
 
-            p.notify(p.user.LangString("supplyWar.9aafa14903e461acf8e66a643895a5b9"), "info");
+            p.notify(p.user.LangString("supplyWar.9aafa14903e461acf8e66a643895a5b9"), "info"); // 🈶 "The event has begun!"
         })
     }
 

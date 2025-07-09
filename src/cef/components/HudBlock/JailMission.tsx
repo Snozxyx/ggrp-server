@@ -29,7 +29,7 @@ export class JailMission extends Component<{}, {
 
     render() {
         return <>{this.state.data !== null && <div className="jail-mission">
-            <h1>{LangString("components.HudBlock.JailMission.ad5d26a6203677ec8f19f5163ef6778d")}</h1>
+            <h1>{LangString("components.HudBlock.JailMission.ad5d26a6203677ec8f19f5163ef6778d")}</h1> // 🈶 "Assignment:"
             <p>{TASK_NAME(this.state.data.type)} ({this.state.data.completed}/{this.state.data.count})</p>
         </div>}</>
     }

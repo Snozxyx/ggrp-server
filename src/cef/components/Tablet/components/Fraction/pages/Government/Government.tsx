@@ -41,35 +41,35 @@ export class Government extends React.Component<{
                     this.switchPage("radar")
                 }} className={classNames(
                     {"government-navigation__active": this.state.page === "radar"}
-                )}>{LangString("components.Tablet.components.Fraction.pages.Government.Government.c85f49b791dd0862899a8dff485d61a7")}
+                )}>{LangString("components.Tablet.components.Fraction.pages.Government.Government.c85f49b791dd0862899a8dff485d61a7")} // 🈶 "GPS tag"
                 </div>
 
                 <div onClick={() => {
                     this.switchPage("dispatching")
                 }} className={classNames(
                     {"government-navigation__active": this.state.page === "dispatching"}
-                )}>{LangString("components.Tablet.components.Fraction.pages.Government.Government.9176b9ea04b80e358a7019ab4c5c252d")}
+                )}>{LangString("components.Tablet.components.Fraction.pages.Government.Government.9176b9ea04b80e358a7019ab4c5c252d")} // 🈶 "Control room"
                 </div>
 
                 {fractionCfg.getFraction(this.props.fractionData.id).police && <><div onClick={() => {
                     this.switchPage("citizens")
                 }} className={classNames(
                     {"government-navigation__active": this.state.page === "citizens"}
-                )}>{LangString("components.Tablet.components.Fraction.pages.Government.Government.fb77f4d284ade05f055d7b9fb2f10be8")}
+                )}>{LangString("components.Tablet.components.Fraction.pages.Government.Government.fb77f4d284ade05f055d7b9fb2f10be8")} // 🈶 "Citizen Database"
                 </div>
 
                 <div onClick={() => {
                     this.switchPage("transport")
                 }} className={classNames(
                     {"government-navigation__active": this.state.page === "transport"}
-                )}>{LangString("components.Tablet.components.Fraction.pages.Government.Government.0d3a211ea53df47d9183c9e2bb378be6")}
+                )}>{LangString("components.Tablet.components.Fraction.pages.Government.Government.0d3a211ea53df47d9183c9e2bb378be6")} // 🈶 "Transport Base"
                 </div></>}
 
                 <div onClick={() => {
                     this.switchPage("wanted")
                 }} className={classNames(
                     {"government-navigation__active": this.state.page === "wanted"}
-                )}>{LangString("components.Tablet.components.Fraction.pages.Government.Government.aafd29f08d610fd4aec2f84a50ccb691")}</div>
+                )}>{LangString("components.Tablet.components.Fraction.pages.Government.Government.aafd29f08d610fd4aec2f84a50ccb691")}</div> // 🈶 "Wanted"
 
             </div>
 

@@ -25,7 +25,7 @@ async function crackHouse(player: PlayerMp) {
     const house = player.housesCrackerData.house;
     if (!house.opened) {
         if (inventory.getItemsCountById(player, PicklockItemId) < 1) {
-            player.notify(player.user.LangString("cracking.d0f2533c5ff40843e15d30a463840108"), "error");
+            player.notify(player.user.LangString("cracking.d0f2533c5ff40843e15d30a463840108"), "error"); // 🈶 "You don`t have the necessary lockpicks to break this door."
             return;
         }
 
@@ -37,12 +37,12 @@ async function crackHouse(player: PlayerMp) {
 
         if (!isSuccess) {
             inventory.deleteItemsById(player, PicklockItemId, 1);
-            player.notify(player.user.LangString("cracking.c808ed47df46d10e5dec6387ff0cf2bd"), "error");
+            player.notify(player.user.LangString("cracking.c808ed47df46d10e5dec6387ff0cf2bd"), "error"); // 🈶 "Hacking failed, you can try again"
             return;
         }
 
         if (tryBrokePlayerPicklock(player)) {
-            player.notify(player.user.LangString("cracking.d99eaae59a8c50009dfc378a7274ab2a"));
+            player.notify(player.user.LangString("cracking.d99eaae59a8c50009dfc378a7274ab2a")); // 🈶 "You successfully picked the lock, but while you got the picklock, the lock was broken"
         }
     }
 
@@ -54,12 +54,12 @@ async function crackHouse(player: PlayerMp) {
 }
 
 function sendRobberyNotifications(player: PlayerMp, house: HouseEntity) {
-    mp.players.toArray().filter(u => u.user?.fractionData?.police).forEach(user => {
-        user.notify(user.user.LangString("cracking.22634d338f054129aa44f4500c163725"), "warning")
+    mp.players.toArray().filter(u => u.user?.fractionData?.police).forEach(user => { // 🈶 "We received a report of a home burglary. We have it on the map"
+        user.notify(user.user.LangString("cracking.22634d338f054129aa44f4500c163725"), "warning") // 🈶 "We received a report of a home burglary. We have it on the map"
     })
 
-    player.housesCrackerData.govRobberyBlip = system.createDynamicBlip(`robbery_${house.id}`, 1, 3,
-        { x: house.x, y: house.y, z: house.z }, langStringDefault("cracking.3d0ce83486b4aef519656e47651279b8"), {
+    player.housesCrackerData.govRobberyBlip = system.createDynamicBlip(`robbery_${house.id}`, 1, 3, // 🈶 "Trespassing"
+        { x: house.x, y: house.y, z: house.z }, langStringDefault("cracking.3d0ce83486b4aef519656e47651279b8"), { // 🈶 "Trespassing"
             fraction: fractionCfg.policeFactions,
             shortRange: false
         });

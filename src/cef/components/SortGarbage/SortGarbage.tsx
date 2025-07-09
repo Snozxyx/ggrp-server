@@ -164,9 +164,9 @@ const SortGarbage = () => {
         <img src={png["backgroundImage"]} className="sortGarbage__backgroundImage" alt=""/>
 
         <div className="sortGarbage-titleTopLeft">
-            <span>{LangString("components.SortGarbage.SortGarbage.40828bac2cf4eb1ed7d140837174da28")}<br/> {LangString("components.SortGarbage.SortGarbage.b8fac711cc57681b04dd19a9dd564c58")}</span>
+            <span>{LangString("components.SortGarbage.SortGarbage.40828bac2cf4eb1ed7d140837174da28")}<br/> {LangString("components.SortGarbage.SortGarbage.b8fac711cc57681b04dd19a9dd564c58")}</span> // 🈶 "Sort the"
             <p>
-                {LangString("components.SortGarbage.SortGarbage.82cf9894ccbfdd40508fcff73a04e27c")}
+                {LangString("components.SortGarbage.SortGarbage.82cf9894ccbfdd40508fcff73a04e27c")} // 🈶 "Take the garbage and pack it in a bag"
             </p>
         </div>
 
@@ -189,8 +189,8 @@ const SortGarbage = () => {
 
         <div className="sortGarbage__bottomLeft">
             <img src={svg["mouse"]} alt=""/>
-            {LangString("components.SortGarbage.SortGarbage.217433609c356cc5a467efff27092a45")} <br/>
-            {LangString("components.SortGarbage.SortGarbage.da0c53c46ebb1ef7b6464428cb9b448f")}
+            {LangString("components.SortGarbage.SortGarbage.217433609c356cc5a467efff27092a45")} <br/> // 🈶 "Hold the LCM"
+            {LangString("components.SortGarbage.SortGarbage.da0c53c46ebb1ef7b6464428cb9b448f")} // 🈶 "to drag things around"
         </div>
 
         <div className="sortGarbage-containers">

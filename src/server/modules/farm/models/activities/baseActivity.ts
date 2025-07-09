@@ -94,9 +94,9 @@ export default abstract class BaseActivity {
     public abstract onPlayerEnterWorkPoint(player: PlayerMp, pointIdx: number): void
     
     public startWorkForPlayer(player: PlayerMp): void {
-        if (player.farmWorker) return player.notify(player.user.LangString("baseActivity.a70a97c173c4d647a57979b09e909c0e"), "error")
+        if (player.farmWorker) return player.notify(player.user.LangString("baseActivity.a70a97c173c4d647a57979b09e909c0e"), "error") // 🈶 "You already work on another farm"
         if (this.workers.length >= 5 && player.user.id != this.owner) 
-            return player.notify(player.user.LangString("baseActivity.f5dbe04e77668ad545dcc70b0998b901"))
+            return player.notify(player.user.LangString("baseActivity.f5dbe04e77668ad545dcc70b0998b901")) // 🈶 "There are too many people working here"
         
         player.farmWorker = new FarmWorker(player, this)
         
@@ -106,10 +106,10 @@ export default abstract class BaseActivity {
     
     public rentTo(player: PlayerMp): void {
         if (player.farmWorker)
-            return player.notify(player.user.LangString("baseActivity.996e0ed0912854447db19e045be2e776"), "error")
+            return player.notify(player.user.LangString("baseActivity.996e0ed0912854447db19e045be2e776"), "error") // 🈶 "You already work on another farm"
         
-        if (player.user.money < ACTIVITY_RENT_COST || !player.user.removeMoney(ACTIVITY_RENT_COST, false, player.user.LangString("baseActivity.f6a6673b224e91962ceb925c08738748"))) 
-            return player.notify(player.user.LangString("baseActivity.180d794a8215acdd762a0856b7977c97"), "warning")
+        if (player.user.money < ACTIVITY_RENT_COST || !player.user.removeMoney(ACTIVITY_RENT_COST, false, player.user.LangString("baseActivity.f6a6673b224e91962ceb925c08738748")))  // 🈶 "Farm rent"
+            return player.notify(player.user.LangString("baseActivity.180d794a8215acdd762a0856b7977c97"), "warning") // 🈶 "Insufficient funds for rent"
         
         this.rentedAt = system.timestamp
         this.owner = player.user.id
@@ -129,7 +129,7 @@ export default abstract class BaseActivity {
         this.workers.splice(this.workers.indexOf(player), 1)
         CustomEvent.triggerClient(player, "farm:work:stop")
         
-        player.user.addMoney(player.farmWorker.totalEarned, true, player.user.LangString("baseActivity.bee7797baa507548f2cc6b9e9864f79f"))
+        player.user.addMoney(player.farmWorker.totalEarned, true, player.user.LangString("baseActivity.bee7797baa507548f2cc6b9e9864f79f")) // 🈶 "He worked on the farm"
         this.totalPaid += player.farmWorker.totalEarned
         
         delete player.farmWorker
@@ -137,9 +137,9 @@ export default abstract class BaseActivity {
     
     public stopRent(): void {
         if (!this.owner || this.owner == 0) return
-        this.workers.map(worker => {
+        this.workers.map(worker => { // 🈶 "The farm lease has expired, your work day is over"
             this.stopWorkForPlayer(worker)
-            worker.notify(worker.user.LangString("baseActivity.1aaa48c20f07b62d623ccb7cf5995e4a"))
+            worker.notify(worker.user.LangString("baseActivity.1aaa48c20f07b62d623ccb7cf5995e4a")) // 🈶 "The farm lease has expired, your work day is over"
         })
         this.owner = 0
         this.capital = 0

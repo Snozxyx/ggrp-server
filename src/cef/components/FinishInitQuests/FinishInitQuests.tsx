@@ -15,9 +15,11 @@ export class FinishInitQuests extends Component<{}, {}> {
             <div className="chooseLocation-content">
 
                 <div>
-                    {LangString("components.FinishInitQuests.FinishInitQuests.dc93d452f933a11dcae5c72e25d5e0f2")} <br/> {LangString("components.FinishInitQuests.FinishInitQuests.5a215f43dfb2ccbff36d6d0e55b2e475")}
+                    {LangString("components.FinishInitQuests.FinishInitQuests.dc93d452f933a11dcae5c72e25d5e0f2")} <br/> {LangString("components.FinishInitQuests.FinishInitQuests.5a215f43dfb2ccbff36d6d0e55b2e475")} // 🈶 "You did it"
                     <span>
-                        {LangString("components.FinishInitQuests.FinishInitQuests.27d5b52d2f2f9cdff5f38cdf86c9a6a4")}
+                        {LangString("components.FinishInitQuests.FinishInitQuests.27d5b52d2f2f9cdff5f38cdf86c9a6a4")} // 🈶 "Now you face
+                        a variety of opportunities, choose
+                        where you want to go now"
                     </span>
                 </div>
 

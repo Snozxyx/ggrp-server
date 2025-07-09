@@ -126,7 +126,7 @@ export class Fraction extends React.Component<{
 
                 <div className="tablet-fraction-navigation">
                     <div className="tablet-fraction-navigation__back" onClick={() => this.props.back()}>
-                        <img src={svg["back"]} alt=""/> {LangString("components.Tablet.components.Fraction.Fraction.f29c06543609b3c067eca53203b94f13")}
+                        <img src={svg["back"]} alt=""/> {LangString("components.Tablet.components.Fraction.Fraction.f29c06543609b3c067eca53203b94f13")} // 🈶 "Back"
                     </div>
                     <div className="tablet-fraction-navigation__title">
                         {fractionCfg.getFraction(this.state.data.id).name}
@@ -136,49 +136,49 @@ export class Fraction extends React.Component<{
                             this.switchPage("userList")
                         }} className={classNames(
                             {"tablet-fraction-navigation-list__active": this.state.page === "userList"}
-                        )}>{LangString("components.Tablet.components.Fraction.Fraction.1e259ba09211a52ba659746fce3770e2")}
+                        )}>{LangString("components.Tablet.components.Fraction.Fraction.1e259ba09211a52ba659746fce3770e2")} // 🈶 "List of participants"
                         </div>
 
                         <div onClick={() => {
                             this.switchPage("cars")
                         }} className={classNames(
                             {"tablet-fraction-navigation-list__active": this.state.page === "cars"}
-                        )}>{LangString("components.Tablet.components.Fraction.Fraction.56124cd4abf2a97c553954451733b43b")}
+                        )}>{LangString("components.Tablet.components.Fraction.Fraction.56124cd4abf2a97c553954451733b43b")} // 🈶 "Faction vehicles"
                         </div>
 
                         {this.state.rights.includes(FRACTION_RIGHTS.STORAGE) && <div onClick={() => {
                             this.switchPage("storage")
                         }} className={classNames(
                             {"tablet-fraction-navigation-list__active": this.state.page === "storage"}
-                        )}>{LangString("components.Tablet.components.Fraction.Fraction.2375e3c53da62dfb7109e344e9fad9bb")}
+                        )}>{LangString("components.Tablet.components.Fraction.Fraction.2375e3c53da62dfb7109e344e9fad9bb")} // 🈶 "Faction warehouse"
                         </div>}
 
                         {fractionCfg.isLeader(CEF.user.fraction, CEF.user.rank) && <div onClick={() => {
                             this.switchPage("rangs")
                         }} className={classNames(
                             {"tablet-fraction-navigation-list__active": this.state.page === "rangs"}
-                        )}>{LangString("components.Tablet.components.Fraction.Fraction.3b826bc3987daca9fbf91669d5d0eb3c")}
+                        )}>{LangString("components.Tablet.components.Fraction.Fraction.3b826bc3987daca9fbf91669d5d0eb3c")} // 🈶 "Create and manage ranks"
                         </div>}
 
                         <div onClick={() => {
                             this.switchPage("safe")
                         }} className={classNames(
                             {"tablet-fraction-navigation-list__active": this.state.page === "safe"}
-                        )}>{LangString("components.Tablet.components.Fraction.Fraction.a6964a2600af1f751e11b8a48b93777b")}
+                        )}>{LangString("components.Tablet.components.Fraction.Fraction.a6964a2600af1f751e11b8a48b93777b")} // 🈶 "Safe"
                         </div>
 
                         {fractionCfg.getFraction(this.state.data.id).gos && <div onClick={() => {
                             this.switchPage("government")
                         }} className={classNames(
                             {"tablet-fraction-navigation-list__active": this.state.page === "government"}
-                        )}>{LangString("components.Tablet.components.Fraction.Fraction.36d11c377ff93093c8bfadf0917f17fc")}
+                        )}>{LangString("components.Tablet.components.Fraction.Fraction.36d11c377ff93093c8bfadf0917f17fc")} // 🈶 "Government functions"
                         </div>}
 
                         {this.state.data.mafiabiz && <div onClick={() => {
                             this.switchPage("mafia")
                         }} className={classNames(
                             {"tablet-fraction-navigation-list__active": this.state.page === "mafia"}
-                        )}>{LangString("components.Tablet.components.Fraction.Fraction.cc147a0311ff19f611e9969287e5e190")}
+                        )}>{LangString("components.Tablet.components.Fraction.Fraction.cc147a0311ff19f611e9969287e5e190")} // 🈶 "Businesses under control"
                         </div>}
                     </div>
                 </div>

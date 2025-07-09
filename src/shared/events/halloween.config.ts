@@ -4,7 +4,7 @@ import {NpcParameters} from "../../server/modules/npc";
 import {AnimationData} from "../anim";
 
 export const HALLOWEEN_EXCHANGE_NPC_ID = "halloween-exchange-npc";
-export const HALLOWEEN_EXCHANGE_NPC_NAME = langStringDefault("events.halloween.config.8a485f4ef98761143c232611abaaa004");
+export const HALLOWEEN_EXCHANGE_NPC_NAME = langStringDefault("events.halloween.config.8a485f4ef98761143c232611abaaa004"); // 🈶 "Exchanger"
 export const HALLOWEEN_EXCHANGE_NPC_PARAMETERS: NpcParameters = {
     Position: new mp.Vector3(1676.36, 3688.48, 34.32),
     Heading: 93,
@@ -15,7 +15,7 @@ export const HALLOWEEN_EXCHANGE_NPC_PARAMETERS: NpcParameters = {
 export const HALLOWEEN_EXCHANGE_STARTS_DATE = new Date(2021, 11, 8, 4, 30);
 
 export const HALLOWEEN_SWEET_NPC_ID = "halloween-sweet-npc";
-export const HALLOWEEN_SWEET_NPC_NAME = langStringDefault("events.halloween.config.14193d5ad09e0b08df71ba9baa2653ec");
+export const HALLOWEEN_SWEET_NPC_NAME = langStringDefault("events.halloween.config.14193d5ad09e0b08df71ba9baa2653ec"); // 🈶 "Candyman"
 export const HALLOWEEN_SWEET_NPC_PARAMETERS: NpcParameters = {
     Position: new mp.Vector3(1661.29, 3687.51, 34.23),
     Heading: 210,
@@ -24,7 +24,7 @@ export const HALLOWEEN_SWEET_NPC_PARAMETERS: NpcParameters = {
 };
 
 export const HALLOWEEN_GHOSTBUSTER_NPC_ID = "halloween-ghostbuster";
-export const HALLOWEEN_GHOSTBUSTER_NPC_NAME = langStringDefault("events.halloween.config.024a33e9ec224090366521931783f7c9");
+export const HALLOWEEN_GHOSTBUSTER_NPC_NAME = langStringDefault("events.halloween.config.024a33e9ec224090366521931783f7c9"); // 🈶 "Ray Stantz"
 export const HALLOWEEN_GHOSTBUSTER_NPC_PARAMETERS: NpcParameters = {
     Position: new mp.Vector3(1669.18, 3691.57, 34.25),
     Heading: 183,
@@ -33,7 +33,7 @@ export const HALLOWEEN_GHOSTBUSTER_NPC_PARAMETERS: NpcParameters = {
 }
 
 export const HALLOWEEN_GHOSTS_QUEST_NPC_ID = "halloween-ghosts-quest-1";
-export const HALLOWEEN_GHOSTS_QUEST_NPC_NAME = langStringDefault("events.halloween.config.a95a81411ea5b3344643dfd15add64e5");
+export const HALLOWEEN_GHOSTS_QUEST_NPC_NAME = langStringDefault("events.halloween.config.a95a81411ea5b3344643dfd15add64e5"); // 🈶 "Old Man"
 export const HALLOWEEN_GHOSTS_QUEST_NPC_PARAMETERS: NpcParameters = {
     Position: new mp.Vector3(2528.81, 2586.80, 37.94),
     Heading: 0,
@@ -42,7 +42,7 @@ export const HALLOWEEN_GHOSTS_QUEST_NPC_PARAMETERS: NpcParameters = {
 }
 
 export const HALLOWEEN_START_QUEST_ID = "halloween-first-quest";
-export const HALLOWEEN_START_QUEST_NAME = langStringDefault("events.halloween.config.352aa7004d35d83f70c40aef19ac4183");
+export const HALLOWEEN_START_QUEST_NAME = langStringDefault("events.halloween.config.352aa7004d35d83f70c40aef19ac4183"); // 🈶 "Operation Y"
 export const BOAR_MEAL_ITEM_ID = 830;
 export const QUEST_1_BOAR_MEAL_GOAL = 2;
 export const CHIPS_ITEM_ID = 21;
@@ -54,7 +54,7 @@ export const QUEST_1_POTATO_GOAL = 50;
 export const BLUEBERRY_ITEM_ID = 7030;
 export const QUEST_1_BLUEBERRY_GOAL = 15;
 
-export const QUEST_1_OBJECT_TO_FIND_NAME = langStringDefault("events.halloween.config.614847b84f54da4e01dec8c1f6130441");
+export const QUEST_1_OBJECT_TO_FIND_NAME = langStringDefault("events.halloween.config.614847b84f54da4e01dec8c1f6130441"); // 🈶 "strange object"
 export const QUEST_1_OBJECT_TO_FIND_MODEL = "vw_prop_casino_art_skull_01a";
 export const QUEST_1_OBJECT_GOAL = 3;
 export const QUEST_1_OBJECT_POSITIONS: Vector3WithHeading[] = [
@@ -79,7 +79,7 @@ export const QUEST_1_POTIONS_GOAL = 1;
 export const HALLOWEEN_HOUSE_POS = new mp.Vector3(2435.76, 4975.81, 46.57);
 
 export const HALLOWEEN_GHOSTS_QUEST_ID = "halloween-ghosts";
-export const HALLOWEEN_GHOSTS_QUEST_NAME = langStringDefault("events.halloween.config.dcf981beffecac7740741b2efc91d1e1");
+export const HALLOWEEN_GHOSTS_QUEST_NAME = langStringDefault("events.halloween.config.dcf981beffecac7740741b2efc91d1e1"); // 🈶 "Operation DO NOT PEE"
 
 export const HALLOWEEN_GHOSTS_COLLECT_MODULE_POSITION = new mp.Vector3(2330.15, 2572.39, 45.48);
 export const HALLOWEEN_GHOSTS_COLLECT_MODULE_ANIMATION: AnimationData = {
@@ -144,7 +144,7 @@ export const GHOST_DAMAGE_PER_SECOND = 40;
 export const GHOST_HEALTH = 100;
 
 export const HALLOWEEN_PORTALS_QUEST_ID = "halloween-portal-quest";
-export const HALLOWEEN_PORTALS_QUEST_NAME = langStringDefault("events.halloween.config.50dc43455679cfaede073ab8c4b28b12");
+export const HALLOWEEN_PORTALS_QUEST_NAME = langStringDefault("events.halloween.config.50dc43455679cfaede073ab8c4b28b12"); // 🈶 "Operation GATHERING"
 
 export const HALLOWEEN_PORTALS_ARMORS_GOAL = 2;
 

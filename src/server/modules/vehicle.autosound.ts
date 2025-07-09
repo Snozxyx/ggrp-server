@@ -69,6 +69,6 @@ export class VehiclePlayer extends MusicPlayer {
     }
 
     takePlayer(player: PlayerMp): void {
-        return player.notify(player.user.LangString("vehicle.autosound.takePlayer"), "error");
+        return player.notify(player.user.LangString("vehicle.autosound.takePlayer"), "error"); // 🈶 "The player cannot be taken out of the car at the moment"
     }
 }

@@ -12,11 +12,11 @@ let driftDimension:number;
 let todayBestDriftScore = new Map<number, {name: string, score: number}>();
 let lastDriftScore = new Map<number, number>();
 
-setTimeout(() => {
+setTimeout(() => { // 🈶 "Exit"
 
     driftDimension = system.personalDimension
 
-    colshapes.new(new mp.Vector3(DRIFT_MAP_ENTER.x, DRIFT_MAP_ENTER.y, DRIFT_MAP_ENTER.z), player => player?.user?.LangString("drift.5c6919c9d798db149b4059a069090fa6") ?? langStringDefault("drift.5c6919c9d798db149b4059a069090fa6"), player => {
+    colshapes.new(new mp.Vector3(DRIFT_MAP_ENTER.x, DRIFT_MAP_ENTER.y, DRIFT_MAP_ENTER.z), player => player?.user?.LangString("drift.5c6919c9d798db149b4059a069090fa6") ?? langStringDefault("drift.5c6919c9d798db149b4059a069090fa6"), player => { // 🈶 "Exit"
         player.user.teleportVeh(DRIFT_MAP_EXIT.x, DRIFT_MAP_EXIT.y, DRIFT_MAP_EXIT.z + 1, DRIFT_MAP_EXIT.h, 0)
         if(player.vehicle){
             player.vehicle.getOccupants().map(target => {
@@ -34,7 +34,7 @@ setTimeout(() => {
         radius: 3
     })
 
-    colshapes.new(new mp.Vector3(DRIFT_MAP_EXIT.x, DRIFT_MAP_EXIT.y, DRIFT_MAP_EXIT.z), player => player?.user?.LangString("drift.33e1fb92a14dd789b3f2afbab373e6a3") ?? langStringDefault("drift.33e1fb92a14dd789b3f2afbab373e6a3"), player => {
+    colshapes.new(new mp.Vector3(DRIFT_MAP_EXIT.x, DRIFT_MAP_EXIT.y, DRIFT_MAP_EXIT.z), player => player?.user?.LangString("drift.33e1fb92a14dd789b3f2afbab373e6a3") ?? langStringDefault("drift.33e1fb92a14dd789b3f2afbab373e6a3"), player => { // 🈶 "Ebisu Minami"
         player.user.teleportVeh(DRIFT_MAP_ENTER.x, DRIFT_MAP_ENTER.y, DRIFT_MAP_ENTER.z + 1, DRIFT_MAP_ENTER.h, driftDimension)
         if(player.vehicle){
             player.vehicle.getOccupants().map(target => {

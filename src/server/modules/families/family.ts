@@ -226,14 +226,14 @@ export class Family {
     this.seasonPoints = 0;
 
     const familyChat = dialogSystem.getDialog(this.familyChat);
-    familyChat.messages.push({
+    familyChat.messages.push({ // 🈶 "Family season points have been reset by the administrator"
       name: "System",
       id: 0,
       time: system.timestamp,
       text: `${
         byAdmin
-          ? langStringDefault("family.a2c6b4f47af634245b8223f957b756f7")
-          : langStringDefault("family.e85cfa30e19d0be9dbe5423c70c0f564")
+          ? langStringDefault("family.a2c6b4f47af634245b8223f957b756f7") // 🈶 "Family season points have been reset by the administrator"
+          : langStringDefault("family.e85cfa30e19d0be9dbe5423c70c0f564") // 🈶 "The family`s seasonal points have been reset and a new season has begun"
       }`,
     });
   }
@@ -266,10 +266,10 @@ export class Family {
   removeMoney(val: number, player?: PlayerMp, reason?: string) {
     if (typeof val !== "number") return;
     if (isNaN(val) || val < 0 || val > 999999999) return;
-    system.saveLogFamily(
+    system.saveLogFamily( // 🈶 "Withdrawal of funds"
       "removeMoney",
       val,
-      reason ? reason : langStringDefault("family.985e7d6257dedc4f266ee1eeec47a5a1"),
+      reason ? reason : langStringDefault("family.985e7d6257dedc4f266ee1eeec47a5a1"), // 🈶 "Withdrawal of funds"
       this.entity,
       player
     );
@@ -280,10 +280,10 @@ export class Family {
   addMoney(val: number, player?: PlayerMp, reason?: string) {
     if (typeof val !== "number") return;
     if (isNaN(val) || val < 0 || val > 999999999) return;
-    system.saveLogFamily(
+    system.saveLogFamily( // 🈶 "Rebalancing"
       "addMoney",
       val,
-      reason ? reason : langStringDefault("family.0fea5f25d1c90242ae1504356c961899"),
+      reason ? reason : langStringDefault("family.0fea5f25d1c90242ae1504356c961899"), // 🈶 "Rebalancing"
       this.entity,
       player
     );
@@ -294,10 +294,10 @@ export class Family {
   removeDonateMoney(val: number, player?: PlayerMp, reason?: string) {
     if (typeof val !== "number") return;
     if (isNaN(val) || val < 0 || val > 999999999) return;
-    system.saveLogFamily(
+    system.saveLogFamily( // 🈶 "Withdrawal of coins"
       "removeDonate",
       val,
-      reason ? reason : langStringDefault("family.aed2ce0257e9c458447ae317576716b4"),
+      reason ? reason : langStringDefault("family.aed2ce0257e9c458447ae317576716b4"), // 🈶 "Withdrawal of coins"
       this.entity,
       player
     );
@@ -308,10 +308,10 @@ export class Family {
   addDonateMoney(val: number, player?: PlayerMp, reason?: string) {
     if (typeof val !== "number") return;
     if (isNaN(val) || val < 0 || val > 999999999) return;
-    system.saveLogFamily(
+    system.saveLogFamily( // 🈶 "Coin replenishment"
       "addDonate",
       val,
-      reason ? reason : langStringDefault("family.2245ac042a9f4afb98a9cfe6a734c0c0"),
+      reason ? reason : langStringDefault("family.2245ac042a9f4afb98a9cfe6a734c0c0"), // 🈶 "Coin replenishment"
       this.entity,
       player
     );
@@ -557,14 +557,14 @@ export class Family {
     needContracts[id] += value;
 
     if ((needContracts[id] * 100) / contract.needScore >= 100) {
-      contract.win.map((win) => {
+      contract.win.map((win) => { // 🈶 "Fulfillment of the family contract"
         if (win.type == FamilyContractWinTypes.MONEY)
-          this.addMoney(win.amount, null, langStringDefault("family.05698ecf5ce30f8f2d551a6fa667ed5c"));
+          this.addMoney(win.amount, null, langStringDefault("family.05698ecf5ce30f8f2d551a6fa667ed5c")); // 🈶 "Fulfillment of the family contract"
         if (win.type == FamilyContractWinTypes.COINS)
-          this.addDonateMoney(
+          this.addDonateMoney( // 🈶 "Fulfillment of the family contract"
             win.amount,
             null,
-            langStringDefault("family.9cc145df2d93a8a280c5092db8456cb5")
+            langStringDefault("family.9cc145df2d93a8a280c5092db8456cb5") // 🈶 "Fulfillment of the family contract"
           );
         if (win.type == FamilyContractWinTypes.FAMILY_POINTS)
           this.addPoints(win.amount);
@@ -703,11 +703,11 @@ export class Family {
         return resolve(0);
       if (isNaN(count) || count <= 0) return resolve(0);
       if (player.user.level <= 1)
-        return player.notify(
-          player.user.LangString("family.dcc9160dd6aded33f64de3692e43081d")
+        return player.notify( // 🈶 "Only a player who has reached level 2 can replenish the family account"
+          player.user.LangString("family.dcc9160dd6aded33f64de3692e43081d") // 🈶 "Only a player who has reached level 2 can replenish the family account"
         );
       if (
-        await player.user.tryPayment(
+        await player.user.tryPayment( // 🈶 "Funds for the family account"
           count,
           type ? "all" : "donate",
           () => {
@@ -717,16 +717,16 @@ export class Family {
               player.user.family
             );
           },
-          player.user.LangString("family.7ebe8a7ced5915eac55656b8a82ac8d3"),
+          player.user.LangString("family.7ebe8a7ced5915eac55656b8a82ac8d3"), // 🈶 "Funds for the family account"
           player.user.LangString("family.b606a0f95e6fbb5ed73da22d4edd0203", player.user.family.id)
         )
       ) {
-        player.notify(
-          player.user.LangString("family.793e7f5c29bf5e4f0f5bdf5f466939fb", type ? player.user.LangString("family.c4cad64240c411384e9bc249f0083b97") : player.user.LangString("family.2cf1be0743eaaddde028ab9c9d66af65"), type ? `${count}` : player.user.LangString("family.18e63335d61dd790934a520ad6eea757", count)),
+        player.notify( // 🈶 "Bill"
+          player.user.LangString("family.793e7f5c29bf5e4f0f5bdf5f466939fb", type ? player.user.LangString("family.c4cad64240c411384e9bc249f0083b97") : player.user.LangString("family.2cf1be0743eaaddde028ab9c9d66af65"), type ? `${count}` : player.user.LangString("family.18e63335d61dd790934a520ad6eea757", count)), // 🈶 "Bill"
           "success"
         );
-        if (type) this.addMoney(count, player, langStringDefault("family.e0203f8b0b44891f9e0506c42d1458c2"));
-        else this.addDonateMoney(count, player, langStringDefault("family.bd90dd99cbefdeca11ff159fecae4d11"));
+        if (type) this.addMoney(count, player, langStringDefault("family.e0203f8b0b44891f9e0506c42d1458c2")); // 🈶 "Replenishment of the account"
+        else this.addDonateMoney(count, player, langStringDefault("family.bd90dd99cbefdeca11ff159fecae4d11")); // 🈶 "Coin replenishment"
         return resolve(count);
       } else return resolve(0);
     });
@@ -737,7 +737,7 @@ export class Family {
       if (!mp.players.exists(player) || !player.user || !player.user.family)
         return resolve(false);
       if (!player.user.family.isCan(player.user.familyRank, "kick")) {
-        player.notify(player.user.LangString("family.90753f5c58ebc9f06207342c1171bb42"), "error");
+        player.notify(player.user.LangString("family.90753f5c58ebc9f06207342c1171bb42"), "error"); // 🈶 "You do not have the authority to exclude a family member"
         return resolve(false);
       }
       if (isNaN(id)) return resolve(false);
@@ -746,7 +746,7 @@ export class Family {
       if (user) {
         player.notify(player.user.LangString("family.207b4d2cedb34a207c823ec235604957", user.user.name), "info");
         if (user.user.family != player.user.family) {
-          player.notify(player.user.LangString("family.96ec37c603dfe63bcff09cb0d356b31b"), "error");
+          player.notify(player.user.LangString("family.96ec37c603dfe63bcff09cb0d356b31b"), "error"); // 🈶 "The selected player is not included in the family"
           return resolve(false);
         }
         user.user.family = null;
@@ -754,7 +754,7 @@ export class Family {
       } else {
         let member = await this.getMemberByID(id);
         if (!member) {
-          player.notify(player.user.LangString("family.20f7fe615d424d6c80ae5c3a245d53fc"), "error");
+          player.notify(player.user.LangString("family.20f7fe615d424d6c80ae5c3a245d53fc"), "error"); // 🈶 "The selected player is not included in the family"
           return resolve(false);
         }
         member.family = 0;
@@ -771,17 +771,17 @@ export class Family {
     if (player.user.isFamilyLeader) {
       const family = player.user.family;
       if (family.cars.length || family.house)
-        return player.notify(
-          player.user.LangString("family.f8145d4317c831fefb2daa292159ebae")
+        return player.notify( // 🈶 "The family must not have any property (vehicles, real estate) that needs to be removed"
+          player.user.LangString("family.f8145d4317c831fefb2daa292159ebae") // 🈶 "The family must not have any property (vehicles, real estate) that needs to be removed"
         );
       if ((await family.getMembersCount()) > 1)
-        return player.notify(
-          player.user.LangString("family.af4af61309bbd823d3ec87bae33c60ab")
+        return player.notify( // 🈶 "To remove a family, there must be no other members in the family except you"
+          player.user.LangString("family.af4af61309bbd823d3ec87bae33c60ab") // 🈶 "To remove a family, there must be no other members in the family except you"
         );
-      player.user.addMoney(
+      player.user.addMoney( // 🈶 "Remaining balance on the family account upon exit"
         family.money,
         true,
-        player.user.LangString("family.f5b6a8991d2b6a3885de94e31c850e66")
+        player.user.LangString("family.f5b6a8991d2b6a3885de94e31c850e66") // 🈶 "Remaining balance on the family account upon exit"
       );
       player.notify(player.user.LangString("family.02d20d5b858eddea6a676f1ebdd7e723", family.name));
       player.user.family = null;
@@ -792,7 +792,7 @@ export class Family {
       return; // player.notify('Вы не можете покинуть семью, так как являетесь ее владельцем', 'error')
     }
     player.user.family = null;
-    player.notify(player.user.LangString("family.e8c1cc7bd5fc3bb3788e0ac45de3e372"));
+    player.notify(player.user.LangString("family.e8c1cc7bd5fc3bb3788e0ac45de3e372")); // 🈶 "You have left your family"
     return;
   }
 
@@ -801,8 +801,8 @@ export class Family {
       if (!mp.players.exists(player) || !player.user || !player.user.family)
         return resolve(false);
       if (!player.user.family.isCan(player.user.familyRank, "setRank")) {
-        player.notify(
-          player.user.LangString("family.53c78bc6f0a766d69eb0f8515ae4fa15"),
+        player.notify( // 🈶 "You do not have the authority to change the rank of a family member"
+          player.user.LangString("family.53c78bc6f0a766d69eb0f8515ae4fa15"), // 🈶 "You do not have the authority to change the rank of a family member"
           "error"
         );
         return resolve(false);
@@ -824,7 +824,7 @@ export class Family {
           "info"
         );
         if (user.user.family != player.user.family) {
-          player.notify(player.user.LangString("family.e421a8c1379dc126d2e7886a2440928f"), "error");
+          player.notify(player.user.LangString("family.e421a8c1379dc126d2e7886a2440928f"), "error"); // 🈶 "The selected player is not included in the family"
           return resolve(false);
         }
         user.user.familyRank = rank;
@@ -835,7 +835,7 @@ export class Family {
       } else {
         let member = await this.getMemberByID(id);
         if (!member) {
-          player.notify(player.user.LangString("family.9099c02f6e1610c3e67d9311f59d7e2b"), "error");
+          player.notify(player.user.LangString("family.9099c02f6e1610c3e67d9311f59d7e2b"), "error"); // 🈶 "The selected player is not included in the family"
           return resolve(false);
         }
         member.familyRank = rank;
@@ -865,13 +865,13 @@ export class Family {
       if (!mp.players.exists(player) || !player.user || !player.user.family)
         return resolve(false);
       if (!player.user.family.isCan(player.user.familyRank, "level_up")) {
-        player.notify(player.user.LangString("family.4342bcc4214724ccf41b7fa26265d4d1"), "error");
+        player.notify(player.user.LangString("family.4342bcc4214724ccf41b7fa26265d4d1"), "error"); // 🈶 "You do not have the authority to raise your family"
         return resolve(false);
       }
       const requires = LevelInfo[this.level];
       if (!type) {
         if (this.level >= LevelInfo.length) {
-          player.notify(player.user.LangString("family.d315e1350b26d6372903946fa5c9ec7d"), "error");
+          player.notify(player.user.LangString("family.d315e1350b26d6372903946fa5c9ec7d"), "error"); // 🈶 "Your family is at its highest level"
           return resolve(false);
         }
         const membersCount = await this.getMembersCount();
@@ -880,18 +880,18 @@ export class Family {
           this.wins < requires.wins ||
           this.points < requires.scores
         ) {
-          player.notify(
-            player.user.LangString("family.1332ea19169cac50380909d84c3da6ae"),
+          player.notify( // 🈶 "Your family has not met the requirements for an upgrade"
+            player.user.LangString("family.1332ea19169cac50380909d84c3da6ae"), // 🈶 "Your family has not met the requirements for an upgrade"
             "error"
           );
           return resolve(false);
         }
       } else {
         if (
-          !player.user.tryRemoveDonateMoney(
+          !player.user.tryRemoveDonateMoney( // 🈶 "Raising the level of the family"
             requires.coin,
             true,
-            player.user.LangString("family.52a64d3005b41813eac4f17c4d37ea90")
+            player.user.LangString("family.52a64d3005b41813eac4f17c4d37ea90") // 🈶 "Raising the level of the family"
           )
         )
           return resolve(false);
@@ -902,7 +902,7 @@ export class Family {
         // this.donate -= requires.coin
         // system.saveLogFamily('removeDonate', 'Повышение уровня семьи', this.entity, player.user.id, player.user.name)
       }
-      player.notify(player.user.LangString("family.549d136e3211a20ccdbe93e7affdac95"), "success");
+      player.notify(player.user.LangString("family.549d136e3211a20ccdbe93e7affdac95"), "success"); // 🈶 "Family level is raised"
       this.level += 1;
       return resolve(true);
     });

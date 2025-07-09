@@ -70,20 +70,20 @@ export class Flat extends Component<{}, FlatType> {
                 return <>
                         <section className="flat-create-wrapper">
                             <i className="fly-ravshan"><img src={png["ravshan"]} alt=""/></i>
-                            <h2 className="title-main large">{LangString("components.Flat.index.680b9fabb543d7f0e84709bdb84fe6c8")} <span className="thin">{LangString("components.Flat.index.c87e791f274e7c6867a53320cd3aabca")}</span></h2>
-                            <p className="desc-main">{LangString("components.Flat.index.c489ad2b8e7a6c320551be519b453d8e")}</p>
+                            <h2 className="title-main large">{LangString("components.Flat.index.680b9fabb543d7f0e84709bdb84fe6c8")} <span className="thin">{LangString("components.Flat.index.c87e791f274e7c6867a53320cd3aabca")}</span></h2> // 🈶 "Repair of"
+                            <p className="desc-main">{LangString("components.Flat.index.c489ad2b8e7a6c320551be519b453d8e")}</p> // 🈶 "Call your friends and build an apartment together with them faster, earn a lot of money, build furniture together, lay tiles, paint walls, and much more. After the work is done, each participant receives a wage based on the work done."
                             <div className="fc-wows">
                                 <div>
                                     <img src={png["flat-icon-1"]} alt=""/>
-                                    <p>{LangString("components.Flat.index.4379985799393ca41582c4e7de59b8fe")}<br /><span>${system.numberFormat(CONSTRUCTION_HOUSES[0].reward)}</span></p>
+                                    <p>{LangString("components.Flat.index.4379985799393ca41582c4e7de59b8fe")}<br /><span>${system.numberFormat(CONSTRUCTION_HOUSES[0].reward)}</span></p> // 🈶 "For the apartment"
                                 </div>
                                 <div>
                                     <img src={png["flat-icon-2"]} alt=""/>
-                                    <p>{LangString("components.Flat.index.3cb9eb4043d1df318a0110c9ab973eb0")}<br /><span>{LangString("components.Flat.index.8765c63ec97f029d06da8de1a803540b")}</span></p>
+                                    <p>{LangString("components.Flat.index.3cb9eb4043d1df318a0110c9ab973eb0")}<br /><span>{LangString("components.Flat.index.8765c63ec97f029d06da8de1a803540b")}</span></p> // 🈶 "Contribution to development"
                                 </div>
                                 <div>
                                     <img src={png["flat-icon-3"]} alt=""/>
-                                    <p>{LangString("components.Flat.index.957d5286660fdf40edb666b2d7a32de8")}<br /><span>{LangString("components.Flat.index.4e87e6d93a69bf774f00e42c4b0fe774")}{CONSTRUCTION_MIN_FOR_START} - {CONSTRUCTION_MAX} {LangString("components.Flat.index.63ca78ab8e8da05770613a31d468c22a")}</span></p>
+                                    <p>{LangString("components.Flat.index.957d5286660fdf40edb666b2d7a32de8")}<br /><span>{LangString("components.Flat.index.4e87e6d93a69bf774f00e42c4b0fe774")}{CONSTRUCTION_MIN_FOR_START} - {CONSTRUCTION_MAX} {LangString("components.Flat.index.63ca78ab8e8da05770613a31d468c22a")}</span></p> // 🈶 "work"
                                 </div>
                             </div>
                             <div className="form-create-flat">
@@ -91,7 +91,7 @@ export class Flat extends Component<{}, FlatType> {
                                     <button className="main-but" onClick={()=>{
                                         CustomEvent.triggerServer("flat:create", this.state.createPass)
                                     }}>
-                                        <p>{LangString("components.Flat.index.74d5770be97e1fe9222cae0a7bbbb872")}</p>
+                                        <p>{LangString("components.Flat.index.74d5770be97e1fe9222cae0a7bbbb872")}</p> // 🈶 "Create a session"
                                     </button>
                                     <div className="switch-wrapper flex-line ml32">
                                         <div className="switch-wrap">
@@ -101,14 +101,14 @@ export class Flat extends Component<{}, FlatType> {
                                             <label htmlFor="switch"></label>
                                         </div>
                                         <p className="title ml16" style={{whiteSpace: "nowrap"}}>
-                                            {LangString("components.Flat.index.64bec6d1040ef0477ca0658a0198a5b8")}                                        
+                                            {LangString("components.Flat.index.64bec6d1040ef0477ca0658a0198a5b8")}                                         // 🈶 "With a password"
                                         </p>
                                     </div>
                                 </div>
                                 <button className="main-but grey" onClick={()=>{
                                     this.setState( {page: 1})
                                 }}>
-                                    <p>{LangString("components.Flat.index.2d8507a55b8bed4ee7b64a4d18209112")}</p>
+                                    <p>{LangString("components.Flat.index.2d8507a55b8bed4ee7b64a4d18209112")}</p> // 🈶 "Join the session"
                                 </button>
                             </div>
 
@@ -119,7 +119,7 @@ export class Flat extends Component<{}, FlatType> {
                 return <>
                     <section className="flat-create-wrapper">
                         <i className="fly-ravshan"><img src={png["ravshan"]} alt=""/></i>
-                        <h2 className="title-main large mb50">{LangString("components.Flat.index.d345ea0d6309ecbb085bfb2e223a7d3f")} <span className="thin">{LangString("components.Flat.index.725439544802e492a1279c40a0cfdca8")}</span></h2>
+                        <h2 className="title-main large mb50">{LangString("components.Flat.index.d345ea0d6309ecbb085bfb2e223a7d3f")} <span className="thin">{LangString("components.Flat.index.725439544802e492a1279c40a0cfdca8")}</span></h2> // 🈶 "Choose a"
                         <div className="flat-list mb32">
                             {this.state.sessions.map( (data, id) => {
                                 if( data.pass === true ) {
@@ -150,7 +150,7 @@ export class Flat extends Component<{}, FlatType> {
                                 if(this.state.selectSession < 0 ) return; 
                                 CustomEvent.triggerServer("flat:select", this.state.sessions[this.state.selectSession].id, this.state.sessions[this.state.selectSession].inputPass );
                             }}>
-                                <p>{LangString("components.Flat.index.c07e5a2e38abc8910aad9fed4216d860")}</p>
+                                <p>{LangString("components.Flat.index.c07e5a2e38abc8910aad9fed4216d860")}</p> // 🈶 "Join"
                             </button>
                         </div>
 
@@ -162,10 +162,10 @@ export class Flat extends Component<{}, FlatType> {
                 return <>
                     <section className="flat-create-wrapper">
                         <i className="fly-ravshan"><img src={png["ravshan"]} alt=""/></i>
-                        <h2 className="title-main large mb50">{LangString("components.Flat.index.4c150e981e3603216b4e583e54d30cf7")}
+                        <h2 className="title-main large mb50">{LangString("components.Flat.index.4c150e981e3603216b4e583e54d30cf7")} // 🈶 "Your session"
                             {/*<span className="thin">#234</span>*/}
                         </h2>
-                        {this.state.mySessionPass ? <p className="desc-main">{LangString("components.Flat.index.3cbf1a476a43a1ccbe6cfd74c1866736")} {this.state.mySessionPass}</p> : ""}
+                        {this.state.mySessionPass ? <p className="desc-main">{LangString("components.Flat.index.3cbf1a476a43a1ccbe6cfd74c1866736")} {this.state.mySessionPass}</p> : ""} // 🈶 "Session password:"
                         <div className="flat-list mb32">
                             {this.state.mySession.map((data)=> {
                                 return <button className={ data.owner ? ( data.status ? "flat-success flat-king" : "flat-king") : ( data.status ? "flat-success" : "") } >
@@ -181,7 +181,7 @@ export class Flat extends Component<{}, FlatType> {
                                     this.setState({mySession});
                                     CustomEvent.triggerServer("flat:ready", true );
                                 }}>
-                                    <p>{LangString("components.Flat.index.f51d5f34ef23ec1b5f1529dd62ec55cb")}</p>
+                                    <p>{LangString("components.Flat.index.f51d5f34ef23ec1b5f1529dd62ec55cb")}</p> // 🈶 "I`m ready"
                                 </button> :
                                 <button className="main-but grey" onClick={ ()=> {
                                     let mySession = this.state.mySession;
@@ -189,7 +189,7 @@ export class Flat extends Component<{}, FlatType> {
                                     this.setState({mySession});
                                     CustomEvent.triggerServer("flat:ready", false );
                                 }}>
-                                    <p>{LangString("components.Flat.index.016d527e1ca2cfbfc8ee2146a461edde")}</p>
+                                    <p>{LangString("components.Flat.index.016d527e1ca2cfbfc8ee2146a461edde")}</p> // 🈶 "Cancel readiness"
                                 </button>
                             }
                         </div>

@@ -30,7 +30,7 @@ const YourSession: React.FC = () => {
     return <>
 
         <div className="garbageLobby__title">
-            <span>{LangString("components.GarbageLobby.components.YourSession.YourSession.2f493c84e716a9915c902b7c956a0540")}</span> #{lobby.id}
+            <span>{LangString("components.GarbageLobby.components.YourSession.YourSession.2f493c84e716a9915c902b7c956a0540")}</span> #{lobby.id} // 🈶 "Your session"
         </div>
 
         {
@@ -46,7 +46,7 @@ const YourSession: React.FC = () => {
         }
 
         <div className="garbageLobby-greenButton" onClick={() => leave()}>
-            {LangString("components.GarbageLobby.components.YourSession.YourSession.31da02586852ebcabf63519d7d773115")}
+            {LangString("components.GarbageLobby.components.YourSession.YourSession.31da02586852ebcabf63519d7d773115")} // 🈶 "Leave the lobby"
         </div>
     </>
 }

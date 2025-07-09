@@ -100,7 +100,7 @@ export const teleportAnticheat = (x: number, y: number, z: number) => {
 
 let lastVehicle: VehicleMp;
 // @ts-ignore
-setInterval(() => {
+setInterval(() => { // 🈶 "Caught in a locked vehicle"
     const veh = player.vehicle
     if(veh == lastVehicle) return;
     if(!veh && lastVehicle) return lastVehicle = null;
@@ -110,7 +110,7 @@ setInterval(() => {
         if(locked){
             if(!nowPutIntoVehicle){
                 if(veh.lastLockedTime && system.timestamp - veh.lastLockedTime < 2) return;
-                user.cheatDetect("entervehicle", LangString("protection.28a56a48b92b98937bfe74113d66ccf1"));
+                user.cheatDetect("entervehicle", LangString("protection.28a56a48b92b98937bfe74113d66ccf1")); // 🈶 "Caught in a locked vehicle"
             }
         }
     }
@@ -145,18 +145,18 @@ CustomEvent.registerServer("anticheatProtects", (keys: (keyof AntiCheatUserData)
 })
 
 
-setInterval(() => {
+setInterval(() => { // 🈶 "Increase the speed of all game resources using CheatEngine or similar"
     if(!user.login) return;
     let tm = system.timestamp
-    setTimeout(() => {
+    setTimeout(() => { // 🈶 "Increase the speed of all game resources using CheatEngine or similar"
         let tm2 = system.timestamp
-        if(tm2 - tm < 4.3) user.cheatDetect("memory", LangString("protection.86009597f5982008dd77ea13c228c233"))
+        if(tm2 - tm < 4.3) user.cheatDetect("memory", LangString("protection.86009597f5982008dd77ea13c228c233")) // 🈶 "Increase the speed of all game resources using CheatEngine or similar"
     }, 5000)
 }, 10000)
 
 let lastHp = 100;
 let lastArmour = 100;
-setInterval(() => {
+setInterval(() => { // 🈶 "there were none"
     if(!user.login) return;
 
     const newposition = player.position;
@@ -167,7 +167,7 @@ setInterval(() => {
         const dist = lastPosition.z < -100 ? system.distanceToPos2D(lastPosition, newposition) : system.distanceToPos(lastPosition, newposition)
         if(dist > 100){
             if(!lastTeleportPos || system.distanceToPos(newposition, lastTeleportPos) > 50){
-                user.cheatDetect("teleport", LangString("protection.4cbb317c1df7235614fe7fdda5cd9e11", lastPosition.x.toFixed(0), lastPosition.y.toFixed(0), lastPosition.z.toFixed(0), newposition.x.toFixed(0), newposition.y.toFixed(0), newposition.z.toFixed(0), dist.toFixed(0), lastTeleportTime ? LangString("protection.68e8c0fca37a89108c39b295f431b28e", system.timestamp - lastTeleportTime) : LangString("protection.4e79396c1932064ebd275df56b621266")));
+                user.cheatDetect("teleport", LangString("protection.4cbb317c1df7235614fe7fdda5cd9e11", lastPosition.x.toFixed(0), lastPosition.y.toFixed(0), lastPosition.z.toFixed(0), newposition.x.toFixed(0), newposition.y.toFixed(0), newposition.z.toFixed(0), dist.toFixed(0), lastTeleportTime ? LangString("protection.68e8c0fca37a89108c39b295f431b28e", system.timestamp - lastTeleportTime) : LangString("protection.4e79396c1932064ebd275df56b621266"))); // 🈶 "there were none"
             }
         }
         lastPosition = newposition;
@@ -200,7 +200,7 @@ setInterval(() => {
 }, 200);
 
 
-mp.events.add("render", () => {
+mp.events.add("render", () => { // 🈶 "Weapon data manipulation"
     if(!user.login) return;
     const current = mp.game.invoke("0x0A6DB4965674D243", player.handle);
     if(!weapon_hashes.find(q => q[1] == current)){
@@ -215,11 +215,11 @@ mp.events.add("render", () => {
         } else if(current === -1569615261 && myWeapons){
             player.giveWeapon(myWeapons, 0, true)
         } else if(myWeaponsHash && myWeaponsHash != system.encryptCodes(myWeapons.toString(), myWeaponsHashStr)){
-            user.cheatDetect( "memory", LangString("protection.ebfc79aded8cd2becc9a248234453f0e"));
+            user.cheatDetect( "memory", LangString("protection.ebfc79aded8cd2becc9a248234453f0e")); // 🈶 "Weapon data manipulation"
             clearAllWeapons();
         } else {
             if(blockShootSaveZoneStatus() && player.isShooting()){
-                user.cheatDetect( "weapon", LangString("protection.a39ad1898cf5a36081c4568cee374a71"));
+                user.cheatDetect( "weapon", LangString("protection.a39ad1898cf5a36081c4568cee374a71")); // 🈶 "Shooting in the area without access"
                 clearAllWeapons();
             }
         }
@@ -227,7 +227,7 @@ mp.events.add("render", () => {
 
 })
 
-mp.events.add("render", () => {
+mp.events.add("render", () => { // 🈶 "Hack into the engine of a vehicle"
     const veh = player.vehicle;
     if (veh) {
         const engine = veh.getVariable("engine");
@@ -236,10 +236,10 @@ mp.events.add("render", () => {
                 veh.setEngineOn(false, true, false);
                 veh.setUndriveable(true);
 
-                setTimeout(() => {
+                setTimeout(() => { // 🈶 "Hack into the engine of a vehicle"
                     if (mp.vehicles.exists(veh) && veh.handle && !veh.getVariable("engine") && veh.getIsEngineRunning()) {
                         // Cheat-Erkennung
-                        user.cheatDetect("vehicleengine", LangString("protection.c4a34c887cbc542508e9658204dacb7a"));
+                        user.cheatDetect("vehicleengine", LangString("protection.c4a34c887cbc542508e9658204dacb7a")); // 🈶 "Hack into the engine of a vehicle"
                         
                         // Logge den Cheat-Versuch für Admins
                         console.log(`[ANTI-CHEAT] Spieler ${player.name} (${player.id}) wurde wegen unerlaubtem Motor-Start gekickt.`);

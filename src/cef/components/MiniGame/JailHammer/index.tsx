@@ -144,13 +144,13 @@ export class JailHammer extends Component<{
             <div className="provoda_browser" style={ {mixBlendMode: "normal",background: "radial-gradient(50% 50% at 50% 50%, rgba(58, 71, 31, 0.64) 0%, rgba(25, 31, 18, 0.94) 100%)"}}>
                 <div className="provoda_info">
                     <div>
-                        <h1>{LangString("components.MiniGame.JailHammer.index.22779b66d9544934525620b5f0b04a74")}</h1>
-                        <h2>{LangString("components.MiniGame.JailHammer.index.c6479cd958ef8eddde0b174e94faac27")}</h2>
-                        <h3>{LangString("components.MiniGame.JailHammer.index.c17167cb25fdc66fcddfcf26e90d8bd6")}</h3>
+                        <h1>{LangString("components.MiniGame.JailHammer.index.22779b66d9544934525620b5f0b04a74")}</h1> // 🈶 "Lock"
+                        <h2>{LangString("components.MiniGame.JailHammer.index.c6479cd958ef8eddde0b174e94faac27")}</h2> // 🈶 "Nails"
+                        <h3>{LangString("components.MiniGame.JailHammer.index.c17167cb25fdc66fcddfcf26e90d8bd6")}</h3> // 🈶 "You are supposed to drive nails into your opponent`s coffin. Do it carefully so he doesn`t come out."
                     </div>
                     <div className="provoda_bottom">
                         <img src={Mouse}/>
-                        <h4>{LangString("components.MiniGame.JailHammer.index.91ebc38270a5903b385479c157a3b757")}</h4>
+                        <h4>{LangString("components.MiniGame.JailHammer.index.91ebc38270a5903b385479c157a3b757")}</h4> // 🈶 "Move the mouse to control the hammer"
                     </div>
                 </div>
                 <img src={Wood} style={{zIndex:9999, mixBlendMode: "normal",isolation: "isolate", position: "absolute", right: 0, width: "30vh", height: "100vh"}}/>

@@ -37,21 +37,21 @@ export class Marriage extends Component<{}, {
             show: CEF.test,
             userIsMale: false,
             component: "Select",
-            firstPerson: [LangString("components.Marriage.Marriage.2287ca5fb519ee69f636cbd468b19733"), LangString("components.Marriage.Marriage.0484126e816b17172070adc845e2786b"), 0],
-            secondPerson: [LangString("components.Marriage.Marriage.0fabc21b84a45ff5f1eeb598934c4798"), LangString("components.Marriage.Marriage.81954abb24a3ede81c249d02aea3ed3f"), 0],
+            firstPerson: [LangString("components.Marriage.Marriage.2287ca5fb519ee69f636cbd468b19733"), LangString("components.Marriage.Marriage.0484126e816b17172070adc845e2786b"), 0], // 🈶 "Kevin"
+            secondPerson: [LangString("components.Marriage.Marriage.0fabc21b84a45ff5f1eeb598934c4798"), LangString("components.Marriage.Marriage.81954abb24a3ede81c249d02aea3ed3f"), 0], // 🈶 "Johny"
             partners: [
                 {
-                    name: LangString("components.Marriage.Marriage.bb6d43be97fad34e369c351ac241346b"),
+                    name: LangString("components.Marriage.Marriage.bb6d43be97fad34e369c351ac241346b"), // 🈶 "Vadim Vadim"
                     staticID: 228
                 },
 
                 {
-                    name: LangString("components.Marriage.Marriage.55f2d5cde6fb5c8753aa501bf477d54d"),
+                    name: LangString("components.Marriage.Marriage.55f2d5cde6fb5c8753aa501bf477d54d"), // 🈶 "Matvey Matvey"
                     staticID: 1337
                 },
 
                 {
-                    name: LangString("components.Marriage.Marriage.0c5add9f90da6a13c189246255b5bbfd"),
+                    name: LangString("components.Marriage.Marriage.0c5add9f90da6a13c189246255b5bbfd"), // 🈶 "Mansur Mansur"
                     staticID: 7777
                 }
             ]
@@ -107,12 +107,12 @@ export class Marriage extends Component<{}, {
 
     confirmSign() {
         if ((this.refs.mySignature as any).isEmpty()) {
-            return CEF.alert.setAlert("error", LangString("components.Marriage.Marriage.544676faa280f207f33204b1d5feca88"));
+            return CEF.alert.setAlert("error", LangString("components.Marriage.Marriage.544676faa280f207f33204b1d5feca88")); // 🈶 "Sign here!"
         }
 
         const result = (this.refs.mySignature as any).toDataURL();
         if (result.length > 35000) {
-            return CEF.alert.setAlert("error", LangString("components.Marriage.Marriage.12dd5ac01de7ca774c18b1faf4869ec6"));
+            return CEF.alert.setAlert("error", LangString("components.Marriage.Marriage.12dd5ac01de7ca774c18b1faf4869ec6")); // 🈶 "Signature is too large"
         }
 
         this.dataUrlToFile(result, "file.png").then(d => {
@@ -166,7 +166,7 @@ export class Marriage extends Component<{}, {
                     <img src={exitIcon} alt="#"/>
                 </div>
                 <div className="exit__title">
-                    {LangString("components.Marriage.Marriage.23af8f3aba5e8dfc2d9303dc5b71dbb8")}
+                    {LangString("components.Marriage.Marriage.23af8f3aba5e8dfc2d9303dc5b71dbb8")} // 🈶 "Close"
                 </div>
             </div>
 
@@ -181,7 +181,7 @@ export class Marriage extends Component<{}, {
                             {this.state.firstPerson[1]}
                         </h1>
                         <span>
-                        {LangString("components.Marriage.Marriage.4af0236a0703d4f1e4a194ef6353fc59")}
+                        {LangString("components.Marriage.Marriage.4af0236a0703d4f1e4a194ef6353fc59")} // 🈶 "He proposes to you"
                     </span>
                         <div className="marriage-body-content__secondName">
                             {this.state.firstPerson[1]}
@@ -189,11 +189,11 @@ export class Marriage extends Component<{}, {
                         <div className="marriage-body-content-buttons">
                             <div className="marriage-body-content-buttons__body marriage-body-content-buttons-green"
                                  onClick={() => this.acceptMarriageOffer()}>
-                                {LangString("components.Marriage.Marriage.de3eb82bec839e237d676434e73fdf67")}
+                                {LangString("components.Marriage.Marriage.de3eb82bec839e237d676434e73fdf67")} // 🈶 "ACCEPT"
                             </div>
                             <div className="marriage-body-content-buttons__body"
                                  onClick={() => this.declineMarriageOffer()}>
-                                {LangString("components.Marriage.Marriage.0648134e6dbda87043335d53f3f87883")}
+                                {LangString("components.Marriage.Marriage.0648134e6dbda87043335d53f3f87883")} // 🈶 "DECLINE"
                             </div>
                         </div>
                     </div>
@@ -209,7 +209,7 @@ export class Marriage extends Component<{}, {
 
                     <div className="marriage-body-content">
                     <span className="marriage-body-content__text">
-                        {LangString("components.Marriage.Marriage.055d562f9a3693530bfe80e4da7b5270")} <br/> {LangString("components.Marriage.Marriage.ebc29e6a6435177052c2a30942df19bb")}
+                        {LangString("components.Marriage.Marriage.055d562f9a3693530bfe80e4da7b5270")} <br/> {LangString("components.Marriage.Marriage.ebc29e6a6435177052c2a30942df19bb")} // 🈶 "Couple"
                     </span>
                         <div className="marriage-body-content-names">
                     <span className="marriage-body-content-names__leftName">
@@ -222,11 +222,11 @@ export class Marriage extends Component<{}, {
                         </div>
                         <div className="marriage-body-content-painting">
                             <img src={this.getSignatureUrl(this.state.firstPerson[2])} alt="#"/>
-                            <div className="marriage-body-content-painting__title">{LangString("components.Marriage.Marriage.159d3a4371d46cf00408611f9677f43c")}</div>
+                            <div className="marriage-body-content-painting__title">{LangString("components.Marriage.Marriage.159d3a4371d46cf00408611f9677f43c")}</div> // 🈶 "Signatures"
                             <img src={this.getSignatureUrl(this.state.secondPerson[2])} alt="#"/>
                         </div>
                         <span className="marriage-body-content__text">
-                    {LangString("components.Marriage.Marriage.c86ce05e747b1e0ab4b0919d39b81e1f")}
+                    {LangString("components.Marriage.Marriage.c86ce05e747b1e0ab4b0919d39b81e1f")} // 🈶 "Officially engaged"
                     </span>
                     </div>
                 </div>
@@ -239,7 +239,7 @@ export class Marriage extends Component<{}, {
                     <img src={marriageBody2} className="marriage-body__background2" alt="#"/>
                     <div className="marriage-body-content">
                         <h1>
-                            {LangString("components.Marriage.Marriage.e6e59384a37a4b002a210ea264263e99")}
+                            {LangString("components.Marriage.Marriage.e6e59384a37a4b002a210ea264263e99")} // 🈶 "Sign here"
                         </h1>
                         <div className="marriage-body-content-signature">
                             <SignaturePad ref="mySignature" />
@@ -247,7 +247,7 @@ export class Marriage extends Component<{}, {
                         <div className="marriage-body-content-buttons">
                             <div className="marriage-body-content-buttons__body marriage-body-content-buttons-green"
                                  onClick={() => this.confirmSign()}>
-                                {LangString("components.Marriage.Marriage.3594401b9e0dc7edece60a2647d2c981")}
+                                {LangString("components.Marriage.Marriage.3594401b9e0dc7edece60a2647d2c981")} // 🈶 "SAVE"
                             </div>
                         </div>
                     </div>
@@ -258,11 +258,11 @@ export class Marriage extends Component<{}, {
             {this.state.component === "Welcome" ? <div className="marriage-body marriage-body__second">
                     <img src={marriageBody2} className="marriage-body__background3" alt="#"/>
                     <div className="marriage-body-content">
-                        <h1>{LangString("components.Marriage.Marriage.faf8849ee4f0b8e26528e6dd1e374b87")}<br/>{LangString("components.Marriage.Marriage.9b9cbe5c32887c21b9ed21d9f3ca1ff7")}</h1>
-                        <span className="marriage-body-content__text">{LangString("components.Marriage.Marriage.3691934dba1309aa12b462f3f6f967be")}</span>
+                        <h1>{LangString("components.Marriage.Marriage.faf8849ee4f0b8e26528e6dd1e374b87")}<br/>{LangString("components.Marriage.Marriage.9b9cbe5c32887c21b9ed21d9f3ca1ff7")}</h1> // 🈶 "Center"
+                        <span className="marriage-body-content__text">{LangString("components.Marriage.Marriage.3691934dba1309aa12b462f3f6f967be")}</span> // 🈶 "Do you want to legalize your marriage?"
                         <div className="marriage-body-content-buttons" onClick={() => this.changeWindow("Select")}>
                             <div className="marriage-body-content-buttons__body">
-                                { this.state.userIsMale ? LangString("components.Marriage.Marriage.b1cf92559cb23525aeb90e4c8347c4aa") : LangString("components.Marriage.Marriage.b1cf92559cb23525aeb90e4c8347c4aa") }
+                                { this.state.userIsMale ? LangString("components.Marriage.Marriage.b1cf92559cb23525aeb90e4c8347c4aa") : LangString("components.Marriage.Marriage.b1cf92559cb23525aeb90e4c8347c4aa") } // 🈶 "MARRY"
                             </div>
                         </div>
                     </div>
@@ -276,23 +276,23 @@ export class Marriage extends Component<{}, {
                     <img src={marriageBody2} className="marriage-body__background3" alt="#"/>
 
                     <div className="marriage-body-content">
-                        <h1>{LangString("components.Marriage.Marriage.07ddfcf212ec443ff01ecd9ee33b6581")}<br/>{LangString("components.Marriage.Marriage.2ef781c519306ffb11dc60d498d59451")} </h1>
+                        <h1>{LangString("components.Marriage.Marriage.07ddfcf212ec443ff01ecd9ee33b6581")}<br/>{LangString("components.Marriage.Marriage.2ef781c519306ffb11dc60d498d59451")} </h1> // 🈶 "Cancel"
 
                         <div className="marriage-body-content-buttons marriage-body-content-divorce">
                             <div className="marriage-body-content-buttons">
                                 <span>
-                                    {LangString("components.Marriage.Marriage.f4ababed015d7d1682561f094ce44fcb")}
+                                    {LangString("components.Marriage.Marriage.f4ababed015d7d1682561f094ce44fcb")} // 🈶 "Do you want to dissolve your marriage by mutual consent?"
                                 </span>
                                 <div className="marriage-body-content-buttons__body" onClick={() => this.divorce("consent")}>
-                                    {LangString("components.Marriage.Marriage.960840e76d2d62f7a962407f976f5aa7")}
+                                    {LangString("components.Marriage.Marriage.960840e76d2d62f7a962407f976f5aa7")} // 🈶 "WITH CONSENT"
                                 </div>
                             </div>
                             <div className="marriage-body-content-buttons">
                                <span>
-                                   {LangString("components.Marriage.Marriage.9083ffc4c3c7f2345f0ab76c88ce0eea")} <span>{system.numberFormat(WEEDING_PAY)}</span>?
+                                   {LangString("components.Marriage.Marriage.9083ffc4c3c7f2345f0ab76c88ce0eea")} <span>{system.numberFormat(WEEDING_PAY)}</span>? // 🈶 "or dissolve the marriage without a mutual agreement"
                                </span>
                                 <div className="marriage-body-content-buttons__body" onClick={() => this.divorce("money")}>
-                                    {LangString("components.Marriage.Marriage.6b2b1e5dbc942188498f6e0b6926e778")}
+                                    {LangString("components.Marriage.Marriage.6b2b1e5dbc942188498f6e0b6926e778")} // 🈶 "WITHOUT CONSENT."
                                 </div>
                             </div>
                         </div>
@@ -307,7 +307,7 @@ export class Marriage extends Component<{}, {
                     <img src={marriageBody4} className="marriage-body__background4" alt="#"/>
 
                     <div className="marriage-body-content">
-                        <h1>{LangString("components.Marriage.Marriage.46e57026d0073e6a5b96a7b80d57e137")}<br/>{LangString("components.Marriage.Marriage.d2236d94ff7dc27f725d1022b296addc")}</h1>
+                        <h1>{LangString("components.Marriage.Marriage.46e57026d0073e6a5b96a7b80d57e137")}<br/>{LangString("components.Marriage.Marriage.d2236d94ff7dc27f725d1022b296addc")}</h1> // 🈶 "Choose"
 
                         <div className="marriage-body-content-list">
 

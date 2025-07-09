@@ -183,13 +183,13 @@ export class Animations extends Component<
             type="text"
             ref={this.input}
             onChange={() => this.getList()}
-            placeholder={LangString(
+            placeholder={LangString( // 🈶 "Search ..."
               "components.Animations.Animations.76a2506d7dfcb10629248e349eb84e18"
             )}
           />
         </div>
         <div className="animation-right-content">
-  {this.state.array.map((el, key) => {
+  {this.state.array.map((el, key) => { // 🈶 "The animation is available in the battle pass"
     return (
       <div
         className={classNames("animation-right-content-block", {
@@ -211,7 +211,7 @@ export class Animations extends Component<
       >
         {!this.isAnimAvailable(el.id) && (
           <div className="animation-right-content-block__blocked-text">
-            {LangString(
+            {LangString( // 🈶 "The animation is available in the battle pass"
               "components.Animations.Animations.45a3c68a1435d10fe1c148d72bbb9f2d"
             )}
           </div>
@@ -272,18 +272,18 @@ export class Animations extends Component<
           <div>
             <img src={closeIcon} alt="" />
           </div>
-          {LangString(
+          {LangString( // 🈶 "Close"
             "components.Animations.Animations.74587a8938f141c681e4281fde790f2f"
           )}
         </div>
 
         <div className="stopButton" onClick={() => this.stopAnim()}>
           <div>
-            {LangString(
+            {LangString( // 🈶 "F10"
               "components.Animations.Animations.48144d52b7d32ff7a3e1014c49bba107"
             )}
           </div>
-          {LangString(
+          {LangString( // 🈶 "Stop animation"
             "components.Animations.Animations.c62fdfaa24f8c553f26e9b2fe31ac8e8"
           )}
         </div>
@@ -296,7 +296,7 @@ export class Animations extends Component<
             onClick={() => this.changeCat("fav")}
           >
             <img src={favourite} alt="" />
-            {LangString(
+            {LangString( // 🈶 "Favorites"
               "components.Animations.Animations.656d8af159a02bcd80fb03aec9331491"
             )}
           </div>
@@ -320,7 +320,7 @@ export class Animations extends Component<
             onClick={() => this.changeCat("pos")}
           >
             <img src={poses} alt="" />
-            {LangString(
+            {LangString( // 🈶 "Walking styles"
               "components.Animations.Animations.41339e335e798a68abec0a9705c1d77f"
             )}
           </div>

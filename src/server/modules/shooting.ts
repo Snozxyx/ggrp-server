@@ -66,13 +66,13 @@ class ShootingItem {
         const m = menu.new(player, this.name);
 
 
-        m.newItem({
-            name: player.user.LangString("shooting.c9c52fc01824cb43f0e38d7ac3c9edac"),
+        m.newItem({ // 🈶 "Top 20"
+            name: player.user.LangString("shooting.c9c52fc01824cb43f0e38d7ac3c9edac"), // 🈶 "Top 20"
             onpress: async () => {
 
                 const data = await this.top;
-                if(!data || data.length === 0) return player.notify(player.user.LangString("shooting.7ee389d4ab5de08b0bf7c494783c854f"), 'error'), m.close()
-                const submenu = menu.new(player, player.user.LangString("shooting.21f430dab83afecdf9881bc6b6048547"));
+                if(!data || data.length === 0) return player.notify(player.user.LangString("shooting.7ee389d4ab5de08b0bf7c494783c854f"), 'error'), m.close() // 🈶 "The leaderboard is currently empty."
+                const submenu = menu.new(player, player.user.LangString("shooting.21f430dab83afecdf9881bc6b6048547")); // 🈶 "Top 20"
                 submenu.onclose = () => {
                     this.menu(player)
                 }
@@ -102,13 +102,13 @@ class ShootingItem {
             }
         })
 
-        m.newItem({
+        m.newItem({ // 🈶 "Choose a weapon"
             name: 'Mitmachen',
             desc: `${this.license && !user.haveActiveLicense(this.license) ? user.LangString("shooting.fa38e0e0f16f345500b451797f429dd7", LicenseName[this.license]) : ''}`,
             onpress: () => {
                 let q = false;
                 if(this.license && !user.haveActiveLicense(this.license)) return player.notify(player.user.LangString("shooting.25748819a477e86c92bb16baf9e11f87", LicenseName[this.license]), 'error')
-                menu.selector(player, player.user.LangString("shooting.5d855cfb5d9d35bc6fdaaf3a5a635e79"), weaponNames, true).then(weapon => {
+                menu.selector(player, player.user.LangString("shooting.5d855cfb5d9d35bc6fdaaf3a5a635e79"), weaponNames, true).then(weapon => { // 🈶 "Choose a weapon"
                     if(q) return;
                     q = true;
                     menu.close(player);

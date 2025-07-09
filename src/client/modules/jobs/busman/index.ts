@@ -129,7 +129,7 @@ CustomEvent.registerServer("busman:startWork", (type: number, vehicleID: number,
     }
 });
 
-mp.events.add("playerEnterColshape", async (shape: ColshapeMp) => {
+mp.events.add("playerEnterColshape", async (shape: ColshapeMp) => { // 🈶 "The transport to work is too far away"
 
     if (!workVehicle) return;
 
@@ -137,7 +137,7 @@ mp.events.add("playerEnterColshape", async (shape: ColshapeMp) => {
         veh = mp.vehicles.atRemoteId(workVehicle),
         exitError: boolean = false;
 
-    if (veh.handle === 0) return user.notify(LangString("index.18da50c2f223c3ab53283bba92263b95"), "error");
+    if (veh.handle === 0) return user.notify(LangString("index.18da50c2f223c3ab53283bba92263b95"), "error"); // 🈶 "The transport to work is too far away"
 
     if (player.vehicle && player.vehicle.getVariable("busman") && state.Halt && state.Halt.Colshape && shape === state.Halt.Colshape) {
         veh.setForwardSpeed(1.5);
@@ -146,7 +146,7 @@ mp.events.add("playerEnterColshape", async (shape: ColshapeMp) => {
         blockKeys = true;
 
         //user.notify("Warten, bis die Passagiere mit dem Aussteigen fertig sind");
-        user.notify(langStringDefault("busJob.waitPassengers"));
+        user.notify(langStringDefault("busJob.waitPassengers")); // 🈶 "Wait until the passengers have finished disembarking"
         CustomEvent.triggerServer("busman:salary", BUS_LEVELS[state.type].salary);
 
         if (state.stopsForEXP === STOPS_FOR_EXP - 1) {
@@ -272,7 +272,7 @@ mp.events.add("playerEnterVehicle", (vehicle: VehicleMp) => {
     state.spawnVehicleMarker = undefined;
 })
 
-mp.events.add("playerLeaveVehicle", (vehicle) => {
+mp.events.add("playerLeaveVehicle", (vehicle) => { // 🈶 "If you do not return to the transport within one minute, the working day is over"
     if (!mp.vehicles.exists(vehicle)) return;
 
     if (vehicle.getVariable("busman") && vehicle.getVariable("busman") === user.id) {
@@ -280,7 +280,7 @@ mp.events.add("playerLeaveVehicle", (vehicle) => {
         if (state.timeout) clearTimeout(state.timeout);
 
         //user.notify("Wenn du nicht innerhalb einer Minute zum Transport zurückkehrst, ist der Arbeitstag vorbei");
-        user.notify(langStringDefault("busJob.goBack"));
+        user.notify(langStringDefault("busJob.goBack")); // 🈶 "If you do not return to the transport within one minute, the working day is over"
         state.timeout = setTimeout(() => {
             if (!inWorkVehicle) {
                 mp.events.call("busman:finishWork");

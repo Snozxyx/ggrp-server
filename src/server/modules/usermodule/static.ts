@@ -43,11 +43,11 @@ interface X2Data {
     logoff: boolean,
 }
 
-let int = setInterval(() => {
+let int = setInterval(() => { // 🈶 "Insert x2 function data"
     if (User.x2func.data.length == 0) {
         User.x2func.insert({donate: false, exp: false, job: false, playtime: true, enabledonate: false, playtimecar: true, taxes: false, donate3: false, exp3: true, logoff: false});
         User.x2func.save()
-        system.debug.info(langStringDefault("static.65e3458164d869d3ef123ad70af8c323"))
+        system.debug.info(langStringDefault("static.65e3458164d869d3ef123ad70af8c323")) // 🈶 "Insert x2 function data"
     } else {
         clearInterval(int);
     }
@@ -174,8 +174,8 @@ export class UserStatic {
         if (!user) return;
         let targetName: string;
         let targetId: number;
-        if(!user.bank_have) return player.notify(player.user.LangString("static.4f9add3fccdce7531c794ca2c76286c1"), "error");
-        if(user.bank_money < sum) return player.notify(player.user.LangString("static.ce5753c21021dbbceeab4f5bdecf6c5d"), "error"), user.bankLog("reject", sum, user.LangString("static.29289a633f7fd94bcee54184cf157d34", targetNumber), user.LangString("static.e720443181c546769a488fb28e29e497"));
+        if(!user.bank_have) return player.notify(player.user.LangString("static.4f9add3fccdce7531c794ca2c76286c1"), "error"); // 🈶 "You do not have a bank account"
+        if(user.bank_money < sum) return player.notify(player.user.LangString("static.ce5753c21021dbbceeab4f5bdecf6c5d"), "error"), user.bankLog("reject", sum, user.LangString("static.29289a633f7fd94bcee54184cf157d34", targetNumber), user.LangString("static.e720443181c546769a488fb28e29e497")); // 🈶 "You do not have enough money for the transfer"
         const targetPlayer = mp.players.toArray().find(q => mp.players.exists(q) && q.user && q.user.bank_number === targetNumber);
         let send = false;
         if (targetPlayer) {
@@ -184,18 +184,18 @@ export class UserStatic {
             targetName = tuser.name
             targetId = tuser.id
             if (tuser.bank_money + sum > tarif) {
-                player.notify(player.user.LangString("static.c9c59152cb0f15613f0550a80edfd54a"), "error");
-                user.bankLog("reject", sum, user.LangString("static.460dddfb3998e3b0febc7e3fc2092114", targetName, targetId), user.LangString("static.727ec9a2025600443e7b4dd49048c61b"));
+                player.notify(player.user.LangString("static.c9c59152cb0f15613f0550a80edfd54a"), "error"); // 🈶 "The transfer exceeds the recipient`s allowable storage limit"
+                user.bankLog("reject", sum, user.LangString("static.460dddfb3998e3b0febc7e3fc2092114", targetName, targetId), user.LangString("static.727ec9a2025600443e7b4dd49048c61b")); // 🈶 "Transfer"
                 tuser.bankLog("reject", sum, langStringDefault("static.cdb6292d0b8cfc13c9dca6ca00af5003", user.name, user.id), user.bank_number);
             } else {
                 send = true;
                 tuser.addBankMoney(sum, true, tuser.LangString("static.6723a55e8a6971426c495aa8dfc741bf", user.name, user.id), user.bank_number);
             }
         } else {
-            return player.notify(player.user.LangString("static.8cf82bfd1c5b18eb9e0aa6b74c8d5630"), "error");
+            return player.notify(player.user.LangString("static.8cf82bfd1c5b18eb9e0aa6b74c8d5630"), "error"); // 🈶 "Recipient is not online"
         }
         if (send) {
-            user.removeBankMoney(sum, true, user.LangString("static.0a126b1533a8b05a228086d4a9ef320d", targetName, targetId), user.LangString("static.edbe367b6217782a27f018cafec64940"));
+            user.removeBankMoney(sum, true, user.LangString("static.0a126b1533a8b05a228086d4a9ef320d", targetName, targetId), user.LangString("static.edbe367b6217782a27f018cafec64940")); // 🈶 "Transfer"
             CustomEvent.triggerCef(player, "phone:sendMoney:success")
         }
         setTimeout(() => {
@@ -412,24 +412,24 @@ export class UserStatic {
     static kickUser = (player: PlayerMp, reason: string, who?:PlayerMp) => {
         if (!mp.players.exists(player)) return;
         if(player && mp.players.exists(player) && player.user){
-            mp.players.toArray().filter(q => q.id !== player.id && q.user && (q.user.isAdminNow() || (q.dimension === player.dimension && system.distanceToPos(player.position, q.position) < 50))).map(target => {
-                target.outputChatBox(target.user.LangString("static.327786fc154c62b56439fa4150f12c6b", gui.chat.getTime(), player.user.name, who ? target.user.LangString("static.889b18b9d260456040e483a9bdec9912", who.user.name, who.user.id) : target.user.LangString("static.188b65f5acb58f559435abe7c91c4ac4"), reason));
+            mp.players.toArray().filter(q => q.id !== player.id && q.user && (q.user.isAdminNow() || (q.dimension === player.dimension && system.distanceToPos(player.position, q.position) < 50))).map(target => { // 🈶 "Shut down the server"
+                target.outputChatBox(target.user.LangString("static.327786fc154c62b56439fa4150f12c6b", gui.chat.getTime(), player.user.name, who ? target.user.LangString("static.889b18b9d260456040e483a9bdec9912", who.user.name, who.user.id) : target.user.LangString("static.188b65f5acb58f559435abe7c91c4ac4"), reason)); // 🈶 "Shut down the server"
             })
         }
         player.outputChatBox(player.user.LangString("static.3fe16e1ab78082563ce0e12a385ea427", reason));
         player.kick(player.user.LangString("static.5f2f12288cd1d5bac5370875bb93e266", reason));
-        system.debug.info(langStringDefault("static.a9012ce531b677ff623e2572d731cb6d", player.user ? `${player.user.name} #${player.user.id}` : langStringDefault("static.2a9fcbd47f56711c4c153b701ed5df6c"), reason));
+        system.debug.info(langStringDefault("static.a9012ce531b677ff623e2572d731cb6d", player.user ? `${player.user.name} #${player.user.id}` : langStringDefault("static.2a9fcbd47f56711c4c153b701ed5df6c"), reason)); // 🈶 "Unauthorized player"
     }
 
     static changeId(id: number, newid: number): Promise<boolean>{
         return new Promise(async resolve => {
-            UserEntity.count({where: {
+            UserEntity.count({where: { // 🈶 "Character cleanup"
                 id: newid
             }}).then(async count => {
                 if(count > 0) return resolve(false);
                 const target = User.get(id);
                 if (target) {
-                    User.kickUser(target, langStringDefault("static.4f5e69f1ab9fa1a2edf89d38a0b33c0a"));
+                    User.kickUser(target, langStringDefault("static.4f5e69f1ab9fa1a2edf89d38a0b33c0a")); // 🈶 "Character cleanup"
                     await system.sleep(4000);
                 }
                 await this.clearPersonage(id);
@@ -498,7 +498,7 @@ export class UserStatic {
 
         const target = User.get(id);
         if (target) {
-            User.kickUser(target, langStringDefault("static.98c6dbdb8e5ebdb34b522631cad12eb2"));
+            User.kickUser(target, langStringDefault("static.98c6dbdb8e5ebdb34b522631cad12eb2")); // 🈶 "Character cleanup"
             await system.sleep(4000);
         }
         if(!(await this.clearPersonage(id))) return false;

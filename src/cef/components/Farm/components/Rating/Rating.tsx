@@ -114,7 +114,7 @@ export class Rating extends Component<{}, {
         const value = Number(systemUtil.filterInput(this.state.amountRef.current.value))
 
         if (isNaN(value) || value <= 0 || value > 999999)
-            return CEF.alert.setAlert("error", LangString("components.Farm.components.Rating.Rating.1c1229c06ab9407cef44579ae56a0db1"))
+            return CEF.alert.setAlert("error", LangString("components.Farm.components.Rating.Rating.1c1229c06ab9407cef44579ae56a0db1")) // 🈶 "Incorrect amount entered"
 
         CustomEvent.triggerServer("farm:capital:add", value)
     }
@@ -124,7 +124,7 @@ export class Rating extends Component<{}, {
 
             <div className="exit" onClick={() => this.close()}>
                 <div className="exit__icon"><img src={svg["closeIcon"]} alt="#"/></div>
-                <div className="exit__title">{LangString("components.Farm.components.Rating.Rating.0a959917e58ef9e68ac3921e9f6e7734")}</div>
+                <div className="exit__title">{LangString("components.Farm.components.Rating.Rating.0a959917e58ef9e68ac3921e9f6e7734")}</div> // 🈶 "Close"
             </div>
 
             <img src={png["logo"]} className="farm-entrance__logo" alt=""/>
@@ -139,17 +139,17 @@ export class Rating extends Component<{}, {
                          onClick={() => this.closeAttention()}/>
 
                     <div className="farm-rating-attention-body__title">
-                        {LangString("components.Farm.components.Rating.Rating.85658e92c8a91e70927bba3f615aef5e")}
+                        {LangString("components.Farm.components.Rating.Rating.85658e92c8a91e70927bba3f615aef5e")} // 🈶 "Add statutory capital"
                     </div>
 
                     <div className="farm-rating-attention-body__input">
                         <div>$</div>
-                        <input ref={this.state.amountRef} type="number" placeholder={LangString("components.Farm.components.Rating.Rating.ee86d17ff064773739cf79d9cb02ca70")}/>
+                        <input ref={this.state.amountRef} type="number" placeholder={LangString("components.Farm.components.Rating.Rating.ee86d17ff064773739cf79d9cb02ca70")}/> // 🈶 "Enter the amount"
                     </div>
 
                     <div className="farm-rating-attention-body-buttons">
-                        <div onClick={() => this.enterAttention()}>{LangString("components.Farm.components.Rating.Rating.5d0f747d424468ce28e7aa387c4d5a00")}</div>
-                        <div onClick={() => this.closeAttention()}>{LangString("components.Farm.components.Rating.Rating.c9273483d563224c8059b3fde51e438a")}</div>
+                        <div onClick={() => this.enterAttention()}>{LangString("components.Farm.components.Rating.Rating.5d0f747d424468ce28e7aa387c4d5a00")}</div> // 🈶 "ADD"
+                        <div onClick={() => this.closeAttention()}>{LangString("components.Farm.components.Rating.Rating.c9273483d563224c8059b3fde51e438a")}</div> // 🈶 "Cancel"
                     </div>
                 </div>
             </div>}
@@ -160,29 +160,29 @@ export class Rating extends Component<{}, {
                 <div className="farm-rating-body__buttons">
                     <div className="farm-rating-body__button" onClick={() => this.addCapital()}>
                         <img src={svg["coin"]} alt=""/>
-                        {LangString("components.Farm.components.Rating.Rating.6b4a41a845404b442cc30abe2657707f")}
+                        {LangString("components.Farm.components.Rating.Rating.6b4a41a845404b442cc30abe2657707f")} // 🈶 "ADD CAPITAL"
                     </div>
 
                     <div className="farm-rating-body__button" onClick={() => this.stopRent()}>
                         <img src={svg["closeIcon"]} alt=""/>
-                        {LangString("components.Farm.components.Rating.Rating.76fc9d46db96fb0802744c5ac52d3656")}
+                        {LangString("components.Farm.components.Rating.Rating.76fc9d46db96fb0802744c5ac52d3656")} // 🈶 "CANCEL LEASE"
                     </div>
                 </div>
                 
 
                 <div className="farm-statistic-body-information">
                     <div>
-                        <span>{LangString("components.Farm.components.Rating.Rating.acf42671421c93351a30e1d0fff13ed8")}</span>
+                        <span>{LangString("components.Farm.components.Rating.Rating.acf42671421c93351a30e1d0fff13ed8")}</span> // 🈶 "Statutory capital"
                         <p>{this.spaceNumber(this.state.authorizedCapital)} $</p>
                     </div>
                     <hr/>
                     <div>
-                        <span>{LangString("components.Farm.components.Rating.Rating.a42d02426dab44757fda330ec6492b22")}</span>
+                        <span>{LangString("components.Farm.components.Rating.Rating.a42d02426dab44757fda330ec6492b22")}</span> // 🈶 "Paid"
                         <p>{this.spaceNumber(this.state.paidOut)} $</p>
                     </div>
                     <div>
-                        <span>{LangString("components.Farm.components.Rating.Rating.4a217c1ebdfebb7c3848f3ea7a616c5c")}</span>
-                        <p>{this.state.rentTime[0]} {LangString("components.Farm.components.Rating.Rating.c3392021199dbb26ca20c6e446bca389")} {this.state.rentTime[1]} {LangString("components.Farm.components.Rating.Rating.68b2d9e668cb0ebcb23a589c4d8c0640")}</p>
+                        <span>{LangString("components.Farm.components.Rating.Rating.4a217c1ebdfebb7c3848f3ea7a616c5c")}</span> // 🈶 "Time until the end of the lease"
+                        <p>{this.state.rentTime[0]} {LangString("components.Farm.components.Rating.Rating.c3392021199dbb26ca20c6e446bca389")} {this.state.rentTime[1]} {LangString("components.Farm.components.Rating.Rating.68b2d9e668cb0ebcb23a589c4d8c0640")}</p> // 🈶 "hour"
                     </div>
                 </div>
 

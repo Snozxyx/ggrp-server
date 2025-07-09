@@ -15,13 +15,13 @@ const healPotions = new Map<PotionType, number>([
     [PotionType.HEALTH_COCKROACH, 100]
 ])
 
-registerHookHandler(INVENTORY_USE_ITEM_HOOK, (player: PlayerMp, item: ItemEntity, itemConfig: itemConfig) => {
+registerHookHandler(INVENTORY_USE_ITEM_HOOK, (player: PlayerMp, item: ItemEntity, itemConfig: itemConfig) => { // 🈶 "You can`t do this in combat"
     if (itemConfig.type !== ITEM_TYPE.POTION) {
         return;
     }
 
     if (player.user.isInCombat) {
-        player.notify(player.user.LangString("item.use.hook.54a420a7bda20443360caaf0154d6c03"), "error");
+        player.notify(player.user.LangString("item.use.hook.54a420a7bda20443360caaf0154d6c03"), "error"); // 🈶 "You can`t do this in combat"
         return;
     }
 
@@ -29,17 +29,17 @@ registerHookHandler(INVENTORY_USE_ITEM_HOOK, (player: PlayerMp, item: ItemEntity
         player.user.health += healPotions.get(item.item_id);
     }
     else if (item.item_id === PotionType.ARMOR_BUG) {
-        player.notify(player.user.LangString("item.use.hook.60992465b0072a3e033e73688183ff5c"));
+        player.notify(player.user.LangString("item.use.hook.60992465b0072a3e033e73688183ff5c")); // 🈶 "Your damage resistance will be increased by 5% for two minutes"
         player.user.giveDamageResist(0.05, 120);
     }
     else if (item.item_id === PotionType.MANTIS) {
-        player.notify(player.user.LangString("item.use.hook.deaf9339601cf29712da81e32620d9a0"));
+        player.notify(player.user.LangString("item.use.hook.deaf9339601cf29712da81e32620d9a0")); // 🈶 "You got poisoned :("
         player.user.health = 0;
         item.useCount(1);
         return;
     }
     else if (item.item_id === PotionType.SOFA_CRITIC) {
-        player.notify(player.user.LangString("item.use.hook.ebc1767e4b999245393e5aca3531f7cd"));
+        player.notify(player.user.LangString("item.use.hook.ebc1767e4b999245393e5aca3531f7cd")); // 🈶 "Couch critic set issued!"
 
         // Пиво
         player.user.giveItem({
@@ -72,13 +72,13 @@ registerHookHandler(INVENTORY_USE_ITEM_HOOK, (player: PlayerMp, item: ItemEntity
             return;
         }
 
-        player.user.playAnimationWithResult([animToPlay[0], animToPlay[1], true], 5000, player.user.LangString("item.use.hook.057b250fcde39cd3f292108f40870300"));
+        player.user.playAnimationWithResult([animToPlay[0], animToPlay[1], true], 5000, player.user.LangString("item.use.hook.057b250fcde39cd3f292108f40870300")); // 🈶 "Non-cancellable dance ;0"
 
         item.useCount(1);
         return;
     }
     else if (item.item_id === PotionType.LOGAN) {
-        player.notify(player.user.LangString("item.use.hook.4c99a50c9421c49a0526f8135021190c"))
+        player.notify(player.user.LangString("item.use.hook.4c99a50c9421c49a0526f8135021190c")) // 🈶 "Health will increase every 15 seconds for two minutes"
         player.user.setRegeneration(10, 120, 15);
     }
 

@@ -212,7 +212,7 @@ const lscOpen = async (vehicleCost: number, currentTuning: [number,number][], bu
     let WHEELS = -1
     let WHEELS_TYPE = null
     let wheelMultiplier = 1000
-    lscConfig.map(vm => {
+    lscConfig.map(vm => { // 🈶 "Standard"
         if(vm.target == "bike" && !mp.game.vehicle.isThisModelABike(player.vehicle.model)) return;
         if(vm.target == "car" && !mp.game.vehicle.isThisModelACar(player.vehicle.model)) return;
         if(vm.id == 3004 && !is_drift_model(veh.getVariable("modelname"))) return
@@ -258,9 +258,9 @@ const lscOpen = async (vehicleCost: number, currentTuning: [number,number][], bu
         }), -1)
 
         else if(vm.id == 14 && veh.getNumMods(14)) {
-            elements.push({
+            elements.push({ // 🈶 "Standard"
                 id: -1,
-                name: LangString("lsc.27355c6e81f3046bbf7d76e1c2e83de0"),
+                name: LangString("lsc.27355c6e81f3046bbf7d76e1c2e83de0"), // 🈶 "Standard"
                 percent: Math.round( bizItem.price / 2),
                 isUsed: currentTuningItem ? currentTuningItem[1] == -1 : true
             })
@@ -298,16 +298,16 @@ const lscOpen = async (vehicleCost: number, currentTuning: [number,number][], bu
         else if(veh.getNumMods(vm.id) == 1 || vm.id == 22 || vm.id == 18 || vm.id == 4000 || vm.id == 4001 || vm.id == 4002 || vm.id == 4003 || vm.id == 3001 || vm.id == 3004) {
             let isUsed = currentTuningItem ? currentTuningItem[1] != -1 : false
 
-            elements.push({
+            elements.push({ // 🈶 "Disabled"
                 id: -1,
-                name: LangString("lsc.6f02d6158f9c1e2752e094891f3e3148"),
+                name: LangString("lsc.6f02d6158f9c1e2752e094891f3e3148"), // 🈶 "Disabled"
                 isUsed: isUsed == false,
                 percent: Math.round( bizItem.price / 2)
             })
-            elements.push({
+            elements.push({ // 🈶 "Enabled"
                 id: 0,
                 isUsed: isUsed == true,
-                name: LangString("lsc.f56437cc93a45f684d72d4bd2cfde1e6"),
+                name: LangString("lsc.f56437cc93a45f684d72d4bd2cfde1e6"), // 🈶 "Enabled"
                 percent: bizItem.price
             })
         }
@@ -325,15 +325,15 @@ const lscOpen = async (vehicleCost: number, currentTuning: [number,number][], bu
                 })
             }
             if(elements.length) {
-                elements.unshift({
+                elements.unshift({ // 🈶 "Standard"
                     id: -1,
-                    name: LangString("lsc.a1269c580083c6db2bf150e3d9dd35a2"),
+                    name: LangString("lsc.a1269c580083c6db2bf150e3d9dd35a2"), // 🈶 "Standard"
                     percent: Math.round(bizItem.price / 2),
                     isUsed: currentTuningItem ? currentTuningItem[1] == -1 : true
                 })
             }
         }
-        if(vm.isColor) elements = [ {id: 0, name: LangString("lsc.c9f979388c11eddf9e9f5d4baf768cc0"), percent: bizItem.price} ]
+        if(vm.isColor) elements = [ {id: 0, name: LangString("lsc.c9f979388c11eddf9e9f5d4baf768cc0"), percent: bizItem.price} ] // 🈶 "Color"
         if(!elements.length) return;
         let arrayToPush:any = {
             id: vm.id,

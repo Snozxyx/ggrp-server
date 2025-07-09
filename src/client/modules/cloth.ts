@@ -62,7 +62,7 @@ CustomEvent.registerServer("dress:data", (data: InventoryEquipList) => {
 })
 
 export const createDress = (test = false) => {
-    let m = new MenuClass(LangString("cloth.771d3f7110064e0a215ed1229e26c33b"), LangString("cloth.e8666c3df5533d6cd51c0a9ce3952938"));
+    let m = new MenuClass(LangString("cloth.771d3f7110064e0a215ed1229e26c33b"), LangString("cloth.e8666c3df5533d6cd51c0a9ce3952938")); // 🈶 "Adding clothes"
 
 
     const list = test ? partsListAdmin : partsList
@@ -342,70 +342,70 @@ const editCloth = (id: number, price: number, name: string, datas: { component: 
     try {
         if (oldClothData.length == 0) generateClothData();
         resetCloth();
-        let submenu = new MenuClass("", LangString("cloth.f88c8610803aefc7736018a964bd18ac"));
+        let submenu = new MenuClass("", LangString("cloth.f88c8610803aefc7736018a964bd18ac")); // 🈶 "Adding clothing"
         submenu.onclose = () => {resetCloth();}
-        submenu.newItem({
-            name: LangString("cloth.5b7a95cc7e7b1f6e84ac93851629efc4")
+        submenu.newItem({ // 🈶 "VARIATIONS LIST"
+            name: LangString("cloth.5b7a95cc7e7b1f6e84ac93851629efc4") // 🈶 "VARIATIONS LIST"
         })
-        datas.map((_, vars) => {
+        datas.map((_, vars) => { // 🈶 "Selected for preview"
             submenu.newItem({
                 name: LangString("cloth.0ceec76bb22c28446852275066357d1c", vars + 1),
                 desc: LangString("cloth.39d977bde04e3cf61e021e18fd481e8f", vars + 1),
             })
             if (editVaration === vars){
-                submenu.newItem({
-                    name: LangString("cloth.e0bad7115b34e403bee1f24edfd9446d"),
-                    desc: LangString("cloth.a21b3e6167becc18912652e0955b6059", vars+1)+LangString("cloth.6d13fb5cc870ed66649b0f9e1386f545")
+                submenu.newItem({ // 🈶 "Selected for preview"
+                    name: LangString("cloth.e0bad7115b34e403bee1f24edfd9446d"), // 🈶 "Selected for preview"
+                    desc: LangString("cloth.a21b3e6167becc18912652e0955b6059", vars+1)+LangString("cloth.6d13fb5cc870ed66649b0f9e1386f545") // 🈶 "It is this item that will be shown to you when you make changes. If you edit other variations, you won`t see the changes on yourself."
                 })
             } else {
-                submenu.newItem({
-                    name: LangString("cloth.9b2bed0997328c1e29040efd417481e3"),
-                    desc: LangString("cloth.ad51df63e400e9940b402557a37ac549", vars + 1) +LangString("cloth.dce2232f7d91741e029e76752d2c0bd3"),
+                submenu.newItem({ // 🈶 "Preview"
+                    name: LangString("cloth.9b2bed0997328c1e29040efd417481e3"), // 🈶 "Preview"
+                    desc: LangString("cloth.ad51df63e400e9940b402557a37ac549", vars + 1) +LangString("cloth.dce2232f7d91741e029e76752d2c0bd3"), // 🈶 "It is this item that will be shown to you when you make changes. If you edit other variations, you won`t see the changes on yourself."
                     onpress: (itm, i) => {
                         editVaration = vars;
                         editCloth(id, price, name, datas, i);
                     }
                 })
             }
-            submenu.newItem({
-                name: LangString("cloth.bff64f683c01ce8be714cba8c4f6265d"),
-                more: datas[vars][0].name ? `${datas[vars][0].name}` : LangString("cloth.7bcb9194cea97fe72a59626e3cf690ea"),
+            submenu.newItem({ // 🈶 "Title"
+                name: LangString("cloth.bff64f683c01ce8be714cba8c4f6265d"), // 🈶 "Title"
+                more: datas[vars][0].name ? `${datas[vars][0].name}` : LangString("cloth.7bcb9194cea97fe72a59626e3cf690ea"), // 🈶 "~r~It is necessary to specify the following"
                 desc: LangString("cloth.bb9965c620b2c7fa9396d1d85e0f5aea", vars + 1),
                 onpress: (itm, i) => {
-                    DialogInput(LangString("cloth.39fe647a9f0392cb4da50d04e59e731e"), datas[vars][0].name, 35).then(val => {
+                    DialogInput(LangString("cloth.39fe647a9f0392cb4da50d04e59e731e"), datas[vars][0].name, 35).then(val => { // 🈶 "Enter a value"
                         if (!val) return editCloth(id, price, name, datas, i);
                         datas[vars][0].name = val;
                         editCloth(id, price, name, datas, i);
                     })
                 }
             })
-            submenu.newItem({
-                name: LangString("cloth.33ddb9f02b01e4e7a9029d88d62407b9"),
+            submenu.newItem({ // 🈶 "Delete this variant"
+                name: LangString("cloth.33ddb9f02b01e4e7a9029d88d62407b9"), // 🈶 "Delete this variant"
                 desc: LangString("cloth.7904d4153b025e4cf8b47706f99fe48e", vars + 1),
                 onpress: (itm, i) => {
-                    if (!vars) return user.notify(LangString("cloth.09a32136ef16e0a1e03e2edfc59baf68"), "error");
+                    if (!vars) return user.notify(LangString("cloth.09a32136ef16e0a1e03e2edfc59baf68"), "error"); // 🈶 "This variant cannot be deleted"
                     datas.splice(vars, 1)
                     editVaration = 0;
                     editCloth(id, price, name, datas, i);
-                    user.notify(LangString("cloth.dda47cdddc895931ebebb43f2893b656"), "success");
+                    user.notify(LangString("cloth.dda47cdddc895931ebebb43f2893b656"), "success"); // 🈶 "Variant deleted"
                 }
             })
 
 
-            datas[vars].map((_, index) => {
+            datas[vars].map((_, index) => { // 🈶 "Enter a value"
 
                 submenu.newItem({
                     name: `${getPartName(datas[vars][index].component)} (${datas[vars][index].component})`,
                     desc: LangString("cloth.76c65b0793220a0be07e466463f659df", vars + 1)
                 })
-                submenu.newItem({
+                submenu.newItem({ // 🈶 "Enter a value"
                     name: LangString("cloth.00292d7bbaef38b6bb98223aa804b0ac", datas[vars][index].component),
                     type: "range",
                     rangeselect: [0, system.biggestNumber(datas[vars][index].drawable, 999)],
                     listSelected: datas[vars][index].drawable,
                     desc: LangString("cloth.3e9ebca1ef4d46f648c1591e0498475a", vars + 1),
                     onpress: (itm, i) => {
-                        DialogInput(LangString("cloth.ab55ca04249d107128d315bb0c7056eb"), itm.listSelected, 5, "int").then(val => {
+                        DialogInput(LangString("cloth.ab55ca04249d107128d315bb0c7056eb"), itm.listSelected, 5, "int").then(val => { // 🈶 "Enter a value"
                             if (val === null || isNaN(val) || val < 0 || val > 999999999) return editCloth(id, price, name, datas, i);
                             datas[vars][index].drawable = val
                             editCloth(id, price, name, datas, i);
@@ -416,14 +416,14 @@ const editCloth = (id: number, price: number, name: string, datas: { component: 
                         if (editVaration === vars) setComponent(datas[vars][index].component, datas[vars][index].drawable, datas[vars][index].texture)
                     }
                 })
-                submenu.newItem({
+                submenu.newItem({ // 🈶 "Enter a value"
                     name: LangString("cloth.1c9fd6a24df47679ff9de6986313e753", datas[vars][index].component),
                     type: "range",
                     rangeselect: [0, system.biggestNumber(datas[vars][index].drawable, 999)],
                     listSelected: datas[vars][index].texture,
                     desc: LangString("cloth.655c115ac4c2a221d81437b9ffea029a", vars + 1),
                     onpress: (itm, i) => {
-                        DialogInput(LangString("cloth.fa716a8e6e349030a9da9ad7b72400fc"), itm.listSelected, 5, "int").then(val => {
+                        DialogInput(LangString("cloth.fa716a8e6e349030a9da9ad7b72400fc"), itm.listSelected, 5, "int").then(val => { // 🈶 "Enter a value"
                             if (val === null || isNaN(val) || val < 0 || val > 999999999) return editCloth(id, price, name, datas, i);
                             datas[vars][index].texture = val;
                             editCloth(id, price, name, datas, i);
@@ -438,40 +438,40 @@ const editCloth = (id: number, price: number, name: string, datas: { component: 
 
 
             
-            submenu.newItem({
-                name: LangString("cloth.62ad4fd97313a219fa515703b2fdbde0"),
+            submenu.newItem({ // 🈶 "----------------"
+                name: LangString("cloth.62ad4fd97313a219fa515703b2fdbde0"), // 🈶 "----------------"
                 desc: LangString("cloth.5b5dac66134fd7d56e4e16c208423288", vars + 1),
             })
         })
-        submenu.newItem({
-            name: LangString("cloth.1ce0568f67d579e3dc72e6a987d40998")
+        submenu.newItem({ // 🈶 "~r~=== General Parameters ==="
+            name: LangString("cloth.1ce0568f67d579e3dc72e6a987d40998") // 🈶 "~r~=== General Parameters ==="
         })
-        submenu.newItem({
-            name: LangString("cloth.10e61f9379b95952847227e9b556aba2"),
+        submenu.newItem({ // 🈶 "Add a variation"
+            name: LangString("cloth.10e61f9379b95952847227e9b556aba2"), // 🈶 "Add a variation"
             onpress: (itm, i) => {
-                if (datas.length >= 12) return user.notify(LangString("cloth.6993227afb4ebe7d3c4bebb8b0cda666"), "error");
+                if (datas.length >= 12) return user.notify(LangString("cloth.6993227afb4ebe7d3c4bebb8b0cda666"), "error"); // 🈶 "No more than 12 variations in one garment."
                 const newitem = JSON.stringify(datas[datas.length - 1])
                 datas.push(JSON.parse(newitem));
                 editCloth(id, price, name, datas, i);
             }
         })
         
-        submenu.newItem({
-            name: LangString("cloth.3d0696f873d89dcecb166e3413389ca8"),
-            more: name ? `${name}` : LangString("cloth.ef1f8cb1b434b35201df426fd5ae65dc"),
+        submenu.newItem({ // 🈶 "Title"
+            name: LangString("cloth.3d0696f873d89dcecb166e3413389ca8"), // 🈶 "Title"
+            more: name ? `${name}` : LangString("cloth.ef1f8cb1b434b35201df426fd5ae65dc"), // 🈶 "~r~It is necessary to specify the following"
             onpress: (itm, i) => {
-                DialogInput(LangString("cloth.0fd3dfbcab0b0615b070d346d4ad0b01"), name, 35).then(val => {
+                DialogInput(LangString("cloth.0fd3dfbcab0b0615b070d346d4ad0b01"), name, 35).then(val => { // 🈶 "Enter a value"
                     if (!val) return editCloth(id, price, name, datas, i);
                     name = val;
                     editCloth(id, price, name, datas, i);
                 })
             }
         })
-        submenu.newItem({
-            name: LangString("cloth.cf079076c1621b825eb6ace0e4e4d064"),
-            more: price ? `${system.numberFormat(price)}` : LangString("cloth.aac8ea2720db1cecd471e7953c3230b7"),
+        submenu.newItem({ // 🈶 "Purchase price"
+            name: LangString("cloth.cf079076c1621b825eb6ace0e4e4d064"), // 🈶 "Purchase price"
+            more: price ? `${system.numberFormat(price)}` : LangString("cloth.aac8ea2720db1cecd471e7953c3230b7"), // 🈶 "It will not be possible to procure"
             onpress: (itm, i) => {
-                DialogInput(LangString("cloth.fb19b552ab28c90754e6b3c02b92cf0f"), price, 5, "int").then(val => {
+                DialogInput(LangString("cloth.fb19b552ab28c90754e6b3c02b92cf0f"), price, 5, "int").then(val => { // 🈶 "Enter a value"
                     if (val === null || isNaN(val) || val < 0 || val > 9999999) return editCloth(id, price, name, datas, i);
                     price = val;
                     editCloth(id, price, name, datas, i);
@@ -479,8 +479,8 @@ const editCloth = (id: number, price: number, name: string, datas: { component: 
             }
         })
         if(id !== -1){
-            submenu.newItem({
-                name: id ? LangString("cloth.45e0009f4a3bf004c87ed8ba4047e236") : LangString("cloth.81c931173e5ac16a8d2db15b9c3301a1"),
+            submenu.newItem({ // 🈶 "Update record"
+                name: id ? LangString("cloth.45e0009f4a3bf004c87ed8ba4047e236") : LangString("cloth.81c931173e5ac16a8d2db15b9c3301a1"), // 🈶 "Update record"
                 onpress: (itm, i) => {
                     if (!name) return user.notify("Der Name des Kleidungsstücks muss angegeben werden");
                     submenu.close();
@@ -490,8 +490,8 @@ const editCloth = (id: number, price: number, name: string, datas: { component: 
                 }
             })
             if (id){
-                submenu.newItem({
-                    name: LangString("cloth.e9263f19aba3224986603771ef8691a0"),
+                submenu.newItem({ // 🈶 "Save as new item"
+                    name: LangString("cloth.e9263f19aba3224986603771ef8691a0"), // 🈶 "Save as new item"
                     onpress: (itm, i) => {
                         if (!name) return user.notify("Der Name des Kleidungsstücks muss angegeben werden");
                         // submenu.close();
@@ -502,8 +502,8 @@ const editCloth = (id: number, price: number, name: string, datas: { component: 
                 })
             }
         } else {
-            submenu.newItem({
-                name: LangString("cloth.97cda5dd84733a7b531deea03b4f546a"),
+            submenu.newItem({ // 🈶 "You cannot save it because it`s just a test builder"
+                name: LangString("cloth.97cda5dd84733a7b531deea03b4f546a"), // 🈶 "You cannot save it because it`s just a test builder"
                 desc: "",
             })
         }
@@ -550,12 +550,12 @@ function generateStandardGloveData(): GloveClothDataEdit {
 }
 
 const editGlove = (id: number, price: number, name: string, gloveDates: GloveClothDataEdit[], cursor: number = 0, editingVariation: number = 0) => {
-    const _menu = new MenuClass("", LangString("cloth.07ffcc175b82131ec983db5388302adf"));
+    const _menu = new MenuClass("", LangString("cloth.07ffcc175b82131ec983db5388302adf")); // 🈶 "Add gloves"
     _menu.onclose = () => {
         resetCloth();
     }
 
-    _menu.newItem({
+    _menu.newItem({ // 🈶 "Variations"
         type: "list",
         onchange: (value, item, index) => {
             editingVariation = index;
@@ -563,11 +563,11 @@ const editGlove = (id: number, price: number, name: string, gloveDates: GloveClo
         },
         listSelected: editingVariation,
         list: gloveDates.map((data, index) => `${index} - ${data.name}`),
-        name: LangString("cloth.0ab8e84cb7722177cc496a1c67899c3d"),
+        name: LangString("cloth.0ab8e84cb7722177cc496a1c67899c3d"), // 🈶 "Variations"
     });
 
-    _menu.newItem({
-        name: LangString("cloth.dc65459e770e233c20625ae0e896decd"),
+    _menu.newItem({ // 🈶 "~g~Create a variation"
+        name: LangString("cloth.dc65459e770e233c20625ae0e896decd"), // 🈶 "~g~Create a variation"
         onpress: () => {
             gloveDates.push(generateStandardGloveData())
             editingVariation = gloveDates.length - 1;
@@ -575,19 +575,19 @@ const editGlove = (id: number, price: number, name: string, gloveDates: GloveClo
         }
     });
 
-    _menu.newItem({
-        name: LangString("cloth.84e5bdefca10e52798aecf1a8af45b59"),
+    _menu.newItem({ // 🈶 "Fit the torsos to the gloves."
+        name: LangString("cloth.84e5bdefca10e52798aecf1a8af45b59"), // 🈶 "Fit the torsos to the gloves."
     });
 
     editGloveVariationMenuBlock(_menu, gloveDates[editingVariation], (cursorIndex) => {
         editGlove(id, price, name, gloveDates, 3 + cursorIndex, editingVariation);
     });
 
-    _menu.newItem({
-        name: LangString("cloth.9772045a94b3ba3cb4b82f5b48ea47e5"),
-        more: name ? `${name}` : LangString("cloth.36624dad566dc2c56209cf126afb5f70"),
+    _menu.newItem({ // 🈶 "Title"
+        name: LangString("cloth.9772045a94b3ba3cb4b82f5b48ea47e5"), // 🈶 "Title"
+        more: name ? `${name}` : LangString("cloth.36624dad566dc2c56209cf126afb5f70"), // 🈶 "~r~It is necessary to specify the following"
         onpress: (itm, i) => {
-            DialogInput(LangString("cloth.f43ccd93faf0fcf1fe40eed9c808f61d"), name, 35).then(val => {
+            DialogInput(LangString("cloth.f43ccd93faf0fcf1fe40eed9c808f61d"), name, 35).then(val => { // 🈶 "Enter a value"
                 if (!val)
                     return editGlove(id, price, name, gloveDates, i, editingVariation);
 
@@ -597,11 +597,11 @@ const editGlove = (id: number, price: number, name: string, gloveDates: GloveClo
         }
     })
 
-    _menu.newItem({
-        name: LangString("cloth.576e420892058f7b32fd2fc3a6c601b8"),
-        more: price ? `${system.numberFormat(price)}` : LangString("cloth.a9eb0cf0bd6442f89f1f8cb021b2c869"),
+    _menu.newItem({ // 🈶 "Purchase price"
+        name: LangString("cloth.576e420892058f7b32fd2fc3a6c601b8"), // 🈶 "Purchase price"
+        more: price ? `${system.numberFormat(price)}` : LangString("cloth.a9eb0cf0bd6442f89f1f8cb021b2c869"), // 🈶 "It will not be possible to procure"
         onpress: (itm, i) => {
-            DialogInput(LangString("cloth.1b87ba67bc3516529f88eaf4291e5033"), price, 5, "int").then(val => {
+            DialogInput(LangString("cloth.1b87ba67bc3516529f88eaf4291e5033"), price, 5, "int").then(val => { // 🈶 "Enter a value"
                 if (val === null || isNaN(val) || val < 0 || val > 9999999)
                     return editGlove(id, price, name, gloveDates, i, editingVariation);
 
@@ -612,8 +612,8 @@ const editGlove = (id: number, price: number, name: string, gloveDates: GloveClo
     })
 
     if (id !== -1) {
-        _menu.newItem({
-            name: id ? LangString("cloth.feb3114290b3771a530b7c7f4c50f58e") : LangString("cloth.a736961aa142312d29ba0f79f654bace"),
+        _menu.newItem({ // 🈶 "Update record"
+            name: id ? LangString("cloth.feb3114290b3771a530b7c7f4c50f58e") : LangString("cloth.a736961aa142312d29ba0f79f654bace"), // 🈶 "Update record"
             onpress: () => {
                 if (!name) return user.notify("Der Name des Kleidungsstücks muss angegeben werden");
                 _menu.close();
@@ -624,8 +624,8 @@ const editGlove = (id: number, price: number, name: string, gloveDates: GloveClo
             }
         })
     } else {
-        _menu.newItem({
-            name: LangString("cloth.666c90591f0fcaf14a4ec758d9f6f4e4"),
+        _menu.newItem({ // 🈶 "You cannot save it because it`s just a test builder"
+            name: LangString("cloth.666c90591f0fcaf14a4ec758d9f6f4e4"), // 🈶 "You cannot save it because it`s just a test builder"
         })
     }
 
@@ -633,11 +633,11 @@ const editGlove = (id: number, price: number, name: string, gloveDates: GloveClo
 }
 
 const editGloveVariationMenuBlock = (menu: MenuClass, gloveData: GloveClothDataEdit, updateMenu: (cursorIndex: number) => void) => {
-    menu.newItem({
-        name: LangString("cloth.6474c99c78c0403c8d0f2c0554f3a6d8"),
-        more: gloveData.name ? gloveData.name : LangString("cloth.818eb34be2acad6ab3b5499f0afa045b"),
+    menu.newItem({ // 🈶 "Variation Name"
+        name: LangString("cloth.6474c99c78c0403c8d0f2c0554f3a6d8"), // 🈶 "Variation Name"
+        more: gloveData.name ? gloveData.name : LangString("cloth.818eb34be2acad6ab3b5499f0afa045b"), // 🈶 "~r~Specify"
         onpress: async () => {
-            const nameValue = await DialogInput(LangString("cloth.38d14eef1c329093d86cd0bcaf2ff57d"), gloveData.name, 35);
+            const nameValue = await DialogInput(LangString("cloth.38d14eef1c329093d86cd0bcaf2ff57d"), gloveData.name, 35); // 🈶 "Enter a value"
             if (nameValue) {
                 gloveData.name = nameValue;
             }
@@ -646,13 +646,13 @@ const editGloveVariationMenuBlock = (menu: MenuClass, gloveData: GloveClothDataE
         }
     });
 
-    menu.newItem({
-        name: LangString("cloth.efd16c527be3c74be33c942fe6578299"),
+    menu.newItem({ // 🈶 "Texture"
+        name: LangString("cloth.efd16c527be3c74be33c942fe6578299"), // 🈶 "Texture"
         type: "range",
         rangeselect: [0, 999],
         listSelected: gloveData.texture,
         onpress: async () => {
-            const texture = await DialogInput(LangString("cloth.0bfeed5cde26a14c5f9d2f0ff7f00877"), gloveData.texture, 3, "int");
+            const texture = await DialogInput(LangString("cloth.0bfeed5cde26a14c5f9d2f0ff7f00877"), gloveData.texture, 3, "int"); // 🈶 "Enter a value"
             if (!isNaN(texture)) {
                 gloveData.texture = texture;
             }
@@ -664,14 +664,14 @@ const editGloveVariationMenuBlock = (menu: MenuClass, gloveData: GloveClothDataE
         }
     });
 
-    gloveData.torsoMap.forEach((value, key, map) => {
-        menu.newItem({
+    gloveData.torsoMap.forEach((value, key, map) => { // 🈶 "Enter a value"
+        menu.newItem({ // 🈶 "Enter a value"
             type: "range",
             name: LangString("cloth.5fc8253d17c44968cb771af781324901", key),
             rangeselect: [0, 999],
             listSelected: value == null ? 0 : value,
             onpress: async () => {
-                const drawable = await DialogInput(LangString("cloth.c07129e09761da60e257fa1e2f5d773b"), value, 3, "int");
+                const drawable = await DialogInput(LangString("cloth.c07129e09761da60e257fa1e2f5d773b"), value, 3, "int"); // 🈶 "Enter a value"
                 if (!isNaN(drawable)) {
                     map.set(key, drawable);
                 }

@@ -20,15 +20,15 @@ import {createRouteBlip, destroyRouteBlip} from "../blips";
 let prisonTask: IPrisonTask | null = null;
 let sHash: string | null = null;
 
-CustomEvent.registerServer("prison:tasks:start", (data) => {
+CustomEvent.registerServer("prison:tasks:start", (data) => { // 🈶 "You have successfully completed your tasks, go over to complete them"
     sHash = data;
 
     const index = Math.floor(Math.random() * TASK_TYPES.length);
     const type = TASK_TYPES[index];
 
-    user.notify(LangString("tasks.791716b8c8af6daea435de905a809b75"), "success");
+    user.notify(LangString("tasks.791716b8c8af6daea435de905a809b75"), "success"); // 🈶 "You have successfully completed your tasks, go over to complete them"
 
-    createRouteBlip(LangString("tasks.60400b09bc5d931ae76d9ab224be03e2"), TASKS_BLIP_POSITION[index], 28);
+    createRouteBlip(LangString("tasks.60400b09bc5d931ae76d9ab224be03e2"), TASKS_BLIP_POSITION[index], 28); // 🈶 "Prison work"
 
     prisonTask = {
         type: type,
@@ -47,24 +47,24 @@ function gameComplete(type: MINIGAME_TYPE) {
     CustomEvent.triggerCef("prison:task:update", prisonTask);
 
     if (prisonTask.count <= prisonTask.completed) {
-        CustomEvent.callServer("prison:tasks:finish", prisonTask.count, sHash).then(res => {
+        CustomEvent.callServer("prison:tasks:finish", prisonTask.count, sHash).then(res => { // 🈶 "Prison work"
             if (res === true) {
-                destroyRouteBlip(LangString("tasks.e224a7b4f5ca502ec361f02fcf486feb"));
+                destroyRouteBlip(LangString("tasks.e224a7b4f5ca502ec361f02fcf486feb")); // 🈶 "Prison work"
                 prisonTask = null;
-                user.notify(langStringDefault("index.16a9b1999b8ea35dfc0a53cad127b446"));
+                user.notify(langStringDefault("index.16a9b1999b8ea35dfc0a53cad127b446")); // 🈶 "The event was successfully completed"
                 CustomEvent.triggerCef("prison:task:update", null);
             }
         });
     }
 }
 
-colshapes.new(
+colshapes.new( // 🈶 "Sewing"
     SEWING_POSITIONS,
-    LangString("tasks.84eb8bb8df5f883526535926f284bbc1"),
+    LangString("tasks.84eb8bb8df5f883526535926f284bbc1"), // 🈶 "Sewing"
     async () => {
         if (!prisonTask) return;
 
-        if (prisonTask.type !== MINIGAME_TYPE.JAILSEWING) return user.notify(LangString("tasks.b0e3c03dba590291e0a3e5265d40ffbc"), "error");
+        if (prisonTask.type !== MINIGAME_TYPE.JAILSEWING) return user.notify(LangString("tasks.b0e3c03dba590291e0a3e5265d40ffbc"), "error"); // 🈶 "This job is not available to you"
 
         const res = await MinigamePlay(MINIGAME_TYPE.JAILSEWING);
 
@@ -75,13 +75,13 @@ colshapes.new(
     }
 );
 
-colshapes.new(
+colshapes.new( // 🈶 "Carpentry"
     HAMMER_POSITIONS,
-    LangString("tasks.7c9fec6c7bd3e24e31642223bbf31bdd"),
+    LangString("tasks.7c9fec6c7bd3e24e31642223bbf31bdd"), // 🈶 "Carpentry"
     async () => {
         if (!prisonTask) return;
 
-        if (prisonTask.type !== MINIGAME_TYPE.JAILHAMMER) return user.notify(LangString("tasks.f87abdef50e7c0b8822de7d05010c4d4"), "error");
+        if (prisonTask.type !== MINIGAME_TYPE.JAILHAMMER) return user.notify(LangString("tasks.f87abdef50e7c0b8822de7d05010c4d4"), "error"); // 🈶 "This job is not available to you"
 
         const res = await MinigamePlay(MINIGAME_TYPE.JAILHAMMER);
 
@@ -92,12 +92,12 @@ colshapes.new(
     }
 )
 
-colshapes.new(WASHING_POSITIONS,
-    LangString("tasks.70c8f74fac75dee1fa7d157d0aa24078"),
+colshapes.new(WASHING_POSITIONS, // 🈶 "Laundry"
+    LangString("tasks.70c8f74fac75dee1fa7d157d0aa24078"), // 🈶 "Laundry"
     async () => {
         if (!prisonTask) return;
 
-        if (prisonTask.type !== MINIGAME_TYPE.JAILWASHING) return user.notify(LangString("tasks.f4358e4ad8d98c33840bc90cf0c4ee6e"), "error");
+        if (prisonTask.type !== MINIGAME_TYPE.JAILWASHING) return user.notify(LangString("tasks.f4358e4ad8d98c33840bc90cf0c4ee6e"), "error"); // 🈶 "This job is not available to you"
 
         const res = await MinigamePlay(MINIGAME_TYPE.JAILWASHING);
 
@@ -108,12 +108,12 @@ colshapes.new(WASHING_POSITIONS,
     }
 )
 
-colshapes.new(COOKING_POSITIONS,
-    LangString("tasks.a785099419a9e627318962833cfc1948"),
+colshapes.new(COOKING_POSITIONS, // 🈶 "Cooking"
+    LangString("tasks.a785099419a9e627318962833cfc1948"), // 🈶 "Cooking"
     async () => {
         if (!prisonTask) return;
 
-        if (prisonTask.type !== MINIGAME_TYPE.JAILCOOKING) return user.notify(LangString("tasks.ed4571a1a271cc57f9f63b75746dd5ae"), "error");
+        if (prisonTask.type !== MINIGAME_TYPE.JAILCOOKING) return user.notify(LangString("tasks.ed4571a1a271cc57f9f63b75746dd5ae"), "error"); // 🈶 "This job is not available to you"
 
         const res = await MinigamePlay(MINIGAME_TYPE.JAILCOOKING);
 
@@ -124,12 +124,12 @@ colshapes.new(COOKING_POSITIONS,
     }
 )
 
-colshapes.new(TOILET_POSITIONS,
-    LangString("tasks.74999a0584ef223fb80e74d14d3683b1"),
+colshapes.new(TOILET_POSITIONS, // 🈶 "Toilet cleaning"
+    LangString("tasks.74999a0584ef223fb80e74d14d3683b1"), // 🈶 "Toilet cleaning"
     async () => {
         if (!prisonTask) return;
 
-        if (prisonTask.type !== MINIGAME_TYPE.JAILTOILET) return user.notify(LangString("tasks.2172138eb1bce5d01971240eb1d432d5"), "error");
+        if (prisonTask.type !== MINIGAME_TYPE.JAILTOILET) return user.notify(LangString("tasks.2172138eb1bce5d01971240eb1d432d5"), "error"); // 🈶 "This job is not available to you"
 
         const res = await MinigamePlay(MINIGAME_TYPE.JAILTOILET);
 

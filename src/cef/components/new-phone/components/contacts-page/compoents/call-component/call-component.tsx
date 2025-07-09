@@ -79,10 +79,10 @@ export class CallComponent extends Component<
               // </div>
             ) : this.props.callType === CallType.OUTGOING &&
               this.state.isAcceptedCall === false ? (
-              <div className="np-call-status">{LangString("components.new-phone.components.contacts-page.compoents.call-component.call-component.b8e136311229593b74cfb13c88468c21")}</div>
+              <div className="np-call-status">{LangString("components.new-phone.components.contacts-page.compoents.call-component.call-component.b8e136311229593b74cfb13c88468c21")}</div> // 🈶 "Status..."
             ) : this.props.callType === CallType.INCOMING &&
               this.state.isAcceptedCall === false ? (
-              <div className="np-call-status">{LangString("components.new-phone.components.contacts-page.compoents.call-component.call-component.82a8306bb21c61a5c845f78d89376ab6")}</div>
+              <div className="np-call-status">{LangString("components.new-phone.components.contacts-page.compoents.call-component.call-component.82a8306bb21c61a5c845f78d89376ab6")}</div> // 🈶 "Call"
             ) : null}
             {this.state.isAcceptedCall === true ||
             this.props.callType !== CallType.INCOMING ? (
@@ -230,7 +230,7 @@ export class CallComponent extends Component<
              </div>
               {this.state.isAcceptedCall === false &&
               this.props.callType === CallType.INCOMING ? (
-                <div className="np-key-name">{LangString("components.new-phone.components.contacts-page.compoents.call-component.call-component.95063be6b3b688f9f4417c2580bf05a4")}</div>
+                <div className="np-key-name">{LangString("components.new-phone.components.contacts-page.compoents.call-component.call-component.95063be6b3b688f9f4417c2580bf05a4")}</div> // 🈶 "Decline"
               ) : null}
             </button>
             {this.props.callType === CallType.INCOMING &&
@@ -257,7 +257,7 @@ export class CallComponent extends Component<
                 </svg>
                 {this.props.callType === CallType.INCOMING &&
                 this.state.isAcceptedCall === false ? (
-                  <div className="np-key-name">{LangString("components.new-phone.components.contacts-page.compoents.call-component.call-component.0a5f4be10d864a0bad7ee97d9c396ccd")}</div>
+                  <div className="np-key-name">{LangString("components.new-phone.components.contacts-page.compoents.call-component.call-component.0a5f4be10d864a0bad7ee97d9c396ccd")}</div> // 🈶 "Accept"
                 ) : null}
               </button>
             ) : null}

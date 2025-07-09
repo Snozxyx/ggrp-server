@@ -32,10 +32,10 @@ class TicketManager {
         creator.user.setGui(null)
         creator.notify(creator.user.LangString("ticketManager.259d1f460bbce26e1784bce7aca15f7d", this.queue.length), "success")
         
-        mp.players.toArray()
+        mp.players.toArray() // 🈶 "A new report has arrived, open F6!"
             .filter(p => p.user && p.user.isAdminNow())
             .forEach(p => {
-                p.notify(p.user.LangString("ticketManager.4865331474ffda2d1d268d5c00964f4a"), "info")
+                p.notify(p.user.LangString("ticketManager.4865331474ffda2d1d268d5c00964f4a"), "info") // 🈶 "A new report has arrived, open F6!"
                 CustomEvent.triggerCef(p, "playSound", "succ")
                 if (p.ticketPage) {
                     CustomEvent.triggerCef(p, "ticket:insert", [this.queue.lastTicket.description])
@@ -48,7 +48,7 @@ class TicketManager {
 
         const ticket = this.queue.getById(ticketId)
         if (!ticket) {
-            admin.notify(admin.user.LangString("ticketManager.30f26681c698abb1c63c1c5d680eb33d"), "warning")
+            admin.notify(admin.user.LangString("ticketManager.30f26681c698abb1c63c1c5d680eb33d"), "warning") // 🈶 "The ticket has been closed or deleted"
             return null
         }
         if (!ticket.description.adminName)
@@ -68,7 +68,7 @@ class TicketManager {
 
         const ticket = this.queue.getById(ticketId)
         if (!ticket) {
-            admin.notify(admin.user.LangString("ticketManager.17a98f957660df46f0391f9df62a2232"), "warning")
+            admin.notify(admin.user.LangString("ticketManager.17a98f957660df46f0391f9df62a2232"), "warning") // 🈶 "The ticket has been closed or deleted"
             return null
         }
 

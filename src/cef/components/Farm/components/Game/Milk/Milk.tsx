@@ -82,7 +82,7 @@ export class Milk extends Component<{}, {
 
             <div className="exit" onClick={() => this.close()}>
                 <div className="exit__icon"><img src={svg["closeIcon"]} alt="#"/></div>
-                <div className="exit__title">{LangString("components.Farm.components.Game.Milk.Milk.e49c60dc6fe3c9be6aa3e691708c08ce")}</div>
+                <div className="exit__title">{LangString("components.Farm.components.Game.Milk.Milk.e49c60dc6fe3c9be6aa3e691708c08ce")}</div> // 🈶 "Close"
             </div>
 
             <img src={png["logo"]} className="farm-entrance__logo" alt=""/>
@@ -99,13 +99,13 @@ export class Milk extends Component<{}, {
 
                     <div className="farm-dotGame-block-content-nav">
                         <div className="farm-dotGame-block-content-nav__title">
-                            <span>{LangString("components.Farm.components.Game.Milk.Milk.a3eefd55cee0cb66e319db46098f63ef")}</span>{LangString("components.Farm.components.Game.Milk.Milk.c2f60b880df6598ea59cfb690d306a66")}
+                            <span>{LangString("components.Farm.components.Game.Milk.Milk.a3eefd55cee0cb66e319db46098f63ef")}</span>{LangString("components.Farm.components.Game.Milk.Milk.c2f60b880df6598ea59cfb690d306a66")} // 🈶 "MILK"
                         </div>
 
                         <div className="farm-dotGame-block-content-nav__line"/>
 
                         <div className="farm-dotGame-block-content-nav__description">
-                            {LangString("components.Farm.components.Game.Milk.Milk.27a5cc774cefe9af8865078e4e232c47")} <br/>{LangString("components.Farm.components.Game.Milk.Milk.aa0b5738fd4ae03d01e93f4a2a9f5951")}
+                            {LangString("components.Farm.components.Game.Milk.Milk.27a5cc774cefe9af8865078e4e232c47")} <br/>{LangString("components.Farm.components.Game.Milk.Milk.aa0b5738fd4ae03d01e93f4a2a9f5951")} // 🈶 "Click alternately"
                         </div>
 
                     </div>
@@ -123,7 +123,7 @@ export class Milk extends Component<{}, {
                     <div className={"fuel_water"} style={{top: `${(100 - this.state.fill)}%`}}/>
 
                     <span className="farm-milkGame-container__percent">{ this.state.fill }%</span>
-                    <span className="farm-milkGame-container__title">{LangString("components.Farm.components.Game.Milk.Milk.5cc81ed0066029c26af6edd7ef5c8143")} <br/> {LangString("components.Farm.components.Game.Milk.Milk.2e4e5f9029bf40ff5fe25643a7eaeb0e")}</span>
+                    <span className="farm-milkGame-container__title">{LangString("components.Farm.components.Game.Milk.Milk.5cc81ed0066029c26af6edd7ef5c8143")} <br/> {LangString("components.Farm.components.Game.Milk.Milk.2e4e5f9029bf40ff5fe25643a7eaeb0e")}</span> // 🈶 "Level"
                 </div>
 
             </div>

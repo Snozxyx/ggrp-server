@@ -206,21 +206,21 @@ CustomEvent.registerClient('admin:gamedata:textworld', player => {
 
 const textWorldMain = (player: PlayerMp) => {
     const user = player.user;
-    if (!user.hasPermission('admin:gamedata:textworld')) return player.notify(player.user.LangString("scaleform.mp.a0cba296d8f77bea4055b647e1c40294"), "error")
-    const m = menu.new(player, player.user.LangString("scaleform.mp.b75676659267efcd4e27e8f4c5212d47"));
-    [...mp.labels.toArray().filter(label => label.admin_text), ...ScaleformTextMp.toArray().filter(label => label.admin_text)].map(item => {
-        m.newItem({
+    if (!user.hasPermission('admin:gamedata:textworld')) return player.notify(player.user.LangString("scaleform.mp.a0cba296d8f77bea4055b647e1c40294"), "error") // 🈶 "You do not have access"
+    const m = menu.new(player, player.user.LangString("scaleform.mp.b75676659267efcd4e27e8f4c5212d47")); // 🈶 "Text rendering"
+    [...mp.labels.toArray().filter(label => label.admin_text), ...ScaleformTextMp.toArray().filter(label => label.admin_text)].map(item => { // 🈶 "Delete?"
+        m.newItem({ // 🈶 "Delete?"
             name: item.text,
             onpress: () => {
-                menu.accept(player, player.user.LangString("scaleform.mp.d1c6fdaeec714fb0012b6a72562ae9ad")).then(status => {
+                menu.accept(player, player.user.LangString("scaleform.mp.d1c6fdaeec714fb0012b6a72562ae9ad")).then(status => { // 🈶 "Delete?"
                     if (!status) return;
                     item.destroy();
                 })
             }
         })
     })
-    m.newItem({
-        name: player.user.LangString("scaleform.mp.8297212b7a82be56c1ed6fc45ef09a73"),
+    m.newItem({ // 🈶 "New rendering"
+        name: player.user.LangString("scaleform.mp.8297212b7a82be56c1ed6fc45ef09a73"), // 🈶 "New rendering"
         onpress: () => {
             textWorld(player);
         }
@@ -230,7 +230,7 @@ const textWorldMain = (player: PlayerMp) => {
 
 const textWorld = (player: PlayerMp) => {
     const user = player.user;
-    if (!user.hasPermission('admin:gamedata:textworld')) return player.notify(player.user.LangString("scaleform.mp.53ae81a9c0f4c3ab204ecac652603f51"), "error")
+    if (!user.hasPermission('admin:gamedata:textworld')) return player.notify(player.user.LangString("scaleform.mp.53ae81a9c0f4c3ab204ecac652603f51"), "error") // 🈶 "You do not have access"
     let entity: ScaleformTextMp | TextLabelMp;
     let type = 0;
     let text = "INSERT_TEXT";
@@ -255,48 +255,48 @@ const textWorld = (player: PlayerMp) => {
         entity.admin_text = true
     }
     const openMenu = () => {
-        if (!user.hasPermission('admin:gamedata:textworld')) return player.notify(player.user.LangString("scaleform.mp.592e72d68a4f25a916a539d2b896dee1"), "error");
+        if (!user.hasPermission('admin:gamedata:textworld')) return player.notify(player.user.LangString("scaleform.mp.592e72d68a4f25a916a539d2b896dee1"), "error"); // 🈶 "You do not have access"
         recreate();
-        const m = menu.new(player, player.user.LangString("scaleform.mp.dccf45799261272614965020e10ae124"));
+        const m = menu.new(player, player.user.LangString("scaleform.mp.dccf45799261272614965020e10ae124")); // 🈶 "Text rendering"
         m.onclose = () => {
             if (entity) entity.destroy();
             textWorldMain(player)
         }
-        m.newItem({
-            name: player.user.LangString("scaleform.mp.8c4ee6086544f88ffd1ebaf7a8479ae2"),
+        m.newItem({ // 🈶 "Text type"
+            name: player.user.LangString("scaleform.mp.8c4ee6086544f88ffd1ebaf7a8479ae2"), // 🈶 "Text type"
             type: 'list',
             listSelected: type,
-            list: [langStringDefault("scaleform.mp.ee409df62e64bd7ee54f9061d3e21c46"), langStringDefault("scaleform.mp.061ed3451583b764384e7cc5b6b7a03e"), langStringDefault("scaleform.mp.6023e6f86b564f0184cb0ea84c79581a"), langStringDefault("scaleform.mp.0e9b6c2c0491b5d4b6fb1dd60b867a11")],
+            list: [langStringDefault("scaleform.mp.ee409df62e64bd7ee54f9061d3e21c46"), langStringDefault("scaleform.mp.061ed3451583b764384e7cc5b6b7a03e"), langStringDefault("scaleform.mp.6023e6f86b564f0184cb0ea84c79581a"), langStringDefault("scaleform.mp.0e9b6c2c0491b5d4b6fb1dd60b867a11")], // 🈶 "Plain text"
             onchange: (val) => {
                 type = val;
                 openMenu();
             }
         })
-        m.newItem({
+        m.newItem({ // 🈶 "Enter text"
             name: "Text",
             desc: text,
             onpress: () => {
-                menu.input(player, player.user.LangString("scaleform.mp.a6b7c02b15f07e37293a6997f6b020a6"), text, 400, "text").then(val => {
+                menu.input(player, player.user.LangString("scaleform.mp.a6b7c02b15f07e37293a6997f6b020a6"), text, 400, "text").then(val => { // 🈶 "Enter text"
                     text = val
                 })
                 openMenu();
             }
         })
-        m.newItem({
-            name: player.user.LangString("scaleform.mp.ecbc1d211b1cf3895e8a6010668859c2"),
+        m.newItem({ // 🈶 "Location"
+            name: player.user.LangString("scaleform.mp.ecbc1d211b1cf3895e8a6010668859c2"), // 🈶 "Location"
             more: `x: ${pos.x.toFixed(2)}, y: ${pos.y.toFixed(2)}, z: ${pos.z.toFixed(2)}`,
             onpress: () => {
                 pos = player.position;
-                player.notify(player.user.LangString("scaleform.mp.e056f62b3e7769e0a93a77fad49d6b75"), "success")
+                player.notify(player.user.LangString("scaleform.mp.e056f62b3e7769e0a93a77fad49d6b75"), "success") // 🈶 "The text has been moved to a new location"
                 openMenu();
             }
         })
         if(!type){
-            m.newItem({
+            m.newItem({ // 🈶 "Enter a value"
                 name: "Scale X",
                 more: `${scale.x}`,
                 onpress: () => {
-                    menu.input(player, player.user.LangString("scaleform.mp.e5c8c3572f9a52f7c6b3413a7a457a0a"), scale.x, 3, 'int').then(sum => {
+                    menu.input(player, player.user.LangString("scaleform.mp.e5c8c3572f9a52f7c6b3413a7a457a0a"), scale.x, 3, 'int').then(sum => { // 🈶 "Enter a value"
                         if(typeof sum !== "number") return;
                         if(sum < 0 || sum > 360) return;
                         scale.x = sum;
@@ -304,11 +304,11 @@ const textWorld = (player: PlayerMp) => {
                     })
                 }
             })
-            m.newItem({
+            m.newItem({ // 🈶 "Enter a value"
                 name: "Scale Y",
                 more: `${scale.y}`,
                 onpress: () => {
-                    menu.input(player, player.user.LangString("scaleform.mp.69921b895392c93e9a3c1db6385c5ae7"), scale.y, 3, 'int').then(sum => {
+                    menu.input(player, player.user.LangString("scaleform.mp.69921b895392c93e9a3c1db6385c5ae7"), scale.y, 3, 'int').then(sum => { // 🈶 "Enter a value"
                         if(typeof sum !== "number") return;
                         if(sum < 0 || sum > 360) return;
                         scale.y = sum;
@@ -316,11 +316,11 @@ const textWorld = (player: PlayerMp) => {
                     })
                 }
             })
-            m.newItem({
+            m.newItem({ // 🈶 "Enter a value"
                 name: "Scale Z",
                 more: `${scale.z}`,
                 onpress: () => {
-                    menu.input(player, player.user.LangString("scaleform.mp.2a208c74bef2013e1ba0e489e5edbf4d"), scale.z, 3, 'int').then(sum => {
+                    menu.input(player, player.user.LangString("scaleform.mp.2a208c74bef2013e1ba0e489e5edbf4d"), scale.z, 3, 'int').then(sum => { // 🈶 "Enter a value"
                         if(typeof sum !== "number") return;
                         if(sum < 0 || sum > 360) return;
                         scale.z = sum;
@@ -330,11 +330,11 @@ const textWorld = (player: PlayerMp) => {
             })
         }
         if(type >= 2){
-            m.newItem({
-                name: player.user.LangString("scaleform.mp.7b3c388fd00128acfab3c00e65779e81"),
+            m.newItem({ // 🈶 "Angle of rotation"
+                name: player.user.LangString("scaleform.mp.7b3c388fd00128acfab3c00e65779e81"), // 🈶 "Angle of rotation"
                 more: `${Math.floor(rotation.z)}`,
                 onpress: () => {
-                    menu.input(player, player.user.LangString("scaleform.mp.ff73efda07d3bfc920db36102091eabb"), rotation.z, 3, 'int').then(sum => {
+                    menu.input(player, player.user.LangString("scaleform.mp.ff73efda07d3bfc920db36102091eabb"), rotation.z, 3, 'int').then(sum => { // 🈶 "Enter the angle (0-360)"
                         if(typeof sum !== "number") return;
                         if(sum < 0 || sum > 360) return;
                         rotation.z = sum;
@@ -343,8 +343,8 @@ const textWorld = (player: PlayerMp) => {
                 }
             })
         }
-        m.newItem({
-            name: player.user.LangString("scaleform.mp.5734dcf898131289d15086acac076570"),
+        m.newItem({ // 🈶 "Publish"
+            name: player.user.LangString("scaleform.mp.5734dcf898131289d15086acac076570"), // 🈶 "Publish"
             onpress: () => {
                 if(entity) entity.destroy();
                 if (type) {

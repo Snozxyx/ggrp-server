@@ -10,7 +10,7 @@ import {colshapeHandle} from "../../checkpoints";
 
 let questItems: { obj: ObjectMp, colshape: colshapeHandle }[] = [];
 
-CustomEvent.registerServer(FIND_OBJECT_QUEST_STEP_INIT_EVENT, (
+CustomEvent.registerServer(FIND_OBJECT_QUEST_STEP_INIT_EVENT, ( // 🈶 "Pick up the item"
     objectModel: string,
     positions: Vector3WithHeading[]
 ) => {
@@ -27,7 +27,7 @@ CustomEvent.registerServer(FIND_OBJECT_QUEST_STEP_INIT_EVENT, (
 
         const colshape = new colshapeHandle(
             new mp.Vector3(position[0].x, position[0].y, position[0].z),
-            LangString("findObjectQuestStep.22cdbe65160a3ac4ca2ed8dfdc82170b"),
+            LangString("findObjectQuestStep.22cdbe65160a3ac4ca2ed8dfdc82170b"), // 🈶 "Pick up the item"
             (player) => {
                 CustomEvent.triggerServer(FIND_OBJECT_QUEST_STEP_COLLECT_EVENT);
                 colshape.destroy();

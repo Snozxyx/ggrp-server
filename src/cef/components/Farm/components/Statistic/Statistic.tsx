@@ -96,7 +96,7 @@ export class Statistic extends Component<{}, {
 
             <div className="exit" onClick={() => this.close()}>
                 <div className="exit__icon"><img src={svg["closeIcon"]} alt="#"/></div>
-                <div className="exit__title">{LangString("components.Farm.components.Statistic.Statistic.d43197762ba9a9d1f19f2ea5b4f0ad1b")}</div>
+                <div className="exit__title">{LangString("components.Farm.components.Statistic.Statistic.d43197762ba9a9d1f19f2ea5b4f0ad1b")}</div> // 🈶 "Close"
             </div>
 
             <img src={png["logo"]} className="farm-entrance__logo" alt=""/>
@@ -110,46 +110,46 @@ export class Statistic extends Component<{}, {
                 <img src={svg["statTitle"]} className="farm-statistic-body__statTitle" alt=""/>
 
                 <div className="farm-statistic-body-owner">
-                    <span>{LangString("components.Farm.components.Statistic.Statistic.ba6b497a12dd2f5b765991473bdbb42f")} <div> { this.state.ownerEXP } exp </div></span>
+                    <span>{LangString("components.Farm.components.Statistic.Statistic.ba6b497a12dd2f5b765991473bdbb42f")} <div> { this.state.ownerEXP } exp </div></span> // 🈶 "Chief Farmer"
                     <p>{ this.state.owner }</p>
                 </div>
 
                 <div className="farm-statistic-body-information">
                     <div>
-                        <span>{LangString("components.Farm.components.Statistic.Statistic.452533ea4d22b39c2ceff3b4789497a6")}</span>
+                        <span>{LangString("components.Farm.components.Statistic.Statistic.452533ea4d22b39c2ceff3b4789497a6")}</span> // 🈶 "Place of work"
                         <p>{ this.state.workPlace }</p>
                     </div>
                     <hr/>
                     <img src={svg["coin"]} alt=""/>
                     <div>
-                        <span>{LangString("components.Farm.components.Statistic.Statistic.d3b0d5d8b72167d13f2266ab36e47057")}</span>
+                        <span>{LangString("components.Farm.components.Statistic.Statistic.d3b0d5d8b72167d13f2266ab36e47057")}</span> // 🈶 "Retrieved from"
                         <p>{ systemUtil.numberFormat(this.state.money) } $</p>
                     </div>
                     <img src={svg["timer"]} alt=""/>
                     <div>
-                        <span>{LangString("components.Farm.components.Statistic.Statistic.f1ffa0e3cfe640852d8e2340e7adea1d")}</span>
-                        <p>{this.state.rentTime[0]} {LangString("components.Farm.components.Statistic.Statistic.6dad74631824ab7a9ac83846564b2fae")} {this.state.rentTime[1]} {LangString("components.Farm.components.Statistic.Statistic.b17ec493f55e47280b4760d9e50ad22f")}</p>
+                        <span>{LangString("components.Farm.components.Statistic.Statistic.f1ffa0e3cfe640852d8e2340e7adea1d")}</span> // 🈶 "Time until the end of the lease"
+                        <p>{this.state.rentTime[0]} {LangString("components.Farm.components.Statistic.Statistic.6dad74631824ab7a9ac83846564b2fae")} {this.state.rentTime[1]} {LangString("components.Farm.components.Statistic.Statistic.b17ec493f55e47280b4760d9e50ad22f")}</p> // 🈶 "Hour"
                     </div>
                 </div>
 
-                <div className="farm-statistic-body__button" onClick={() => this.leave()}>{LangString("components.Farm.components.Statistic.Statistic.dc265a303af6276727e1aba7d3c928ba")}</div>
+                <div className="farm-statistic-body__button" onClick={() => this.leave()}>{LangString("components.Farm.components.Statistic.Statistic.dc265a303af6276727e1aba7d3c928ba")}</div> // 🈶 "RESIGN"
 
                 <img src={png["dotted"]} className="farm-statistic-body__dotted" alt=""/>
 
-                <div className="farm-statistic-body__title">{LangString("components.Farm.components.Statistic.Statistic.e2683f7f5057349cd651c4533a71e798")}</div>
+                <div className="farm-statistic-body__title">{LangString("components.Farm.components.Statistic.Statistic.e2683f7f5057349cd651c4533a71e798")}</div> // 🈶 "YOUR LEVEL"
 
                 <div className="farm-statistic-body-level">
 
                     <div className="farm-statistic-body-level__lvl">
                         <span>{ this.zeroNumber(this.state.farmLevel.currentLevel) }</span>
-                        {LangString("components.Farm.components.Statistic.Statistic.6d7dff6d36bf7690df2ea497de600242")}
+                        {LangString("components.Farm.components.Statistic.Statistic.6d7dff6d36bf7690df2ea497de600242")} // 🈶 "lvl"
                     </div>
 
                     <div className="farm-statistic-body-level-rate">
                         <img src={svg["stat"]} alt=""/>
                         <span>
-                            {this.state.farmLevel.rating} {LangString("components.Farm.components.Statistic.Statistic.eb97b7bf868924abbf4389738cc7dbf1")}
-                            <p>{LangString("components.Farm.components.Statistic.Statistic.11d2805f05a4c7897738a0f74bf2afe7")}</p>
+                            {this.state.farmLevel.rating} {LangString("components.Farm.components.Statistic.Statistic.eb97b7bf868924abbf4389738cc7dbf1")} // 🈶 "Place"
+                            <p>{LangString("components.Farm.components.Statistic.Statistic.11d2805f05a4c7897738a0f74bf2afe7")}</p> // 🈶 "Total score"
                         </span>
                     </div>
 
@@ -163,10 +163,10 @@ export class Statistic extends Component<{}, {
 
                     <div className="farm-statistic-body-level-description0">
                         <div className="farm-statistic-body-level-description0__lvl">
-                            <span>{ this.state.farmLevel.currentLevel } {LangString("components.Farm.components.Statistic.Statistic.89844d9302cc99ebf3d2e0704ee9489b")}</span>
+                            <span>{ this.state.farmLevel.currentLevel } {LangString("components.Farm.components.Statistic.Statistic.89844d9302cc99ebf3d2e0704ee9489b")}</span> // 🈶 "lvl"
                         </div>
-                        <div className="farm-statistic-body-level-description0__mission">{LangString("components.Farm.components.Statistic.Statistic.90d299bfdcbdd714b4b402c1d2bc85fc")} { 20 - (this.state.farmLevel.currentLevel * 2) } {LangString("components.Farm.components.Statistic.Statistic.76a5c234ac8e1367a52640f9a2cd218c")}</div>
-                        <div className="farm-statistic-body-level-description0__mission">{LangString("components.Farm.components.Statistic.Statistic.ad44e3bbc7f259a5f268a589ad9798ec")} { getLandingTime(this.state.farmLevel.currentLevel) } {LangString("components.Farm.components.Statistic.Statistic.e086a7fa99e8c6729c0447db144aaa81")}</div>
+                        <div className="farm-statistic-body-level-description0__mission">{LangString("components.Farm.components.Statistic.Statistic.90d299bfdcbdd714b4b402c1d2bc85fc")} { 20 - (this.state.farmLevel.currentLevel * 2) } {LangString("components.Farm.components.Statistic.Statistic.76a5c234ac8e1367a52640f9a2cd218c")}</div> // 🈶 "Harvest in"
+                        <div className="farm-statistic-body-level-description0__mission">{LangString("components.Farm.components.Statistic.Statistic.ad44e3bbc7f259a5f268a589ad9798ec")} { getLandingTime(this.state.farmLevel.currentLevel) } {LangString("components.Farm.components.Statistic.Statistic.e086a7fa99e8c6729c0447db144aaa81")}</div> // 🈶 "Planting time"
                     </div>
 
 
@@ -176,10 +176,10 @@ export class Statistic extends Component<{}, {
 
                     <div className="farm-statistic-body-level-description1">
                         <div className="farm-statistic-body-level-description0__lvl">
-                            <span>{ this.state.farmLevel.currentLevel == 5 ? 5 : this.state.farmLevel.currentLevel + 1 } {LangString("components.Farm.components.Statistic.Statistic.af6f3f3b5defddfc15aee04385f839aa")}</span>
+                            <span>{ this.state.farmLevel.currentLevel == 5 ? 5 : this.state.farmLevel.currentLevel + 1 } {LangString("components.Farm.components.Statistic.Statistic.af6f3f3b5defddfc15aee04385f839aa")}</span> // 🈶 "lvl"
                         </div>
-                        <div className="farm-statistic-body-level-description0__mission">{LangString("components.Farm.components.Statistic.Statistic.3a2cf1f3ca839bf32d1619b5acd01deb")} { 20 - ((this.state.farmLevel.currentLevel + 1) * 2) } {LangString("components.Farm.components.Statistic.Statistic.753467de070927077e2a12c9b55a1e98")}</div>
-                        <div className="farm-statistic-body-level-description0__mission">{LangString("components.Farm.components.Statistic.Statistic.4d8362ba61f33f1b34d3c28d621e2438")} { getLandingTime(this.state.farmLevel.currentLevel == 5 ? 5 : this.state.farmLevel.currentLevel + 1) } {LangString("components.Farm.components.Statistic.Statistic.179c035ddc35d536ff142d8c3f9e7626")}</div>
+                        <div className="farm-statistic-body-level-description0__mission">{LangString("components.Farm.components.Statistic.Statistic.3a2cf1f3ca839bf32d1619b5acd01deb")} { 20 - ((this.state.farmLevel.currentLevel + 1) * 2) } {LangString("components.Farm.components.Statistic.Statistic.753467de070927077e2a12c9b55a1e98")}</div> // 🈶 "Harvest in"
+                        <div className="farm-statistic-body-level-description0__mission">{LangString("components.Farm.components.Statistic.Statistic.4d8362ba61f33f1b34d3c28d621e2438")} { getLandingTime(this.state.farmLevel.currentLevel == 5 ? 5 : this.state.farmLevel.currentLevel + 1) } {LangString("components.Farm.components.Statistic.Statistic.179c035ddc35d536ff142d8c3f9e7626")}</div> // 🈶 "Planting time"
                     </div>
 
 

@@ -62,13 +62,13 @@ export class Greenhouse extends BaseActivity {
     private startNextStage(): void {
         switch (this.currentStage.type) {
             case GreenhouseStage.Landing:
-                this.startStage(GreenhouseStage.Water, langStringDefault("greenhouse.f436d474b489b063dc8a7b6eb5c8db78"))
+                this.startStage(GreenhouseStage.Water, langStringDefault("greenhouse.f436d474b489b063dc8a7b6eb5c8db78")) // 🈶 "Now water the seedlings"
                 break;
             case GreenhouseStage.Water:
-                this.startStage(GreenhouseStage.Collection, langStringDefault("greenhouse.644ab4a5e8c20d5b088526326eb63960"))
+                this.startStage(GreenhouseStage.Collection, langStringDefault("greenhouse.644ab4a5e8c20d5b088526326eb63960")) // 🈶 "Collect the plants"
                 break;
             case GreenhouseStage.Collection:
-                this.startStage(GreenhouseStage.Landing, langStringDefault("greenhouse.7fdac48f691d1b8e518c82f0a4d5e511"))
+                this.startStage(GreenhouseStage.Landing, langStringDefault("greenhouse.7fdac48f691d1b8e518c82f0a4d5e511")) // 🈶 "The greenhouse is ready for planting"
                 break;
         }
         this.points.forEach(p => p.processed = false)

@@ -27,12 +27,12 @@ const YourTurn = (props: {hide: () => void, showSell: () => void, type: "buyFirm
     }, [])
 
     return <div className="monopoly-yourTurn">
-        <div className="monopoly-yourTurn__title">{LangString("components.Monopoly.components.YourTurn.YourTurn.e988e37975f77634272dd89040afa4ed")}</div>
+        <div className="monopoly-yourTurn__title">{LangString("components.Monopoly.components.YourTurn.YourTurn.e988e37975f77634272dd89040afa4ed")}</div> // 🈶 "Not enough funds!"
         {props.type == "buyFirm" &&
-            <div className="monopoly-yourTurn__button monopoly-yourTurn__button-orange" onClick={onSkip}>{LangString("components.Monopoly.components.YourTurn.YourTurn.1ed720ea212feadc2422d36a81807b03")}</div>}
+            <div className="monopoly-yourTurn__button monopoly-yourTurn__button-orange" onClick={onSkip}>{LangString("components.Monopoly.components.YourTurn.YourTurn.1ed720ea212feadc2422d36a81807b03")}</div>} // 🈶 "Skip"
         {props.type == "payTax" &&
-            <div className="monopoly-yourTurn__button monopoly-yourTurn__button-orange" onClick={onLose}>{LangString("components.Monopoly.components.YourTurn.YourTurn.2feac06894b156924a9f431ed8e04fb3")}</div>}
-        <div className="monopoly-yourTurn__button" onClick={onSell}>{LangString("components.Monopoly.components.YourTurn.YourTurn.d69e0f469944132f7a92324d97fac859")}</div>
+            <div className="monopoly-yourTurn__button monopoly-yourTurn__button-orange" onClick={onLose}>{LangString("components.Monopoly.components.YourTurn.YourTurn.2feac06894b156924a9f431ed8e04fb3")}</div>} // 🈶 "Give up"
+        <div className="monopoly-yourTurn__button" onClick={onSell}>{LangString("components.Monopoly.components.YourTurn.YourTurn.d69e0f469944132f7a92324d97fac859")}</div> // 🈶 "Sell business"
     </div>
 }
 

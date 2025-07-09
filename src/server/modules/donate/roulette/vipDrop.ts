@@ -10,7 +10,7 @@ export class VipDrop extends DropBase {
 
     protected onDropActivated(player: PlayerMp): boolean {
         if (player.user.vip && player.user.vip !== this.data.vipType && system.timestamp < player.user.vip_end) {
-            player.notify(player.user.LangString("vipDrop.8927d731088035db96c10e04d51c07cf"), "error")
+            player.notify(player.user.LangString("vipDrop.8927d731088035db96c10e04d51c07cf"), "error") // 🈶 "You already have a different VIP level"
             return false;
         }
         player.user.giveVip(this.data.vipType, this.data.days);

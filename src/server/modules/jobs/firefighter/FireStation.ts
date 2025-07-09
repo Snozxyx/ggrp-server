@@ -39,14 +39,14 @@ export class FireStation {
             parameters.EmployerNpc.Dimension
         );
 
-        mp.blips.new(STATION_BLIP, parameters.EmployerNpc.Position, {
+        mp.blips.new(STATION_BLIP, parameters.EmployerNpc.Position, { // 🈶 "Fire station"
             color: STATION_BLIP_COLOR,
             shortRange: true,
-            name: langStringDefault("FireStation.5cf01470164dbc6caced6caa9da88132")
+            name: langStringDefault("FireStation.5cf01470164dbc6caced6caa9da88132") // 🈶 "Fire station"
         });
 
-        parameters.WaterSpotPositions.forEach(waterSpotPosition => {
-            new ScaleformTextMp(waterSpotPosition, langStringDefault("FireStation.0e67106897f4eb82534a454d10d541ff"), {
+        parameters.WaterSpotPositions.forEach(waterSpotPosition => { // 🈶 "Issuance of fire extinguishing mixtures"
+            new ScaleformTextMp(waterSpotPosition, langStringDefault("FireStation.0e67106897f4eb82534a454d10d541ff"), { // 🈶 "Issuance of fire extinguishing mixtures"
                 range: 20
             });
         });
@@ -77,7 +77,7 @@ export class FireStation {
         }
 
         if (!player.user.bank_have) {
-            player.notify(player.user.LangString("FireStation.8826983c35bea2c8fd0581dbfabeb9f6"), "error");
+            player.notify(player.user.LangString("FireStation.8826983c35bea2c8fd0581dbfabeb9f6"), "error"); // 🈶 "You must have a bank account to work"
             return;
         }
 
@@ -96,12 +96,12 @@ export class FireStation {
         vehicle.setColorRGB(FIRETRUCK_COLOR.r, FIRETRUCK_COLOR.g, FIRETRUCK_COLOR.b, 0, 0, 0);
 
         const squad = new FireSquad(players, vehicle);
-        squad.notify(squad.user.LangString("FireStation.ffef4482848b1119cbd3d0a73ce3471f"));
+        squad.notify(squad.user.LangString("FireStation.ffef4482848b1119cbd3d0a73ce3471f")); // 🈶 "Welcome to the service. Fill the service vehicle with fire extinguishing mixture and then wait for the call"
     }
 }
 
 function openLeaveSquadMenu(player: PlayerMp) {
-    menu.accept(player, player.user.LangString("FireStation.47c5725da67a895da0daa3095ea22cd1"))
+    menu.accept(player, player.user.LangString("FireStation.47c5725da67a895da0daa3095ea22cd1")) // 🈶 "Do you want to leave the current squad?"
         .then(result => {
             if (!mp.players.exists(player) || !player.user || !player.user.fireSquad) {
                 return;
@@ -114,7 +114,7 @@ function openLeaveSquadMenu(player: PlayerMp) {
             const squad = getFireSquad(player.user.fireSquad);
             squad.kickPlayer(player);
 
-            player.notify(player.user.LangString("FireStation.5c666dae11b92cd1e61fb9d44f3e871d"));
+            player.notify(player.user.LangString("FireStation.5c666dae11b92cd1e61fb9d44f3e871d")); // 🈶 "You have left the fire service"
         });
 }
 

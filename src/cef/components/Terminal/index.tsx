@@ -27,9 +27,9 @@ export class TerminalBlock extends Component<{}, {
 
         this.input = createRef()
         this.div = createRef()
-        this.commands.set("help", () => {
+        this.commands.set("help", () => { // 🈶 "List of installed utilities"
             this.block = true;
-            this.insertLine("output", LangString("components.Terminal.index.1ed44278fd7807e28ffef5e09ef218a3"));
+            this.insertLine("output", LangString("components.Terminal.index.1ed44278fd7807e28ffef5e09ef218a3")); // 🈶 "List of installed utilities"
             const commands = [...this.commands].map(q => q[0])
             for (let command in commands) {
                 this.insertLine("output", commands[command]);
@@ -39,25 +39,25 @@ export class TerminalBlock extends Component<{}, {
         this.commands.set("time", () => {
             this.insertLine("output", systemUtil.fullDateTime);
         })
-        this.commands.set("search", (item) => {
-            if (!item) return this.insertLine("output", LangString("components.Terminal.index.58d77b28c8c61f9c95b218e1d4960c63"));
+        this.commands.set("search", (item) => { // 🈶 "You must specify the device type as the second argument"
+            if (!item) return this.insertLine("output", LangString("components.Terminal.index.58d77b28c8c61f9c95b218e1d4960c63")); // 🈶 "You must specify the device type as the second argument"
             if (item === "terminal"){
                 this.block = true;
-                this.insertLine("output", LangString("components.Terminal.index.4d9123b5f9f3da8be5a5516eac66f6ad"));
-                setTimeout(() => {
-                    CustomEvent.callClient("terminal:search").then(id => {
+                this.insertLine("output", LangString("components.Terminal.index.4d9123b5f9f3da8be5a5516eac66f6ad")); // 🈶 "Find the nearest terminal"
+                setTimeout(() => { // 🈶 "Error. Terminal not recognized"
+                    CustomEvent.callClient("terminal:search").then(id => { // 🈶 "Error. Terminal not recognized"
                         this.block = false;
-                        if (!id) return this.insertLine("output", LangString("components.Terminal.index.25dad7df58c56671411c7c874ea14a6f"));
+                        if (!id) return this.insertLine("output", LangString("components.Terminal.index.25dad7df58c56671411c7c874ea14a6f")); // 🈶 "Error. Terminal not recognized"
                         else return this.insertLine("output", LangString("components.Terminal.index.be670c21e9c82c7d14fa49808c840452", id));
                     })
                 }, systemUtil.getRandomInt(1000, 2000))
                 return;
             }
 
-            this.insertLine("output", LangString("components.Terminal.index.7d41f4e98a0a244e54f0031858a7b9ac"));
+            this.insertLine("output", LangString("components.Terminal.index.7d41f4e98a0a244e54f0031858a7b9ac")); // 🈶 "The search argument is not specified correctly"
         })
-        this.commands.set("bruteforce", async (item, handle) => {
-            if (!item) return this.insertLine("output", LangString("components.Terminal.index.975362744bc3f45aa03749bb257f0899"));
+        this.commands.set("bruteforce", async (item, handle) => { // 🈶 "You must specify the device type as the second argument"
+            if (!item) return this.insertLine("output", LangString("components.Terminal.index.975362744bc3f45aa03749bb257f0899")); // 🈶 "You must specify the device type as the second argument"
             if (!handle) return this.insertLine("output", "t");
             if (item === "terminal"){
                 this.block = true;
@@ -93,7 +93,7 @@ export class TerminalBlock extends Component<{}, {
                 return;
             }
 
-            this.insertLine("output", LangString("components.Terminal.index.a0cd9ef1596563f8a55ed6c91682d97f"));
+            this.insertLine("output", LangString("components.Terminal.index.a0cd9ef1596563f8a55ed6c91682d97f")); // 🈶 "The search argument is not specified correctly"
         })
         if(CEF.test) this.load();
 
@@ -109,11 +109,11 @@ export class TerminalBlock extends Component<{}, {
     }
 
     load() {
-        setTimeout(async () => {
+        setTimeout(async () => { // 🈶 "System start"
             this.clear();
             this.block = true;
             await systemUtil.sleep(1000);
-            this.insertLine("output", LangString("components.Terminal.index.24eaca29a7e51c4c4080e1b7198d39c3"))
+            this.insertLine("output", LangString("components.Terminal.index.24eaca29a7e51c4c4080e1b7198d39c3")) // 🈶 "System start"
             await systemUtil.sleep(1000);
             if(!CEF.test){
                 for (let id = 0; id <= 100; id++) {
@@ -122,7 +122,7 @@ export class TerminalBlock extends Component<{}, {
                     this.insertLine("output", LangString("components.Terminal.index.0d20af1f38a9ba52b7664e11a826ad7c", id))
                 }
             }
-            this.insertLine("output", LangString("components.Terminal.index.f078318f1246f82e76e37501e0c3cf68"))
+            this.insertLine("output", LangString("components.Terminal.index.f078318f1246f82e76e37501e0c3cf68")) // 🈶 "The Cherry Terminal Mini has been successfully started. The operating system is loaded and ready to use"
             this.block = false;
         }, 1)
     }
@@ -165,7 +165,7 @@ export class TerminalBlock extends Component<{}, {
         if (!this.state.display) return <></>;
         return <>
             <div className="terminal-block">
-                <span className='logo'>{LangString("components.Terminal.index.be6a4a2920dbae6e9625517b867f278a")}</span>
+                <span className='logo'>{LangString("components.Terminal.index.be6a4a2920dbae6e9625517b867f278a")}</span> // 🈶 "Cherry Terminal"
                 <span className='exit' onClick={e => {
                     e.preventDefault();
                     CEF.gui.disableCusrsor();

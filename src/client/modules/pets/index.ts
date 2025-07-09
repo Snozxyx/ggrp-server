@@ -7,32 +7,32 @@ import { currentMenu, MenuClass } from "../menu"
 import { system } from "../system"
 import { inputOnFocus, terminalOpened } from "../gui"
 
-CustomEvent.register("petControl", () => {
+CustomEvent.register("petControl", () => { // 🈶 "First, create a dog (use the item in your inventory)"
     if (!user.login) return
     if (currentMenu) return
     if (terminalOpened) return
     if (inputOnFocus) return
     
     if (!pets.find(pet => pet.data.controllerId === mp.players.local.remoteId))
-        return user.notify(LangString("index.153c99ef93c31d1a98d92fd7ca29a487"), "info")
+        return user.notify(LangString("index.153c99ef93c31d1a98d92fd7ca29a487"), "info") // 🈶 "First, create a dog (use the item in your inventory)"
     
-    let m = new MenuClass(LangString("index.10cef200119372186ce9d2d053c6664e"), LangString("index.20223e9bf5b3bc9cd2655cdcb643a115"))
-    m.newItem({
-        name: LangString("index.5089a8028ae515e8372f1e611c9df887"),
+    let m = new MenuClass(LangString("index.10cef200119372186ce9d2d053c6664e"), LangString("index.20223e9bf5b3bc9cd2655cdcb643a115")) // 🈶 "Pet control"
+    m.newItem({ // 🈶 "Sit"
+        name: LangString("index.5089a8028ae515e8372f1e611c9df887"), // 🈶 "Sit"
         onpress: () => {
             const pet = pets.find(pet => pet.data.controllerId === mp.players.local.remoteId)
             pet?.changeCurrentState(PetState.Sit)
         }
     })
-    m.newItem({
-        name: LangString("index.78e025c88de52fea36625de3da914953"),
+    m.newItem({ // 🈶 "Freeze"
+        name: LangString("index.78e025c88de52fea36625de3da914953"), // 🈶 "Freeze"
         onpress: () => {
             const pet = pets.find(pet => pet.data.controllerId === mp.players.local.remoteId)
             pet?.changeCurrentState(PetState.Stand)
         }
     })
-    m.newItem({
-        name: LangString("index.eb9630fef2b015a5cd7ce5ee9e7b52bd"),
+    m.newItem({ // 🈶 "Follow me"
+        name: LangString("index.eb9630fef2b015a5cd7ce5ee9e7b52bd"), // 🈶 "Follow me"
         onpress: () => {
             const pet = pets.find(pet => pet.data.controllerId === mp.players.local.remoteId)
             pet?.changeCurrentState(PetState.Follow)
@@ -67,8 +67,8 @@ CustomEvent.register("petControl", () => {
     //     }
     // })
     //
-    m.newItem({
-        name: LangString("index.67c1b6f8f25fcb148520778ab3302faa"),
+    m.newItem({ // 🈶 "Take it out"
+        name: LangString("index.67c1b6f8f25fcb148520778ab3302faa"), // 🈶 "Take it out"
         onpress: () => {
             const pet = pets.find(pet => pet.data.controllerId === mp.players.local.remoteId)
             
@@ -200,7 +200,7 @@ mp.events.add("playerLeaveVehicle", (vehicle) => {
 })
 
 let lastDim = 0
-setInterval(() => {
+setInterval(() => { // 🈶 "Your pet is lost"
     if (!user.login) 
         return
     
@@ -217,7 +217,7 @@ setInterval(() => {
         pet?.destroy()
         pets.splice(pets.indexOf(pet), 1)
         
-        user.notify(LangString("index.be0abb65bb44ae0ae40f2182a98aeea9"), "error", "CHAR_CHOP")
+        user.notify(LangString("index.be0abb65bb44ae0ae40f2182a98aeea9"), "error", "CHAR_CHOP") // 🈶 "Your pet is lost"
     }
     lastDim = mp.players.local.dimension
 }, 1000)

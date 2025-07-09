@@ -26,12 +26,12 @@ export class Siren {
             this.config.dimension
         );
 
-        this.remote = colshapes.new(
+        this.remote = colshapes.new( // 🈶 "Alarm siren control panel"
             this.config.remote,
-            player => player?.user?.LangString("Siren.9147857181d723a72748606aa207c13d") ?? langStringDefault("Siren.9147857181d723a72748606aa207c13d"),
+            player => player?.user?.LangString("Siren.9147857181d723a72748606aa207c13d") ?? langStringDefault("Siren.9147857181d723a72748606aa207c13d"), // 🈶 "Alarm siren control panel"
             (player: PlayerMp) => {
                 if (!player.user || !this.config.fractionIds.includes(player.user.fraction))
-                    return player.notify(player.user.LangString("Siren.20bf217315d04575b4dcfc8a7169a92e"));
+                    return player.notify(player.user.LangString("Siren.20bf217315d04575b4dcfc8a7169a92e")); // 🈶 "No access"
                 this.openSirenMenu(player)
             }
         )
@@ -100,12 +100,12 @@ export class Siren {
     }
 
     private openSirenMenu = (player: PlayerMp) => {
-        const _menu = new MenuClass(player, player.user.LangString("Siren.0a73b11a1bcebced6ee0482f33cbce9d"), this.config.name);
+        const _menu = new MenuClass(player, player.user.LangString("Siren.0a73b11a1bcebced6ee0482f33cbce9d"), this.config.name); // 🈶 "Alarm menu"
 
 
-        _menu.newItem({
-            name: this.active ? langStringDefault("Siren.e4b73d5e820d54e271e0588eab4421ab") : langStringDefault("Siren.0fc7e31b22649941a2745db7c3e84f15"),
-            desc: langStringDefault("Siren.c367524a6d1d024ecfbc1ea4480738eb"),
+        _menu.newItem({ // 🈶 "~g~Turn off"
+            name: this.active ? langStringDefault("Siren.e4b73d5e820d54e271e0588eab4421ab") : langStringDefault("Siren.0fc7e31b22649941a2745db7c3e84f15"), // 🈶 "~g~Turn off"
+            desc: langStringDefault("Siren.c367524a6d1d024ecfbc1ea4480738eb"), // 🈶 "Turning the alarm siren on and off"
             onpress: () => {
                 if (!this.active && system.timestamp - this.lastStart < this.config.turnOnFrequency * 60)
                     return player.notify(player.user.LangString("Siren.d659e2a3bc3093a36109873eccc6b042", this.config.turnOnFrequency), "error");
@@ -127,17 +127,17 @@ export class Siren {
                     })
                 }
 
-                player.notify(player.user.LangString("Siren.a9c71e40f16a65a95bd3fc2ebf7db049", this.active ? player.user.LangString("Siren.efa79a52abf2772a7c1f8c3120c45e9f") : player.user.LangString("Siren.2e74c818940fcc18372f0c351c05a0d1")));
+                player.notify(player.user.LangString("Siren.a9c71e40f16a65a95bd3fc2ebf7db049", this.active ? player.user.LangString("Siren.efa79a52abf2772a7c1f8c3120c45e9f") : player.user.LangString("Siren.2e74c818940fcc18372f0c351c05a0d1"))); // 🈶 "off"
                 this.active ? this.disable() : this.enable();
                 _menu.close();
             }
         })
 
-        _menu.newItem({
-            name: langStringDefault("Siren.261b9a178055252ccb17a5747855e826"),
-            desc: langStringDefault("Siren.c3f586e8ef83cb8244b10771d40f8f11"),
+        _menu.newItem({ // 🈶 "Inclusion history"
+            name: langStringDefault("Siren.261b9a178055252ccb17a5747855e826"), // 🈶 "Inclusion history"
+            desc: langStringDefault("Siren.c3f586e8ef83cb8244b10771d40f8f11"), // 🈶 "This shows the history of recent siren activations"
             onpress: () => {
-                const submenu = new MenuClass(player, player.user.LangString("Siren.fb25bb98a2868f11c14f7bdb2774cf26"), this.config.name);
+                const submenu = new MenuClass(player, player.user.LangString("Siren.fb25bb98a2868f11c14f7bdb2774cf26"), this.config.name); // 🈶 "Inclusion history"
 
                 this.history.forEach(el => {
                     submenu.newItem({

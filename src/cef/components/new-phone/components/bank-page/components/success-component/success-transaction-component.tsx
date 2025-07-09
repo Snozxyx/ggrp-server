@@ -41,7 +41,7 @@ export class SuccessTransactionComponent extends Component<
           alt=""
         />
         <div className="np-success-transaction-info">
-          <div className="np-success-transaction-title">{LangString("components.new-phone.components.bank-page.components.success-component.success-transaction-component.301af1f5868fe0f92afa39f4f9cbae4c")}</div>
+          <div className="np-success-transaction-title">{LangString("components.new-phone.components.bank-page.components.success-component.success-transaction-component.301af1f5868fe0f92afa39f4f9cbae4c")}</div> // 🈶 "The translation is complete!"
           <div className="np-success-transaction-amount">
             $ {this.format(this.props.transactionAmount, 3)}
           </div>
@@ -50,7 +50,7 @@ export class SuccessTransactionComponent extends Component<
           className="np-new-transaction-confirm"
           onClick={() => this.props.onPageChange(BankPages.MAIN)}
         >
-          {LangString("components.new-phone.components.bank-page.components.success-component.success-transaction-component.40a1c5492aa9c4237aeb2899b7035499")}
+          {LangString("components.new-phone.components.bank-page.components.success-component.success-transaction-component.40a1c5492aa9c4237aeb2899b7035499")} // 🈶 "Coming soon"
         </button>
       </div>
     );

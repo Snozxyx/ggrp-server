@@ -141,13 +141,13 @@ export class AttachSystem {
             mp.game.invoke(system.natives.SET_ENTITY_NO_COLLISION_ENTITY, player.handle, object, false)
 
             if(typeof data !== "string"){
-                data.map(async q => {
+                data.map(async q => { // 🈶 "model incorrect"
                     if(typeof q === "string") return;
                     if (q <= 32) {// Здесь костыль сработает потому что во всех иных случаях q будет равно хешу, т.е числу явно больше 32
                         mp.game.invoke(system.natives.SET_WEAPON_OBJECT_TINT_INDEX, object, q)
                     } else {
                         const model = mp.game.weapon.getWeaponComponentTypeModel(q)
-                        if(!model) return mp.console.logError(LangString("attach.d82b4030f55c91f9fc7e3240c4d8fc2b"))
+                        if(!model) return mp.console.logError(LangString("attach.d82b4030f55c91f9fc7e3240c4d8fc2b")) // 🈶 "model incorrect"
                         if(!mp.game.streaming.hasModelLoaded(model)){
                             mp.game.streaming.requestModel(model)
                             while(!mp.game.streaming.hasModelLoaded(model)) await system.sleep(10)

@@ -55,7 +55,7 @@ export class PokerGameLobby {
 
     public async addPlayer(player: PlayerMp): Promise<void> {
         if (player.user.chips < this._game.settings.smallBlind * 2) {
-            return player.notify(player.user.LangString("pokerGameLobby.5d692760d56d4d5c0573cedbd53eccfe"), "warning")
+            return player.notify(player.user.LangString("pokerGameLobby.5d692760d56d4d5c0573cedbd53eccfe"), "warning") // 🈶 "Not enough chips to play the game. You can buy some in the casino"
         }
 
         const response = await menu.input(
@@ -67,10 +67,10 @@ export class PokerGameLobby {
         )
 
         if (isNaN(response) || response < 0 || response > 10 * this._game.settings.smallBlind * 2) {
-            return player.notify(player.user.LangString("pokerGameLobby.0147856e80ad11133a3e8ce5a55d4a15"), "warning")
+            return player.notify(player.user.LangString("pokerGameLobby.0147856e80ad11133a3e8ce5a55d4a15"), "warning") // 🈶 "Input error"
         }
 
-        player.user.removeChips(response, false, player.user.LangString("pokerGameLobby.d67f3c98049f19de55cc41662336cb9c"))
+        player.user.removeChips(response, false, player.user.LangString("pokerGameLobby.d67f3c98049f19de55cc41662336cb9c")) // 🈶 "Play at the poker table"
 
         const pokerPlayer = new PokerPlayer(player, response)
         if (this._game.started) {
@@ -89,7 +89,7 @@ export class PokerGameLobby {
         const removedPokerPlayer = this._players.splice(this._players.findIndex(p => p.player == player), 1)
         if (!removedPokerPlayer?.length) return
 
-        player.user.addChips(removedPokerPlayer[0].balance, false, player.user.LangString("pokerGameLobby.049f5a79bd33c72976820349e2b0f98e"))
+        player.user.addChips(removedPokerPlayer[0].balance, false, player.user.LangString("pokerGameLobby.049f5a79bd33c72976820349e2b0f98e")) // 🈶 "Left the poker table with the winnings."
         await saveEntity(player.user.entity)
 
         this.players.map(p => CustomEvent.triggerCef(p.player, "poker:removePlayer", removedPokerPlayer[0].getDto()))

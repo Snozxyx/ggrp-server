@@ -52,7 +52,7 @@ class Agency {
             );
         });
 
-        colshapes.new(positions, player => player?.user?.LangString("index.162459397bbd39c6bb2fc706b4293c23") ?? langStringDefault("index.162459397bbd39c6bb2fc706b4293c23"), this.interactionHandler, {
+        colshapes.new(positions, player => player?.user?.LangString("index.162459397bbd39c6bb2fc706b4293c23") ?? langStringDefault("index.162459397bbd39c6bb2fc706b4293c23"), this.interactionHandler, { // 🈶 "Real estate agency"
             dimension: 0,
             radius: 1,
             color: [255, 255, 255, 255],
@@ -66,7 +66,7 @@ class Agency {
         const house = houses.get(houseId);
 
         if (player.user.money < cost)
-            return player.notify(player.user.LangString("index.1dce53971c264e2b9796c7a80ec3e4af"), "error");
+            return player.notify(player.user.LangString("index.1dce53971c264e2b9796c7a80ec3e4af"), "error"); // 🈶 "You don`t have enough money"
 
         if (!house) return;
 
@@ -76,7 +76,7 @@ class Agency {
 
         let pos = new mp.Vector3(house.x, house.y, house.z);
 
-        if (house.name.includes(langStringDefault("index.073566d7336f48289208a46ea21444e0"))) {
+        if (house.name.includes(langStringDefault("index.073566d7336f48289208a46ea21444e0"))) { // 🈶 "Apartment block"
             const h = HousesTeleportsList.find(el => el.name === house.name);
 
             if (h !== undefined) {
@@ -84,10 +84,10 @@ class Agency {
             }
         }
 
-        player.user.setWaypointBlips([{
+        player.user.setWaypointBlips([{ // 🈶 "Free house"
             x: pos.x,
             y: pos.y,
-            name: langStringDefault("index.cfa9f6a35eb8129d231295710486f1c3"),
+            name: langStringDefault("index.cfa9f6a35eb8129d231295710486f1c3"), // 🈶 "Free house"
             shortRange: true,
             color: 2,
             type: 492,

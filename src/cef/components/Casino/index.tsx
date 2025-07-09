@@ -54,13 +54,13 @@ export class Casino extends Component<{}, CasinoType> {
         const coins = this.state.buyModal;
         if(!coins) return this.setState({buyModal: 0});
         const cost = CHIP_COST * coins;
-        if(cost > CEF.user.money) return CEF.alert.setAlert("error", LangString("components.Casino.index.fce6200fcebc28d7f1502ac671b2aca0"));
+        if(cost > CEF.user.money) return CEF.alert.setAlert("error", LangString("components.Casino.index.fce6200fcebc28d7f1502ac671b2aca0")); // 🈶 "You do not have sufficient funds to pay"
         this.setState({buyModal: 0})
         CustomEvent.callServer( "casino:chips:buy", coins );
     }
 
     sellCoin = ( coins: number ) => {
-        if(coins > CEF.user.chips) return CEF.alert.setAlert("error", LangString("components.Casino.index.1ca5e04aeb2822b9d1ac322873a3bf31"));
+        if(coins > CEF.user.chips) return CEF.alert.setAlert("error", LangString("components.Casino.index.1ca5e04aeb2822b9d1ac322873a3bf31")); // 🈶 "You do not have enough chips to sell"
         if(coins < CHIP_MIN_SELL) return CEF.alert.setAlert("error", LangString("components.Casino.index.3dd559ae3e78196b41bf637e5fd1ebf5", CHIP_MIN_SELL));
         CustomEvent.callServer( "casino:chips:sell", coins );
     }
@@ -68,45 +68,45 @@ export class Casino extends Component<{}, CasinoType> {
         return <section className="casino-game-changer-section animated fadeIn">
             {this.state.buyModal ? <div className="casino-buy-modal">
                 <i className="modal-close" onClick={e => {this.buyCoin(0)}}><img src={svg["close-dark"]} alt=""/></i>
-                <p className="titlecasbuy font24 strong-in fontw400 mb32">{LangString("components.Casino.index.fc25fb066b7e8a48a3624717ec50f6f2")} <strong>{LangString("components.Casino.index.79c82a4ab44c03e2590883793bf62585")} {system.numberFormat(this.state.buyModal)} {LangString("components.Casino.index.dfe8799d035226423c87798da07b66f8")}</strong></p>
+                <p className="titlecasbuy font24 strong-in fontw400 mb32">{LangString("components.Casino.index.fc25fb066b7e8a48a3624717ec50f6f2")} <strong>{LangString("components.Casino.index.79c82a4ab44c03e2590883793bf62585")} {system.numberFormat(this.state.buyModal)} {LangString("components.Casino.index.dfe8799d035226423c87798da07b66f8")}</strong></p> // 🈶 "Are you sure you"
                 <div className="flex-line center">
-                    <button className="modal-button green mr12" onClick={e => {this.buyCoinAccept()}}>{LangString("components.Casino.index.8bdef8d386836e95489bca4f489c8f99")}<p /></button>
-                    <button className="modal-button grey" onClick={e => {this.buyCoin(0)}}>{LangString("components.Casino.index.4c95d8bd57878e782a1358faaddb6c10")}<p /></button>
+                    <button className="modal-button green mr12" onClick={e => {this.buyCoinAccept()}}>{LangString("components.Casino.index.8bdef8d386836e95489bca4f489c8f99")}<p /></button> // 🈶 "Pay"
+                    <button className="modal-button grey" onClick={e => {this.buyCoin(0)}}>{LangString("components.Casino.index.4c95d8bd57878e782a1358faaddb6c10")}<p /></button> // 🈶 "Cancel"
                 </div>
             </div> : <></>}
 
             <i className="fly-casino-girl-left animated fadeInLeft"><img src={png["girl"]} alt=""/></i>
             <i className="fly-casino-smoke-mid animated fadeInUp"><img src={png["smoke-bottom"]} alt=""/></i>
             <div className="cgc-changer-wrapper animated fadeInDown">
-                <p className="cgc-title mb50"><strong>{LangString("components.Casino.index.c6c637ee39aa81e966efedc83342a161")}</strong> {LangString("components.Casino.index.0677c2a278928f2aaf461b74ba4860be")}</p>
+                <p className="cgc-title mb50"><strong>{LangString("components.Casino.index.c6c637ee39aa81e966efedc83342a161")}</strong> {LangString("components.Casino.index.0677c2a278928f2aaf461b74ba4860be")}</p> // 🈶 "Buy"
                 <div className="flex-line left mb50">
-                    <p className="casino-mini-font mr12 op4">{LangString("components.Casino.index.982b285a2ae914938a56dfec5bc5b21e")}</p>
+                    <p className="casino-mini-font mr12 op4">{LangString("components.Casino.index.982b285a2ae914938a56dfec5bc5b21e")}</p> // 🈶 "Buy"
                     <div className="casino-chips small mr50">
                         <img src={png["chip"]} alt=""/>
-                        <p>{LangString("components.Casino.index.8003dcd6853d253fbae9f0b4801a49be")}{CHIP_COST}</p>
+                        <p>{LangString("components.Casino.index.8003dcd6853d253fbae9f0b4801a49be")}{CHIP_COST}</p> // 🈶 "1 k $"
                     </div>
-                    <p className="casino-mini-font mr12 op4">{LangString("components.Casino.index.0331a7f3339d2a5b47dbf8b1b463d586")}</p>
+                    <p className="casino-mini-font mr12 op4">{LangString("components.Casino.index.0331a7f3339d2a5b47dbf8b1b463d586")}</p> // 🈶 "Sell"
                     <div className="casino-chips small">
                         <img src={png["chip"]} alt=""/>
-                        <p>{LangString("components.Casino.index.cd3701a1c9c072dc6c4fe2970a07a56c")}{CHIP_SELL_COST}</p>
+                        <p>{LangString("components.Casino.index.cd3701a1c9c072dc6c4fe2970a07a56c")}{CHIP_SELL_COST}</p> // 🈶 "1 k $"
                     </div>
                 </div>
                 <div className="cgc-grid-buy">
-                    {CASINO_BUY_CHIPS_INTERFACE.map((item, count) => {
+                    {CASINO_BUY_CHIPS_INTERFACE.map((item, count) => { // 🈶 "Cost"
                         return <button className={item.class || ""}  onClick={ ()=> this.buyCoin( item.count ) }>
                             <div className="casino-chips large">
                                 <img src={png["chip"]} alt=""/>
                                 <p>{systemUtil.numberFormat( item.count )}</p>
                             </div>
                             <div className="cgc-info-box">
-                                <p className="casino-mini-font mb8">{LangString("components.Casino.index.5be7242822417ffbfc816e731bffe47d")}</p>
+                                <p className="casino-mini-font mb8">{LangString("components.Casino.index.5be7242822417ffbfc816e731bffe47d")}</p> // 🈶 "Cost"
                                 <p className="cgc-count-buy">${systemUtil.numberFormat( item.count*CHIP_COST )}</p>
                             </div>
                         </button>
                     })}
                 </div>
-                <p className="cgc-title mb12"><strong>{LangString("components.Casino.index.794ddbb395b28065767c4ee61e1b4fe8")}</strong> {LangString("components.Casino.index.a3b0f78f01d1dda62d262a3158f0e52c")}</p>
-                <p className="casino-mini-font mb32">{LangString("components.Casino.index.9d642ff304338dd61ab19fa645f8d894")}</p>
+                <p className="cgc-title mb12"><strong>{LangString("components.Casino.index.794ddbb395b28065767c4ee61e1b4fe8")}</strong> {LangString("components.Casino.index.a3b0f78f01d1dda62d262a3158f0e52c")}</p> // 🈶 "Sell"
+                <p className="casino-mini-font mb32">{LangString("components.Casino.index.9d642ff304338dd61ab19fa645f8d894")}</p> // 🈶 "Enter Number of Chips or Amount of Money"
                 <div className="flex-line">
                     <div className="casigno-changer-inputs mr12">
                         <input type="number" value={this.state.sellCoins > 0 ? this.state.sellCoins : ""} placeholder="000 000" className="casino-changer-input cgc-money" onChange={ (e:any) => {
@@ -127,12 +127,12 @@ export class Casino extends Component<{}, CasinoType> {
                         </div>
                     </div>
                     <button className="casino-button-main w100" onClick={ ()=> this.sellCoin( this.state.sellCoins ) }>
-                        <p>{LangString("components.Casino.index.25ecdc830328402b1db2f6b8cecd44b9")}</p>
+                        <p>{LangString("components.Casino.index.25ecdc830328402b1db2f6b8cecd44b9")}</p> // 🈶 "Sell Chips"
                     </button>
                 </div>
             </div>
             <div className="casino-balance">
-                <p className="casino-mini-font mb24">{LangString("components.Casino.index.74f0655609ddf643e6465b7b1eb6cedf")}</p>
+                <p className="casino-mini-font mb24">{LangString("components.Casino.index.74f0655609ddf643e6465b7b1eb6cedf")}</p> // 🈶 "Balance"
                 <div className="casino-chips large mb24">
                     <img src={png["chip"]} alt=""/>
                     <p>{systemUtil.numberFormat(CEF.user.chips)}</p>

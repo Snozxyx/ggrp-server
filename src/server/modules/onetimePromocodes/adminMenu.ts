@@ -6,19 +6,19 @@ import {system} from "../system";
 import {writeSpecialLog} from "../specialLogs";
 
 export function openPromocodesAdminMenu(player: PlayerMp) {
-    const _menu = new MenuClass(player, player.user.LangString("adminMenu.c3cba3ff3c2b6df5bf074981e26e5051"));
+    const _menu = new MenuClass(player, player.user.LangString("adminMenu.c3cba3ff3c2b6df5bf074981e26e5051")); // 🈶 "Single-use promo codes"
 
-    _menu.newItem({
-        name: langStringDefault("adminMenu.41ab03207ad7cdc36db8a317d78128b0"),
+    _menu.newItem({ // 🈶 "~o~Create a new one"
+        name: langStringDefault("adminMenu.41ab03207ad7cdc36db8a317d78128b0"), // 🈶 "~o~Create a new one"
         onpress: () => {
             openCreatePromocodeMenu(player);
         }
     });
 
-    promocodes1x.getAll().forEach(promocode => {
-        _menu.newItem({
+    promocodes1x.getAll().forEach(promocode => { // 🈶 "Click to delete"
+        _menu.newItem({ // 🈶 "Click to delete"
             name: (promocode.expiredAt > system.timestamp ? "~g~" : "~r~") + promocode.name,
-            desc: langStringDefault("adminMenu.23d74510331fde9626c38df60065c9a4"),
+            desc: langStringDefault("adminMenu.23d74510331fde9626c38df60065c9a4"), // 🈶 "Click to delete"
             onpress: async () => {
                 const isConfirmed = await menu.accept(player, player.user.LangString("adminMenu.d07141d07b510d60b9da268c9cf1f96c", promocode.name))
                 if (isConfirmed) {
@@ -34,13 +34,13 @@ export function openPromocodesAdminMenu(player: PlayerMp) {
 }
 
 function openCreatePromocodeMenu(player: PlayerMp, name?: string, hours: number = 1, bonuses: BonusData[] = []) {
-    const _menu = new MenuClass(player, player.user.LangString("adminMenu.62e4560120d02c0157a8a4cd6e925063"));
+    const _menu = new MenuClass(player, player.user.LangString("adminMenu.62e4560120d02c0157a8a4cd6e925063")); // 🈶 "Create a promo code"
 
-    _menu.newItem({
-        name: langStringDefault("adminMenu.8f4063cb5da48b08ba31278c7ab83b2c"),
-        more: name ? name : langStringDefault("adminMenu.37f699d6cda0b1394f58de5cc71d91f6"),
+    _menu.newItem({ // 🈶 "Title"
+        name: langStringDefault("adminMenu.8f4063cb5da48b08ba31278c7ab83b2c"), // 🈶 "Title"
+        more: name ? name : langStringDefault("adminMenu.37f699d6cda0b1394f58de5cc71d91f6"), // 🈶 "~r~It is necessary to specify"
         onpress: async () => {
-            const newName = await menu.input(player, player.user.LangString("adminMenu.38121500b01eb391c6ea1df57c3cd82c"), name, 15, "text");
+            const newName = await menu.input(player, player.user.LangString("adminMenu.38121500b01eb391c6ea1df57c3cd82c"), name, 15, "text"); // 🈶 "Promo code name"
             if (newName) {
                 name = newName;
             }
@@ -49,9 +49,9 @@ function openCreatePromocodeMenu(player: PlayerMp, name?: string, hours: number 
         }
     });
 
-    _menu.newItem({
+    _menu.newItem({ // 🈶 "Validity period (h)"
         type: "range",
-        name: langStringDefault("adminMenu.34a22560f4e85acda5cc8368d661468b"),
+        name: langStringDefault("adminMenu.34a22560f4e85acda5cc8368d661468b"), // 🈶 "Validity period (h)"
         rangeselect: [1, 999],
         listSelected: hours,
         onchange: (value) => {
@@ -59,8 +59,8 @@ function openCreatePromocodeMenu(player: PlayerMp, name?: string, hours: number 
         }
     });
 
-    _menu.newItem({
-        name: langStringDefault("adminMenu.c680b515cb68b52afebeb68979b3e74f"),
+    _menu.newItem({ // 🈶 "Bonus list"
+        name: langStringDefault("adminMenu.c680b515cb68b52afebeb68979b3e74f"), // 🈶 "Bonus list"
         onpress: () => {
             openBonusListMenu(player, bonuses, () => {
                 openCreatePromocodeMenu(player, name, hours, bonuses);
@@ -68,8 +68,8 @@ function openCreatePromocodeMenu(player: PlayerMp, name?: string, hours: number 
         }
     });
 
-    _menu.newItem({
-        name: langStringDefault("adminMenu.de21ca40e209d97a5d14fe69ba6b5350"),
+    _menu.newItem({ // 🈶 "~g~Create"
+        name: langStringDefault("adminMenu.de21ca40e209d97a5d14fe69ba6b5350"), // 🈶 "~g~Create"
         onpress: async () => {
             _menu.close();
 
@@ -91,11 +91,11 @@ function openCreatePromocodeMenu(player: PlayerMp, name?: string, hours: number 
 }
 
 function openBonusListMenu(player: PlayerMp, bonuses: BonusData[], onClose: () => void) {
-    const _menu = new MenuClass(player, player.user.LangString("adminMenu.7e09467b044a8ffaed9945fffa8c0ebc"));
+    const _menu = new MenuClass(player, player.user.LangString("adminMenu.7e09467b044a8ffaed9945fffa8c0ebc")); // 🈶 "List of promo code bonuses"
     _menu.onclose = onClose;
 
-    _menu.newItem({
-        name: langStringDefault("adminMenu.8bbd4f28cd2f2f06a80e5fb5bbfd4326"),
+    _menu.newItem({ // 🈶 "~g~Add a new one"
+        name: langStringDefault("adminMenu.8bbd4f28cd2f2f06a80e5fb5bbfd4326"), // 🈶 "~g~Add a new one"
         onpress: () => {
             openCreateBonusMenu(player,
                 (bonus) => {
@@ -108,10 +108,10 @@ function openBonusListMenu(player: PlayerMp, bonuses: BonusData[], onClose: () =
         }
     });
 
-    bonuses.forEach((bonus, index) => {
-        _menu.newItem({
+    bonuses.forEach((bonus, index) => { // 🈶 "Click to delete"
+        _menu.newItem({ // 🈶 "Click to delete"
             name: promocodeBonuses.types.find(element => element.type === bonus.type).name,
-            desc: langStringDefault("adminMenu.563e089311c7caaa2d68883374567cfb"),
+            desc: langStringDefault("adminMenu.563e089311c7caaa2d68883374567cfb"), // 🈶 "Click to delete"
             onpress: () => {
                 bonuses.splice(index, 1);
                 openBonusListMenu(player, bonuses, onClose);
@@ -129,12 +129,12 @@ function openCreateBonusMenu(
     selectedType: number = 0,
     data: any = { }
 ) {
-    const _menu = new MenuClass(player, player.user.LangString("adminMenu.f64270cc488a017167396344754ba5a9"));
+    const _menu = new MenuClass(player, player.user.LangString("adminMenu.f64270cc488a017167396344754ba5a9")); // 🈶 "Adding a bonus to a promo code"
     _menu.onclose = onClose;
 
-    _menu.newItem({
+    _menu.newItem({ // 🈶 "~y~Type"
         type: "list",
-        name: langStringDefault("adminMenu.9576f3128ef7338cb29d3fd657d1213d"),
+        name: langStringDefault("adminMenu.9576f3128ef7338cb29d3fd657d1213d"), // 🈶 "~y~Type"
         list: promocodeBonuses.types.map(element => element.name),
         listSelected: selectedType,
         onchange: (value) => {
@@ -147,8 +147,8 @@ function openCreateBonusMenu(
         openCreateBonusMenu(player, addBonus, onClose, selectedType, data);
     });
 
-    _menu.newItem({
-        name: langStringDefault("adminMenu.d297f8a7b0bcd495b4d97389d18a5c71"),
+    _menu.newItem({ // 🈶 "~g~add"
+        name: langStringDefault("adminMenu.d297f8a7b0bcd495b4d97389d18a5c71"), // 🈶 "~g~add"
         onpress: () => {
             addBonus({ type: promocodeBonuses.types[selectedType].type, data });
             onClose();

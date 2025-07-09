@@ -39,7 +39,7 @@ export class RewardManager {
     public static give(user: User, level: number): void {
         const reward = BATTLE_PASS_SEASON.rewards[level];
 
-        if (!reward) return user.notify(user.LangString("rewardManager.f4401dcee9c3d6a38d2b2c0bb46c44d8"));
+        if (!reward) return user.notify(user.LangString("rewardManager.f4401dcee9c3d6a38d2b2c0bb46c44d8")); // 🈶 "An error occurred during the award"
 
         if (reward.type === RewardType.COINS) {
             this.coins(user, level, reward as CoinsReward);
@@ -60,7 +60,7 @@ export class RewardManager {
         } else if (reward.type === RewardType.ANIMATION) {
             this.animation(user, level, reward as AnimationReward);
         } else {
-            user.notify(user.LangString("rewardManager.a368bf3391f9d199717c3325c8a0ee06"));
+            user.notify(user.LangString("rewardManager.a368bf3391f9d199717c3325c8a0ee06")); // 🈶 "An error occurred during the award"
         }
     }
 
@@ -79,18 +79,18 @@ export class RewardManager {
     }
 
     private static coins(user: User, level: number, reward: CoinsReward): void {
-        user.addDonateMoney(reward.count, user.LangString("rewardManager.15445e8097e455ef3e87aaaaaf559557"));
+        user.addDonateMoney(reward.count, user.LangString("rewardManager.15445e8097e455ef3e87aaaaaf559557")); // 🈶 "coinsFromBattlePass"
         this.dropReceived(user, level);
     }
 
     private static money(user: User, level: number, reward: MoneyReward): void {
-        user.addMoney(reward.count, true, user.LangString("rewardManager.a43be97054e67389f59d19f49629aa0f"));
+        user.addMoney(reward.count, true, user.LangString("rewardManager.a43be97054e67389f59d19f49629aa0f")); // 🈶 "moneyFromBattlePass"
         this.dropReceived(user, level);
     }
 
     private static luckyWheel(user: User, level: number): void {
         if (system.timestamp - user.account.lucky_wheel > 86400)
-            return user.notify(user.LangString("rewardManager.c6e8d501fcf284eb03696e17fa9a9ef7"));
+            return user.notify(user.LangString("rewardManager.c6e8d501fcf284eb03696e17fa9a9ef7")); // 🈶 "You have already spun the wheel"
 
         user.account.lucky_wheel = 0;
         user.account.save();
@@ -102,7 +102,7 @@ export class RewardManager {
             vehConf = Vehicle.getVehicleConfig(reward.vehicleModel);
 
         if (!vehConf) {
-            player.notify(player.user.LangString("rewardManager.9c17487f9fc153e06bb8992c2e157dc6"), "error");
+            player.notify(player.user.LangString("rewardManager.9c17487f9fc153e06bb8992c2e157dc6"), "error"); // 🈶 "This machine cannot be activated. Please contact the administration"
             return;
         }
         if (vehConf.license && !user.haveActiveLicense(vehConf.license)) {
@@ -162,7 +162,7 @@ export class RewardManager {
 
     private static vip(user: User, level: number, reward: VipReward): void {
         if (user.vip && user.vip !== reward.vipType && system.timestamp < user.vip_end) {
-            user.notify(user.LangString("rewardManager.01e84c9ae8dc2066f377a721a3b39958"), "error")
+            user.notify(user.LangString("rewardManager.01e84c9ae8dc2066f377a721a3b39958"), "error") // 🈶 "You already have a different VIP level"
             return;
         }
         user.giveVip(reward.vipType as VipId, reward.vipDays);
@@ -194,7 +194,7 @@ export class RewardManager {
     private static async animation(user: User, level: number, reward: AnimationReward): Promise<void> {
         const anim = PURCHASEABLE_ANIMS.find(a => a.id == reward.animationId)
         if (!anim) {
-            user.notify(user.LangString("rewardManager.190201575e9761dc6f54cc3a63be1553"), "error")
+            user.notify(user.LangString("rewardManager.190201575e9761dc6f54cc3a63be1553"), "error") // 🈶 "Unavailable animation. Contact the administration"
             return
         }
         await user.animation.givePurchaseableAnimation(reward.animationId)

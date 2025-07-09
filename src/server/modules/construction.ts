@@ -20,18 +20,18 @@ import {getVipConfig} from "../../shared/vip";
 import {JOB_TASK_MANAGER_EVENT} from "./battlePass/tasks/jobTaskManager";
 
 
-CustomEvent.registerCef('flat:get', (player, id: number) => {
+CustomEvent.registerCef('flat:get', (player, id: number) => { // 🈶 "  No lobbies discovered"
     const user = player.user;
     if(!user) return;
     const lobby = ConstructionSystem.getByPlayer(player);
-    if(!lobby) return player.notify(player.user.LangString("construction.cb93960feb0b9d8b79be08f8177598a2"), 'error');
-    if(lobby.setsStatus.get(id)) return player.notify(player.user.LangString("construction.8623e030f8638d80e766cbe338ce6cb5"), 'error');
-    if([...lobby.setsTaken].find(q => q[1] === user.id)) return player.notify(player.user.LangString("construction.bc608417e6a79569ffd2d52a9f860748"), 'error');
-    if(lobby.setsTaken.has(id)) return player.notify(player.user.LangString("construction.045138c5d91510037af362eeffad7840"), 'error');
-    if(lobby.ended) return player.notify(player.user.LangString("construction.cf09ba0d6b61db140e5764a71b194e57"), 'error');
+    if(!lobby) return player.notify(player.user.LangString("construction.cb93960feb0b9d8b79be08f8177598a2"), 'error'); // 🈶 "  No lobbies discovered"
+    if(lobby.setsStatus.get(id)) return player.notify(player.user.LangString("construction.8623e030f8638d80e766cbe338ce6cb5"), 'error'); // 🈶 "  This task has already been completed"
+    if([...lobby.setsTaken].find(q => q[1] === user.id)) return player.notify(player.user.LangString("construction.bc608417e6a79569ffd2d52a9f860748"), 'error'); // 🈶 "  You are already on a mission"
+    if(lobby.setsTaken.has(id)) return player.notify(player.user.LangString("construction.045138c5d91510037af362eeffad7840"), 'error'); // 🈶 "  This task is already in progress"
+    if(lobby.ended) return player.notify(player.user.LangString("construction.cf09ba0d6b61db140e5764a71b194e57"), 'error'); // 🈶 "  The work is complete"
     if(system.rebootStarter) {
         lobby.exit()
-        return player.notify(player.user.LangString("construction.35b7192e8e5f6a8f7d00fc88c63f97c5"), 'error');
+        return player.notify(player.user.LangString("construction.35b7192e8e5f6a8f7d00fc88c63f97c5"), 'error'); // 🈶 "  The server will restart soon. Rewards for completed tasks have already been paid out"
     }
     const cfg = lobby.getSetsConfig(id);
     if(cfg.group){
@@ -64,30 +64,30 @@ CustomEvent.registerCef('flat:leave', (player) => {
     if(lobby) lobby.players.splice(lobby.players.indexOf(player.dbid), 1)
     CustomEvent.triggerClient(player, 'construction:leave')
 })
-CustomEvent.registerCef('flat:create', (player, pass: boolean) => {
+CustomEvent.registerCef('flat:create', (player, pass: boolean) => { // 🈶 "  You cannot create a session"
     const user = player.user;
     if(!user) return;
-    if(user.attachedToPlace) return player.notify(player.user.LangString("construction.5d298ea2a23d859402c255b11b08a3c7"), 'error')
-    if(system.rebootStarter) return player.notify(player.user.LangString("construction.3307eb181e1b099c9c9996a7e2db6bee"), 'error');
+    if(user.attachedToPlace) return player.notify(player.user.LangString("construction.5d298ea2a23d859402c255b11b08a3c7"), 'error') // 🈶 "  You cannot create a session"
+    if(system.rebootStarter) return player.notify(player.user.LangString("construction.3307eb181e1b099c9c9996a7e2db6bee"), 'error'); // 🈶 "  The server will restart soon"
     const item = new ConstructionSystem(system.randomArrayElementIndex(CONSTRUCTION_HOUSES), user.id, pass)
     item.players.push(user.id)
     player.flatReady = false;
     menuC(player)
 })
-CustomEvent.registerCef('flat:select', (player, id: number, pass?: string) => {
+CustomEvent.registerCef('flat:select', (player, id: number, pass?: string) => { // 🈶 "  You cannot join the session"
     const user = player.user;
     if(!user) return;
-    if(user.attachedToPlace) return player.notify(player.user.LangString("construction.c3a8e9faaf2d9b0eb3f0d862f8677363"), 'error')
+    if(user.attachedToPlace) return player.notify(player.user.LangString("construction.c3a8e9faaf2d9b0eb3f0d862f8677363"), 'error') // 🈶 "  You cannot join the session"
     const lobby = ConstructionSystem.get(id);
-    if(!lobby) return player.notify(player.user.LangString("construction.67272b353946039734aba6c7e50b4251"));
+    if(!lobby) return player.notify(player.user.LangString("construction.67272b353946039734aba6c7e50b4251")); // 🈶 "  No lobbies discovered"
 
     if(lobby.password){
-        if(!pass) return player.notify(player.user.LangString("construction.0032765e5c34f6a3258b1ac4cd4787a1"));
-        if(pass.toUpperCase() !== lobby.password.toUpperCase()) return player.notify(player.user.LangString("construction.0e72ffe594a39df0aa9a8a7709536389"), 'error');
+        if(!pass) return player.notify(player.user.LangString("construction.0032765e5c34f6a3258b1ac4cd4787a1")); // 🈶 "  You must provide a password"
+        if(pass.toUpperCase() !== lobby.password.toUpperCase()) return player.notify(player.user.LangString("construction.0e72ffe594a39df0aa9a8a7709536389"), 'error'); // 🈶 "  The password is incorrect"
     }
-    if(lobby.players.length >= CONSTRUCTION_MAX) return player.notify(player.user.LangString("construction.22d8b58316c1e130efc8cc36b7abfafc"), 'error');
-    if(system.rebootStarter) return player.notify(player.user.LangString("construction.dd4f8999469897ec98d24aa63800c760"), 'error');
-    if(!ALLOW_JOIN_AFTER_START && lobby.started) return player.notify(player.user.LangString("construction.b79361e3f0a60f288abf1bbc82cd5112"), 'error')
+    if(lobby.players.length >= CONSTRUCTION_MAX) return player.notify(player.user.LangString("construction.22d8b58316c1e130efc8cc36b7abfafc"), 'error'); // 🈶 "  Participant limit exceeded"
+    if(system.rebootStarter) return player.notify(player.user.LangString("construction.dd4f8999469897ec98d24aa63800c760"), 'error'); // 🈶 "  The server will restart soon"
+    if(!ALLOW_JOIN_AFTER_START && lobby.started) return player.notify(player.user.LangString("construction.b79361e3f0a60f288abf1bbc82cd5112"), 'error') // 🈶 "  The lobby is already in operation"
     if(!lobby.players.includes(user.id)) lobby.players.push(user.id)
     if(lobby.started) lobby.enterInterior(player)
     else {
@@ -95,10 +95,10 @@ CustomEvent.registerCef('flat:select', (player, id: number, pass?: string) => {
         menuC(player);
     }
 })
-CustomEvent.registerCef('flat:ready', (player, status: boolean) => {
+CustomEvent.registerCef('flat:ready', (player, status: boolean) => { // 🈶 "  The server will restart soon"
     const user = player.user;
     if(!user) return;
-    if(system.rebootStarter) return player.notify(player.user.LangString("construction.29cc913dbec9cf4f10911e7d32e27837"), 'error');
+    if(system.rebootStarter) return player.notify(player.user.LangString("construction.29cc913dbec9cf4f10911e7d32e27837"), 'error'); // 🈶 "  The server will restart soon"
     const lobby = ConstructionSystem.getByPlayer(player);
     if(!lobby) return user.setGui(null);
     player.flatReady = status;
@@ -133,7 +133,7 @@ const menuC = (player: PlayerMp) => {
     //if(user.fraction) return player.notify(`Данная работа недоступна тем, кто состоит в организации`, 'error');
     // const m = menu.new(player, 'Ремонт');
     const lobby = ConstructionSystem.getByPlayer(player);
-    if(!lobby && user.attachedToPlace) return player.notify(player.user.LangString("construction.ffc462ff314c7c1b7dbdce9df749030d"), 'error');
+    if(!lobby && user.attachedToPlace) return player.notify(player.user.LangString("construction.ffc462ff314c7c1b7dbdce9df749030d"), 'error'); // 🈶 "  You are already participating in another event"
 
     if(lobby){
 
@@ -172,7 +172,7 @@ const menuC = (player: PlayerMp) => {
     // m.open();
 }
 
-colshapes.new(CONSTRUCTION_REGISTER_POS, player => player?.user?.LangString("construction.d6fe7492facf3a9078d51b3c8a06184c") ?? langStringDefault("construction.d6fe7492facf3a9078d51b3c8a06184c"), player => {
+colshapes.new(CONSTRUCTION_REGISTER_POS, player => player?.user?.LangString("construction.d6fe7492facf3a9078d51b3c8a06184c") ?? langStringDefault("construction.d6fe7492facf3a9078d51b3c8a06184c"), player => { // 🈶 "  Apartment renovation"
     menuC(player)
 }, {
     type: 27,
@@ -315,7 +315,7 @@ export class ConstructionSystem {
 
         const sumperone = this.config.reward / this.totalTaskCount
 
-        this.usersSetsCount.forEach((count, who) => {
+        this.usersSetsCount.forEach((count, who) => { // 🈶 "  Payment for the completion of construction"
             if(count > 0 && this.ended){
 
                 let sum = sumperone * count;
@@ -325,7 +325,7 @@ export class ConstructionSystem {
                 sum *= vipPaymentMultiplier;
 
                 if(player) {
-                    player.user.addMoney(sum, true, player.user.LangString("construction.1bbe1048ed5a365062fa655486c58955"));
+                    player.user.addMoney(sum, true, player.user.LangString("construction.1bbe1048ed5a365062fa655486c58955")); // 🈶 "  Payment for the completion of construction"
 
                     player.user.achiev.achievTickByType("flatCount")
                     player.user.achiev.achievTickByType("flatSum", sum)
@@ -347,7 +347,7 @@ export class ConstructionSystem {
     // }
     start(){
         this.check()
-        this.colshape = colshapes.new(new mp.Vector3(this.config.pos.x, this.config.pos.y, this.config.pos.z), player => player?.user?.LangString("construction.4bc8324c5ada50591af719977a863d5e") ?? langStringDefault("construction.4bc8324c5ada50591af719977a863d5e"), player => {
+        this.colshape = colshapes.new(new mp.Vector3(this.config.pos.x, this.config.pos.y, this.config.pos.z), player => player?.user?.LangString("construction.4bc8324c5ada50591af719977a863d5e") ?? langStringDefault("construction.4bc8324c5ada50591af719977a863d5e"), player => { // 🈶 "  Materials"
             const user = player.user;
             if(!user) return;
 
@@ -368,14 +368,14 @@ export class ConstructionSystem {
     }
 }
 
-CustomEvent.registerClient('construction:set:ok', (player, id: number) => {
+CustomEvent.registerClient('construction:set:ok', (player, id: number) => { // 🈶 "  You are not renovating the apartment"
     const user = player.user;
     if(!user) return;
     const block = ConstructionSystem.getByPlayer(player);
-    if(!block) return player.notify(player.user.LangString("construction.1b14d17c975bf32e5da4e80fcff8c5ef"), 'error');
+    if(!block) return player.notify(player.user.LangString("construction.1b14d17c975bf32e5da4e80fcff8c5ef"), 'error'); // 🈶 "  You are not renovating the apartment"
     const item = block.setsTaken.get(id)
-    if(item !== user.id) return player.notify(player.user.LangString("construction.5c8d904ddf460e07aa54c13305bc5a85"), 'error');
+    if(item !== user.id) return player.notify(player.user.LangString("construction.5c8d904ddf460e07aa54c13305bc5a85"), 'error'); // 🈶 "  You are not the one performing this task"
     block.setSuccess(id, user.id);
     mp.events.call(JOB_TASK_MANAGER_EVENT, player, 'apartmentRepair');
-    player.notify(player.user.LangString("construction.5e897e5d656a14bdf94a8cf4efa48fe3"), 'success')
+    player.notify(player.user.LangString("construction.5e897e5d656a14bdf94a8cf4efa48fe3"), 'success') // 🈶 "  Task completed"
 })

@@ -377,15 +377,15 @@ export class WarehouseEntity extends BaseEntity {
         if(!WarehouseEntity.get(this.id)) WarehouseEntity.list.set(this.id, this);
         if(this.colshape && this.colshape.exists) this.colshape.destroy()
         if(!this.blip || !mp.blips.exists(this.blip)) {
-            this.blip = system.createBlip(50, this.onSell ? 2 : 1, this.position, `${langStringDefault("houses.ac7a676a9dc63b66c683d4e7bdd4ea40")}`, this.d);
+            this.blip = system.createBlip(50, this.onSell ? 2 : 1, this.position, `${langStringDefault("houses.ac7a676a9dc63b66c683d4e7bdd4ea40")}`, this.d); // 🈶 "Warehouse"
             this.blip.scale = system.blipBaseScale / 2
             this.blip.dimension = this.onSell ? this.d : system.personalDimension
         }
         WAREHOUSE_SLOTS_POS.map((_,index) => this.loadChest(index))
-        this.colshape = colshapes.new(this.position, `${langStringDefault("houses.ac7a676a9dc63b66c683d4e7bdd4ea40")} ${this.id}`, async player => {
+        this.colshape = colshapes.new(this.position, `${langStringDefault("houses.ac7a676a9dc63b66c683d4e7bdd4ea40")} ${this.id}`, async player => { // 🈶 "Warehouse"
             const user = player.user;
             if(!user) return;
-            const m = menu.new(player, `${langStringDefault("houses.ac7a676a9dc63b66c683d4e7bdd4ea40")} ${this.id}`);
+            const m = menu.new(player, `${langStringDefault("houses.ac7a676a9dc63b66c683d4e7bdd4ea40")} ${this.id}`); // 🈶 "Warehouse"
 
             const ownerData = this.userId ? await User.getData(this.userId) : null;
 
@@ -445,7 +445,7 @@ export class WarehouseEntity extends BaseEntity {
                     }
                 })
                 if(this.canControl(player)){
-                    m.newItem({
+                    m.newItem({ // 🈶 "Warehouse"
                         name: "Nachschlüssel anfertigen",
                         more: `$${system.numberFormat(WAREHOUSE_KEY_COST)}`,
                         onpress: async () => {
@@ -458,18 +458,18 @@ export class WarehouseEntity extends BaseEntity {
                                 }, "Bezahlung für die Ausgabe von Nachschlüsseln für das Lager #" + this.id, "Wartung des Lagers")
                             }
                             if (!haveAccess) return;
-                            inventory.createItem({
+                            inventory.createItem({ // 🈶 "Warehouse"
                                 owner_type: OWNER_TYPES.PLAYER,
                                 owner_id: player.user.id,
                                 item_id: 805,
                                 advancedNumber: this.key,
                                 advancedString: "warehouse",
-                                serial: `${langStringDefault("houses.ac7a676a9dc63b66c683d4e7bdd4ea40")} #${this.id}`,
+                                serial: `${langStringDefault("houses.ac7a676a9dc63b66c683d4e7bdd4ea40")} #${this.id}`, // 🈶 "Warehouse"
                             })
                             player.notify("Du hast einen doppelten Schlüssel", "success")
                         }
                     })
-                    m.newItem({
+                    m.newItem({ // 🈶 "Warehouse"
                         name: "Ändere das Schloss",
                         desc: 'Wenn du das Schloss auswechselst, funktionieren alle zuvor angefertigten Schlüssel nicht mehr',
                         more: `$${system.numberFormat(WAREHOUSE_LOCK_CHANGE)}`,
@@ -484,13 +484,13 @@ export class WarehouseEntity extends BaseEntity {
                             }
                             if (!haveAccess) return;
                             this.key = system.randomNumber(5);
-                            inventory.createItem({
+                            inventory.createItem({ // 🈶 "Warehouse"
                                 owner_type: OWNER_TYPES.PLAYER,
                                 owner_id: player.user.id,
                                 item_id: 805,
                                 advancedNumber: this.key,
                                 advancedString: "warehouse",
-                                serial: `${langStringDefault("houses.ac7a676a9dc63b66c683d4e7bdd4ea40")} #${this.id}`,
+                                serial: `${langStringDefault("houses.ac7a676a9dc63b66c683d4e7bdd4ea40")} #${this.id}`, // 🈶 "Warehouse"
                             })
                             player.notify("Du hast das Schloss ausgetauscht und Nachschlüssel bekommen", "success")
                         }

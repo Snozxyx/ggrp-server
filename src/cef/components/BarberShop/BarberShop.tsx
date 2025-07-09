@@ -161,9 +161,9 @@ export class BarberShop extends React.Component<{}, BarberType> {
     getName = ( type:page_hair) => {
         // Mehrwert schaffen
         switch( type ) {
-            case page_hair.HAIR: return LangString("components.BarberShop.BarberShop.789e5c62ead4151bc6db26b3876ce6ab");
-            case page_hair.BROWS: return LangString("components.BarberShop.BarberShop.4c08ae3b4a775cba6c85ae5dc49a5c56");
-            case page_hair.BEARD: return LangString("components.BarberShop.BarberShop.8b4bef5a8e9a060c3de9e9f780426dca");
+            case page_hair.HAIR: return LangString("components.BarberShop.BarberShop.789e5c62ead4151bc6db26b3876ce6ab"); // 🈶 "New Hairstyle"
+            case page_hair.BROWS: return LangString("components.BarberShop.BarberShop.4c08ae3b4a775cba6c85ae5dc49a5c56"); // 🈶 "New Eyebrows"
+            case page_hair.BEARD: return LangString("components.BarberShop.BarberShop.8b4bef5a8e9a060c3de9e9f780426dca"); // 🈶 "New Beard"
         }
     }
 
@@ -300,7 +300,7 @@ export class BarberShop extends React.Component<{}, BarberType> {
                     <div className="barbershop_info">
                         <div>
                             <h1>${this.finalySum}</h1>
-                            <h2>{LangString("components.BarberShop.BarberShop.ea7bb3ad6be8769013229abc973ee6c4")}</h2>
+                            <h2>{LangString("components.BarberShop.BarberShop.ea7bb3ad6be8769013229abc973ee6c4")}</h2> // 🈶 "Final Amount"
                         </div>
                         {changed ? <>
                             <div className="barbershop_key reset" onClick={e => {
@@ -311,10 +311,10 @@ export class BarberShop extends React.Component<{}, BarberType> {
                                 })
                                 this.setState({old_data: []});
                             }}>
-                                <img src={exitsvg}/>{LangString("components.BarberShop.BarberShop.4fc99f001b2cb24aacb3da6c0437dade")}
+                                <img src={exitsvg}/>{LangString("components.BarberShop.BarberShop.4fc99f001b2cb24aacb3da6c0437dade")} // 🈶 "Reset"
                             </div>
                             <div className="barbershop_key" onClick={this.clickBuy}>
-                            <img src={check}/>{LangString("components.BarberShop.BarberShop.434b0d1296c2bd418757ccf112eca30f")}
+                            <img src={check}/>{LangString("components.BarberShop.BarberShop.434b0d1296c2bd418757ccf112eca30f")} // 🈶 "Buy"
                         </div></> : <></>}
 
                     </div>
@@ -365,11 +365,11 @@ export class BarberShop extends React.Component<{}, BarberType> {
             }
             case page_hair.BROWS: {
                 return  <div className="pers_face_subtype">
-                    {this.AddButton( LangString("components.BarberShop.BarberShop.534125740f6fc1389305b62f26d758fc"), this.state.eyebrows, 1, 0, personage.eyebrows, (value:number) => this.setParam(params.BROW, value) )}
-                    {this.AddButton( LangString("components.BarberShop.BarberShop.d39dbd7fc33733d73e3bdd3ae72e39fe"), this.state.eyecolor, 1, 0, personage.eyeColor, (value:number) => this.setParam(params.EYE_COLOR, value) )}
+                    {this.AddButton( LangString("components.BarberShop.BarberShop.534125740f6fc1389305b62f26d758fc"), this.state.eyebrows, 1, 0, personage.eyebrows, (value:number) => this.setParam(params.BROW, value) )} // 🈶 "Eyebrow Type"
+                    {this.AddButton( LangString("components.BarberShop.BarberShop.d39dbd7fc33733d73e3bdd3ae72e39fe"), this.state.eyecolor, 1, 0, personage.eyeColor, (value:number) => this.setParam(params.EYE_COLOR, value) )} // 🈶 "Eyes"
                     <div>
                         {AddSlider( sliders.SLIDER_PARAM, this.state.eyebrowOpacity, 0.01, Ranges.opacity[0], Ranges.opacity[1], (value:number) => this.setParam(params.BROWOPACITY, value) )}
-                        <p className="pers_p_with_border">{LangString("components.BarberShop.BarberShop.babb10a94ad808af8d47cc842e5ac081")}</p>
+                        <p className="pers_p_with_border">{LangString("components.BarberShop.BarberShop.babb10a94ad808af8d47cc842e5ac081")}</p> // 🈶 "Eyebrow Intensity"
                     </div>
                     {this.PageDataColor([params.COLOR_BROWS], [this.state.eyebrowsColor])}
                 </div>
@@ -378,17 +378,17 @@ export class BarberShop extends React.Component<{}, BarberType> {
             case page_hair.BEARD: {
                 return  <div className="pers_face_subtype">
                     {this.female ? <>
-                        {this.AddButton( LangString("components.BarberShop.BarberShop.96dac7da4a80920e71e59c843e562bdc"), this.state.makeup, 1, 0, personage.makeup, (value:number) => this.setParam(params.MAKEUP, value) )}
+                        {this.AddButton( LangString("components.BarberShop.BarberShop.96dac7da4a80920e71e59c843e562bdc"), this.state.makeup, 1, 0, personage.makeup, (value:number) => this.setParam(params.MAKEUP, value) )} // 🈶 "Makeup"
                         <div>
                             {AddSlider( sliders.SLIDER_PARAM, this.state.makeupOpacity, 0.01, Ranges.opacity[0], Ranges.opacity[1], (value:number) => this.setParam(params.MAKEUP_OPACITY, value) )}
-                            <p className="pers_p_with_border">{LangString("components.BarberShop.BarberShop.ca8d0d512d923e5a18a2a0ab1b3b538b")}</p>
+                            <p className="pers_p_with_border">{LangString("components.BarberShop.BarberShop.ca8d0d512d923e5a18a2a0ab1b3b538b")}</p> // 🈶 "Makeup Intensity"
                         </div>
                         {this.PageDataColor([params.MAKEUP_COLOR], [this.state.makeupColor])}
                     </> : <>
-                        {this.AddButton( LangString("components.BarberShop.BarberShop.326c4635f3483d457a93c4eab71dd95f"), this.state.beard, 1, 0, personage.beard, (value:number) => this.setParam(params.BEARD, value) )}
+                        {this.AddButton( LangString("components.BarberShop.BarberShop.326c4635f3483d457a93c4eab71dd95f"), this.state.beard, 1, 0, personage.beard, (value:number) => this.setParam(params.BEARD, value) )} // 🈶 "Beard Type"
                         <div>
                             {AddSlider( sliders.SLIDER_PARAM, this.state.beardOpacity, 0.01, Ranges.opacity[0], Ranges.opacity[1], (value:number) => this.setParam(params.BEARDOPACITY, value) )}
-                            <p className="pers_p_with_border">{LangString("components.BarberShop.BarberShop.cf0567e0d14445a33485692abac17da9")}</p>
+                            <p className="pers_p_with_border">{LangString("components.BarberShop.BarberShop.cf0567e0d14445a33485692abac17da9")}</p> // 🈶 "Beard Intensity"
                         </div>
                         {this.PageDataColor([params.COLOR_BEARD], [this.state.beardColor])}
                     </>}
@@ -398,10 +398,10 @@ export class BarberShop extends React.Component<{}, BarberType> {
             }
             case page_hair.LIPS: {
                 return  <div className="pers_face_subtype">
-                    {this.AddButton( LangString("components.BarberShop.BarberShop.060c154547f7684e6eb2870b8e426710"), this.state.lips, 1, 0, personage.lips, (value:number) => this.setParam(params.LIPS, value) )}
+                    {this.AddButton( LangString("components.BarberShop.BarberShop.060c154547f7684e6eb2870b8e426710"), this.state.lips, 1, 0, personage.lips, (value:number) => this.setParam(params.LIPS, value) )} // 🈶 "Lips"
                     <div>
                         {AddSlider( sliders.SLIDER_PARAM, this.state.lipsOpacity, 0.01, Ranges.opacity[0], Ranges.opacity[1], (value:number) => this.setParam(params.LIPS_OPACITY, value) )}
-                        <p className="pers_p_with_border">{LangString("components.BarberShop.BarberShop.ceaf1eff18bd2a84062f9119f54c832d")}</p>
+                        <p className="pers_p_with_border">{LangString("components.BarberShop.BarberShop.ceaf1eff18bd2a84062f9119f54c832d")}</p> // 🈶 "Lip Intensity"
                     </div>
                     {this.PageDataColor([params.LIPS_COLOR], [this.state.lipsColor])}
 
@@ -434,14 +434,14 @@ export class BarberShop extends React.Component<{}, BarberType> {
     PageDataColor = ( type:Array<number>, value:Array<number> ) => {
         return <div className={`pers_box_color ${value.length > 1 ? "pers_box_color_ex": ""}`}>
             <div className={`pers_box_color_box ${value.length > 1 ? "pers_box_color_ex": ""}`}>
-                <p>{LangString("components.BarberShop.BarberShop.f7c3ad58ec9ca182b69f30d9c55278d4")}</p>
+                <p>{LangString("components.BarberShop.BarberShop.f7c3ad58ec9ca182b69f30d9c55278d4")}</p> // 🈶 "Main Color"
                 {colors.map(( color:string, index:number) => {
                     return <div onClick={()=> this.setParam(type[0], index)} key={index} className={`pers_box_color_item ${value[0]===index?"color_item_select":""}`} style={{backgroundColor: color}}/>
                 })}
             </div>
             {value.length > 1 ?
                 <div className={`pers_box_color_box ${value.length > 1 ? "pers_box_color_ex": ""}`}>
-                    <p>{LangString("components.BarberShop.BarberShop.e97a128b3be3bb63647d68c100d00a4c")}</p>
+                    <p>{LangString("components.BarberShop.BarberShop.e97a128b3be3bb63647d68c100d00a4c")}</p> // 🈶 "Additional Color"
                     {colors.map(( color:string, index:number) => {
                         return <div onClick={()=> this.setParam(type[1], index)} key={index} className={`pers_box_color_item ${value[1]===index?"color_item_select":""}`} style={{backgroundColor: color}}/>
                     })}

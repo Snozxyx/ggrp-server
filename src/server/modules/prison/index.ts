@@ -26,10 +26,10 @@ class Prison {
 
     private taskPedHandler = (player: PlayerMp) => {
         if (!player.user) return;
-        if (!player.user.prison) return player.notify(player.user.LangString("index.deba1a2df30cd202181d3c377f22301a"), "error");
-        if (this.hashes.has(player.user.id)) return player.notify(player.user.LangString("index.5744c338d536fb1007910e2876e67d19"), "error");
+        if (!player.user.prison) return player.notify(player.user.LangString("index.deba1a2df30cd202181d3c377f22301a"), "error"); // 🈶 "These assignments are only for prisoners"
+        if (this.hashes.has(player.user.id)) return player.notify(player.user.LangString("index.5744c338d536fb1007910e2876e67d19"), "error"); // 🈶 "You have already accepted the task"
         if (player.user.prison.taskTime && system.timestamp - player.user.prison.taskTime < PRISON_TASKS_CD)
-            return player.notify(player.user.LangString("index.d514926cf43c7ba9d24ebe7e6c493767"), "error");
+            return player.notify(player.user.LangString("index.d514926cf43c7ba9d24ebe7e6c493767"), "error"); // 🈶 "Tasks can be taken every 5 minutes"
 
         const prisonData = {...player.user.prison};
 
@@ -45,12 +45,12 @@ class Prison {
     }
 
     private createTaskPed() {
-        setTimeout(() => {
+        setTimeout(() => { // 🈶 "Tasks"
             new NpcSpawn(
                 new mp.Vector3(1692.62, 2471.01, 45.59),
                 1,
                 "cs_casey",
-                langStringDefault("index.c39e70b6ae5c07c93ad910f59e147cfd"),
+                langStringDefault("index.c39e70b6ae5c07c93ad910f59e147cfd"), // 🈶 "Tasks"
                 this.taskPedHandler
             )
         }, 5000)
@@ -75,16 +75,16 @@ class Prison {
         player.user.setJobDress(null);
         player.user.teleport(PRISON_FREE_POSITION.x, PRISON_FREE_POSITION.y, PRISON_FREE_POSITION.z, 0, 0);
         player.user.adminRestore();
-        player.user.notify(player.user.LangString("index.ecde2a5c693adb9aa15ad14c9ea9a7f6"), "success");
+        player.user.notify(player.user.LangString("index.ecde2a5c693adb9aa15ad14c9ea9a7f6"), "success"); // 🈶 "You have served your time"
     }
 
     public jail(player: PlayerMp, target: PlayerMp, time: number, reason: string) {
         if (!target || !target.user) return;
 
-        if (target.user.prison) return player.notify(player.user.LangString("index.0c808fcc0cadcb0d438e339db7211749"), "error");
-        if (!target.user.cuffed) return player.notify(player.user.LangString("index.c5273fe7f38ab97fdd1a3a7f1817091b"), "error");
-        if (!target.user.wanted_level) return player.notify(player.user.LangString("index.734a27e8c6249d06e2f7c450f27ff80d"), "error");
-        if (!player.user.is_gos) return player.notify(player.user.LangString("index.c87ae0e4e90c06a6b2f5e9851ebabdf2"), "error");
+        if (target.user.prison) return player.notify(player.user.LangString("index.0c808fcc0cadcb0d438e339db7211749"), "error"); // 🈶 "The player is already in prison."
+        if (!target.user.cuffed) return player.notify(player.user.LangString("index.c5273fe7f38ab97fdd1a3a7f1817091b"), "error"); // 🈶 "The prisoner must be handcuffed."
+        if (!target.user.wanted_level) return player.notify(player.user.LangString("index.734a27e8c6249d06e2f7c450f27ff80d"), "error"); // 🈶 "The prisoner does not fit into any of the profiles."
+        if (!player.user.is_gos) return player.notify(player.user.LangString("index.c87ae0e4e90c06a6b2f5e9851ebabdf2"), "error"); // 🈶 "You must work in a government agency"
 
 
         if (player.user.is_gos) {
@@ -119,7 +119,7 @@ class Prison {
 
     public async jailAdmin(player: PlayerMp, targetId: number, time: number, reason: string) {
         if (!player.user) return;
-        if (!player.user.admin_level) return player.notify(player.user.LangString("index.637bd0f564adb2d6bf39d497161c9626"), "error")
+        if (!player.user.admin_level) return player.notify(player.user.LangString("index.637bd0f564adb2d6bf39d497161c9626"), "error") // 🈶 "You do not have access"
 
         let user = player.user;
         let target = User.get(targetId);
@@ -128,8 +128,8 @@ class Prison {
         data = target && target.user ? target.user.entity : await User.getData(targetId)
 
         if (!mp.players.exists(player)) return;
-        if (!data) return player.notify(player.user.LangString("index.1252e724cce79aad671cedbcd52480f6"), "error")
-        if (mp.players.exists(target) && target.user.isAdminNow()) return player.notify(player.user.LangString("index.6dfc4f279cd48643be0ce5d201d9c1cc"), "error");
+        if (!data) return player.notify(player.user.LangString("index.1252e724cce79aad671cedbcd52480f6"), "error") // 🈶 "Player with the specified ID is not recognized"
+        if (mp.players.exists(target) && target.user.isAdminNow()) return player.notify(player.user.LangString("index.6dfc4f279cd48643be0ce5d201d9c1cc"), "error"); // 🈶 "The player is taking on the duties of an administrator"
 
         const prisonData: IPrisonData = data.prison ? JSON.parse(data.prison) : {
             time: time * 60,
@@ -165,13 +165,13 @@ class Prison {
 
         if (!mp.players.exists(player)) return;
         if (!target || !target.user)
-            return player.notify(player.user.LangString("index.a467ce39a86d72585cd99dcd54273286"), "error");
+            return player.notify(player.user.LangString("index.a467ce39a86d72585cd99dcd54273286"), "error"); // 🈶 "Player not found"
 
         if (!target.user.prison)
-            return player.notify(player.user.LangString("index.8a2bdbef0b309097b2da2186106d1a45"), "error");
+            return player.notify(player.user.LangString("index.8a2bdbef0b309097b2da2186106d1a45"), "error"); // 🈶 "The player is not in prison"
 
         if (target.user.prison.byAdmin)
-            return player.notify(player.user.LangString("index.99e8fb857ac4b99a9899b33d77b6020e"), "error");
+            return player.notify(player.user.LangString("index.99e8fb857ac4b99a9899b33d77b6020e"), "error"); // 🈶 "This player was banned by an administrator"
 
         this.free(target);
     }
@@ -183,15 +183,15 @@ class Prison {
         data = target && target.user ? target.user.entity : await User.getData(targetId)
 
         if (!mp.players.exists(player)) return;
-        if (!data) return player.notify(player.user.LangString("index.d69b848756571f48f313d151c0d7055e"), "error");
+        if (!data) return player.notify(player.user.LangString("index.d69b848756571f48f313d151c0d7055e"), "error"); // 🈶 "Player with the specified ID is not recognized"
 
         if (target && target.user) {
             if (!target.user.prison)
-                return player.notify(player.user.LangString("index.f70a7fef5cb5214ee4b12921f2bc30a3"), "error");
+                return player.notify(player.user.LangString("index.f70a7fef5cb5214ee4b12921f2bc30a3"), "error"); // 🈶 "The player is not in prison"
 
             this.free(target);
         } else {
-            if (!data.prison) return player.notify(player.user.LangString("index.0dde212a510522af5d6c8361a4b405a7"), "error");
+            if (!data.prison) return player.notify(player.user.LangString("index.0dde212a510522af5d6c8361a4b405a7"), "error"); // 🈶 "The player is not in prison"
             data.prison = null;
             data.save();
         }

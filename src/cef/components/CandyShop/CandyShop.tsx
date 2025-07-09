@@ -72,12 +72,12 @@ export class CandyShop extends Component<{}, {
                 <img src={png["background"]} className="candyShop__background" alt=""/>
 
                 <div className="candyShop__title">
-                    {LangString("components.CandyShop.CandyShop.de3a19f074584d3e843ac444a48e5630")}
+                    {LangString("components.CandyShop.CandyShop.de3a19f074584d3e843ac444a48e5630")} // 🈶 "Sweet or Gross?"
                     <img src={png["candy"]} alt=""/>
                 </div>
 
                 <div className="candyShop__balance">
-                    {LangString("components.CandyShop.CandyShop.c09e1539b0c09f91b797e660f749caa8")}
+                    {LangString("components.CandyShop.CandyShop.c09e1539b0c09f91b797e660f749caa8")} // 🈶 "Total Candy"
                     <div><img src={png["candy"]} alt=""/>{this.state.balance}</div>
                 </div>
 

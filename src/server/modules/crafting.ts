@@ -10,8 +10,8 @@ import './crafting.factories';
 
 let usedTable = new Map<string, PlayerMp>();
 let longItems:[string, number, number, number][] = []
-CRAFTING_TABLES.map((table, tableId) => {
-    colshapes.new(table.pos.map(q => new mp.Vector3(q.x, q.y, q.z)), table.name, (player, colshapeIndex) => {
+CRAFTING_TABLES.map((table, tableId) => { // 🈶 "  You do not have access to this table"
+    colshapes.new(table.pos.map(q => new mp.Vector3(q.x, q.y, q.z)), table.name, (player, colshapeIndex) => { // 🈶 "  You do not have access to this table"
         const pos = table.pos[colshapeIndex];
         if (!pos) return;
         const user = player.user;
@@ -24,7 +24,7 @@ CRAFTING_TABLES.map((table, tableId) => {
 
         let hasAccess = false;
         if (table.fractions && table.fractions.includes(user.fraction)) hasAccess = true;
-        if (!hasAccess) return player.notify(player.user.LangString("crafting.9c124625b4f3e2c6a29ec36e219e8f23"), 'error');
+        if (!hasAccess) return player.notify(player.user.LangString("crafting.9c124625b4f3e2c6a29ec36e219e8f23"), 'error'); // 🈶 "  You do not have access to this table"
         
         openCraftMenuForPlayer(player, table, tableId, colshapeIndex);
     });
@@ -50,12 +50,12 @@ function getLongItems(user: User, tableId: number, colshapeIndex: number) {
 
 function openCraftMenuForPlayer(player: PlayerMp, table: TableData, tableid: number, colshapeIndex: number) {
     const user = player.user;
-    const m = menu.new(player, table.name, player.user.LangString("crafting.666ae613fa760ffba0ada79333a638d9"));
+    const m = menu.new(player, table.name, player.user.LangString("crafting.666ae613fa760ffba0ada79333a638d9")); // 🈶 "  List of recipes"
 
-    CRAFTING_ITEMS.filter(s => s.type === table.type).map(item => {
-        m.newItem({
+    CRAFTING_ITEMS.filter(s => s.type === table.type).map(item => { // 🈶 "  In stock"
+        m.newItem({ // 🈶 "  In stock"
             name: getBaseItemNameById(item.item),
-            desc: player.user.LangString("crafting.e654680253e4b103e174e6353dfcd156", item.recipe ? `${getBaseItemNameById(item.recipe)} (${user.haveItem(item.recipe) ? player.user.LangString("crafting.b8058708acc95bf33a6f47218fb71442") : player.user.LangString("crafting.b8a2b3d017b410fdf72e4224b577b7b9")})\n` : "", item.items.map(z => `${getBaseItemNameById(z[0])} x${z[1]} (${user.haveItem(z[0]) ? player.user.LangString("crafting.6c3d195bddfad08d36998aee24d2febe") : player.user.LangString("crafting.ada0a9f444eaab77c247e684c8578445")})`).join('\n')),
+            desc: player.user.LangString("crafting.e654680253e4b103e174e6353dfcd156", item.recipe ? `${getBaseItemNameById(item.recipe)} (${user.haveItem(item.recipe) ? player.user.LangString("crafting.b8058708acc95bf33a6f47218fb71442") : player.user.LangString("crafting.b8a2b3d017b410fdf72e4224b577b7b9")})\n` : "", item.items.map(z => `${getBaseItemNameById(z[0])} x${z[1]} (${user.haveItem(z[0]) ? player.user.LangString("crafting.6c3d195bddfad08d36998aee24d2febe") : player.user.LangString("crafting.ada0a9f444eaab77c247e684c8578445")})`).join('\n')), // 🈶 "  In stock"
             onpress: () => {
                 craftItem(player, table, tableid, colshapeIndex, item);
                 m.close();
@@ -70,7 +70,7 @@ function craftItem(player: PlayerMp, table: TableData, tableid: number, colshape
     const user = player.user;
 
     if (usedTable.has(`${tableid}_${colshapeIndex}`) && mp.players.exists(usedTable.get(`${tableid}_${colshapeIndex}`)))
-        return player.notify(player.user.LangString("crafting.6c59c4b1523a9b772ae371007f58e1ef"), "error");
+        return player.notify(player.user.LangString("crafting.6c59c4b1523a9b772ae371007f58e1ef"), "error"); // 🈶 "  Seat occupied"
 
     const check = () => {
         if (craftItem.recipe && !user.haveItem(craftItem.recipe)){

@@ -35,7 +35,7 @@ class EnterVehicleQuestStep extends QuestStep {
 
     get hudDto(): QuestStepDto {
         return {
-            name: langStringDefault("enterVehicleQuestStep.43cf3c06eb79ff17801fa6381fc619ee"),
+            name: langStringDefault("enterVehicleQuestStep.43cf3c06eb79ff17801fa6381fc619ee"), // 🈶 "Get there and get in the car."
             completed: this.isComplete
         }
     }

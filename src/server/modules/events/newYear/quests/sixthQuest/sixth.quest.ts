@@ -33,7 +33,7 @@ import {EnterWordQuestStepFactory} from "../../../../advancedQuests/impl/MultiSt
 import {LeaveJobQuestStepFactory} from "../../../../advancedQuests/impl/MultiStepQuest/leaveFromJobQuestStep";
 
 
-registerQuestFactory(
+registerQuestFactory( // 🈶 "Reconnect with nature"
     NEW_YEAR_SIXTH_QUEST_ID,
     new MultiStepQuestFactory(
         NEW_YEAR_SIXTH_QUEST_ID,
@@ -41,7 +41,7 @@ registerQuestFactory(
         new LollipopsReward(NEW_YEAR_SIXTH_QUEST_REWARD_LOLLIPOPS),
         [
             new TalkWithNpcQuestFactory(NEW_YEAR_ARIEL_NPC_ID, "new-year-quest-6-dialog-2"),
-            new SpecificTextQuestStepWrapperFactory(langStringDefault("sixth.quest.af9c16a75204ef36624bfcfe12d44695"),
+            new SpecificTextQuestStepWrapperFactory(langStringDefault("sixth.quest.af9c16a75204ef36624bfcfe12d44695"), // 🈶 "Reconnect with nature"
                 new CollectCheckpointQuestStepFactory(
                     NEW_YEAR_SIXTH_QUEST_COLLECT_POSITION,
                     NEW_YEAR_SIXTH_QUEST_COLLECT_ANIMATION,

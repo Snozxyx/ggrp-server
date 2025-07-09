@@ -62,7 +62,7 @@ export const PAYDAY_MONEY_PER_HOUR_MULTIPLE = [
 ];
 
 /** Название донат валюты */
-export const DONATE_MONEY_NAMES = [langStringDefault("economy.21875f1d96d263ba40ba84d76cd2db7c"), langStringDefault("economy.3eb600ea6f9e1852599bd8209acdd321"), langStringDefault("economy.e32116aad685cdfa3ca125ad651744d2"), "⭕"]
+export const DONATE_MONEY_NAMES = [langStringDefault("economy.21875f1d96d263ba40ba84d76cd2db7c"), langStringDefault("economy.3eb600ea6f9e1852599bd8209acdd321"), langStringDefault("economy.e32116aad685cdfa3ca125ad651744d2"), "⭕"] // 🈶 "Coin"
 /** Сколько виртов за 1 коин */
 export const DONATE_VIRTS_PER_COIN = 100;
 
@@ -95,11 +95,11 @@ export const MEDIA_PROMOCODE = {
     LEVEL_TWO: 3,
     //!!!! Не трогать
     REWARD_STAGE_LIST: <{count: number, class: string, name: string, data: any}[]>[
-        {count: 10, class: "font24 fontw600", name: langStringDefault("economy.9ab427ccff678d6de8617f86a09e9a53"), data: 100000},
-        {count: 20, class: "font24 fontw600", name: langStringDefault("economy.7f6eb55653b93c962a0983b2a6f71295")},
-        {count: 30, class: "font24 fontw600", name: langStringDefault("economy.38b1c31f765d5777cd3e45034ef30f83")},
-        {count: 40, class: "font24 fontw600", name: langStringDefault("economy.679a7bc17ec86b4f3a267624bde97df0")},
-        {count: 70, class: "font24 fontw600", name: langStringDefault("economy.1907a2295c07934282bfc371d67c4823"), data: "mustang2"},
+        {count: 10, class: "font24 fontw600", name: langStringDefault("economy.9ab427ccff678d6de8617f86a09e9a53"), data: 100000}, // 🈶 "$100 000"
+        {count: 20, class: "font24 fontw600", name: langStringDefault("economy.7f6eb55653b93c962a0983b2a6f71295")}, // 🈶 "VIP Diamond<br/><small>for One Month</small>"
+        {count: 30, class: "font24 fontw600", name: langStringDefault("economy.38b1c31f765d5777cd3e45034ef30f83")}, // 🈶 "<small>Family</small><br/>for Free"
+        {count: 40, class: "font24 fontw600", name: langStringDefault("economy.679a7bc17ec86b4f3a267624bde97df0")}, // 🈶 "License Package"
+        {count: 70, class: "font24 fontw600", name: langStringDefault("economy.1907a2295c07934282bfc371d67c4823"), data: "mustang2"}, // 🈶 "Ford<br/>Mustang"
     ]
 
 }
@@ -198,9 +198,9 @@ export const BUSINESS_UPGRADE_DATA: {
     /** Если указать данный параметр - то улучшать бизнес можно будет поочерёдно. То есть нельзя будет улучшить до второго уровня и следом на пятый. Админ в любом случае сможет улучшать как ему надо */
     step_by_step?:true
 }[] = [
-    {type: [BUSINESS_TYPE.BAR, BUSINESS_TYPE.ITEM_SHOP, BUSINESS_TYPE.BARBER, BUSINESS_TYPE.TATTOO_SALON, BUSINESS_TYPE.FUEL, BUSINESS_TYPE.DRESS_SHOP, BUSINESS_TYPE.TUNING], desc: langStringDefault("economy.8adb66692fce9fdfa0c4ef1e76dccd76"), max_level: 4, level_percent: 10, step_by_step: true},
-    {type: [BUSINESS_TYPE.PARKING], desc: langStringDefault("economy.0af8e36c97c6e9fdc453d8a62c82cca3"), max_level: Math.min(30, PARKING_STEP), level_percent: 10, step_by_step: true},
-    {type: [BUSINESS_TYPE.VEHICLE_SHOP], desc: langStringDefault("economy.99c5bd1d923a46a390b56c90ee677b53"), max_level: 4, level_percent: 10, step_by_step: true},
+    {type: [BUSINESS_TYPE.BAR, BUSINESS_TYPE.ITEM_SHOP, BUSINESS_TYPE.BARBER, BUSINESS_TYPE.TATTOO_SALON, BUSINESS_TYPE.FUEL, BUSINESS_TYPE.DRESS_SHOP, BUSINESS_TYPE.TUNING], desc: langStringDefault("economy.8adb66692fce9fdfa0c4ef1e76dccd76"), max_level: 4, level_percent: 10, step_by_step: true}, // 🈶 "Reduces the Purchase Price of Products by 10%."
+    {type: [BUSINESS_TYPE.PARKING], desc: langStringDefault("economy.0af8e36c97c6e9fdc453d8a62c82cca3"), max_level: Math.min(30, PARKING_STEP), level_percent: 10, step_by_step: true}, // 🈶 "Adds an Additional Floor with Parking Spaces"
+    {type: [BUSINESS_TYPE.VEHICLE_SHOP], desc: langStringDefault("economy.99c5bd1d923a46a390b56c90ee677b53"), max_level: 4, level_percent: 10, step_by_step: true}, // 🈶 "Optimizes Costs and Increases Revenue by 10%"
 ]
 
 //? Тату салоны
@@ -297,13 +297,13 @@ type DonateData = {
     pic: string;
 }
 export const Donate_Items: DonateData[] = [
-    { id: 4, name: langStringDefault("economy.d452c14d4fb6698e9d364f12f695f330"), desc: langStringDefault("economy.4ceb802b168e31276c8b19ea87b54095"), price: DONATE_VIRTS_PER_COIN, pic:"d-virt"},
-    {id: 2, name:langStringDefault("economy.f3cfb15cbdb2a70aea69dfb8d2bcddc5"), desc:langStringDefault("economy.e0a5a06efdc7081aac400b0bd9d31ddf"), price: 500, pic:"d-warn"},
-    {id: 3, name:langStringDefault("economy.e4d0a6beeff3a45b1060e573bccd6395"), desc:langStringDefault("economy.d24f5716dd882efad7b871fa9c8adbc9"), price: 250, pic:"d-face"},
-    {id: 1, name:langStringDefault("economy.b0a170cd9925620f29c52de300806c7d"), desc:langStringDefault("economy.f1f3978516ee75ba96fe1bd1805ef934"), price: 100, pic:"d-name"},
-    {id: 5, name:langStringDefault("economy.a5d2cc81664b6e9104b2d4302490e37f"), desc:langStringDefault("economy.8bf28ccefdea276316801a2bfdae1605"), price: 50, pic:"d-age"},
-    {id: 6, name:langStringDefault("economy.ca186eff6d42c811213a7481d80bbbbc"), desc:langStringDefault("economy.3aa69f651f771792ab82b02a08b2f042"), price: 500, pic:"d-slots"},
-    {id: 7, name:langStringDefault("economy.d833f702ce958c3202f21cd00b0d639d"), desc:langStringDefault("economy.7adb5846b9730d3b75e7343998e83204"), price: 500, pic:"inventory"},
+    { id: 4, name: langStringDefault("economy.d452c14d4fb6698e9d364f12f695f330"), desc: langStringDefault("economy.4ceb802b168e31276c8b19ea87b54095"), price: DONATE_VIRTS_PER_COIN, pic:"d-virt"}, // 🈶 "Exchange"
+    {id: 2, name:langStringDefault("economy.f3cfb15cbdb2a70aea69dfb8d2bcddc5"), desc:langStringDefault("economy.e0a5a06efdc7081aac400b0bd9d31ddf"), price: 500, pic:"d-warn"}, // 🈶 "Remove Warning"
+    {id: 3, name:langStringDefault("economy.e4d0a6beeff3a45b1060e573bccd6395"), desc:langStringDefault("economy.d24f5716dd882efad7b871fa9c8adbc9"), price: 250, pic:"d-face"}, // 🈶 "Change Your Appearance"
+    {id: 1, name:langStringDefault("economy.b0a170cd9925620f29c52de300806c7d"), desc:langStringDefault("economy.f1f3978516ee75ba96fe1bd1805ef934"), price: 100, pic:"d-name"}, // 🈶 "Change Name"
+    {id: 5, name:langStringDefault("economy.a5d2cc81664b6e9104b2d4302490e37f"), desc:langStringDefault("economy.8bf28ccefdea276316801a2bfdae1605"), price: 50, pic:"d-age"}, // 🈶 "Change Your Age"
+    {id: 6, name:langStringDefault("economy.ca186eff6d42c811213a7481d80bbbbc"), desc:langStringDefault("economy.3aa69f651f771792ab82b02a08b2f042"), price: 500, pic:"d-slots"}, // 🈶 "Additional Vehicle Slot"
+    {id: 7, name:langStringDefault("economy.d833f702ce958c3202f21cd00b0d639d"), desc:langStringDefault("economy.7adb5846b9730d3b75e7343998e83204"), price: 500, pic:"inventory"}, // 🈶 "Increased Storage Capacity"
 ];
 
 export const getDonateItemConfig = (id: number) => {

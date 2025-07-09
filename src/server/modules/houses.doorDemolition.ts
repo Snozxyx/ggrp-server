@@ -14,7 +14,7 @@ const DOOR_EXPLODE_TIME_S = 10;
 const DOOR_EXPLODE_RANGE = 50;
 const BOMB_OBJECT_MODEL = 'ch_prop_ch_ld_bomb_01a';
 
-registerHookHandler(HOUSES_ENTER_MENU_HOOK, (
+registerHookHandler(HOUSES_ENTER_MENU_HOOK, ( // 🈶 "~o~Blow up the door"
     player: PlayerMp,
     houseEntity: HouseEntity,
     _menu: MenuClass,
@@ -24,8 +24,8 @@ registerHookHandler(HOUSES_ENTER_MENU_HOOK, (
         return;
     }
 
-    _menu.newItem({
-        name: langStringDefault("houses.doorDemolition.8145e6b4f14e5b52d950a31b761ea9ce"),
+    _menu.newItem({ // 🈶 "~o~Blow up the door"
+        name: langStringDefault("houses.doorDemolition.8145e6b4f14e5b52d950a31b761ea9ce"), // 🈶 "~o~Blow up the door"
         onpress: () => {
             _menu.close();
             explodeDoor(player, houseEntity);
@@ -59,18 +59,18 @@ function isPlayerHasAbilityToExplode(player: PlayerMp) {
 
 async function explodeDoor(player: PlayerMp, houseEntity: HouseEntity) {
     if (!isPlayerCanExplodeDoor(player, houseEntity)) {
-        return player.notify(player.user.LangString("houses.doorDemolition.3f070ae60be4630c0545725d176cf33c"));
+        return player.notify(player.user.LangString("houses.doorDemolition.3f070ae60be4630c0545725d176cf33c")); // 🈶 "You cannot do this"
     }
 
     const housePos = new mp.Vector3(houseEntity.x, houseEntity.y, houseEntity.z);
 
-    const isInstalled = await player.user.playAnimationWithResult(["amb@medic@standing@kneel@base", "base", false], 15, player.user.LangString("houses.doorDemolition.abde0c1b9cc38814d587c17fa27ef4d2"));
+    const isInstalled = await player.user.playAnimationWithResult(["amb@medic@standing@kneel@base", "base", false], 15, player.user.LangString("houses.doorDemolition.abde0c1b9cc38814d587c17fa27ef4d2")); // 🈶 "Place an explosive device"
     if (!isInstalled || !mp.players.exists(player)) {
         return;
     }
 
     inventory.deleteItemsById(player, DOOR_EXPLODE_ITEM_ID, 1);
-    player.notify(player.user.LangString("houses.doorDemolition.e11db3569c081e587256fbfb511ade54"));
+    player.notify(player.user.LangString("houses.doorDemolition.e11db3569c081e587256fbfb511ade54")); // 🈶 "The device will explode in 10 seconds, move to a safe distance"
 
     const bombObj = mp.objects.new(BOMB_OBJECT_MODEL, housePos, {
         alpha: 255,

@@ -19,11 +19,11 @@ const RightSide = (props: {player: IMonopolyPlayerDTO, idx: number, showRules: (
 
         <div className="monopoly-rightSide-rules" onClick={props.showRules}>
             <img src={svg["rules"]} alt=""/>
-            {LangString("components.Monopoly.components.RightSide.RightSide.f1b16af531f599e3e11e8af54ff7ce5a")}
+            {LangString("components.Monopoly.components.RightSide.RightSide.f1b16af531f599e3e11e8af54ff7ce5a")} // 🈶 "Rules"
         </div>
 
         <div className="monopoly-rightSide__title">
-            {LangString("components.Monopoly.components.RightSide.RightSide.ae847c497a084f188e693db88430d394")}
+            {LangString("components.Monopoly.components.RightSide.RightSide.ae847c497a084f188e693db88430d394")} // 🈶 "Information about you"
         </div>
 
         <div className="monopoly-rightSide-info">
@@ -31,7 +31,7 @@ const RightSide = (props: {player: IMonopolyPlayerDTO, idx: number, showRules: (
                 <img src={figurines[`${PLAYER_IDX_TO_IMAGE.get(props.idx)}`]} alt=""/>
             </div>
             <div className="monopoly-rightSide-info-text">
-                <div className="monopoly-rightSide-info-text__name">{props.player?.name ?? LangString("components.Monopoly.components.RightSide.RightSide.29e1f5e4728992632ddb4058c7fccd1e")}</div>
+                <div className="monopoly-rightSide-info-text__name">{props.player?.name ?? LangString("components.Monopoly.components.RightSide.RightSide.29e1f5e4728992632ddb4058c7fccd1e")}</div> // 🈶 "Unknown"
                 <div className="monopoly-rightSide-info-text__balance">
                     <img src={svg["wallet"]} alt=""/>
                     $ {props.player?.balance ?? 0}
@@ -40,7 +40,7 @@ const RightSide = (props: {player: IMonopolyPlayerDTO, idx: number, showRules: (
         </div>
 
         <div className="monopoly-rightSide__title">
-            {LangString("components.Monopoly.components.RightSide.RightSide.986e692c44fb8e8dd326a235cdd07ac8")}
+            {LangString("components.Monopoly.components.RightSide.RightSide.986e692c44fb8e8dd326a235cdd07ac8")} // 🈶 "Your businesses"
         </div>
 
         <div className="monopoly-rightSide-list">

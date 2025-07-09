@@ -60,7 +60,7 @@ export class KeysComponent extends Component<
         </div>
         {/*<button className="np-keys-add-contact">Добавить номер</button>*/}
         <div className="np-keys-wrap">
-          {this.keys.map((k, i) => {
+          {this.keys.map((k, i) => { // 🈶 "The phone number is incorrect"
             return k.type === KeyTypes.NUMBER || k.type === KeyTypes.SYMBOL ? (
               <button
                 key={i}
@@ -74,7 +74,7 @@ export class KeysComponent extends Component<
                 key={i}
                 className="np-key call"
                 onClick={() => {
-                  if (!parseInt(this.state.phone)) return CEF.alert.setAlert("error", LangString("components.new-phone.components.contacts-page.compoents.keys-component.keys-components.e6123bdc11b3935e46343f7cebb8c519"));
+                  if (!parseInt(this.state.phone)) return CEF.alert.setAlert("error", LangString("components.new-phone.components.contacts-page.compoents.keys-component.keys-components.e6123bdc11b3935e46343f7cebb8c519")); // 🈶 "The phone number is incorrect"
                   
                   CustomEvent.triggerServer("phone:requestCall", this.props.phoneId, parseInt(this.state.phone))
                   this.props.setParentState({

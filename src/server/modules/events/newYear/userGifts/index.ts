@@ -8,13 +8,13 @@ import { User } from "../../../user"
 
 class NewYearGifts {
     public init(): void {
-        colshapes.new(new mp.Vector3(-503.43, -229.03, 36.45), player => player.user.LangString("index.a7c878b3d0a6e2ebaf84f8c8d148d54f"), async player => {
+        colshapes.new(new mp.Vector3(-503.43, -229.03, 36.45), player => player.user.LangString("index.a7c878b3d0a6e2ebaf84f8c8d148d54f"), async player => { // 🈶 "Get a gift"
             const playerGifts = await UserGiftEntity.find({
                 where: {userToId: player.user.id}
             })
             
             if (playerGifts.length == 0) {
-                return player.user.notify(player.user.LangString("index.a7c878b3d0a6e2ebaf84f8c8d148d54f"))
+                return player.user.notify(player.user.LangString("index.a7c878b3d0a6e2ebaf84f8c8d148d54f")) // 🈶 "Get a gift"
             }
 
             const data: [number, string][] = []
@@ -37,16 +37,16 @@ class NewYearGifts {
      */
     public async addGiftToQueue(player: PlayerMp, itemId: number, targetId: number): Promise<void> {
         if (!player.user.inventory.some(i => i.item_id === itemId))
-            return player.user.notify(player.user.LangString("index.a805e40b6875c116c2cb66b0112b32b3"), "warning")
+            return player.user.notify(player.user.LangString("index.a805e40b6875c116c2cb66b0112b32b3"), "warning") // 🈶 "The item is not in your inventory"
         
         if (isNaN(itemId) || isNaN(targetId) || targetId <= 0 || itemId <= 0)
-            return player.user.notify(player.user.LangString("index.811a141ee886fd24fec52fed30307203"), "warning")
+            return player.user.notify(player.user.LangString("index.811a141ee886fd24fec52fed30307203"), "warning") // 🈶 "Data entry error"
         
         if (targetId == player.user.id)
-            return player.user.notify(player.user.LangString("index.a133427c0019a08f6b829bd3d58fc60e"), "error")
+            return player.user.notify(player.user.LangString("index.a133427c0019a08f6b829bd3d58fc60e"), "error") // 🈶 "You cannot send a gift to yourself"
         
         player.user.setGui(null)
-        player.user.notify(player.user.LangString("index.cd3969916089bcd07a2cdc628b887697"), "success")
+        player.user.notify(player.user.LangString("index.cd3969916089bcd07a2cdc628b887697"), "success") // 🈶 "The gift has been sent and will be delivered on January 1"
         inventory.deleteItemsById(player, itemId, 1)
         await UserGiftEntity.insert({
             item_id: itemId, 

@@ -93,13 +93,13 @@ export class WaterGame extends Component<{
                 </div>
                 <div className="provoda_info">
                     <div>
-                        <h1>{LangString("components.MiniGame.Water.index.a124f0fd9684c96829dc4ad5174e57f5")}</h1>
-                        <h2>{LangString("components.MiniGame.Water.index.6056789fe7661323fb4c7169e3ea28c0")}</h2>
-                        <h3>{LangString("components.MiniGame.Water.index.7eb772a2ea48149c3296e26f2bb45ae8")}</h3>
+                        <h1>{LangString("components.MiniGame.Water.index.a124f0fd9684c96829dc4ad5174e57f5")}</h1> // 🈶 "Pour it on"
+                        <h2>{LangString("components.MiniGame.Water.index.6056789fe7661323fb4c7169e3ea28c0")}</h2> // 🈶 "Wood"
+                        <h3>{LangString("components.MiniGame.Water.index.7eb772a2ea48149c3296e26f2bb45ae8")}</h3> // 🈶 "Tilt the watering can to water the tree."
                     </div>
                     <div className="provoda_bottom" style={{marginBottom: "8vw"}}>
                         <img src={Mouse}/>
-                        <h4>{LangString("components.MiniGame.Water.index.21250725f24c3b5558b978666ffb89cc")}</h4>
+                        <h4>{LangString("components.MiniGame.Water.index.21250725f24c3b5558b978666ffb89cc")}</h4> // 🈶 "Move the mouse to tilt the watering can"
                     </div>
                 </div>
                 <div style={{zIndex:( this.state.pot.progress[0] >= this.state.pot.progress[1] ? 99999 : -1), display:"flex", position: "absolute", justifyContent:"center", width:"20vh", height:"20vh"}}>

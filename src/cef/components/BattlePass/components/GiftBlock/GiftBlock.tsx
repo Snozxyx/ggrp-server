@@ -34,7 +34,7 @@ export class GiftBlock extends Component<{
             <div className="giftBlock-body">
 
                 <div className="giftBlock-body__balance">
-                    {LangString("components.BattlePass.components.GiftBlock.GiftBlock.94a90665e568c69ace4a8f0c5d26746c")}
+                    {LangString("components.BattlePass.components.GiftBlock.GiftBlock.94a90665e568c69ace4a8f0c5d26746c")} // 🈶 "Your Balance"
                     <img src={svg["coin"]} alt=""/>
                     <span>{this.props.coins}</span>
                 </div>
@@ -48,14 +48,14 @@ export class GiftBlock extends Component<{
                     </div>
 
                     <div className="giftBlock-body-block__title">
-                        {LangString("components.BattlePass.components.GiftBlock.GiftBlock.83f135432d2ec9e0c67f18f4e5830410")}
+                        {LangString("components.BattlePass.components.GiftBlock.GiftBlock.83f135432d2ec9e0c67f18f4e5830410")} // 🈶 "Play Together!"
                     </div>
 
                     <div className="giftBlock-body-block__text">
-                        {LangString("components.BattlePass.components.GiftBlock.GiftBlock.bf1473d65fb4a5cc240507d5b0025f14")}
+                        {LangString("components.BattlePass.components.GiftBlock.GiftBlock.bf1473d65fb4a5cc240507d5b0025f14")} // 🈶 "Give Your Friends a Military ID!"
                     </div>
 
-                    <input type="number" placeholder={LangString("components.BattlePass.components.GiftBlock.GiftBlock.44a18068df0aad4124d187dd1181e098")} ref={this.ref}/>
+                    <input type="number" placeholder={LangString("components.BattlePass.components.GiftBlock.GiftBlock.44a18068df0aad4124d187dd1181e098")} ref={this.ref}/> // 🈶 "Enter Friend`s ID"
 
                     {<div className="enter-bottom-price">
                         <img src={svg["coin"]} alt=""/>
@@ -69,7 +69,7 @@ export class GiftBlock extends Component<{
 
                     <div className="giftBlock-body-block__button" onClick={() => this.sendPresent()}>
                         <img src={svg["gift"]} alt=""/>
-                        {LangString("components.BattlePass.components.GiftBlock.GiftBlock.257066446b05123be053ea04c46090b8")}
+                        {LangString("components.BattlePass.components.GiftBlock.GiftBlock.257066446b05123be053ea04c46090b8")} // 🈶 "GIFT"
                     </div>
 
                 </div>

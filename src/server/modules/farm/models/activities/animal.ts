@@ -62,7 +62,7 @@ export class Animal extends BaseActivity {
 
     private async suggestFeed(player: PlayerMp): Promise<ItemEntity> {
         return new Promise(async (resolve, reject) => {
-            const m = menu.new(player, "", player.user.LangString("animal.05abfc6ac50c862d16a699b866d98deb"));
+            const m = menu.new(player, "", player.user.LangString("animal.05abfc6ac50c862d16a699b866d98deb")); // 🈶 "Choose a feed"
             m.sprite = "farm"
             m.onclose = () => {
                 resolve(null)
@@ -87,7 +87,7 @@ export class Animal extends BaseActivity {
     public async onPlayerEnterWorkPoint(player: PlayerMp, id: number): Promise<void> {
         const animal = this._animals.find(a => a.id == id)
         if (!animal || animal.state == FarmAnimalState.Idle) 
-            return player.notify(player.user.LangString("animal.299b0163104d439f5b38695b73a020dd"), "error")
+            return player.notify(player.user.LangString("animal.299b0163104d439f5b38695b73a020dd"), "error") // 🈶 "The animal is not ready"
         
         switch (animal.state) {
             case FarmAnimalState.Feed:

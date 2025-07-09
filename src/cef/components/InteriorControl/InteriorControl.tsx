@@ -258,9 +258,10 @@ export class InteriorControl extends Component<{
 
                 <div className="interiorControl-left-head">
 
-                    <h1>{LangString("components.InteriorControl.InteriorControl.721a6d28e8321616f3109654db46ff0b")}</h1>
+                    <h1>{LangString("components.InteriorControl.InteriorControl.721a6d28e8321616f3109654db46ff0b")}</h1> // 🈶 "Interior control"
                     <span>
-                        {LangString("components.InteriorControl.InteriorControl.a002b17ac3a005ddf183e6f31c27a581")}
+                        {LangString("components.InteriorControl.InteriorControl.a002b17ac3a005ddf183e6f31c27a581")} // 🈶 "Create your own house!
+                        Choose the layout and interior of the house, and then add your favorite furniture."
                     </span>
 
                     <div className="interiorControl-left-head-navigation">
@@ -269,21 +270,21 @@ export class InteriorControl extends Component<{
                              className={classNames({
                                  "interiorControl-left-head-navigation-active": this.store.page === "configurator"
                              })}>
-                            {LangString("components.InteriorControl.InteriorControl.eb9e95c5a54f115b201755c2d633fb5b")}
+                            {LangString("components.InteriorControl.InteriorControl.eb9e95c5a54f115b201755c2d633fb5b")} // 🈶 "Configurator"
                         </div>
 
                         <div onClick={() => this.changePage("interior")}
                              className={classNames({
                                  "interiorControl-left-head-navigation-active": this.store.page === "interior"
                              })}>
-                            {LangString("components.InteriorControl.InteriorControl.f0179d6806b78ecccd633f58631e4029")}
+                            {LangString("components.InteriorControl.InteriorControl.f0179d6806b78ecccd633f58631e4029")} // 🈶 "My interior"
                         </div>
 
                         <div onClick={() => this.changePage("furniture")}
                              className={classNames({
                                  "interiorControl-left-head-navigation-active": this.store.page === "furniture"
                              })}>
-                            {LangString("components.InteriorControl.InteriorControl.b9833c258c0db5bd2ebfa66c117898b6")}
+                            {LangString("components.InteriorControl.InteriorControl.b9833c258c0db5bd2ebfa66c117898b6")} // 🈶 "My furniture"
                         </div>
 
                     </div>
@@ -295,11 +296,11 @@ export class InteriorControl extends Component<{
                 <div className="interiorControl-left-configurator">
 
                     <div className="interiorControl-left-configurator-title">
-                        <h1>{LangString("components.InteriorControl.InteriorControl.b6c97865c6a5aba71017349417bf44e8")}</h1>
-                        <span>{LangString("components.InteriorControl.InteriorControl.0073d0cb332f6f27e92a15f953d455ac")}</span>
+                        <h1>{LangString("components.InteriorControl.InteriorControl.b6c97865c6a5aba71017349417bf44e8")}</h1> // 🈶 "Step 1"
+                        <span>{LangString("components.InteriorControl.InteriorControl.0073d0cb332f6f27e92a15f953d455ac")}</span> // 🈶 "Choose a house plan"
                     </div>
 
-                    {layoutsData.map((el, key) => {
+                    {layoutsData.map((el, key) => { // 🈶 "Title"
                         return <div className="interiorControl-left-configurator-block" key={key}>
 
                             <img src={svg[this.getImageForShopLayout(el)]}
@@ -307,12 +308,12 @@ export class InteriorControl extends Component<{
                                  onClick={() => this.changeImageForShopLayout(el)}/>
 
                             <div className="interiorControl-left-configurator-block__name">
-                                <h1>{LangString("components.InteriorControl.InteriorControl.b49abc4bcd99a06b44c2848fea94fae6")}</h1>
+                                <h1>{LangString("components.InteriorControl.InteriorControl.b49abc4bcd99a06b44c2848fea94fae6")}</h1> // 🈶 "Title"
                                 <span>{el.name}</span>
                             </div>
 
                             {typeof el.img !== "string" && <span className={"interiorControl-left-configurator-block__description"}>
-                                {LangString("components.InteriorControl.InteriorControl.9fc47908e87183ee2b315d768dfe4440")}
+                                {LangString("components.InteriorControl.InteriorControl.9fc47908e87183ee2b315d768dfe4440")} // 🈶 "Click on the picture to see the rest of the floors"
                             </span>}
 
                             <div className={classNames("interiorControl-left-configurator-block__switcher", {
@@ -327,23 +328,23 @@ export class InteriorControl extends Component<{
 
                     {this.store.layout !== null && <>
                         <div className="interiorControl-left-configurator-title">
-                            <h1>{LangString("components.InteriorControl.InteriorControl.c8f6ef0a1ae09eed83348270485893a9")}</h1>
-                            <span>{LangString("components.InteriorControl.InteriorControl.7b1ecd7201441e9adf3e8ebde6c697a7")}</span>
+                            <h1>{LangString("components.InteriorControl.InteriorControl.c8f6ef0a1ae09eed83348270485893a9")}</h1> // 🈶 "Step 2"
+                            <span>{LangString("components.InteriorControl.InteriorControl.7b1ecd7201441e9adf3e8ebde6c697a7")}</span> // 🈶 "Choose an interior"
                         </div>
 
-                        {interiorsData.filter(el => el.layoutId === this.store.layout).map((el, key) => {
+                        {interiorsData.filter(el => el.layoutId === this.store.layout).map((el, key) => { // 🈶 "Title"
                             return <div className="interiorControl-left-configurator-block" key={key}>
 
                                 <img src={png[el.img]}
                                      className={"interiorControl-left-configurator-block__image"} alt=""/>
 
                                 <div className="interiorControl-left-configurator-block__name">
-                                    <h1>{LangString("components.InteriorControl.InteriorControl.86b930bf87e1a012388cb1e028afbe2b")}</h1>
+                                    <h1>{LangString("components.InteriorControl.InteriorControl.86b930bf87e1a012388cb1e028afbe2b")}</h1> // 🈶 "Title"
                                     <span>{el.name}</span>
                                 </div>
 
                                 <div className="interiorControl-left-configurator-block__price">
-                                    <h1>{LangString("components.InteriorControl.InteriorControl.9668d893bf728b2785404bb47baca9ec")}</h1>
+                                    <h1>{LangString("components.InteriorControl.InteriorControl.9668d893bf728b2785404bb47baca9ec")}</h1> // 🈶 "Price"
                                     <span>{el.isDonate ? <img src={svg["coinIcon"]} alt=""/> : "$"} {el.cost}</span>
                                 </div>
 
@@ -371,7 +372,7 @@ export class InteriorControl extends Component<{
                              onClick={() => this.changePersonalLayoutImage()}/>
 
                         <div className="interiorControl-left-configurator-block__name">
-                            <h1>{LangString("components.InteriorControl.InteriorControl.70f57808961307bc035a314c8c55c2b8")}</h1>
+                            <h1>{LangString("components.InteriorControl.InteriorControl.70f57808961307bc035a314c8c55c2b8")}</h1> // 🈶 "Title"
                             <span>{this.getCurrentInteriorData().layoutName}</span>
                         </div>
 
@@ -383,12 +384,12 @@ export class InteriorControl extends Component<{
                              className={"interiorControl-left-configurator-block__image"} alt=""/>
 
                         <div className="interiorControl-left-configurator-block__name">
-                            <h1>{LangString("components.InteriorControl.InteriorControl.3d201a3fbc8b4d8edabc3a863bc887cb")}</h1>
+                            <h1>{LangString("components.InteriorControl.InteriorControl.3d201a3fbc8b4d8edabc3a863bc887cb")}</h1> // 🈶 "Title"
                             <span>{this.getCurrentInteriorData().name}</span>
                         </div>
 
                         <div className="interiorControl-left-configurator-block__price">
-                            <h1>{LangString("components.InteriorControl.InteriorControl.60b6a196b83bd1bce9cd7af67443aa39")}</h1>
+                            <h1>{LangString("components.InteriorControl.InteriorControl.60b6a196b83bd1bce9cd7af67443aa39")}</h1> // 🈶 "Price"
                             <span>
                                 {this.getCurrentInteriorData().isDonate ? <img src={svg["coinIcon"]} alt=""/> : "$"}
                                 {" "}
@@ -471,13 +472,13 @@ export class InteriorControl extends Component<{
                 {this.currentFurnitureItemPlaced() && <div className="interiorControl-center__button interiorControl-buttonTransparent"
                 onClick={() => this.placeFurniture(false)}>
                     <img src={svg["cross"]} alt=""/>
-                    <span>{LangString("components.InteriorControl.InteriorControl.9b48e12bf4bc7b7fcae49dee89cf3667")}</span>
+                    <span>{LangString("components.InteriorControl.InteriorControl.9b48e12bf4bc7b7fcae49dee89cf3667")}</span> // 🈶 "Take them out"
                 </div>}
 
                 {!this.currentFurnitureItemPlaced() && <div className="interiorControl-center__button"
                                                             onClick={() => this.placeFurniture(true)}>
                     <img src={svg["mark"]} alt=""/>
-                    <span>{LangString("components.InteriorControl.InteriorControl.6969012f18e6e6e028eb64c10bf570b6")}</span>
+                    <span>{LangString("components.InteriorControl.InteriorControl.6969012f18e6e6e028eb64c10bf570b6")}</span> // 🈶 "Place"
                 </div>}
 
             </div>}
@@ -499,7 +500,7 @@ export class InteriorControl extends Component<{
 
             {(this.store.page === "configurator" && this.store.variation !== null) && <div className="interiorControl-rightBottom">
 
-                <div className="interiorControl-rightBottom__title">{LangString("components.InteriorControl.InteriorControl.df19437b0f9857e49b019cc607313f0b")}</div>
+                <div className="interiorControl-rightBottom__title">{LangString("components.InteriorControl.InteriorControl.df19437b0f9857e49b019cc607313f0b")}</div> // 🈶 "Bottom line"
 
                 <div className="interiorControl-rightBottom__price">
                     {this.variationIsDonate() ? <img src={svg["coinIcon"]} alt=""/> : "$"} { " " }
@@ -508,7 +509,7 @@ export class InteriorControl extends Component<{
 
                 <div className="interiorControl-rightBottom__button" onClick={() => this.buyInterior()}>
                     <img src={svg["mark"]} alt=""/>
-                    <span>{LangString("components.InteriorControl.InteriorControl.2760ec9e2d16572f9781cbf74d080102")}</span>
+                    <span>{LangString("components.InteriorControl.InteriorControl.2760ec9e2d16572f9781cbf74d080102")}</span> // 🈶 "Buy"
                 </div>
 
             </div>}
@@ -516,14 +517,14 @@ export class InteriorControl extends Component<{
             {
                 (this.store.page === "furniture" && this.store.furnitureItem !== null)&& <div className="interiorControl-rightBottom">
 
-                    <div className="interiorControl-rightBottom__percent">{LangString("components.InteriorControl.InteriorControl.efebc6d9221b1d78d996b4bfe1e5f107")}</div>
-                    <div className="interiorControl-rightBottom__title">{LangString("components.InteriorControl.InteriorControl.dff92d20527826b2a008ca49c5af0871")}</div>
+                    <div className="interiorControl-rightBottom__percent">{LangString("components.InteriorControl.InteriorControl.efebc6d9221b1d78d996b4bfe1e5f107")}</div> // 🈶 "-80%"
+                    <div className="interiorControl-rightBottom__title">{LangString("components.InteriorControl.InteriorControl.dff92d20527826b2a008ca49c5af0871")}</div> // 🈶 "Bottom line"
 
                     <div className="interiorControl-rightBottom__price">{this.getSellFurnitureAmount()}$</div>
 
                     <div className="interiorControl-rightBottom__button interiorControl-buttonTransparent"
                          onClick={() => this.sellFurniture()}>
-                        <span>{LangString("components.InteriorControl.InteriorControl.f28257c793eb6f0104d4d050eb5f038b")}</span>
+                        <span>{LangString("components.InteriorControl.InteriorControl.f28257c793eb6f0104d4d050eb5f038b")}</span> // 🈶 "Sell"
                     </div>
 
                 </div>

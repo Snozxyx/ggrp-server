@@ -91,7 +91,7 @@ class PhoneMessenger {
 
         const targetPhone = [...inventory.data].map(q => q[1]).filter(q => q.item_id === 850).find(q => q.advancedNumber === targetNumber)
         if (!targetPhone)
-            return user.notifyPhone(user.LangString("phone.messenger.a5d7ebb58e772cd341ade11410634541"), user.LangString("phone.messenger.65b26c347d28798fd188e32f164cf2ba"), user.LangString("phone.messenger.1285a570f1778401d2d882b11ce0f9ea"))
+            return user.notifyPhone(user.LangString("phone.messenger.a5d7ebb58e772cd341ade11410634541"), user.LangString("phone.messenger.65b26c347d28798fd188e32f164cf2ba"), user.LangString("phone.messenger.1285a570f1778401d2d882b11ce0f9ea")) // 🈶 "Message"
         const newMessage = new MessagesEntity();
         if (withGps) {
             newMessage.gps_x = player.position.x
@@ -125,12 +125,12 @@ class PhoneMessenger {
         if (!targetPlayer || !mp.players.exists(targetPlayer)) return
 
         if (targetPlayer.phoneReadMessage != myNumber)
-            return targetPlayer.user.notifyPhone(targetPlayer.user.LangString("phone.messenger.8a2161ad4fc21b20c49678eb0bcc4158"), `${(await phone.getContactName(targetPhone.id, myNumber)) || langStringDefault("phone.messenger.ca1dab43059480ec166e73c43c819ea3")} (${myNumber})`, `${text}`)
+            return targetPlayer.user.notifyPhone(targetPlayer.user.LangString("phone.messenger.8a2161ad4fc21b20c49678eb0bcc4158"), `${(await phone.getContactName(targetPhone.id, myNumber)) || langStringDefault("phone.messenger.ca1dab43059480ec166e73c43c819ea3")} (${myNumber})`, `${text}`) // 🈶 "Message"
         else CustomEvent.triggerCef(targetPlayer, "phone:messenger:insert", newMessageDto)
     }
 
     public async sendGpsMessage(player: PlayerMp, myPhoneId: number, myNumber: number, targetNumber: number): Promise<void> {
-        return this.sendMessage(player, myPhoneId, myNumber, targetNumber, player.user.LangString("phone.messenger.19ae99b7a47c6a15f88d92a786d2f2a2"), true)
+        return this.sendMessage(player, myPhoneId, myNumber, targetNumber, player.user.LangString("phone.messenger.19ae99b7a47c6a15f88d92a786d2f2a2"), true) // 🈶 "Location change"
     }
 
     public acceptGps(player: PlayerMp, gpsCoords: [number, number]): void {

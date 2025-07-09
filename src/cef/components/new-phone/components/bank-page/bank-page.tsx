@@ -184,7 +184,7 @@ export class BankPage extends Component<
               <div className="np-bank-page-card" onClick={
                 (e) => {
                   CEF.copy(this.state.cardNumber)
-                  CEF.alert.setAlert("info", LangString("components.new-phone.components.bank-page.bank-page.b2009eb9e8b39ccdd94957777363780f"))
+                  CEF.alert.setAlert("info", LangString("components.new-phone.components.bank-page.bank-page.b2009eb9e8b39ccdd94957777363780f")) // 🈶 "Card number copied"
                 }}>
                 <div className="np-bank-page-card-number">
                   {this.state.cardNumber}
@@ -218,7 +218,7 @@ export class BankPage extends Component<
                   </g>
                 </svg>
                 <div className="np-bank-page-card-balance">
-                  {LangString("components.new-phone.components.bank-page.bank-page.158aeb90e97ffb8e620ecd204f0047ef")}
+                  {LangString("components.new-phone.components.bank-page.bank-page.158aeb90e97ffb8e620ecd204f0047ef")} // 🈶 "Balance"
                   <div className="np-card-balance-value">
                     $ {system.numberFormat(CEF.user.bank)}
                   </div>
@@ -254,7 +254,7 @@ export class BankPage extends Component<
                     fill="#2A8CFF"
                   />
                 </svg>
-                {LangString("components.new-phone.components.bank-page.bank-page.6ea0b4789d94a570e88a8ac6bc47dc3f")}
+                {LangString("components.new-phone.components.bank-page.bank-page.6ea0b4789d94a570e88a8ac6bc47dc3f")} // 🈶 "Card Information"
               </button>
               <div className="np-bank-page-actions-btns">
                 <button
@@ -283,7 +283,7 @@ export class BankPage extends Component<
                       fill="white"
                     />
                   </svg>
-                  {LangString("components.new-phone.components.bank-page.bank-page.ba6026708477679ca52f7877f861d1aa")}
+                  {LangString("components.new-phone.components.bank-page.bank-page.ba6026708477679ca52f7877f861d1aa")} // 🈶 "Transfer to account"
                 </button>
                 <button
                   className="np-bank-page-action-btn"
@@ -311,12 +311,12 @@ export class BankPage extends Component<
                       fill="white"
                     />
                   </svg>
-                  {LangString("components.new-phone.components.bank-page.bank-page.5371b45507cffc711603ce214a0f349a")}
+                  {LangString("components.new-phone.components.bank-page.bank-page.5371b45507cffc711603ce214a0f349a")} // 🈶 "Service payment"
                 </button>
               </div>
               <div className="np-bank-page-stats-wrap">
                 <div className="np-bank-page-stats">
-                  {LangString("components.new-phone.components.bank-page.bank-page.22624a130b6f43625157a4ce943cef6d")}
+                  {LangString("components.new-phone.components.bank-page.bank-page.22624a130b6f43625157a4ce943cef6d")} // 🈶 "Revenue"
                   <div className="np-bank-page-stats-value">
                     $ {this.state.transactions
                       .filter(t => t.type === TransactionType.ENROLLMENT)
@@ -325,7 +325,7 @@ export class BankPage extends Component<
                 </div>
                 <div className="np-bank-page-stats-divider"></div>
                 <div className="np-bank-page-stats">
-                  {LangString("components.new-phone.components.bank-page.bank-page.bd6d1a416e2720050ba7ea70fa5165e4")}
+                  {LangString("components.new-phone.components.bank-page.bank-page.bd6d1a416e2720050ba7ea70fa5165e4")} // 🈶 "Expenses"
                   <div className="np-bank-page-stats-value">
                     $ {this.state.transactions
                       .filter(t => t.type === TransactionType.PURCHASE)
@@ -347,11 +347,11 @@ export class BankPage extends Component<
                 }}
               >
                 <div className="np-transactions-title">
-                  <span>{LangString("components.new-phone.components.bank-page.bank-page.30d13f64d4c1ba98133d099da49feede")}</span>
-                  <span>{LangString("components.new-phone.components.bank-page.bank-page.b61a36eb64e7f590787606cb74a521d2")}</span>
+                  <span>{LangString("components.new-phone.components.bank-page.bank-page.30d13f64d4c1ba98133d099da49feede")}</span> // 🈶 "Transactions"
+                  <span>{LangString("components.new-phone.components.bank-page.bank-page.b61a36eb64e7f590787606cb74a521d2")}</span> // 🈶 "Today"
                 </div>
                 <div className="np-bank-page-transactions">
-                  {this.state.transactions.map((t) => {
+                  {this.state.transactions.map((t) => { // 🈶 "Enrollment"
                     return (
                       <div className="np-bank-page-transaction-item">
                         <div className="np-transaction-info-wrap">
@@ -490,13 +490,13 @@ export class BankPage extends Component<
                           <div className="np-transaction-description">
                             <div className="np-transaction-type">
                               {t.type === TransactionType.ENROLLMENT
-                                ? LangString("components.new-phone.components.bank-page.bank-page.189764ab4221006ddf9a744c726bcc07")
+                                ? LangString("components.new-phone.components.bank-page.bank-page.189764ab4221006ddf9a744c726bcc07") // 🈶 "Enrollment"
                                 : t.type === TransactionType.PURCHASE
-                                ? LangString("components.new-phone.components.bank-page.bank-page.1723619a8bfe0273b9f2bef5c458313a")
+                                ? LangString("components.new-phone.components.bank-page.bank-page.1723619a8bfe0273b9f2bef5c458313a") // 🈶 "Buy"
                                 : t.type === TransactionType.TAX
-                                ? LangString("components.new-phone.components.bank-page.bank-page.8363903c17b7a9316d606cdc15d12083")
+                                ? LangString("components.new-phone.components.bank-page.bank-page.8363903c17b7a9316d606cdc15d12083") // 🈶 "Taxes"
                                 : t.type === TransactionType.TRANSFER
-                                ? LangString("components.new-phone.components.bank-page.bank-page.1396df045caf988ae9502624a83088c9")
+                                ? LangString("components.new-phone.components.bank-page.bank-page.1396df045caf988ae9502624a83088c9") // 🈶 "Transfer"
                                 : null}
                             </div>
                             <div className="np-transaction-desc">

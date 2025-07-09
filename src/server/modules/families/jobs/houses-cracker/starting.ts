@@ -13,14 +13,14 @@ import {inventoryShared, ITEM_TYPE} from "../../../../../shared/inventory";
 
 // Ебучий костыль: без setTimeout выкидывает ошибку при старте сервера внутри NpcSpawn.Recreate(),
 // мол createPed of undefined. (system блять undefined у него, ага)
-setTimeout(() => {
+setTimeout(() => { // 🈶 "An experienced thief"
     const questNpc = new NpcSpawn(QuestNpcParameters.Position, QuestNpcParameters.Heading, QuestNpcParameters.Model,
         QuestNpcParameters.Name, handleInteractNpc);
 
-    mp.blips.new(QuestBlip, QuestNpcParameters.Position, {
+    mp.blips.new(QuestBlip, QuestNpcParameters.Position, { // 🈶 "An experienced thief"
         color: QuestBlipColor,
         shortRange: true,
-        name: langStringDefault("starting.a30237804ca046a3f08af3f57a5991fa")
+        name: langStringDefault("starting.a30237804ca046a3f08af3f57a5991fa") // 🈶 "An experienced thief"
     })
 }, 10000);
 
@@ -28,7 +28,7 @@ async function handleInteractNpc(player: PlayerMp) {
     if (!player.user) return;
 
     if (!player.user.fractionData?.mafia) {
-        player.notify(player.user.LangString("starting.21a3951de4498fc7f3ad0972b76efa3b"), "error")
+        player.notify(player.user.LangString("starting.21a3951de4498fc7f3ad0972b76efa3b"), "error") // 🈶 "Not available to you"
         return;
     }
 
@@ -36,10 +36,10 @@ async function handleInteractNpc(player: PlayerMp) {
 }
 
 function openJobMenu(player: PlayerMp) {
-    const jobMenu = menu.new(player, player.user.LangString("starting.dc2b9014bc59a0e198b6e504e7a98c9b"));
+    const jobMenu = menu.new(player, player.user.LangString("starting.dc2b9014bc59a0e198b6e504e7a98c9b")); // 🈶 "Breaking into a house"
 
-    jobMenu.newItem({
-        name: langStringDefault("starting.65095a2dda628a345848cf12e8c8d700"),
+    jobMenu.newItem({ // 🈶 "Let`s go"
+        name: langStringDefault("starting.65095a2dda628a345848cf12e8c8d700"), // 🈶 "Let`s go"
         onpress: () => startJob(player)
     });
 
@@ -48,7 +48,7 @@ function openJobMenu(player: PlayerMp) {
 
 function startJob(player: PlayerMp) {
     if (player.housesCrackerData) {
-        player.notify(player.user.LangString("starting.040bd59c366cfb6401d9d997af82282e"), "error");
+        player.notify(player.user.LangString("starting.040bd59c366cfb6401d9d997af82282e"), "error"); // 🈶 "You haven`t robbed the last house yet"
         return;
     }
 
@@ -60,7 +60,7 @@ function startJob(player: PlayerMp) {
     }
 
     if (!isPlayerHaveBag(player)) {
-        player.notify(player.user.LangString("starting.2e5dc3690cac1c5e30f14b8f80309700"), "error");
+        player.notify(player.user.LangString("starting.2e5dc3690cac1c5e30f14b8f80309700"), "error"); // 🈶 "You need a bag to start the heist"
         return;
     }
 
@@ -79,7 +79,7 @@ function startJob(player: PlayerMp) {
     createCrackPoint(player, house);
 
     player.user.setWaypoint(house.x, house.y, house.z);
-    player.notify(player.user.LangString("starting.373a875636ae8a68450f8e9060b8328b"), "info");
+    player.notify(player.user.LangString("starting.373a875636ae8a68450f8e9060b8328b"), "info"); // 🈶 "Go to the house marked on the map"
 }
 
 function isPlayerHaveBag(player: PlayerMp): boolean {

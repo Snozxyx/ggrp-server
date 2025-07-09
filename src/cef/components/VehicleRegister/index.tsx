@@ -45,7 +45,7 @@ export class VehicleRegisterBlock extends Component<{}, {
         return <>
 
             <div className="salon-wrapper">
-                <p className="section-fly-title">{LangString("components.VehicleRegister.index.c4da118b1104f10a6184d6645ef2a2a1")}{this.state.id}</p>
+                <p className="section-fly-title">{LangString("components.VehicleRegister.index.c4da118b1104f10a6184d6645ef2a2a1")}{this.state.id}</p> // 🈶 "Registration window #"
 
                 <div className="box-white wide posrev ui-tabs ui-corner-all ui-widget ui-widget-content" id="tabsSalon">
                     {/* <div className="header-menu">
@@ -68,12 +68,12 @@ export class VehicleRegisterBlock extends Component<{}, {
                                     e.preventDefault();
                                     this.setState({ openAuctionMenu: true})
                                 }}>
-                                    <p>{LangString("components.VehicleRegister.index.a3462e4f8ade5bf1324564fb324bcbc6")}</p>
+                                    <p>{LangString("components.VehicleRegister.index.a3462e4f8ade5bf1324564fb324bcbc6")}</p> // 🈶 "Release the license plate for auction"
                                 </button>
                                 <div className="auction-th flexbetween">
-                                    <p>{LangString("components.VehicleRegister.index.29ec38751523ed3cf040a701fe3a942b")}</p>
-                                    <p>{LangString("components.VehicleRegister.index.ba11ae9d6d58e2d9b56053efcbd74870")}</p>
-                                    <p>{LangString("components.VehicleRegister.index.a109b956e428efc2373e1502e176fd0b")}</p>
+                                    <p>{LangString("components.VehicleRegister.index.29ec38751523ed3cf040a701fe3a942b")}</p> // 🈶 "Number"
+                                    <p>{LangString("components.VehicleRegister.index.ba11ae9d6d58e2d9b56053efcbd74870")}</p> // 🈶 "Seller"
+                                    <p>{LangString("components.VehicleRegister.index.a109b956e428efc2373e1502e176fd0b")}</p> // 🈶 "Price"
                                 </div>
                                 <div className="list-buy">
                                     
@@ -90,23 +90,23 @@ export class VehicleRegisterBlock extends Component<{}, {
                                         e.preventDefault();
                                         this.setState({ openAuctionMenu: false })
                                     }}>
-                                        <p>{LangString("components.VehicleRegister.index.65ac2f4bc2a359fa8830324b0dd4c912")}</p>
+                                        <p>{LangString("components.VehicleRegister.index.65ac2f4bc2a359fa8830324b0dd4c912")}</p> // 🈶 "Close menu"
                                     </button>
-                                    <div className="sell-number-info">{LangString("components.VehicleRegister.index.8b1f1c16aaff06b1ec06586cbf493eb3")}<br/>
-                                    {LangString("components.VehicleRegister.index.a18fe5f97a97a856d06c7e991948ce43")}<br />
-                                    {LangString("components.VehicleRegister.index.64f823f22359fac31f2ab16b115d15ca")}<br />
-                                    {LangString("components.VehicleRegister.index.785775090d64b9cc306304a74fc0fa53")}<br />
-                                    {LangString("components.VehicleRegister.index.27a1b4e523954b7ff60634df2ae08408")}<br />
+                                    <div className="sell-number-info">{LangString("components.VehicleRegister.index.8b1f1c16aaff06b1ec06586cbf493eb3")}<br/> // 🈶 "The following points should be considered when auctioning a license plate:"
+                                    {LangString("components.VehicleRegister.index.a18fe5f97a97a856d06c7e991948ce43")}<br /> // 🈶 "- The license plate attached to your current vehicle will be displayed"
+                                    {LangString("components.VehicleRegister.index.64f823f22359fac31f2ab16b115d15ca")}<br /> // 🈶 "- The procedure cannot be cancelled"
+                                    {LangString("components.VehicleRegister.index.785775090d64b9cc306304a74fc0fa53")}<br /> // 🈶 "- You can buy back your license plate for 30% of the value if no one bought it"
+                                    {LangString("components.VehicleRegister.index.27a1b4e523954b7ff60634df2ae08408")}<br /> // 🈶 "- Once the license plate is auctioned, your vehicle will be without a license plate and you will need to get a new license plate."
                                     </div>
                                     <div className="number-sell-input-block">
-                                        <p>{LangString("components.VehicleRegister.index.83886dd435fd3dbf04f9db74424c554c")}</p>
+                                        <p>{LangString("components.VehicleRegister.index.83886dd435fd3dbf04f9db74424c554c")}</p> // 🈶 "Specify the sale value"
                                         <input type="number" className='number-sell-input' />
                                     </div>
                             </>}
 
                         </div> : <div id="numbersphones" className="content-in p20 ui-tabs-panel ui-corner-bottom ui-widget-content" aria-labelledby="ui-id-1" role="tabpanel" aria-hidden="false">
                                 <div className="list-buy">
-                                    <div className="sell-number-info">{LangString("components.VehicleRegister.index.6635d7a3e23ffe6c92caf1890a7a7286")}</div>
+                                    <div className="sell-number-info">{LangString("components.VehicleRegister.index.6635d7a3e23ffe6c92caf1890a7a7286")}</div> // 🈶 "Attention! Purchasing a new license plate will replace the current license plate"
                                     {VEHICLE_REGISTRATION_TARIFS.map((item, index) => {
                                         return <a href="#" className="list-buy-item" onClick={e => {
                                             e.preventDefault();
@@ -119,7 +119,7 @@ export class VehicleRegisterBlock extends Component<{}, {
                                     <a href="#" className="list-buy-item close-menu" onClick={e => {
                                        CEF.gui.setGui(null);
                                     }}>
-                                        <p>{LangString("components.VehicleRegister.index.73971c17e2b62eede2d70eb72d9a355d")}</p>
+                                        <p>{LangString("components.VehicleRegister.index.73971c17e2b62eede2d70eb72d9a355d")}</p> // 🈶 "Close"
                                     </a>
                                 </div>
                             </div>}

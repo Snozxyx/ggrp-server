@@ -23,27 +23,27 @@ colshapes.new(LICENCE_CENTER_LIST.map(item => new mp.Vector3(item.point.x, item.
 const openLicense = (player: PlayerMp, index: number) => {
     const user = player.user;
     if(!user) return;
-    if(!user.social_number) return player.notify(player.user.LangString("license.d71f018bba128fdce5dfa04c7edb9c03"), "error");
-    if (user.currentWeapon) return player.notify(player.user.LangString("license.9136302e2a0fa655e3cb9455903a1ba4"), "error")
+    if(!user.social_number) return player.notify(player.user.LangString("license.d71f018bba128fdce5dfa04c7edb9c03"), "error"); // 🈶 "You can only use the services of our institution if you have an ID card"
+    if (user.currentWeapon) return player.notify(player.user.LangString("license.9136302e2a0fa655e3cb9455903a1ba4"), "error") // 🈶 "We cannot provide services while you are holding a weapon."
     const cfg = LICENCE_CENTER_LIST[index];
     const title = cfg.name
-    const m = menu.new(player, title, player.user.LangString("license.631fba16ba09d187309bf5c7c4196627"));
-    m.newItem({
-        name: player.user.LangString("license.f18464a84816730dde18744ee1dc37c5"),
+    const m = menu.new(player, title, player.user.LangString("license.631fba16ba09d187309bf5c7c4196627")); // 🈶 "Available services"
+    m.newItem({ // 🈶 "Pass the license exam"
+        name: player.user.LangString("license.f18464a84816730dde18744ee1dc37c5"), // 🈶 "Pass the license exam"
         //desc: `Для управления большинством видов транспорта в нашем штате необходимо иметь лицензию на вождение.`,
         onpress: () => {
-            const submenu = menu.new(player, title, player.user.LangString("license.05c7be8c4921b9d0cbbd905844f8a5f8"));
+            const submenu = menu.new(player, title, player.user.LangString("license.05c7be8c4921b9d0cbbd905844f8a5f8")); // 🈶 "Obtain a license"
             submenu.onclose = () => {openLicense(player, index)};
 
-            cfg.license.map((lic, licid) => {
-                submenu.newItem({
+            cfg.license.map((lic, licid) => { // 🈶 "According to our records, you already have this license. If it has expired or you have lost your documents, please read the section on recovery."
+                submenu.newItem({ // 🈶 "According to our records, you already have this license. If it has expired or you have lost your documents, please read the section on recovery."
                     name: LicenseName[lic.id],
                     more: `$${system.numberFormat(lic.cost)}`,
                     desc: langStringDefault("license.506eb9fdc211521912c42e7f2f7b2209", lic.time),
                     onpress: () => {
-                        if (user.getLicense(lic.id)) return player.notify(player.user.LangString("license.abd0b3af8da1ed88362c84c9dffb8a38"), "error");
-                        if (typeof player.licenseExam === "number") return player.notify(player.user.LangString("license.9b430f37b63bb42ffcad34c006a4090e"), "error")
-                        if(user.currentWeapon) return player.notify(player.user.LangString("license.e47c17635e0eb9ccdbdef1af43d1a4c1"), "error")
+                        if (user.getLicense(lic.id)) return player.notify(player.user.LangString("license.abd0b3af8da1ed88362c84c9dffb8a38"), "error"); // 🈶 "According to our records, you already have this license. If it has expired or you have lost your documents, please read the section on recovery."
+                        if (typeof player.licenseExam === "number") return player.notify(player.user.LangString("license.9b430f37b63bb42ffcad34c006a4090e"), "error") // 🈶 "You are already taking the exam"
+                        if(user.currentWeapon) return player.notify(player.user.LangString("license.e47c17635e0eb9ccdbdef1af43d1a4c1"), "error") // 🈶 "We cannot provide services while you are holding a weapon."
                         if(lic.need_document){
                             const haveDoc = user.inventory.find(q => q.advancedNumber === user.id && q.advancedString === lic.need_document && q.item_id === 802 && (!lic.need_document_days || (parseInt(q.serial.split('|')[1]) + lic.need_document_days * 24 * 60 * 60) > system.timestamp));
                             if (!haveDoc) return player.notify(player.user.LangString("license.30fba639c9fb8736d009e0344577a88a", document_templates.find(q => q.id === lic.need_document).typeShort), "error")
@@ -75,26 +75,26 @@ const openLicense = (player: PlayerMp, index: number) => {
         }
     })
 
-    m.newItem({
-        name: langStringDefault("license.9c3120abac61343c9a796f8b0403c2d4"),
-        desc: langStringDefault("license.09d2ed6a39cf70e69a27d84651d40010"),
+    m.newItem({ // 🈶 "Renew/extend license"
+        name: langStringDefault("license.9c3120abac61343c9a796f8b0403c2d4"), // 🈶 "Renew/extend license"
+        desc: langStringDefault("license.09d2ed6a39cf70e69a27d84651d40010"), // 🈶 "If you have already obtained a license, you do not need to retake the exam. Our specialists will issue you new documents in a few nanoseconds"
         onpress: () => {
-            const submenu = menu.new(player, title, player.user.LangString("license.578c310bf8f4968c66e08aa2f43900e3"));
+            const submenu = menu.new(player, title, player.user.LangString("license.578c310bf8f4968c66e08aa2f43900e3")); // 🈶 "License renewal/extension"
             submenu.onclose = () => {openLicense(player, index)};
 
-            cfg.license.map(lic => {
-                submenu.newItem({
+            cfg.license.map(lic => { // 🈶 "You are already taking the exam"
+                submenu.newItem({ // 🈶 "You are already taking the exam"
                     name: LicenseName[lic.id],
                     more: `$${system.numberFormat(lic.restore)}`,
                     desc: langStringDefault("license.16bb2bb185fe14b9103aebe379a0fd3d", lic.time),
                     onpress: () => {
-                        if (typeof player.licenseExam === "number") return player.notify(player.user.LangString("license.d2cd42aa688a9fdca25faf2ea8c44827"), "error")
-                        if (!user.getLicense(lic.id)) return player.notify(player.user.LangString("license.7522dbcab363d1a60cf0ee78847e10cd"), "error");
-                        user.tryPayment(lic.restore, 'all', null, user.LangString("license.d625057f2b5cd767f6eb6083ed1cb06f", LicenseName[lic.id]), user.LangString("license.a032619352f7f52296579cc0961491f5")).then(status => {
+                        if (typeof player.licenseExam === "number") return player.notify(player.user.LangString("license.d2cd42aa688a9fdca25faf2ea8c44827"), "error") // 🈶 "You are already taking the exam"
+                        if (!user.getLicense(lic.id)) return player.notify(player.user.LangString("license.7522dbcab363d1a60cf0ee78847e10cd"), "error"); // 🈶 "According to our records, you did not receive this license"
+                        user.tryPayment(lic.restore, 'all', null, user.LangString("license.d625057f2b5cd767f6eb6083ed1cb06f", LicenseName[lic.id]), user.LangString("license.a032619352f7f52296579cc0961491f5")).then(status => { // 🈶 "License Center"
                             player.dimension = 0;
                             if (!status) return openLicense(player, index);
                             user.giveLicense(lic.id, lic.time);
-                            player.notify(player.user.LangString("license.aa86efafb1c6adafbd4e8382f7db880f"), "success")
+                            player.notify(player.user.LangString("license.aa86efafb1c6adafbd4e8382f7db880f"), "success") // 🈶 "The license has been successfully extended"
                             user.questTick();
                             openLicense(player, index);
                         })
@@ -154,7 +154,7 @@ const practiceResult = (player: PlayerMp, result: boolean) => {
     const cfg = LICENCE_CENTER_LIST[player.licenseExam];
     const license = LICENCE_CENTER_LIST[player.licenseExam].license[player.licenseExamLic];
     user.teleport(cfg.point.x, cfg.point.y, cfg.point.z, null);
-    setTimeout(() => {
+    setTimeout(() => { // 🈶 "Unfortunately, you failed the practical part. You can try again"
         if (!mp.players.exists(player)) return;
         destroyVeh(player)
         player.licenseExam = null
@@ -163,15 +163,15 @@ const practiceResult = (player: PlayerMp, result: boolean) => {
         if (license.need_document) {
             if (!haveDoc) return player.notify(player.user.LangString("license.9e95026ceda06eced80b7011c0f48617", document_templates.find(q => q.id === license.need_document).typeShort), "error")
         }
-        if (!result) return player.notify(player.user.LangString("license.ae441f4674cb8ad1e9ad115c90641262"), "error"), player.dimension = 0;
-        user.tryPayment(license.cost, "all", () => {
+        if (!result) return player.notify(player.user.LangString("license.ae441f4674cb8ad1e9ad115c90641262"), "error"), player.dimension = 0; // 🈶 "Unfortunately, you failed the practical part. You can try again"
+        user.tryPayment(license.cost, "all", () => { // 🈶 "License Center"
             return !user.getLicense(license.id)
-        }, user.LangString("license.1d81515a3bd89168213139364dcb3cdf", LicenseName[license.id]), user.LangString("license.0698d59524e83722a58e49c7d1f3f513")).then(status => {
+        }, user.LangString("license.1d81515a3bd89168213139364dcb3cdf", LicenseName[license.id]), user.LangString("license.0698d59524e83722a58e49c7d1f3f513")).then(status => { // 🈶 "License Center"
             player.dimension = 0;
             if (!status) return;
             if (haveDoc && license.need_document_remove) inventory.deleteItem(haveDoc);
             user.giveLicense(license.id, license.time);
-            player.notify(player.user.LangString("license.a73a29991634a26534bbb0195e798b8e"), "success")
+            player.notify(player.user.LangString("license.a73a29991634a26534bbb0195e798b8e"), "success") // 🈶 "The license has been successfully obtained"
             user.questTick();
         })
     }, 5000)

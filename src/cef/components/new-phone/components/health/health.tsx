@@ -30,25 +30,25 @@ export class Health extends Component<
     
     CustomEvent.triggerServer("phone:requestHealth");
     
-    CustomEvent.register("phone:healthData", (data: PhoneHealthData) => {
-      this.setState({
+    CustomEvent.register("phone:healthData", (data: PhoneHealthData) => { // 🈶 "Health"
+      this.setState({ // 🈶 "Health"
         ...this.state,
         user: data,
         list: [
           {
             icon: "heart",
             percent: data.health,
-            desc: LangString("components.new-phone.components.health.health.bf82788a629711e84a098a06de51b1f4"),
+            desc: LangString("components.new-phone.components.health.health.bf82788a629711e84a098a06de51b1f4"), // 🈶 "Health"
           },
           {
             icon: "burger",
             percent: data.hunger,
-            desc: LangString("components.new-phone.components.health.health.70bdc1290efd707251000c18ad649889"),
+            desc: LangString("components.new-phone.components.health.health.70bdc1290efd707251000c18ad649889"), // 🈶 "Hunger"
           },
           {
             icon: "bottle",
             percent: data.thirst,
-            desc: LangString("components.new-phone.components.health.health.5ddfd8e3caa35f5cc78838a63291938b"),
+            desc: LangString("components.new-phone.components.health.health.5ddfd8e3caa35f5cc78838a63291938b"), // 🈶 "Thirst"
           },
         ],
       })
@@ -60,8 +60,8 @@ export class Health extends Component<
       <div className="np-health-wrap">
         <img className="np-health-bg" src={png["doctor"]} alt="" />
         <div className="np-health">
-          <div className="np-health-title">{LangString("components.new-phone.components.health.health.0875cd3b2b59e7e7db692ab096e9876e")} {CEF.user.name}</div>
-          <div className="np-health-sub-title">{LangString("components.new-phone.components.health.health.1b3ab73b3e850fd56b296b5ed8718c15")}</div>
+          <div className="np-health-title">{LangString("components.new-phone.components.health.health.0875cd3b2b59e7e7db692ab096e9876e")} {CEF.user.name}</div> // 🈶 "Hi,"
+          <div className="np-health-sub-title">{LangString("components.new-phone.components.health.health.1b3ab73b3e850fd56b296b5ed8718c15")}</div> // 🈶 "Your level"
           <div className="np-health-user-level">
             {this.state.user.level}
             <span>{`${this.state.user.exp}/${this.state.user.maxExp}`}</span>
@@ -97,7 +97,7 @@ export class Health extends Component<
                 fill="white"
               />
             </svg>
-            {LangString("components.new-phone.components.health.health.c1b6f0e529a08c872c492fc45e852365")}
+            {LangString("components.new-phone.components.health.health.c1b6f0e529a08c872c492fc45e852365")} // 🈶 "Call the doctor"
           </button>
         </div>
       </div>

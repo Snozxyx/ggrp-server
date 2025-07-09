@@ -124,12 +124,12 @@ export class StoragePage extends Component<
         />
         <div className="storage-wrapper">
           <h1 className="storage-header">
-            {LangString("components.UserMenu.components.rulette.storage.storage.624a3e11b6075b7d8eeb76f4a5cefea2")}
+            {LangString("components.UserMenu.components.rulette.storage.storage.624a3e11b6075b7d8eeb76f4a5cefea2")} // 🈶 "Repository"
             <br />
-            {LangString("components.UserMenu.components.rulette.storage.storage.2b9ad01f03f64bfb3fbda769489af5e3")}
+            {LangString("components.UserMenu.components.rulette.storage.storage.2b9ad01f03f64bfb3fbda769489af5e3")} // 🈶 "Prizes"
           </h1>
           <div className="storage-actions">
-            <p className="actions-header">{LangString("components.UserMenu.components.rulette.storage.storage.0ce87562f37da3b8dd77eec742679d63")}</p>
+            <p className="actions-header">{LangString("components.UserMenu.components.rulette.storage.storage.0ce87562f37da3b8dd77eec742679d63")}</p> // 🈶 "Select item"
             <div className="actions-buttons">
               <button className="btn orange empty" onClick={this.sellPress}>
                 <div className="icon">
@@ -171,7 +171,7 @@ export class StoragePage extends Component<
                   </svg>
                 </div>
                 <span>
-                  {LangString("components.UserMenu.components.rulette.storage.storage.66ca9df9597b058ca73b8afef8cf6b9c")}
+                  {LangString("components.UserMenu.components.rulette.storage.storage.66ca9df9597b058ca73b8afef8cf6b9c")} // 🈶 "Sell for &nbsp;"
                   <svg
                     width="14"
                     height="14"
@@ -246,7 +246,7 @@ export class StoragePage extends Component<
                     />
                   </svg>
                 </div>
-                <span>{LangString("components.UserMenu.components.rulette.storage.storage.5ee984a725f1767b02cc5db65fdc1b67")}</span>
+                <span>{LangString("components.UserMenu.components.rulette.storage.storage.5ee984a725f1767b02cc5db65fdc1b67")}</span> // 🈶 "Claim prizes"
               </button>
             </div>
           </div>

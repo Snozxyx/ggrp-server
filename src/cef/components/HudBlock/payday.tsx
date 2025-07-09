@@ -90,7 +90,7 @@ export class HudPayDay extends Component<{}, {
             <div className={`payday-wrapper animated ${this.state.close == false ? "fadeInUpPayday" : "fadeInDownPayday"}`}>
                 <div className="payday-head">
                     <img src={svgs["logo-word-o-orange"]} alt=""/>
-                    <p className="font40 fontw800 mb8">{LangString("components.HudBlock.payday.d80b4d2016520a4aaf2f61b88740169b")}</p>
+                    <p className="font40 fontw800 mb8">{LangString("components.HudBlock.payday.d80b4d2016520a4aaf2f61b88740169b")}</p> // 🈶 "PAYDAY"
                     <p className="font16 upper fontw400 mb40">{this.timeStringCorrect}</p>
                 </div>
                 <div className="payday-content">
@@ -107,15 +107,15 @@ export class HudPayDay extends Component<{}, {
                                 <p>{this.state.exp} / {this.state.maxexp}</p>
                             </div>
                         </div>
-                        <p className="descr">{LangString("components.HudBlock.payday.e0ea85a97ba3d702f0fe310b31b33679")}</p>
+                        <p className="descr">{LangString("components.HudBlock.payday.e0ea85a97ba3d702f0fe310b31b33679")}</p> // 🈶 "Level"
                     </div>
                     <div className="payday-sum-line mb24">
-                        <div>{LangString("components.HudBlock.payday.948b79a9610e9601b1c8f79cb400389f")}{systemUtil.numberFormat(this.state.add.money)}</div>
+                        <div>{LangString("components.HudBlock.payday.948b79a9610e9601b1c8f79cb400389f")}{systemUtil.numberFormat(this.state.add.money)}</div> // 🈶 "+$"
                         <div>+{this.state.add.exp} EXP</div>
                     </div>
                     <ul>
-                        {this.state.add.info.length && this.state.add.info.map( (data, id ) => {
-                            return <li><strong>{LangString("components.HudBlock.payday.7683d934df3072bf6ea966dc08970289")}{systemUtil.numberFormat(data.money)}</strong>{data.text}</li>
+                        {this.state.add.info.length && this.state.add.info.map( (data, id ) => { // 🈶 "+$"
+                            return <li><strong>{LangString("components.HudBlock.payday.7683d934df3072bf6ea966dc08970289")}{systemUtil.numberFormat(data.money)}</strong>{data.text}</li> // 🈶 "+$"
                         })}
                     </ul>
                 </div>

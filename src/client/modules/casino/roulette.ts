@@ -312,16 +312,16 @@ export const enterTableHandle = () => {
             })
         })
 
-        if (seatsDist.length === 0) return user.notify(LangString("roulette.29e3bc0bcb357603e182e547f18ac020"), "error");
+        if (seatsDist.length === 0) return user.notify(LangString("roulette.29e3bc0bcb357603e182e547f18ac020"), "error"); // 🈶 "Stand behind the seat you want to occupy"
         seatsDist = system.sortArrayObjects(seatsDist, [
             {id: "dist", type: "ASC"},
         ])
 
-        CustomEvent.callServer("casino:roulette:entertable", nearestIndex, seatsDist[0].id).then((dataRes: [number, number]) => {
+        CustomEvent.callServer("casino:roulette:entertable", nearestIndex, seatsDist[0].id).then((dataRes: [number, number]) => { // 🈶 "Seat occupied"
             if(typeof dataRes === "string") return user.notify(dataRes, "error");
-            if (!dataRes) return user.notify(LangString("roulette.29da8fb6d03815b78eb82af037ac3d88"), "error");
+            if (!dataRes) return user.notify(LangString("roulette.29da8fb6d03815b78eb82af037ac3d88"), "error"); // 🈶 "Seat occupied"
             let [seat, countdown] = dataRes;
-            if (typeof seat !== "number") return user.notify(LangString("roulette.5006cfea9870809eea0ce1645be48dc9"), "error");
+            if (typeof seat !== "number") return user.notify(LangString("roulette.5006cfea9870809eea0ce1645be48dc9"), "error"); // 🈶 "Seat occupied"
             const res = seatsDist.find(q => q.id === seat);
             generateTableData(nearestIndex, true);
             const table = tables[nearestIndex];
@@ -624,15 +624,15 @@ const generateTableCells = (entity: ObjectMp) => {
         }
     })();
 
-    (() => {
+    (() => { // 🈶 "~c~Row: 1"
         const firstPoint = entity.getOffsetFromInWorldCoords(-0.137 - CELL_SIZE_X_05 - CELL_OFFSET_X, GRID_START_Y - CELL_SIZE_Y_05, GRID_START_Z);
         const secondPoint = entity.getOffsetFromInWorldCoords(-0.137 - CELL_SIZE_X_05 - CELL_OFFSET_X, GRID_START_Y - CELL_SIZE_Y_05 + CELL_OFFSET_Y, GRID_START_Z);
         const threePoint = entity.getOffsetFromInWorldCoords(-0.137 + CELL_SIZE_X_05 + CELL_OFFSET_X, GRID_START_Y - CELL_SIZE_Y_05, GRID_START_Z);
         const fourPoint = entity.getOffsetFromInWorldCoords(-0.137 + CELL_SIZE_X_05 + CELL_OFFSET_X, GRID_START_Y - CELL_SIZE_Y_05 + CELL_OFFSET_Y, GRID_START_Z);
 
-        cells.push({
+        cells.push({ // 🈶 "~c~Row: 1"
             id: cells.length,
-            coloredId: LangString("roulette.8a15c082fde83a49d5d1e4b20c2c4b36"),
+            coloredId: LangString("roulette.8a15c082fde83a49d5d1e4b20c2c4b36"), // 🈶 "~c~Row: 1"
             firstPoint,
             secondPoint,
             threePoint,
@@ -990,7 +990,7 @@ const sendCEFTimer = (time: number) => {
 }
 
 let spamBets = false;
-mp.events.add("click", (x, y, upOrDown, leftOrRight) => {
+mp.events.add("click", (x, y, upOrDown, leftOrRight) => { // 🈶 "Not enough chips for this bet"
     if (upOrDown === "down") return;
     if (!currentTableData.inGame) return;
     if (currentTableData.waitBet) return;
@@ -1009,14 +1009,14 @@ mp.events.add("click", (x, y, upOrDown, leftOrRight) => {
     const betKey = currentTableData.selectedIds.join("-");
     const chipPosition = currentTableData.currentTable.object.getOffsetFromInWorldCoords(currentTableData.chipPosition.x, currentTableData.chipPosition.y, GRID_START_Z);
     if (leftOrRight === "left") {
-        if(user.chips < CHIPS_TYPE[currentTableData.currentChipType]) return user.notify(LangString("roulette.e52e7193cf0a9423757c13ee7196e919"), "error");
+        if(user.chips < CHIPS_TYPE[currentTableData.currentChipType]) return user.notify(LangString("roulette.e52e7193cf0a9423757c13ee7196e919"), "error"); // 🈶 "Not enough chips for this bet"
         if (currentTableData.myBetsCount >= ROULETTE_MAX_BETS) {
-            user.notify(LangString("roulette.5cdfb0e223da9908cf46e742e8687dd5"), "error");
+            user.notify(LangString("roulette.5cdfb0e223da9908cf46e742e8687dd5"), "error"); // 🈶 "Maximum number of bets"
             mp.game.audio.playAmbientSpeechWithVoice(currentTableData.currentTable.ped.handle, "MINIGAME_DEALER_REFUSE_BETS", currentTableData.currentTable.speech, "SPEECH_PARAMS_FORCE", false);
             return;
         }
         if(spamBets){
-            user.notify(LangString("roulette.678b4250d566d97981ebbfe47a0c3d41"), "error");
+            user.notify(LangString("roulette.678b4250d566d97981ebbfe47a0c3d41"), "error"); // 🈶 "Slow down your bets"
             mp.game.audio.playAmbientSpeechWithVoice(currentTableData.currentTable.ped.handle, "MINIGAME_DEALER_REFUSE_BETS", currentTableData.currentTable.speech, "SPEECH_PARAMS_FORCE", false);
             return;
         }
@@ -1039,7 +1039,7 @@ mp.events.add("click", (x, y, upOrDown, leftOrRight) => {
     } else if (leftOrRight === "right") {
         if (currentTableData.myBets.find(q => q.betKey === betKey)) {
             if(spamBets){
-                user.notify(LangString("roulette.86fd4011ed4e6307ee2b25244271b690"), "error");
+                user.notify(LangString("roulette.86fd4011ed4e6307ee2b25244271b690"), "error"); // 🈶 "Take your bets a little slower"
                 mp.game.audio.playAmbientSpeechWithVoice(currentTableData.currentTable.ped.handle, "MINIGAME_DEALER_REFUSE_BETS", currentTableData.currentTable.speech, "SPEECH_PARAMS_FORCE", false);
                 return;
             }

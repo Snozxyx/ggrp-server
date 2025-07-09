@@ -116,37 +116,37 @@ export class WorkSelect extends Component<{}, {
                         <div className="workmenu_header">
                             <div className="">
                                 <p style={{width: "20vh", marginBottom:"1vh"}}>{this.jobConfig.full_desc}</p>
-                                <p style={{width: "20vh", marginBottom:"1vh", opacity:0.8 }}>{this.level} {LangString("components.MiniGame.WorkSelect.work.8009d65591489d3b6756211637715564")}{this.state.exp.toFixed(0)} / {JOB_MAX_EXP})</p>
+                                <p style={{width: "20vh", marginBottom:"1vh", opacity:0.8 }}>{this.level} {LangString("components.MiniGame.WorkSelect.work.8009d65591489d3b6756211637715564")}{this.state.exp.toFixed(0)} / {JOB_MAX_EXP})</p> // 🈶 "Level. ("
                             </div>
                             {this.state.myjob !== this.job ? <div className="workmenu_skin workmenu_ind">
                                 <div className="workmenu_key" style={{backgroundColor: "#EB5757"}} onClick={()=>this.joinJob()}>
                                     <img src={work}/>
-                                    <h4>{LangString("components.MiniGame.WorkSelect.work.db2642a6b219dd4b9962f9dc9a7f65e8")}</h4>
+                                    <h4>{LangString("components.MiniGame.WorkSelect.work.db2642a6b219dd4b9962f9dc9a7f65e8")}</h4> // 🈶 "Find a job"
                                 </div>
                             </div> : <><div className="workmenu_skin">
                                 <div className="workmenu_key" style={{backgroundColor: "#EB5757"}} onClick={()=>this.leaveJob()}>
                                     <img src={work}/>
-                                    <h4>{LangString("components.MiniGame.WorkSelect.work.49b875744702aab18dc24f78206f64b6")}</h4>
+                                    <h4>{LangString("components.MiniGame.WorkSelect.work.49b875744702aab18dc24f78206f64b6")}</h4> // 🈶 "Resign"
                                 </div>
                             </div>
                             </>}
                         </div>
                         {this.state.myjob === this.job ? <div className="workmenu_types_items">
-                            {this.jobConfig.tasks.map((item, index) => {
+                            {this.jobConfig.tasks.map((item, index) => { // 🈶 "Payment $"
                                 return <div key={`task_${index}`} className="workmenu_types_item">
                                     <h2 style={{marginBottom:"1vh"}}>{item.name}</h2>
                                     <p style={{marginBottom:"1vh"}}>{item.desc}</p>
                                     <div className="workmenu_price">
-                                        {LangString("components.MiniGame.WorkSelect.work.23935a7ce4923bae1d8e4a7954be690c")}{system.numberFormat(item.money)}
+                                        {LangString("components.MiniGame.WorkSelect.work.23935a7ce4923bae1d8e4a7954be690c")}{system.numberFormat(item.money)} // 🈶 "Payment $"
                                     </div>
                                     <div className="workmenu_price">
-                                        {LangString("components.MiniGame.WorkSelect.work.01d3c823756f422b85c8278e829e060d")} {item.exp || 1}
+                                        {LangString("components.MiniGame.WorkSelect.work.01d3c823756f422b85c8278e829e060d")} {item.exp || 1} // 🈶 "Experience"
                                     </div>
                                     {item.level && item.level > this.level ? <div className={`workmenu_price ${item.level > this.level ? "ok" : "no"}`}>
-                                        {LangString("components.MiniGame.WorkSelect.work.1219b06108dceed0ca28bdaab63de0dd")} {item.level}
+                                        {LangString("components.MiniGame.WorkSelect.work.1219b06108dceed0ca28bdaab63de0dd")} {item.level} // 🈶 "Required level:"
                                     </div> : <div className="workmenu_key" onClick={()=>this.selectWork(index)}>
                                         <img src={ this.state.task === index ? cancel : work}/>
-                                        <h4>{ this.state.task === index ? LangString("components.MiniGame.WorkSelect.work.80a4fcae5b84f7649c07f539d4e173f3") : LangString("components.MiniGame.WorkSelect.work.46ba4217377a7c5eaa82d7b5fcc2ca6c")}</h4>
+                                        <h4>{ this.state.task === index ? LangString("components.MiniGame.WorkSelect.work.80a4fcae5b84f7649c07f539d4e173f3") : LangString("components.MiniGame.WorkSelect.work.46ba4217377a7c5eaa82d7b5fcc2ca6c")}</h4> // 🈶 "Resign"
                                     </div>}
                                 </div>
                             })}

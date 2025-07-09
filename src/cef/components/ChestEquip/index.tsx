@@ -78,7 +78,7 @@ export default class ChestEquip extends Component<any, EquipDataInterface> {
               );
             })}
           </div>
-          <a className="eqp-but-close" onClick={() => this.close()}>{LangString("components.ChestEquip.index.9165a01477aed0e2eb9f4ba7c4cbd0f8")}</a>
+          <a className="eqp-but-close" onClick={() => this.close()}>{LangString("components.ChestEquip.index.9165a01477aed0e2eb9f4ba7c4cbd0f8")}</a> // 🈶 "Close"
         </div>
       </div>
     </> : <></>

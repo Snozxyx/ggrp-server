@@ -198,19 +198,19 @@ export class JailCooking extends Component<{
 
             <div className="jailCookingGame-left">
                 <div className="jailCookingGame-left__title">
-                    <h1>{LangString("components.MiniGame.JailCooking.JailCooking.0a149e22bf5031c29e8c072330b27e27")}</h1>
-                    <h2>{LangString("components.MiniGame.JailCooking.JailCooking.9a615c97aa698c5b25bcb4b5c2abe470")}</h2>
+                    <h1>{LangString("components.MiniGame.JailCooking.JailCooking.0a149e22bf5031c29e8c072330b27e27")}</h1> // 🈶 "Cook"
+                    <h2>{LangString("components.MiniGame.JailCooking.JailCooking.9a615c97aa698c5b25bcb4b5c2abe470")}</h2> // 🈶 "edible"
                 </div>
 
                 <div className="jailCookingGame-left__text">
-                    {LangString("components.MiniGame.JailCooking.JailCooking.3171eb087ab78fe90d01004941107901")} <br/>
-                    {LangString("components.MiniGame.JailCooking.JailCooking.a044470eb004632b8336416d92e70324")}
+                    {LangString("components.MiniGame.JailCooking.JailCooking.3171eb087ab78fe90d01004941107901")} <br/> // 🈶 "Combine all the ingredients in one pot"
+                    {LangString("components.MiniGame.JailCooking.JailCooking.a044470eb004632b8336416d92e70324")} // 🈶 "in the correct order"
                 </div>
 
                 <div className="jailCookingGame-left-ingredients">
                     <div className="jailCookingGame-left-ingredients__title">
-                        {LangString("components.MiniGame.JailCooking.JailCooking.cf3783218baa7a019b8813dad45609ca")}
-                        <div><img src={svg["star"]} alt=""/>{LangString("components.MiniGame.JailCooking.JailCooking.dd82b8551b6f79d9919090312952451c")}</div>
+                        {LangString("components.MiniGame.JailCooking.JailCooking.cf3783218baa7a019b8813dad45609ca")} // 🈶 "Ingredients"
+                        <div><img src={svg["star"]} alt=""/>{LangString("components.MiniGame.JailCooking.JailCooking.dd82b8551b6f79d9919090312952451c")}</div> // 🈶 "1 level"
                     </div>
                     <div className="jailCookingGame-left-ingredients-items">
                         {

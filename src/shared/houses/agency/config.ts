@@ -49,7 +49,7 @@ export interface IAgencyHouseDTO {
 
 export const AGENCY_BLIP_SPRITE: number = 255;
 export const AGENCY_BLIP_COLOR: number = 5;
-export const AGENCY_BLIP_NAME: string = langStringDefault("blip.makler");
+export const AGENCY_BLIP_NAME: string = langStringDefault("blip.makler"); // 🈶 "Real estate agency"
 
 export const AGENCY_NPC_MODELS: string[] = [
     "csb_reporter",

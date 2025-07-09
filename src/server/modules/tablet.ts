@@ -419,13 +419,13 @@ export const tablet = {
               };
             })
         : null,
-      alerts: Dispatch.getFactionDispatches(fraction).map((d) => {
+      alerts: Dispatch.getFactionDispatches(fraction).map((d) => { // 🈶 "Unknown"
         return {
           id: d.id,
           name:
             mp.players.exists(d.fromPlayer) && d.fromPlayer.user
               ? d.fromPlayer.user.name
-              : langStringDefault("tablet.unknown"),
+              : langStringDefault("tablet.unknown"), // 🈶 "Unknown"
           timestamp: d.timestamp,
           type: d.type,
           callAnswered: d.callAnsweredName ? d.callAnsweredName : null,
@@ -458,16 +458,16 @@ CustomEvent.registerCef("tablet:gpsSwitch", (player) => {
     "success"
   );
 });
-CustomEvent.registerCef("tablet:sendCode", (player, codeindex) => {
+CustomEvent.registerCef("tablet:sendCode", (player, codeindex) => { // 🈶 "Receive code"
   const user = player.user;
   if (!user) return;
   const fraction = user.fractionData;
   if (!fraction) return;
   if (!fraction.codes) return;
-  User.notifyToFraction(
+  User.notifyToFraction( // 🈶 "Receive code"
     user.fraction,
     `${fraction.name} [${user.name} (${user.id})]`,
-    langStringDefault("tablet.sendCode"),
+    langStringDefault("tablet.sendCode"), // 🈶 "Receive code"
     fraction.codes[codeindex],
     "CHAR_BRYONY",
     10000
@@ -593,7 +593,7 @@ CustomEvent.registerCef("tablet:getFractionMoneyChest", (player: PlayerMp) => {
   return storageLog.slice(-50);
 });
 
-CustomEvent.registerCef(
+CustomEvent.registerCef( // 🈶 "The car is back in the garage."
   "tablet:getBackCar",
   (
     player: PlayerMp,
@@ -645,27 +645,27 @@ CustomEvent.registerCef(
               veh.modelname
             )
           );
-          player.notify(
-            player.user.LangString("tablet.getBackCar.notify"),
+          player.notify( // 🈶 "The car is back in the garage."
+            player.user.LangString("tablet.getBackCar.notify"), // 🈶 "The car is back in the garage."
             "success"
           );
         } else {
-          player.notify(
-            player.user.LangString("tablet.getBackCar.notify2"),
+          player.notify( // 🈶 "The car is currently occupied by someone"
+            player.user.LangString("tablet.getBackCar.notify2"), // 🈶 "The car is currently occupied by someone"
             "error"
           );
         }
       }
     } else {
-      player.notify(
-        player.user.LangString("tablet.getBackCar.notify3"),
+      player.notify( // 🈶 "The vehicle is already in the garage"
+        player.user.LangString("tablet.getBackCar.notify3"), // 🈶 "The vehicle is already in the garage"
         "success"
       );
     }
   }
 );
 
-CustomEvent.registerCef(
+CustomEvent.registerCef( // 🈶 "You cannot reprimand players who are equal or higher rank than you."
   "tablet:removeFractionWarn",
   (player: PlayerMp, id: number) => {
     if (!player.user || !player.user.fraction) return;
@@ -685,20 +685,20 @@ CustomEvent.registerCef(
 
       if (data.fraction !== user.fraction) return;
       if (data.rank >= user.rank)
-        return player.notify(
-          player.user.LangString("tablet.removeFractionWarn.rank")
+        return player.notify( // 🈶 "You cannot reprimand players who are equal or higher rank than you."
+          player.user.LangString("tablet.removeFractionWarn.rank") // 🈶 "You cannot reprimand players who are equal or higher rank than you."
         );
 
       if (data.fractionWarns === 0)
-        return player.notify(
-          player.user.LangString("tablet.removeFractionWarn.warns"),
+        return player.notify( // 🈶 "The player has no warnings"
+          player.user.LangString("tablet.removeFractionWarn.warns"), // 🈶 "The player has no warnings"
           "error"
         );
 
       data.fractionWarns = data.fractionWarns - 1;
 
-      player.notify(
-        player.user.LangString("tablet.removeFractionWarn.notify"),
+      player.notify( // 🈶 "The warning was successfully removed from the player"
+        player.user.LangString("tablet.removeFractionWarn.notify"), // 🈶 "The warning was successfully removed from the player"
         "success"
       );
 
@@ -712,24 +712,24 @@ CustomEvent.registerCef(
       );
       return;
     } else {
-      User.getData(id).then((data) => {
+      User.getData(id).then((data) => { // 🈶 "You cannot reprimand players who are equal or higher rank than you."
         if (!data) return;
         if (data.fraction !== user.fraction) return;
         if (data.rank >= user.rank)
-          return player.notify(
-            player.user.LangString("tablet.removeFractionWarn.rankerr")
+          return player.notify( // 🈶 "You cannot reprimand players who are equal or higher rank than you."
+            player.user.LangString("tablet.removeFractionWarn.rankerr") // 🈶 "You cannot reprimand players who are equal or higher rank than you."
           );
 
         if (data.fraction_warns === 0)
-          return player.notify(
-            player.user.LangString("tablet.removeFractionWarn.warnsErr"),
+          return player.notify( // 🈶 "The player has no warnings"
+            player.user.LangString("tablet.removeFractionWarn.warnsErr"), // 🈶 "The player has no warnings"
             "error"
           );
 
         data.fraction_warns = data.fraction_warns - 1;
 
-        player.notify(
-          player.user.LangString("tablet.removeFractionWarn.data.notify"),
+        player.notify( // 🈶 "The warning was successfully removed from the player"
+          player.user.LangString("tablet.removeFractionWarn.data.notify"), // 🈶 "The warning was successfully removed from the player"
           "success"
         );
         player.user.log(
@@ -748,7 +748,7 @@ CustomEvent.registerCef(
   }
 );
 
-CustomEvent.registerCef(
+CustomEvent.registerCef( // 🈶 "You cannot reprimand players who are equal or higher rank than you."
   "tablet:giveFractionWarn",
   (player: PlayerMp, id: number) => {
     if (!player.user || !player.user.fraction) return;
@@ -768,8 +768,8 @@ CustomEvent.registerCef(
 
       if (data.fraction !== user.fraction) return;
       if (data.rank >= user.rank)
-        return player.notify(
-          player.user.LangString("tablet.giveFractionWarn.rank"),
+        return player.notify( // 🈶 "You cannot reprimand players who are equal or higher rank than you."
+          player.user.LangString("tablet.giveFractionWarn.rank"), // 🈶 "You cannot reprimand players who are equal or higher rank than you."
           "error"
         );
 
@@ -777,8 +777,8 @@ CustomEvent.registerCef(
         data.fraction = 0;
         data.fractionWarns = 0;
 
-        player.notify(
-          player.user.LangString("tablet.giveFractionWarn.warns"),
+        player.notify( // 🈶 "The player received 3 warnings and was dismissed"
+          player.user.LangString("tablet.giveFractionWarn.warns"), // 🈶 "The player received 3 warnings and was dismissed"
           "success"
         );
         player.user.log(
@@ -792,8 +792,8 @@ CustomEvent.registerCef(
       } else {
         data.fractionWarns = data.fractionWarns + 1;
 
-        player.notify(
-          player.user.LangString("tablet.giveFractionWarn2.notify"),
+        player.notify( // 🈶 "The warning was successfully given to the player"
+          player.user.LangString("tablet.giveFractionWarn2.notify"), // 🈶 "The warning was successfully given to the player"
           "success"
         );
         player.user.log(
@@ -806,12 +806,12 @@ CustomEvent.registerCef(
         );
       }
     } else {
-      User.getData(id).then((data) => {
+      User.getData(id).then((data) => { // 🈶 "You cannot reprimand players who are equal or higher rank than you."
         if (!data) return;
         if (data.fraction !== user.fraction) return;
         if (data.rank >= user.rank)
-          return player.notify(
-            player.user.LangString("tablet.giveFractionWarn3.rank")
+          return player.notify( // 🈶 "You cannot reprimand players who are equal or higher rank than you."
+            player.user.LangString("tablet.giveFractionWarn3.rank") // 🈶 "You cannot reprimand players who are equal or higher rank than you."
           );
 
         if (data.fraction_warns + 1 >= 3) {
@@ -819,8 +819,8 @@ CustomEvent.registerCef(
           data.rank = 0;
           data.fraction_warns = 0;
 
-          player.notify(
-            player.user.LangString("tablet.giveFractionWarn3.notify"),
+          player.notify( // 🈶 "The player received 3 warnings and was dismissed"
+            player.user.LangString("tablet.giveFractionWarn3.notify"), // 🈶 "The player received 3 warnings and was dismissed"
             "success"
           );
           player.user.log(
@@ -834,8 +834,8 @@ CustomEvent.registerCef(
         } else {
           data.fraction_warns = data.fraction_warns + 1;
 
-          player.notify(
-            player.user.LangString("tablet.giveFractionWarn3.warns"),
+          player.notify( // 🈶 "The warning was successfully given to the player"
+            player.user.LangString("tablet.giveFractionWarn3.warns"), // 🈶 "The warning was successfully given to the player"
             "success"
           );
           player.user.log(
@@ -856,7 +856,7 @@ CustomEvent.registerCef(
   }
 );
 
-CustomEvent.registerCef("tablet:giveAward", (player: PlayerMp, id: number) => {
+CustomEvent.registerCef("tablet:giveAward", (player: PlayerMp, id: number) => { // 🈶 "There is no money vault in your faction"
   if (!player.user || !player.user.fraction) return;
   if (
     !fraction
@@ -872,7 +872,7 @@ CustomEvent.registerCef("tablet:giveAward", (player: PlayerMp, id: number) => {
   const chest = MoneyChestClass.getByFraction(player.user.fraction);
 
   if (!chest)
-    return player.notify(player.user.LangString("tablet.giveAward.chest"));
+    return player.notify(player.user.LangString("tablet.giveAward.chest")); // 🈶 "There is no money vault in your faction"
 
   if (target) {
     const data = target.user;
@@ -883,7 +883,7 @@ CustomEvent.registerCef("tablet:giveAward", (player: PlayerMp, id: number) => {
       chest.money <
       fraction.getAwardCount(target.user.fraction, target.user.rank)
     )
-      return player.notify(player.user.LangString("tablet.giveAward.money"));
+      return player.notify(player.user.LangString("tablet.giveAward.money")); // 🈶 "There is not enough money in the vault"
 
     chest.money =
       chest.money -
@@ -899,7 +899,7 @@ CustomEvent.registerCef("tablet:giveAward", (player: PlayerMp, id: number) => {
       ),
       ""
     );
-    player.notify(player.user.LangString("tablet.giveAward.notify"), "success");
+    player.notify(player.user.LangString("tablet.giveAward.notify"), "success"); // 🈶 "The award was successfully given"
     player.user.log(
       "tabletFraction",
       player.user.LangString(
@@ -919,13 +919,13 @@ CustomEvent.registerCef("tablet:giveAward", (player: PlayerMp, id: number) => {
       )
     );
   } else {
-    User.getData(id).then((data) => {
+    User.getData(id).then((data) => { // 🈶 "There is not enough money in the vault"
       if (!data) return;
       if (data.fraction !== user.fraction) return;
 
       if (chest.money < fraction.getAwardCount(data.fraction, data.rank))
-        return player.notify(
-          player.user.LangString("tablet.giveAward.data.money")
+        return player.notify( // 🈶 "There is not enough money in the vault"
+          player.user.LangString("tablet.giveAward.data.money") // 🈶 "There is not enough money in the vault"
         );
 
       chest.money =
@@ -934,8 +934,8 @@ CustomEvent.registerCef("tablet:giveAward", (player: PlayerMp, id: number) => {
       data.bank_money =
         data.bank_money + fraction.getAwardCount(data.fraction, data.rank);
 
-      player.notify(
-        player.user.LangString("tablet.giveAward.data.notify"),
+      player.notify( // 🈶 "The award was successfully given"
+        player.user.LangString("tablet.giveAward.data.notify"), // 🈶 "The award was successfully given"
         "success"
       );
       player.user.log(

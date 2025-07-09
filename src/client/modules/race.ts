@@ -181,10 +181,10 @@ CustomEvent.registerServer("race:load", (carId: number, points: { x: number, y: 
 })
 
 let checkpointBar: CheckpointTimerBar;
-CustomEvent.registerServer("race:starttimer", async () => {
+CustomEvent.registerServer("race:starttimer", async () => { // 🈶 "Countdown"
     // Set up checkpoint bar
 
-    checkpointBar = new CheckpointTimerBar(LangString("race.674d3b90605e6604bedb98f5ba2f0472"), 4);
+    checkpointBar = new CheckpointTimerBar(LangString("race.674d3b90605e6604bedb98f5ba2f0472"), 4); // 🈶 "Countdown"
     checkpointBar.color = 18; // HUD_COLOUR_GREEN, or [114, 204, 114, 255]
     for (let i = 0; i < 3; i++) {
         mp.game.audio.playSoundFrontend(-1, "RACE_PLACED", "HUD_AWARDS", true)
@@ -193,7 +193,7 @@ CustomEvent.registerServer("race:starttimer", async () => {
     }
 })
 
-CustomEvent.registerServer("race:start", () => {
+CustomEvent.registerServer("race:start", () => { // 🈶 "In the race"
     user.disableAllControlsSystem(false);
     if (checkpointBar && checkpointBar.exists){
         checkpointBar.setAllCheckpointsState(CheckpointTimerBar.state.completed);
@@ -204,7 +204,7 @@ CustomEvent.registerServer("race:start", () => {
             }
         }, 2000)
     }
-    discord.status = LangString("race.97d5e3636ff55e0bb35a32b92931b3bc")
+    discord.status = LangString("race.97d5e3636ff55e0bb35a32b92931b3bc") // 🈶 "In the race"
     drivePoints(raceCarId, racePoints, raceLaps).then(status => {
         CustomEvent.triggerServer("race:end", status);
         discord.status = null
@@ -252,7 +252,7 @@ export const drivePoints = (
     return new Promise(async (resolve) => {
         const allChecksCount = checkpoints.length * laps;
         let checkBar = 1;
-        let bar = new TextTimerBar(LangString("race.021f7d6e3ead0faa5968e7398f290f21"), LangString("race.5c4b7678be8472d1289bbd8304aa2786", checkBar, allChecksCount));
+        let bar = new TextTimerBar(LangString("race.021f7d6e3ead0faa5968e7398f290f21"), LangString("race.5c4b7678be8472d1289bbd8304aa2786", checkBar, allChecksCount)); // 🈶 "Checkpoint"
         let cdexitVeh = 10;
         let end = false;
 
@@ -272,9 +272,9 @@ export const drivePoints = (
         }
 
         if(laps > 1){
-            mapLapBar = new TextTimerBar(LangString("race.f57f9e34abc99d3ee238a7762f3c3aab"), laps.toString());
+            mapLapBar = new TextTimerBar(LangString("race.f57f9e34abc99d3ee238a7762f3c3aab"), laps.toString()); // 🈶 "A few more laps"
         }
-        let interval = setInterval(() => {
+        let interval = setInterval(() => { // 🈶 "Go back to the vehicle"
             if (end) {
                 cdexitVeh = 10
                 clearInterval(interval)
@@ -286,7 +286,7 @@ export const drivePoints = (
                 if (mapTimeBar && mapTimeBar.exists){
                     mapTimeBar.text = system.secondsToString((cdexitVeh + 1))
                 } else {
-                    mapTimeBar = new TextTimerBar(LangString("race.ee1f85b17328f2e9ce665a54c1d8959e"), system.secondsToString((cdexitVeh + 1)));
+                    mapTimeBar = new TextTimerBar(LangString("race.ee1f85b17328f2e9ce665a54c1d8959e"), system.secondsToString((cdexitVeh + 1))); // 🈶 "Go back to the vehicle"
                 }
                 if (cdexitVeh == 0) {
                     if (bar) bar.destroy();
@@ -321,8 +321,8 @@ export const drivePoints = (
                 visible: true,
                 dimension: player.dimension
             });
-            blip = mp.blips.new((currentCheckID == (checkpoints.length - 1) && laps == 1) ? 611 : 1, new mp.Vector3(checkdata.x, checkdata.y, checkdata.z), {
-                name: (!checkdataNext && laps == 1) ? LangString("race.30dab28cfaca0d1b06cd55364fbc11b9") : LangString("race.fa9a31b5d43d74ccbf16b7e20d9c32d8"),
+            blip = mp.blips.new((currentCheckID == (checkpoints.length - 1) && laps == 1) ? 611 : 1, new mp.Vector3(checkdata.x, checkdata.y, checkdata.z), { // 🈶 "End point"
+                name: (!checkdataNext && laps == 1) ? LangString("race.30dab28cfaca0d1b06cd55364fbc11b9") : LangString("race.fa9a31b5d43d74ccbf16b7e20d9c32d8"), // 🈶 "End point"
                 color: 5,
                 shortRange: false,
                 dimension: player.dimension
@@ -358,7 +358,7 @@ export const drivePoints = (
                     checkBar++;
                     bar.text = `${checkBar}/${allChecksCount}`;
                     if (mapLapBar && mapLapBar.exists){
-                        mapLapBar.text = laps ? laps.toString() : LangString("race.cd784e988088f4a6fc083cb76288c714")
+                        mapLapBar.text = laps ? laps.toString() : LangString("race.cd784e988088f4a6fc083cb76288c714") // 🈶 "The last one"
                     }
                 } else {
                     end = true

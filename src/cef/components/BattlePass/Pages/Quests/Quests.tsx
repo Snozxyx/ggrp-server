@@ -25,7 +25,7 @@ export class Quests extends Component<{
             <div className="battlePass-center">
 
                 <div className="quests__title">
-                   {LangString("components.BattlePass.Pages.Quests.Quests.045a3fb659f4e8ec98b59afc5079287d")}
+                   {LangString("components.BattlePass.Pages.Quests.Quests.045a3fb659f4e8ec98b59afc5079287d")} // 🈶 "Quests"
                 </div>
 
                 <div className="quests-body">
@@ -33,7 +33,7 @@ export class Quests extends Component<{
                     <div className="quests-body-left">
 
                         <div className="quests-body__title">
-                            {LangString("components.BattlePass.Pages.Quests.Quests.c81f400fcb2b1f652b98933dfff3c4fd")}
+                            {LangString("components.BattlePass.Pages.Quests.Quests.c81f400fcb2b1f652b98933dfff3c4fd")} // 🈶 "Daily Tasks"
                         </div>
 
                         <div className="quests-body-left-blocks">
@@ -76,7 +76,7 @@ export class Quests extends Component<{
                     {this.props.globalExist && <div className="quests-body-right">
 
                         <div className="quests-body__title">
-                            {LangString("components.BattlePass.Pages.Quests.Quests.77f2daa161db4269fe45eeb08d22a5c4")}
+                            {LangString("components.BattlePass.Pages.Quests.Quests.77f2daa161db4269fe45eeb08d22a5c4")} // 🈶 "Global Assignment"
                         </div>
 
                         <div className="quests-body-right-block">

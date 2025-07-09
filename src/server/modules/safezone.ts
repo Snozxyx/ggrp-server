@@ -16,7 +16,7 @@ const toggleSafeZone = (player: PlayerMp): void => {
 
     const safeZone = safeZones.find(zone =>
         system.distanceToPos(player.position, {x: zone.x, y: zone.y, z: zone.z}) <= zone.r);
-    if (!safeZone) return player.notify(player.user.LangString("safezone.e956c61b2288d0ad6eb58ad8ce67119a"), 'error');
+    if (!safeZone) return player.notify(player.user.LangString("safezone.e956c61b2288d0ad6eb58ad8ce67119a"), 'error'); // 🈶 "You are not in the green zone"
 
     const index: number = safeZones.indexOf(safeZone);
     const disabled: boolean = disabledSafeZones.data.includes(index);

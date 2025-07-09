@@ -12,17 +12,17 @@ export function SpawnHarryNPC() {
 
     const HarryNPC = new ServerNpc(NEW_YEAR_HARRY_NPC_ID, NEW_YEAR_HARRY_NPC_PARAMETERS, DEFAULT_HARRY_DIALOG_ID);
 
-    registerDialog({
+    registerDialog({ // 🈶 "Are you a cop? Get lost!"
         id: DEFAULT_HARRY_DIALOG_ID,
         characterName: NEW_YEAR_HARRY_NPC_NAME,
         nodes: [
             {
                 id: 0,
                 npcReplies: [
-                    { text: langStringDefault("harry.08d2550a21a09a0f56aba8c28cbbd713") }
+                    { text: langStringDefault("harry.08d2550a21a09a0f56aba8c28cbbd713") } // 🈶 "Are you a cop? Get lost!"
                 ],
                 answers: [
-                    { text: langStringDefault("harry.dc63525011f94522153c1c38cb008602"), isExit: true }
+                    { text: langStringDefault("harry.dc63525011f94522153c1c38cb008602"), isExit: true } // 🈶 "Got it, just don`t hit me"
                 ]
             }
         ]

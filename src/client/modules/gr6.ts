@@ -25,11 +25,11 @@ CustomEvent.registerServer("gr6:tasks:setClear", (index: number) => {
     if (item && mp.blips.exists(item)) item.destroy();
     blips.delete(index);
 })
-CustomEvent.registerServer("gr6:tasks", async (pos: { x: number, y: number, z: number, id: number }[]) => {
+CustomEvent.registerServer("gr6:tasks", async (pos: { x: number, y: number, z: number, id: number }[]) => { // 🈶 "Unfortunately, there are no assignments at the moment. You will have to wait"
     user.clearWaypointHistoryByName(name);
     clearBlips();
     await system.sleep(500);
-    if (pos.length === 0) return user.notify(LangString("gr6.0dbde8358d41ac48d594cb87c7d31877"), "error");
+    if (pos.length === 0) return user.notify(LangString("gr6.0dbde8358d41ac48d594cb87c7d31877"), "error"); // 🈶 "Unfortunately, there are no assignments at the moment. You will have to wait"
     user.notify(`Du hast ${pos.length} Zuweisungen. Die Adressen sind in deinem Navigator verfügbar. Nachdem du alle Punkte gesammelt hast, kommst du hierher zurück und gibst das Geld ab`)
     pos.map(item => {
         blips.set(item.id, system.createBlip(1, 1, new mp.Vector3(item.x, item.y, item.z), LangString("gr6.eb72fee31a65148691540fb0f85c267c", item.id), 0, false))

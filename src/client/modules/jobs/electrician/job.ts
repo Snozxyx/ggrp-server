@@ -37,7 +37,7 @@ function CreateActivePoint(type: WORK_TYPE, status: number): colshapeHandle {
         game = "diagram";
     }
 
-    return colshapes.new(arr[status], LangString("job.dc9e7042567968bf2cc5ff61f70dcd0b"), () => {
+    return colshapes.new(arr[status], LangString("job.dc9e7042567968bf2cc5ff61f70dcd0b"), () => { // 🈶 "Interact with the shield"
         OpenGame(game);
     }, {});
 }
@@ -53,8 +53,8 @@ function CreateActiveBlip(type: WORK_TYPE, status: number): BlipMp {
         arr = LARGE_WORK_POSITIONS;
     }
 
-    const Blip = mp.blips.new(1, arr[status], {
-        name: LangString("job.23a8b477b7e8f2c60adc90be193f8495"),
+    const Blip = mp.blips.new(1, arr[status], { // 🈶 "Shield"
+        name: LangString("job.23a8b477b7e8f2c60adc90be193f8495"), // 🈶 "Shield"
         scale: 0.75,
         color: 73
     })
@@ -68,7 +68,7 @@ function OpenGame(component: GameComponent) {
     CustomEvent.triggerCef("electricianGames:setComponent", component);
 }
 
-mp.events.add("electrician:gameComplete", (success: boolean) => {
+mp.events.add("electrician:gameComplete", (success: boolean) => { // 🈶 "You have been electrocuted"
     let arr: Vector3Mp[];
 
     if (state.type === WORK_TYPE.station) {
@@ -109,7 +109,7 @@ mp.events.add("electrician:gameComplete", (success: boolean) => {
 
         CustomEvent.triggerServer("electrician:payment", state.sca);
     } else {
-        user.notify(LangString("work.Stromschlag"));
+        user.notify(LangString("work.Stromschlag")); // 🈶 "You have been electrocuted"
         CustomEvent.triggerServer("electrician:damage");
     }
 });

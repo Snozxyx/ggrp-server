@@ -142,7 +142,7 @@ export class Statistic extends Component<{}, {
         return <div className="statistic">
 
             <div className="statistic__title">
-                {LangString("components.UserMenu.components.Statistic.Statistic.b742d83d04625249c46f22fa1fc942d1")}
+                {LangString("components.UserMenu.components.Statistic.Statistic.b742d83d04625249c46f22fa1fc942d1")} // 🈶 "Statistics"
             </div>
 
             <div className="statistic-row">
@@ -152,7 +152,7 @@ export class Statistic extends Component<{}, {
                 </div>
 
                 <div className="statistic__stats">
-                    <span>{LangString("components.UserMenu.components.Statistic.Statistic.5c61da4a1165bb1a67f9b986e1f03d4b")}</span>
+                    <span>{LangString("components.UserMenu.components.Statistic.Statistic.5c61da4a1165bb1a67f9b986e1f03d4b")}</span> // 🈶 "Number of kills"
                     <div>
                         <img src={svg["knives"]} alt=""/>
                         {this.state.kills}
@@ -160,7 +160,7 @@ export class Statistic extends Component<{}, {
                 </div>
 
                 <div className="statistic__stats">
-                    <span>{LangString("components.UserMenu.components.Statistic.Statistic.e1e7fcb8fb21beded45f3e25d1ea5e34")}</span>
+                    <span>{LangString("components.UserMenu.components.Statistic.Statistic.e1e7fcb8fb21beded45f3e25d1ea5e34")}</span> // 🈶 "Number of deaths"
                     <div>
                         <img src={svg["skull"]} alt=""/>
                         {this.state.death}
@@ -168,7 +168,7 @@ export class Statistic extends Component<{}, {
                 </div>
 
                 <div className="statistic__stats">
-                    <span>{LangString("components.UserMenu.components.Statistic.Statistic.4cc688b48f4bb5abe9f4c18bc6612b07")}</span>
+                    <span>{LangString("components.UserMenu.components.Statistic.Statistic.4cc688b48f4bb5abe9f4c18bc6612b07")}</span> // 🈶 "Kills/Deaths"
                     <div>
                         {this.kd()}
                     </div>
@@ -182,30 +182,30 @@ export class Statistic extends Component<{}, {
 
                 <div className="statistic-block">
 
-                    <div className="statistic-block__title">{LangString("components.UserMenu.components.Statistic.Statistic.78a9634fb2c20a7a9c196684be3351d1")}</div>
+                    <div className="statistic-block__title">{LangString("components.UserMenu.components.Statistic.Statistic.78a9634fb2c20a7a9c196684be3351d1")}</div> // 🈶 "Registration date"
                     <div className="statistic__stats">
                         <div>
                             {this.state.regDate}
                         </div>
                     </div>
 
-                    <div className="statistic-block__title">{LangString("components.UserMenu.components.Statistic.Statistic.112da8f1f07a0ed828794b0b2eca4b65")}</div>
+                    <div className="statistic-block__title">{LangString("components.UserMenu.components.Statistic.Statistic.112da8f1f07a0ed828794b0b2eca4b65")}</div> // 🈶 "Time in game"
 
                     <div className="statistic-row">
                         <div className="statistic__stats">
-                            <span>{LangString("components.UserMenu.components.Statistic.Statistic.fcf687c6d06b319c50a5a198d579f99f")}</span>
+                            <span>{LangString("components.UserMenu.components.Statistic.Statistic.fcf687c6d06b319c50a5a198d579f99f")}</span> // 🈶 "Total"
                             <div>
                                 {this.state.playTimeTotal}h
                             </div>
                         </div>
                         <div className="statistic__stats">
-                            <span>{LangString("components.UserMenu.components.Statistic.Statistic.54670db2643f1d924a9cfee6e80fa62d")}</span>
+                            <span>{LangString("components.UserMenu.components.Statistic.Statistic.54670db2643f1d924a9cfee6e80fa62d")}</span> // 🈶 "This month"
                             <div>
                                 {this.state.playTimeMouth}h
                             </div>
                         </div>
                         <div className="statistic__stats">
-                            <span>{LangString("components.UserMenu.components.Statistic.Statistic.72819a92d58bff20f0c75fb04050f6b4")}</span>
+                            <span>{LangString("components.UserMenu.components.Statistic.Statistic.72819a92d58bff20f0c75fb04050f6b4")}</span> // 🈶 "Today"
                             <div>
                                 {this.state.playTimeToday}h
                             </div>
@@ -219,7 +219,7 @@ export class Statistic extends Component<{}, {
 
                 <div className="statistic-block">
 
-                    <div className="statistic-block__title">{LangString("components.UserMenu.components.Statistic.Statistic.0f901f4a43ac08f7233fdfda8113f467")}</div>
+                    <div className="statistic-block__title">{LangString("components.UserMenu.components.Statistic.Statistic.0f901f4a43ac08f7233fdfda8113f467")}</div> // 🈶 "Spent"
 
                     <div className="statistic__stats">
                         <div>
@@ -227,23 +227,23 @@ export class Statistic extends Component<{}, {
                         </div>
                     </div>
 
-                    <div className="statistic-block__title">{LangString("components.UserMenu.components.Statistic.Statistic.f3623692e07e66e0251fbadc88f8e071")}</div>
+                    <div className="statistic-block__title">{LangString("components.UserMenu.components.Statistic.Statistic.f3623692e07e66e0251fbadc88f8e071")}</div> // 🈶 "Retrieved"
 
                     <div className="statistic-row">
                         <div className="statistic__stats">
-                            <span>{LangString("components.UserMenu.components.Statistic.Statistic.12fc6f64b227f23b99c2037e14386a92")}</span>
+                            <span>{LangString("components.UserMenu.components.Statistic.Statistic.12fc6f64b227f23b99c2037e14386a92")}</span> // 🈶 "Total"
                             <div>
                                 {this.moneyPrettify(this.state.moneyTotal)}$
                             </div>
                         </div>
                         <div className="statistic__stats">
-                            <span>{LangString("components.UserMenu.components.Statistic.Statistic.0362581879495947110262811a97c578")}</span>
+                            <span>{LangString("components.UserMenu.components.Statistic.Statistic.0362581879495947110262811a97c578")}</span> // 🈶 "This month"
                             <div>
                                 {this.moneyPrettify(this.state.moneyMouth)}$
                             </div>
                         </div>
                         <div className="statistic__stats">
-                            <span>{LangString("components.UserMenu.components.Statistic.Statistic.fe50b6149089091c35c7b9c319269d31")}</span>
+                            <span>{LangString("components.UserMenu.components.Statistic.Statistic.fe50b6149089091c35c7b9c319269d31")}</span> // 🈶 "Today"
                             <div>
                                 {this.moneyPrettify(this.state.moneyToday)}$
                             </div>
@@ -258,7 +258,7 @@ export class Statistic extends Component<{}, {
 
             <div className="statistic-row">
 
-                <div className="statistic-row__title">{LangString("components.UserMenu.components.Statistic.Statistic.afaca996d7acf08a1ec6cd21321eef79")}</div>
+                <div className="statistic-row__title">{LangString("components.UserMenu.components.Statistic.Statistic.afaca996d7acf08a1ec6cd21321eef79")}</div> // 🈶 "List of works"
 
                 <img src={svg["arrow"]} alt="" onClick={() => this.setPage(false)} className={`statistic-row__arrow ${this.state.page !== 0 ? "statistic-active" : null}`}/>
                 <img src={svg["arrow"]} alt="" onClick={() => this.setPage(true)} className={`statistic-row__arrow ${this.state.page !== this.maxPage ? "statistic-active" : null}`}/>
@@ -267,7 +267,7 @@ export class Statistic extends Component<{}, {
 
             <div className="statistic-jobs">
 
-                {this.state.jobs
+                {this.state.jobs // 🈶 "Level"
                     .sort((a, b) => b.lvl - a.lvl)
                     .map((job, index) => {
                         if (!this.preRenderCheck(index)) return null;
@@ -282,14 +282,14 @@ export class Statistic extends Component<{}, {
                             <div className="statistic-row">
 
                                 <div className="statistic__stats">
-                                    <span>{LangString("components.UserMenu.components.Statistic.Statistic.84753fcdd4e97b2a06a37048249119ea")}</span>
+                                    <span>{LangString("components.UserMenu.components.Statistic.Statistic.84753fcdd4e97b2a06a37048249119ea")}</span> // 🈶 "Level"
                                     <div>
                                         {job.lvl + 1}/{job.maxLvl}
                                     </div>
                                 </div>
 
                                 <div className="statistic__stats">
-                                    <span>{LangString("components.UserMenu.components.Statistic.Statistic.56b68c7e222cd54dd8b7abd029f35ca1")}</span>
+                                    <span>{LangString("components.UserMenu.components.Statistic.Statistic.56b68c7e222cd54dd8b7abd029f35ca1")}</span> // 🈶 "Experience"
                                     <div>
                                         {job.exp}/{job.maxExp}exp
                                     </div>

@@ -115,38 +115,38 @@ export class Products extends Component<{
         return <div className="tablet-products">
             <div className="tablet-products-navigation">
                 <div className="tablet-products-navigation__back" onClick={() => this.props.back()}>
-                    <img src={svg["back"]} alt=""/> {LangString("components.Tablet.components.Products.Products.d50a2a56d0f79a84a92f68d23d157482")}
+                    <img src={svg["back"]} alt=""/> {LangString("components.Tablet.components.Products.Products.d50a2a56d0f79a84a92f68d23d157482")} // 🈶 "Back"
                 </div>
                 <div className="tablet-products-navigation-list">
                     <div onClick={() => {
                         this.switchPage("order")
                     }} className={classNames(
                         {"tablet-products-navigation-list__active": this.state.page === "order"}
-                    )}>{LangString("components.Tablet.components.Products.Products.4a1e5ee49d13e7867f5d8a45399feed0")}
+                    )}>{LangString("components.Tablet.components.Products.Products.4a1e5ee49d13e7867f5d8a45399feed0")} // 🈶 "Product order"
                     </div>
                     <div onClick={() => {
                         this.switchPage("statistics")
                     }} className={classNames(
                         {"tablet-products-navigation-list__active": this.state.page === "statistics"}
-                    )}>{LangString("components.Tablet.components.Products.Products.c279fba9cd9cf3d73e8ae10b7324cd89")}
+                    )}>{LangString("components.Tablet.components.Products.Products.c279fba9cd9cf3d73e8ae10b7324cd89")} // 🈶 "Product statistics"
                     </div>
                     <div onClick={() => {
                         this.switchPage("prices")
                     }} className={classNames(
                         {"tablet-products-navigation-list__active": this.state.page === "prices"}
-                    )}>{LangString("components.Tablet.components.Products.Products.65e114f2bf84689df4b9d73f272d0629")}
+                    )}>{LangString("components.Tablet.components.Products.Products.65e114f2bf84689df4b9d73f272d0629")} // 🈶 "Price adjustment"
                     </div>
                     <div onClick={() => {
                         this.switchPage("top")
                     }} className={classNames(
                         {"tablet-products-navigation-list__active": this.state.page === "top"}
-                    )}>{LangString("components.Tablet.components.Products.Products.20f5742b6040a3af3bf86eeeb8abd321")}
+                    )}>{LangString("components.Tablet.components.Products.Products.20f5742b6040a3af3bf86eeeb8abd321")} // 🈶 "Top buyers"
                     </div>
                     <div onClick={() => {
                         this.switchPage("taxes")
                     }} className={classNames(
                         {"tablet-products-navigation-list__active": this.state.page === "taxes"}
-                    )}>{LangString("components.Tablet.components.Products.Products.b9a799e2c154d1bc07ba49f5564cb9cd")}
+                    )}>{LangString("components.Tablet.components.Products.Products.b9a799e2c154d1bc07ba49f5564cb9cd")} // 🈶 "Taxes"
                     </div>
                 </div>
 
@@ -156,12 +156,12 @@ export class Products extends Component<{
 
                 <div className="tablet-products-navigation__title">
                     {system.numberFormat(this.state.baseInfo.cost)} $
-                    <span>{LangString("components.Tablet.components.Products.Products.111fed424459f978a63a3192a12be941")}</span>
+                    <span>{LangString("components.Tablet.components.Products.Products.111fed424459f978a63a3192a12be941")}</span> // 🈶 "Cost"
                 </div>
 
                 <div className="tablet-products-navigation__title">
                     {system.numberFormat(this.state.baseInfo.money)} $
-                    <span>{LangString("components.Tablet.components.Products.Products.44b7d28ef26b8f2d3c173ecf7825bcdf")}</span>
+                    <span>{LangString("components.Tablet.components.Products.Products.44b7d28ef26b8f2d3c173ecf7825bcdf")}</span> // 🈶 "Balance"
                 </div></>}
             </div>
             <div className="tablet-products-body">
@@ -173,11 +173,11 @@ export class Products extends Component<{
                 */}
 
                 <div className="tablet-products-body__title">
-                    {this.state.page === "order" && <><img src={svg["bag"]} alt=""/>{LangString("components.Tablet.components.Products.Products.b28985bbc6cdb89d52e494dae8d435dd")}</>}
-                    {this.state.page === "statistics" && <><img src={svg["stats"]} alt=""/>{LangString("components.Tablet.components.Products.Products.c1f84bac73ad6d167dd850d6922a1ee6")}</>}
-                    {this.state.page === "prices" && <><img src={svg["key"]} alt=""/>{LangString("components.Tablet.components.Products.Products.06bfb0511790e36f40dd9ac08f301162")}</>}
-                    {this.state.page === "top" && <><img src={svg["user"]} alt=""/>{LangString("components.Tablet.components.Products.Products.9a3d5eca72103f2d5bf57e1fa7e82e2d")}</>}
-                    {this.state.page === "taxes" && <><img src={svg["document"]} alt=""/>{LangString("components.Tablet.components.Products.Products.16c72e0bfb99dd2bd6ec4430938d4732")}</>}
+                    {this.state.page === "order" && <><img src={svg["bag"]} alt=""/>{LangString("components.Tablet.components.Products.Products.b28985bbc6cdb89d52e494dae8d435dd")}</>} // 🈶 "Product order"
+                    {this.state.page === "statistics" && <><img src={svg["stats"]} alt=""/>{LangString("components.Tablet.components.Products.Products.c1f84bac73ad6d167dd850d6922a1ee6")}</>} // 🈶 "Product statistics"
+                    {this.state.page === "prices" && <><img src={svg["key"]} alt=""/>{LangString("components.Tablet.components.Products.Products.06bfb0511790e36f40dd9ac08f301162")}</>} // 🈶 "Price adjustment"
+                    {this.state.page === "top" && <><img src={svg["user"]} alt=""/>{LangString("components.Tablet.components.Products.Products.9a3d5eca72103f2d5bf57e1fa7e82e2d")}</>} // 🈶 "Top buyers"
+                    {this.state.page === "taxes" && <><img src={svg["document"]} alt=""/>{LangString("components.Tablet.components.Products.Products.16c72e0bfb99dd2bd6ec4430938d4732")}</>} // 🈶 "Taxes"
                 </div>
 
                 {this.state.page === "order" && <Order catalog={this.state.catalog} baseInfo={this.state.baseInfo}

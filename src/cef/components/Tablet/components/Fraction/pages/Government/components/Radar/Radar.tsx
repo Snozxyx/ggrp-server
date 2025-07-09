@@ -26,7 +26,7 @@ export class Radar extends React.Component<{
         return <>
             <div className="government__title">
                 <img src={svg["radar"]} alt=""/>
-                {LangString("components.Tablet.components.Fraction.pages.Government.components.Radar.Radar.78a3226bc23617eff7c440dd763b6202")}
+                {LangString("components.Tablet.components.Fraction.pages.Government.components.Radar.Radar.78a3226bc23617eff7c440dd763b6202")} // 🈶 "GPS Radar"
             </div>
 
             <div className="government-radar">
@@ -37,9 +37,9 @@ export class Radar extends React.Component<{
                         <div/>
                     </div>
                     <div className="government-radar-description-text">
-                        <div className="government-radar-description-text__title">{LangString("components.Tablet.components.Fraction.pages.Government.components.Radar.Radar.5d2716cb0bcad59f5b33f77348e36761")}</div>
+                        <div className="government-radar-description-text__title">{LangString("components.Tablet.components.Fraction.pages.Government.components.Radar.Radar.5d2716cb0bcad59f5b33f77348e36761")}</div> // 🈶 "Beacon"
                         <div className="government-radar-description-text__span">
-                            {LangString("components.Tablet.components.Fraction.pages.Government.components.Radar.Radar.db7548392668111fad91f8385ca70229")}
+                            {LangString("components.Tablet.components.Fraction.pages.Government.components.Radar.Radar.db7548392668111fad91f8385ca70229")} // 🈶 "Shows your movement to other faction members"
                         </div>
                     </div>
                 </div>

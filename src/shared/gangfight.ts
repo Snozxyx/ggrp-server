@@ -35,7 +35,7 @@ export const GANGFIGHT_POS: {
 }[] = [
 
     // Gang
-    {x: 2339.79, y: 5564.36, z: 39.44, h: 264, d:0, name: langStringDefault("gangfight.eb06f498a9446dd7d2f7a842e41c18e6"), timer: 15, destroyTime: 3, startHours: [12], items: [
+    {x: 2339.79, y: 5564.36, z: 39.44, h: 264, d:0, name: langStringDefault("gangfight.eb06f498a9446dd7d2f7a842e41c18e6"), timer: 15, destroyTime: 3, startHours: [12], items: [ // 🈶 "Gang Cargo Fight"
         { item_id: 511, amount: 4, chance: 45},
         { item_id: 813, amount: 6, chance: 15},
         { item_id: 529, amount: 3, chance: 45},
@@ -52,7 +52,7 @@ export const GANGFIGHT_POS: {
         { item_id: 54, amount: 10, chance: 5},
     ],  itemsCount: 7, factions: [1,2,3,4,5,7,16,18,19,20,21,22,23,24,25], bliptype: 550, blipcolor: 0, adminRun: 5 },
 
-    {x: 2339.79, y: 5564.36, z: 39.44, h: 264, d:0, name: langStringDefault("gangfight.eb06f498a9446dd7d2f7a842e41c18e6"), timer: 15, destroyTime: 3, startHours: [6], items: [
+    {x: 2339.79, y: 5564.36, z: 39.44, h: 264, d:0, name: langStringDefault("gangfight.eb06f498a9446dd7d2f7a842e41c18e6"), timer: 15, destroyTime: 3, startHours: [6], items: [ // 🈶 "Gang Cargo Fight"
         { item_id: 511, amount: 4, chance: 45},
         { item_id: 813, amount: 6, chance: 15},
         { item_id: 529, amount: 3, chance: 45},
@@ -69,7 +69,7 @@ export const GANGFIGHT_POS: {
         { item_id: 54, amount: 10, chance: 5},
     ],  itemsCount: 7, factions: [1,2,3,4,5,7,16,18,19,20,21,22,23,24,25], bliptype: 550, blipcolor: 0, adminRun: 5 },
      
-     {x: 1271.52, y: 3125.04, z: 40.44, h: 101, d:0, name: langStringDefault("gangfight.eb06f498a9446dd7d2f7a842e41c18e6"), timer: 15, destroyTime: 3, startHours: [14], items: [
+     {x: 1271.52, y: 3125.04, z: 40.44, h: 101, d:0, name: langStringDefault("gangfight.eb06f498a9446dd7d2f7a842e41c18e6"), timer: 15, destroyTime: 3, startHours: [14], items: [ // 🈶 "Gang Cargo Fight"
         { item_id: 511, amount: 4, chance: 45},
         { item_id: 813, amount: 6, chance: 15},
         { item_id: 529, amount: 3, chance: 45},
@@ -85,7 +85,7 @@ export const GANGFIGHT_POS: {
         { item_id: 54, amount: 10, chance: 5},
     ], itemsCount: 7, factions: [1,2,3,4,5,7,16,18,19,20,21,22,23,24,25], bliptype: 550, blipcolor: 0, adminRun: 5 },
 
-    {x: 1271.52, y: 3125.04, z: 40.44, h: 101, d:0, name: langStringDefault("gangfight.eb06f498a9446dd7d2f7a842e41c18e6"), timer: 15, destroyTime: 3, startHours: [8], items: [
+    {x: 1271.52, y: 3125.04, z: 40.44, h: 101, d:0, name: langStringDefault("gangfight.eb06f498a9446dd7d2f7a842e41c18e6"), timer: 15, destroyTime: 3, startHours: [8], items: [ // 🈶 "Gang Cargo Fight"
         { item_id: 511, amount: 4, chance: 45},
         { item_id: 529, amount: 3, chance: 45},
         { item_id: 813, amount: 6, chance: 15},
@@ -101,7 +101,7 @@ export const GANGFIGHT_POS: {
         { item_id: 54, amount: 10, chance: 5},
     ], itemsCount: 7, factions: [1,2,3,4,5,7,16,18,19,20,21,22,23,24,25], bliptype: 550, blipcolor: 0, adminRun: 5 },
 
-    {x: -1134.56, y: 4924.43, z: 219.88, h: 254, d:0, name: langStringDefault("gangfight.eb06f498a9446dd7d2f7a842e41c18e6"), timer: 15, destroyTime: 3, startHours: [16], items: [
+    {x: -1134.56, y: 4924.43, z: 219.88, h: 254, d:0, name: langStringDefault("gangfight.eb06f498a9446dd7d2f7a842e41c18e6"), timer: 15, destroyTime: 3, startHours: [16], items: [ // 🈶 "Gang Cargo Fight"
         { item_id: 511, amount: 4, chance: 45},
         { item_id: 529, amount: 3, chance: 45},
         { item_id: 813, amount: 6, chance: 15},
@@ -117,7 +117,7 @@ export const GANGFIGHT_POS: {
         { item_id: 54, amount: 10, chance: 5},
     ], itemsCount: 7, factions: [1,2,3,4,5,7,16,18,19,20,21,22,23,24,25], bliptype: 550, blipcolor: 0, adminRun: 5 },
 
-    {x: -1134.56, y: 4924.43, z: 219.88, h: 254, d:0, name: langStringDefault("gangfight.eb06f498a9446dd7d2f7a842e41c18e6"), timer: 15, destroyTime: 3, startHours: [10], items: [
+    {x: -1134.56, y: 4924.43, z: 219.88, h: 254, d:0, name: langStringDefault("gangfight.eb06f498a9446dd7d2f7a842e41c18e6"), timer: 15, destroyTime: 3, startHours: [10], items: [ // 🈶 "Gang Cargo Fight"
         { item_id: 511, amount: 4, chance: 45},
         { item_id: 529, amount: 3, chance: 45},
         { item_id: 813, amount: 6, chance: 15},
@@ -133,24 +133,7 @@ export const GANGFIGHT_POS: {
         { item_id: 54, amount: 10, chance: 5},
     ], itemsCount: 7, factions: [1,2,3,4,5,7,16,18,19,20,21,22,23,24,25], bliptype: 550, blipcolor: 0, adminRun: 5 },
 
-    {x: 1675.79, y: -62.17, z: 173.78, h: 217, d:0, name: langStringDefault("gangfight.eb06f498a9446dd7d2f7a842e41c18e6"), timer: 15, destroyTime: 3, startHours: [18], items: [
-        { item_id: 511, amount: 4, chance: 45},
-        { item_id: 529, amount: 3, chance: 45},
-        { item_id: 813, amount: 6, chance: 15},
-        { item_id: 910, amount: 5, chance: 15},
-        { item_id: 799, amount: 10, chance: 50},
-        { item_id: 872, amount: 2, chance: 5},
-        { item_id: 873, amount: 2, chance: 5},
-        { item_id: 874, amount: 2, chance: 5},
-        { item_id: 875, amount: 2, chance: 5},
-        { item_id: 876, amount: 2, chance: 5},
-        { item_id: 877, amount: 2, chance: 5},
-        { item_id: 878, amount: 2, chance: 5},
-        {item_id: 854, amount: 1, chance: 5},
-        { item_id: 54, amount: 10, chance: 5},
-    ], itemsCount: 7, factions: [1,2,3,4,5,7,16,18,19,20,21,22,23,24,25], bliptype: 550, blipcolor: 0, adminRun: 5 },
-
-    {x: 1675.79, y: -62.17, z: 173.78, h: 217, d:0, name: langStringDefault("gangfight.eb06f498a9446dd7d2f7a842e41c18e6"), timer: 15, destroyTime: 3, startHours: [2], items: [
+    {x: 1675.79, y: -62.17, z: 173.78, h: 217, d:0, name: langStringDefault("gangfight.eb06f498a9446dd7d2f7a842e41c18e6"), timer: 15, destroyTime: 3, startHours: [18], items: [ // 🈶 "Gang Cargo Fight"
         { item_id: 511, amount: 4, chance: 45},
         { item_id: 529, amount: 3, chance: 45},
         { item_id: 813, amount: 6, chance: 15},
@@ -167,7 +150,24 @@ export const GANGFIGHT_POS: {
         { item_id: 54, amount: 10, chance: 5},
     ], itemsCount: 7, factions: [1,2,3,4,5,7,16,18,19,20,21,22,23,24,25], bliptype: 550, blipcolor: 0, adminRun: 5 },
 
-    {x: 299.44, y: -3213.81, z: 5.76, h: 355, d:0, name: langStringDefault("gangfight.eb06f498a9446dd7d2f7a842e41c18e6"), timer: 15, destroyTime: 3, startHours: [20], items: [
+    {x: 1675.79, y: -62.17, z: 173.78, h: 217, d:0, name: langStringDefault("gangfight.eb06f498a9446dd7d2f7a842e41c18e6"), timer: 15, destroyTime: 3, startHours: [2], items: [ // 🈶 "Gang Cargo Fight"
+        { item_id: 511, amount: 4, chance: 45},
+        { item_id: 529, amount: 3, chance: 45},
+        { item_id: 813, amount: 6, chance: 15},
+        { item_id: 910, amount: 5, chance: 15},
+        { item_id: 799, amount: 10, chance: 50},
+        { item_id: 872, amount: 2, chance: 5},
+        { item_id: 873, amount: 2, chance: 5},
+        { item_id: 874, amount: 2, chance: 5},
+        { item_id: 875, amount: 2, chance: 5},
+        { item_id: 876, amount: 2, chance: 5},
+        { item_id: 877, amount: 2, chance: 5},
+        { item_id: 878, amount: 2, chance: 5},
+        {item_id: 854, amount: 1, chance: 5},
+        { item_id: 54, amount: 10, chance: 5},
+    ], itemsCount: 7, factions: [1,2,3,4,5,7,16,18,19,20,21,22,23,24,25], bliptype: 550, blipcolor: 0, adminRun: 5 },
+
+    {x: 299.44, y: -3213.81, z: 5.76, h: 355, d:0, name: langStringDefault("gangfight.eb06f498a9446dd7d2f7a842e41c18e6"), timer: 15, destroyTime: 3, startHours: [20], items: [ // 🈶 "Gang Cargo Fight"
         { item_id: 511, amount: 4, chance: 45},
         { item_id: 529, amount: 3, chance: 45},
         { item_id: 813, amount: 6, chance: 15},
@@ -183,7 +183,7 @@ export const GANGFIGHT_POS: {
         { item_id: 54, amount: 10, chance: 5},
     ], itemsCount: 7, factions: [1,2,3,4,5,7,16,18,19,20,21,22,23,24,25], bliptype: 550, blipcolor: 0, adminRun: 5 },
 
-    {x: -1924.89, y: -2994.55, z: 13.94, h: 8, d:0, name: langStringDefault("gangfight.eb06f498a9446dd7d2f7a842e41c18e6"), timer: 15, destroyTime: 3, startHours: [22], items: [
+    {x: -1924.89, y: -2994.55, z: 13.94, h: 8, d:0, name: langStringDefault("gangfight.eb06f498a9446dd7d2f7a842e41c18e6"), timer: 15, destroyTime: 3, startHours: [22], items: [ // 🈶 "Gang Cargo Fight"
         { item_id: 511, amount: 4, chance: 45},
         { item_id: 529, amount: 3, chance: 45},
         { item_id: 813, amount: 6, chance: 15},
@@ -199,7 +199,7 @@ export const GANGFIGHT_POS: {
         { item_id: 54, amount: 10, chance: 5},
     ], itemsCount: 7, factions: [1,2,3,4,5,7,16,18,19,20,21,22,23,24,25], bliptype: 550, blipcolor: 0, adminRun: 5 },
 
-    {x: 1715.68, y: -1649.67, z: 112.53, h: 191, d:0, name: langStringDefault("gangfight.eb06f498a9446dd7d2f7a842e41c18e6"), timer: 15, destroyTime: 3, startHours: [0], items: [
+    {x: 1715.68, y: -1649.67, z: 112.53, h: 191, d:0, name: langStringDefault("gangfight.eb06f498a9446dd7d2f7a842e41c18e6"), timer: 15, destroyTime: 3, startHours: [0], items: [ // 🈶 "Gang Cargo Fight"
         { item_id: 511, amount: 4, chance: 45},
         { item_id: 529, amount: 3, chance: 45},
         { item_id: 813, amount: 6, chance: 15},
@@ -311,7 +311,7 @@ export const GANGFIGHT_POS: {
 
     // ALL
     
-    {x: 20.79, y: -1735.82, z: 29.30, h: 328, d:0, name: langStringDefault("gangfight.eb06f498a9446dd7d2f7a842e41c18e6"), timer: 15, destroyTime: 3, items: [
+    {x: 20.79, y: -1735.82, z: 29.30, h: 328, d:0, name: langStringDefault("gangfight.eb06f498a9446dd7d2f7a842e41c18e6"), timer: 15, destroyTime: 3, items: [ // 🈶 "Gang Cargo Fight"
         { item_id: 511, amount: 4, chance: 45},
         { item_id: 529, amount: 3, chance: 45},
         { item_id: 910, amount: 5, chance: 15},

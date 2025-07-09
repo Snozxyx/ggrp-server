@@ -21,12 +21,12 @@ export const getDoorData = (id: number) => {
     return DOORS_LIST[id]
 }
 
-CustomEvent.registerClient('door:status', (player, id: number, status: boolean, ignoreAccess: boolean) => {
+CustomEvent.registerClient('door:status', (player, id: number, status: boolean, ignoreAccess: boolean) => { // 🈶 "You don`t have the keys"
     const user = player.user;
     if(!user) return;
     const data = getDoorData(id);
     if (!ignoreAccess){
-        if (!user.isAdminNow() && data.fraction !== user.fraction) return player.notify(player.user.LangString("doors.c1fd762df93e11e43c35b348b65aca29"), "error");
+        if (!user.isAdminNow() && data.fraction !== user.fraction) return player.notify(player.user.LangString("doors.c1fd762df93e11e43c35b348b65aca29"), "error"); // 🈶 "You don`t have the keys"
     }
     doorsStatus.set(id, status);
     CustomEvent.triggerClients('doors:data', [[id, status]])

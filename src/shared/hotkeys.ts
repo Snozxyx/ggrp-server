@@ -52,50 +52,50 @@ export const defaultHotkeys = {
 export const hotkeysTasks:{
     [task:string]:[string, boolean?, boolean?];
 } = {
-    invopen: [langStringDefault("hotkeys.4f7a7490955657cb3f8d3527cc8a971d")],
-    mmenu: [langStringDefault("hotkeys.a7289d6e5f73695d676b4fc5052e86c3")],
-    cursor: [langStringDefault("hotkeys.1dfb3f4c4aa197d2352a2a27ea872df7")],
-    lockveh: [langStringDefault("hotkeys.4b4a4e60753fd10743cb95cbd95affc1")],
-    engineveh: [langStringDefault("hotkeys.082db3fa057e77a0cda4ec82a6f021fc")],
-    voice: [langStringDefault("hotkeys.f5052c8ec253339892f732dbdb9cea30"), false, true],
-    radio: [langStringDefault("hotkeys.b9e5ba2fab5684ff82a906096b9e79f9"), false, true],
-    hidehud: [langStringDefault("hotkeys.c0f7db0568f9b3b4755556ad626acc13")],
-    stopanim: [langStringDefault("hotkeys.695f196b5f3a2eacb6ed2a897eaf85e0")],
-    anim: [langStringDefault("hotkeys.cb92079fa2962b387fec95182dcfdd42")],
-    gpress: [langStringDefault("hotkeys.0419d33a121cd7e3b510995c76865bec")],
-    seatbelt: [langStringDefault("hotkeys.1bb7cc0f7ddc86d85adae682c96ad3d2")],
-    vreload: [langStringDefault("hotkeys.47ca90c646fc9c64a0a9352a173381d9")],
+    invopen: [langStringDefault("hotkeys.4f7a7490955657cb3f8d3527cc8a971d")], // 🈶 "Open Inventory"
+    mmenu: [langStringDefault("hotkeys.a7289d6e5f73695d676b4fc5052e86c3")], // 🈶 "Main Menu"
+    cursor: [langStringDefault("hotkeys.1dfb3f4c4aa197d2352a2a27ea872df7")], // 🈶 "Enable/Disable Cursor"
+    lockveh: [langStringDefault("hotkeys.4b4a4e60753fd10743cb95cbd95affc1")], // 🈶 "Close/Open the Nearest Vehicle"
+    engineveh: [langStringDefault("hotkeys.082db3fa057e77a0cda4ec82a6f021fc")], // 🈶 "Start/Stop the Vehicle"
+    voice: [langStringDefault("hotkeys.f5052c8ec253339892f732dbdb9cea30"), false, true], // 🈶 "Voice Chat"
+    radio: [langStringDefault("hotkeys.b9e5ba2fab5684ff82a906096b9e79f9"), false, true], // 🈶 "Use a Walkie-Talkie"
+    hidehud: [langStringDefault("hotkeys.c0f7db0568f9b3b4755556ad626acc13")], // 🈶 "Hide/Show HUD"
+    stopanim: [langStringDefault("hotkeys.695f196b5f3a2eacb6ed2a897eaf85e0")], // 🈶 "Cancel Animation"
+    anim: [langStringDefault("hotkeys.cb92079fa2962b387fec95182dcfdd42")], // 🈶 "Play Animation"
+    gpress: [langStringDefault("hotkeys.0419d33a121cd7e3b510995c76865bec")], // 🈶 "Interaction"
+    seatbelt: [langStringDefault("hotkeys.1bb7cc0f7ddc86d85adae682c96ad3d2")], // 🈶 "Seat Belt"
+    vreload: [langStringDefault("hotkeys.47ca90c646fc9c64a0a9352a173381d9")], // 🈶 "Restart Voice Chat"
 
-    flashlight: [langStringDefault("hotkeys.943f5b7da92678e6efde7c168ae93ecc")],
+    flashlight: [langStringDefault("hotkeys.943f5b7da92678e6efde7c168ae93ecc")], // 🈶 "The Torch on the Weapon"
 
-    radarEnable: [langStringDefault("hotkeys.c12a4c24e9ea60dc36118ceb2519571c")],
+    radarEnable: [langStringDefault("hotkeys.c12a4c24e9ea60dc36118ceb2519571c")], // 🈶 "Enable Speed Radar"
     // radarFreeze: ["Заморозить Скоростной радар"],
     
-    invslot1: [langStringDefault("hotkeys.a3d6324ac3b816d4cc5fec1f0c17b296")],
-    invslot2: [langStringDefault("hotkeys.8370f002588451e6d1f900307d0812aa")],
-    invslot3: [langStringDefault("hotkeys.91ef74f94f80afa462439d88a28e1d18")],
-    invslot4: [langStringDefault("hotkeys.36e1a0206dd25e176a36bad89a8091d8")],
-    invslot5: [langStringDefault("hotkeys.c8aef695a739c3371ad6d776db9c191d")],
+    invslot1: [langStringDefault("hotkeys.a3d6324ac3b816d4cc5fec1f0c17b296")], // 🈶 "Quick Access Slot 1"
+    invslot2: [langStringDefault("hotkeys.8370f002588451e6d1f900307d0812aa")], // 🈶 "Quick Access Slot 2"
+    invslot3: [langStringDefault("hotkeys.91ef74f94f80afa462439d88a28e1d18")], // 🈶 "Quick Access Slot 3"
+    invslot4: [langStringDefault("hotkeys.36e1a0206dd25e176a36bad89a8091d8")], // 🈶 "Quick Access Slot 4"
+    invslot5: [langStringDefault("hotkeys.c8aef695a739c3371ad6d776db9c191d")], // 🈶 "Quick Access Slot 5"
     
-    phoneSlot: [langStringDefault("hotkeys.9404e7e58f0cd00d0a2a5c2f2404ea98")],
-    tabletSlot: [langStringDefault("hotkeys.8eab76a82eff1c62fd6390f9071207f7")],
+    phoneSlot: [langStringDefault("hotkeys.9404e7e58f0cd00d0a2a5c2f2404ea98")], // 🈶 "Open/Close the Phone"
+    tabletSlot: [langStringDefault("hotkeys.8eab76a82eff1c62fd6390f9071207f7")], // 🈶 "Open/Close the Tablet"
 
-    ten0: [langStringDefault("hotkeys.d4400719d94a2609872b2c0e3a9fc83f")],
-    megaphone: [langStringDefault("hotkeys.a41fd4aae20893dc6dfa7fdffed8d19c")],
-    report: [langStringDefault("hotkeys.bd0d9b3c3498de8117d7381c0239f56b")],
+    ten0: [langStringDefault("hotkeys.d4400719d94a2609872b2c0e3a9fc83f")], // 🈶 "Send Code 0"
+    megaphone: [langStringDefault("hotkeys.a41fd4aae20893dc6dfa7fdffed8d19c")], // 🈶 "Speak into a Speaker/Megaphone"
+    report: [langStringDefault("hotkeys.bd0d9b3c3498de8117d7381c0239f56b")], // 🈶 "Ticket Menu"
     
-    toggleChat: [langStringDefault("hotkeys.a795e3d9c3d42152a60ffa73d5be10ea"), true],
+    toggleChat: [langStringDefault("hotkeys.a795e3d9c3d42152a60ffa73d5be10ea"), true], // 🈶 "Toggle Chat On/Off"
 
-    admin: [langStringDefault("hotkeys.343df2c273666831461a96d2210531d5"), true],
+    admin: [langStringDefault("hotkeys.343df2c273666831461a96d2210531d5"), true], // 🈶 "Admin Menu"
     
-    cuff: [langStringDefault("hotkeys.58a8f75dd1b59df9a90fb885b09bc2cc")],
-    uncuff: [langStringDefault("hotkeys.52742e11282eb81394baa959c7f7b22a")],
-    follow: [langStringDefault("hotkeys.c805c554561cfc74db0acc6443248291")],
-    autopilot: [langStringDefault("hotkeys.7a270439c5743ac9626a3af7b1afd21c")],
-    snowball: [langStringDefault("hotkeys.22aae68a0b706d4598a3ea2b88161276")],
-    petControl: [langStringDefault("hotkeys.acf857691c663561c7bb78d145f2c54d")],
+    cuff: [langStringDefault("hotkeys.58a8f75dd1b59df9a90fb885b09bc2cc")], // 🈶 "Handcuffs/Straps"
+    uncuff: [langStringDefault("hotkeys.52742e11282eb81394baa959c7f7b22a")], // 🈶 "Remove Handcuffs/Straps"
+    follow: [langStringDefault("hotkeys.c805c554561cfc74db0acc6443248291")], // 🈶 "Point the Way"
+    autopilot: [langStringDefault("hotkeys.7a270439c5743ac9626a3af7b1afd21c")], // 🈶 "Enable/Disable Autopilot"
+    snowball: [langStringDefault("hotkeys.22aae68a0b706d4598a3ea2b88161276")], // 🈶 "Make a Snowball"
+    petControl: [langStringDefault("hotkeys.acf857691c663561c7bb78d145f2c54d")], // 🈶 "Pet Control"
     battlePass: ["Battle Pass"],
-    duckWalk: [langStringDefault("hotkeys.dcbd56d9303c524ea212101ee2271d21")]
+    duckWalk: [langStringDefault("hotkeys.dcbd56d9303c524ea212101ee2271d21")] // 🈶 "Stand Up/Sit Down"
 }
 
 interface IHotkeyCategory {
@@ -105,27 +105,27 @@ interface IHotkeyCategory {
 
 export const hotkeyCategories: IHotkeyCategory[] = [
     {
-        name: langStringDefault("hotkeys.604d657470cb42288c9ccf2c423c9be7"),
+        name: langStringDefault("hotkeys.604d657470cb42288c9ccf2c423c9be7"), // 🈶 "Inventory"
         keys: ["invopen", "invslot1", "invslot2", "invslot3", "invslot4", "invslot5"]
     },
     {
-        name: langStringDefault("hotkeys.fbf0a8873b58012894b9a8681dd6fd3a"),
+        name: langStringDefault("hotkeys.fbf0a8873b58012894b9a8681dd6fd3a"), // 🈶 "Transport"
         keys: ["autopilot", "engineveh", "lockveh", "seatbelt"]
     },
     {
-        name: langStringDefault("hotkeys.5cf72f8809adbef0bfa6ca9afcb1409e"),
+        name: langStringDefault("hotkeys.5cf72f8809adbef0bfa6ca9afcb1409e"), // 🈶 "Character and Interaction"
         keys: ["duckWalk", "gpress", "anim", "stopanim", "snowball", "petControl", "cuff", "uncuff", "follow", "flashlight", ]
     },
     {
-        name: langStringDefault("hotkeys.69aad441040efd811d36e5f431b63146"),
+        name: langStringDefault("hotkeys.69aad441040efd811d36e5f431b63146"), // 🈶 "Interface"
         keys: ["report", "phoneSlot", "tabletSlot", "vreload", "hidehud", "battlePass", "toggleChat", "radio", "voice", "cursor"]
     },
     {
-        name: langStringDefault("hotkeys.ef4bc0a5a01d4be693ecee48aca8a32a"),
+        name: langStringDefault("hotkeys.ef4bc0a5a01d4be693ecee48aca8a32a"), // 🈶 "Admin Area"
         keys: ["admin", "report" ]
     },
     {
-        name: langStringDefault("hotkeys.8f3ed5edebc46eed507b571933682861"),
+        name: langStringDefault("hotkeys.8f3ed5edebc46eed507b571933682861"), // 🈶 "Police Department"
         keys: ["ten0", "megaphone", "radarEnable" ]
     }
 
@@ -178,22 +178,22 @@ export const hotkeysAllowed = {
     192: "~",
     191: "/",
 
-    37: langStringDefault("hotkeys.eb106f6cd472f5b0add1aac74229f1ba"),
-    38: langStringDefault("hotkeys.57d37b769188cf319ff0ee628570ee14"),
-    39: langStringDefault("hotkeys.4410a8089988c13dd2a6fb4a19aae9b7"),
-    40: langStringDefault("hotkeys.9b2d3dd1c18523468862d4a5d09d8f4a"),
-    44: langStringDefault("hotkeys.3316fdefc146f6a5875049f533f86a34"),
+    37: langStringDefault("hotkeys.eb106f6cd472f5b0add1aac74229f1ba"), // 🈶 "Left Arrow"
+    38: langStringDefault("hotkeys.57d37b769188cf319ff0ee628570ee14"), // 🈶 "Up Arrow"
+    39: langStringDefault("hotkeys.4410a8089988c13dd2a6fb4a19aae9b7"), // 🈶 "Right Arrow"
+    40: langStringDefault("hotkeys.9b2d3dd1c18523468862d4a5d09d8f4a"), // 🈶 "Down Arrow"
+    44: langStringDefault("hotkeys.3316fdefc146f6a5875049f533f86a34"), // 🈶 "Print Screen"
 
-    48: langStringDefault("hotkeys.bf032e1f89867197b8ae29ec6d85208b"),
-    49: langStringDefault("hotkeys.80af0278d79069948c9617dd394475de"),
-    50: langStringDefault("hotkeys.5b13a8e492546953e6dcba237853202a"),
-    51: langStringDefault("hotkeys.0e0d0adddc98a7a74f56966495b1bdcc"),
-    52: langStringDefault("hotkeys.96f40865f29713359e8a69097a36a5e0"),
-    53: langStringDefault("hotkeys.0767e1d82fab864d3b99d7f5979e5d83"),
-    54: langStringDefault("hotkeys.e77cf1cf53714bfce0785578e8b4304a"),
-    55: langStringDefault("hotkeys.643d41b5ce6d921b761a596c95abcee2"),
-    56: langStringDefault("hotkeys.6ce46ae86da0eaac64215063e7cec639"),
-    57: langStringDefault("hotkeys.16dc3e544d8f109e0aa79b78e76c44d2"),
+    48: langStringDefault("hotkeys.bf032e1f89867197b8ae29ec6d85208b"), // 🈶 "Number 0"
+    49: langStringDefault("hotkeys.80af0278d79069948c9617dd394475de"), // 🈶 "Number 1"
+    50: langStringDefault("hotkeys.5b13a8e492546953e6dcba237853202a"), // 🈶 "Number 2"
+    51: langStringDefault("hotkeys.0e0d0adddc98a7a74f56966495b1bdcc"), // 🈶 "Number 3"
+    52: langStringDefault("hotkeys.96f40865f29713359e8a69097a36a5e0"), // 🈶 "Number 4"
+    53: langStringDefault("hotkeys.0767e1d82fab864d3b99d7f5979e5d83"), // 🈶 "Number 5"
+    54: langStringDefault("hotkeys.e77cf1cf53714bfce0785578e8b4304a"), // 🈶 "Number 6"
+    55: langStringDefault("hotkeys.643d41b5ce6d921b761a596c95abcee2"), // 🈶 "Number 7"
+    56: langStringDefault("hotkeys.6ce46ae86da0eaac64215063e7cec639"), // 🈶 "Number 8"
+    57: langStringDefault("hotkeys.16dc3e544d8f109e0aa79b78e76c44d2"), // 🈶 "Number 9"
 
     66: "B",
     67: "C",

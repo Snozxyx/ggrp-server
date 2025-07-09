@@ -132,19 +132,19 @@ export const JOBS_ADVANCED_LIST: {
         y: number
     }
 }[] = [
-        { name: langStringDefault("jobs.92f0719fdcefc2da7f7e8391afcb731b"), desc: langStringDefault("jobs.b1002d3ba1c027ad1f6d615c31ad2249"), descFull: langStringDefault("jobs.2dcae1bfdcb93a108a7b60b8cafa0703"), pos: TAXI_CONF.npc.pos },
-        { name: langStringDefault("jobs.41f24ff81cde55a263a3ce90223476f4"), desc: langStringDefault("jobs.5bbb451c10952b2c5ab6ff3a65920ebf"), descFull: langStringDefault("jobs.61b483684628882ca8c4c06bd3667e3a"), pos: ORDER_MENU_POS[0] },
-        { name: langStringDefault("jobs.9873b5749b210f44dcab5b37f0cbf24d"), desc: langStringDefault("jobs.64ea3e05349e9957dcf6c88eb0a27c10"), descFull: langStringDefault("jobs.ebb8af1e2bf47ffd14f523254e19c896", LEVEL_PERMISSIONS.GR6), pos: GR6_BASE_POS },
-        { name: langStringDefault("jobs.db0f6a459a6ca963922010cfbd5fe443"), desc: langStringDefault("jobs.07a1e83ca03e546f8b1f4cb64dbf28e1"), descFull: langStringDefault("jobs.1935393eb5d544a7c84aa2fae364db03", LEVEL_PERMISSIONS.ROOM), pos: {x: CONSTRUCTION_REGISTER_POS.x, y: CONSTRUCTION_REGISTER_POS.y} },
-        { name: langStringDefault("jobs.78123acfc61bd9e63823ada6015c6c96"), desc: langStringDefault("jobs.c1faf5bd7b61a436ea0f46abd47803b9"), descFull: langStringDefault("jobs.d3dd8ed717d8235c82bcfd2af96cc726"), pos: {x: 726.75, y: 138.48} },
-        { name: langStringDefault("jobs.d75fc3726ba8671d80d9f534f514a052"), desc: langStringDefault("jobs.5dfa9efd1292d2ec8339120b2fc89398"), descFull: langStringDefault("jobs.7357463cefa53b3b2b3d32897def62f1"), pos: {x: 425.91, y: -621.62} },
+        { name: langStringDefault("jobs.92f0719fdcefc2da7f7e8391afcb731b"), desc: langStringDefault("jobs.b1002d3ba1c027ad1f6d615c31ad2249"), descFull: langStringDefault("jobs.2dcae1bfdcb93a108a7b60b8cafa0703"), pos: TAXI_CONF.npc.pos }, // 🈶 "Taxi service"
+        { name: langStringDefault("jobs.41f24ff81cde55a263a3ce90223476f4"), desc: langStringDefault("jobs.5bbb451c10952b2c5ab6ff3a65920ebf"), descFull: langStringDefault("jobs.61b483684628882ca8c4c06bd3667e3a"), pos: ORDER_MENU_POS[0] }, // 🈶 "Freight transport"
+        { name: langStringDefault("jobs.9873b5749b210f44dcab5b37f0cbf24d"), desc: langStringDefault("jobs.64ea3e05349e9957dcf6c88eb0a27c10"), descFull: langStringDefault("jobs.ebb8af1e2bf47ffd14f523254e19c896", LEVEL_PERMISSIONS.GR6), pos: GR6_BASE_POS }, // 🈶 "Group Six"
+        { name: langStringDefault("jobs.db0f6a459a6ca963922010cfbd5fe443"), desc: langStringDefault("jobs.07a1e83ca03e546f8b1f4cb64dbf28e1"), descFull: langStringDefault("jobs.1935393eb5d544a7c84aa2fae364db03", LEVEL_PERMISSIONS.ROOM), pos: {x: CONSTRUCTION_REGISTER_POS.x, y: CONSTRUCTION_REGISTER_POS.y} }, // 🈶 "Apartment renovation"
+        { name: langStringDefault("jobs.78123acfc61bd9e63823ada6015c6c96"), desc: langStringDefault("jobs.c1faf5bd7b61a436ea0f46abd47803b9"), descFull: langStringDefault("jobs.d3dd8ed717d8235c82bcfd2af96cc726"), pos: {x: 726.75, y: 138.48} }, // 🈶 "Electrician"
+        { name: langStringDefault("jobs.d75fc3726ba8671d80d9f534f514a052"), desc: langStringDefault("jobs.5dfa9efd1292d2ec8339120b2fc89398"), descFull: langStringDefault("jobs.7357463cefa53b3b2b3d32897def62f1"), pos: {x: 425.91, y: -621.62} }, // 🈶 "Bus driver"
     ]
 
 export type JobId = "builder" | "garden" | "cleaning" | "marihuana" | "electrician" | "busman" | "fisher"
 
 export const jobsList: jobData[] = [
     {
-        icon: 566, icon_color: 0, id: "builder", name: langStringDefault("jobs.43528a804984a9a23ab9b4a2e2e3fd01"),
+        icon: 566, icon_color: 0, id: "builder", name: langStringDefault("jobs.43528a804984a9a23ab9b4a2e2e3fd01"), // 🈶 "Construction"
         dressMale:
         [   [3,0,0],
             [8,1,0],
@@ -164,9 +164,9 @@ export const jobsList: jobData[] = [
             [101,5,0],
             [106,1,0],
         ]
-        , pos: { x: -510.23, y: -1002.15, z: 22.55 }, desc: langStringDefault("jobs.8b5f07596a2db1cfad650772317bc07f"), full_desc: langStringDefault("jobs.fullDescBau"), tasks: [
+        , pos: { x: -510.23, y: -1002.15, z: 22.55 }, desc: langStringDefault("jobs.8b5f07596a2db1cfad650772317bc07f"), full_desc: langStringDefault("jobs.fullDescBau"), tasks: [ // 🈶 "Carry out construction work"
             {
-                name: langStringDefault("jobs.4cffaa3b19054eabab0aacfa9ef65c82"), level: 2, desc: langStringDefault("jobs.0f150a3eb609980648d77a0390be5c13"), money: 100, type: 0, points: [
+                name: langStringDefault("jobs.4cffaa3b19054eabab0aacfa9ef65c82"), level: 2, desc: langStringDefault("jobs.0f150a3eb609980648d77a0390be5c13"), money: 100, type: 0, points: [ // 🈶 "Nail"
                     { time: 1, task: ["missheistdockssetup1ig_4@end_idle", "loop"], x: -444.91, y: -911.71, z: 46.98, h: 176, minigame: MINIGAME_TYPE.HAMMER },
                     { time: 1, task: ["missheistdockssetup1ig_4@end_idle", "loop"], x: -442.60, y: -914.41, z: 46.98, h: 2, minigame: MINIGAME_TYPE.HAMMER },
                     { time: 1, task: ["missheistdockssetup1ig_4@end_idle", "loop"], x: -443.35, y: -947.16, z: 46.98, h: 271, minigame: MINIGAME_TYPE.HAMMER },
@@ -178,7 +178,7 @@ export const jobsList: jobData[] = [
                 ], exp: 1
             },
             {
-                name: langStringDefault("jobs.afa82e3aa6236b25642fcd6ebe28b0c3"), desc: langStringDefault("jobs.54bffdb4ec9ce6ddce87cca91a8d8bda"), money: 60, type: 0, points: [
+                name: langStringDefault("jobs.afa82e3aa6236b25642fcd6ebe28b0c3"), desc: langStringDefault("jobs.54bffdb4ec9ce6ddce87cca91a8d8bda"), money: 60, type: 0, points: [ // 🈶 "Packing boxes"
                     { time: 1, task: ["missheistdockssetup1ig_4@end_idle", "floyd_fellpackage_endidle_dockworker1"], x: -442.26, y: -967.70, z: 24.90, h: 277, minigame: MINIGAME_TYPE.BOX },
                     { time: 1, task: ["missheistdockssetup1ig_4@end_idle", "floyd_fellpackage_endidle_dockworker1"], x: -469.23, y: -957.04, z: 28.39, h: 87, minigame: MINIGAME_TYPE.BOX },
                     { time: 1, task: ["missheistdockssetup1ig_4@end_idle", "floyd_fellpackage_endidle_dockworker1"], x: -470.11, y: -926.19, z: 28.39, h: 70, minigame: MINIGAME_TYPE.BOX },
@@ -186,7 +186,7 @@ export const jobsList: jobData[] = [
                 ], exp: 1
             },
             {
-                name: langStringDefault("jobs.9f5a0410b8780763bff4087c52980ca6"), level: 1, desc: langStringDefault("jobs.f7a84f6c39e35da891f00d363626e3ec"), money: 80, type: 0, points: [
+                name: langStringDefault("jobs.9f5a0410b8780763bff4087c52980ca6"), level: 1, desc: langStringDefault("jobs.f7a84f6c39e35da891f00d363626e3ec"), money: 80, type: 0, points: [ // 🈶 "Drilling holes"
                     { time: 1, task: ["missheistdockssetup1ig_4@end_idle", "floyd_fellpackage_endidle_dockworker1"], x: -444.26, y: -959.21, z: 46.98, h: 191, minigame: MINIGAME_TYPE.DRILL },
                     { time: 1, task: ["missheistdockssetup1ig_4@end_idle", "floyd_fellpackage_endidle_dockworker1"], x: -442.56, y: -914.43, z: 46.98, h: 359, minigame: MINIGAME_TYPE.DRILL },
                     { time: 1, task: ["missheistdockssetup1ig_4@end_idle", "floyd_fellpackage_endidle_dockworker1"], x: -442.56, y: -914.43, z: 46.98, h: 359, minigame: MINIGAME_TYPE.DRILL },
@@ -196,7 +196,7 @@ export const jobsList: jobData[] = [
                 ], exp: 1
             },
             {
-                name: langStringDefault("jobs.528ca3526bded074a7f79947f080a80a"), desc: langStringDefault("jobs.0d68afe8f847f31cf4caa639955d241d"), money: 70, type: 0, points: [
+                name: langStringDefault("jobs.528ca3526bded074a7f79947f080a80a"), desc: langStringDefault("jobs.0d68afe8f847f31cf4caa639955d241d"), money: 70, type: 0, points: [ // 🈶 "Welding"
                     { time: 1, task: ["missheistdockssetup1ig_4@end_idle", "floyd_fellpackage_endidle_dockworker1"], x: -459.80, y: -947.70, z: 28.39, h: 28, minigame: MINIGAME_TYPE.SVARKA },
                     { time: 1, task: ["missheistdockssetup1ig_4@end_idle", "floyd_fellpackage_endidle_dockworker1"], x: -458.70, y: -909.92, z: 28.39, h: 97, minigame: MINIGAME_TYPE.SVARKA },
                     { time: 1, task: ["missheistdockssetup1ig_4@end_idle", "floyd_fellpackage_endidle_dockworker1"], x: -471.68, y: -954.96, z: 46.83, h: 18, minigame: MINIGAME_TYPE.SVARKA },
@@ -204,7 +204,7 @@ export const jobsList: jobData[] = [
                 ], exp: 1
             },
             {
-                name: langStringDefault("jobs.94c4c6468d04a7a9c987a17fb805e9ee"), level: 3, desc: langStringDefault("jobs.5a8f33cf3dc43ce976d271923b0d4bd8"), money: 100, type: 0, points: [
+                name: langStringDefault("jobs.94c4c6468d04a7a9c987a17fb805e9ee"), level: 3, desc: langStringDefault("jobs.5a8f33cf3dc43ce976d271923b0d4bd8"), money: 100, type: 0, points: [ // 🈶 "Fix the wiring"
                     { time: 1, task: ["missheistdockssetup1ig_4@end_idle", "floyd_fellpackage_endidle_dockworker1"], x: -490.35, y: -1020.24, z: 28.13, h: 95, minigame: MINIGAME_TYPE.WIRES },
                     { time: 1, task: ["missheistdockssetup1ig_4@end_idle", "floyd_fellpackage_endidle_dockworker1"], x: -482.00, y: -1039.10, z: 28.13, h: 146, minigame: MINIGAME_TYPE.WIRES },
                     { time: 1, task: ["missheistdockssetup1ig_4@end_idle", "floyd_fellpackage_endidle_dockworker1"], x: -456.90, y: -954.85, z: 28.39, h: 357, minigame: MINIGAME_TYPE.WIRES },
@@ -237,9 +237,9 @@ export const jobsList: jobData[] = [
             [101,5,0],
             [106,1,0],
         ],
-         id: "garden", name: langStringDefault("jobs.1eab3d808d6d6e52508dead2a51e7c66"), pos: { x: 2411.83, y: 4997.15, z: 45.58 }, desc: langStringDefault("jobs.2f8e2250520d3e7d9bc42d05508693b1"), full_desc: langStringDefault("jobs.FullDescOrange"), tasks: [
+         id: "garden", name: langStringDefault("jobs.1eab3d808d6d6e52508dead2a51e7c66"), pos: { x: 2411.83, y: 4997.15, z: 45.58 }, desc: langStringDefault("jobs.2f8e2250520d3e7d9bc42d05508693b1"), full_desc: langStringDefault("jobs.FullDescOrange"), tasks: [ // 🈶 "Garden"
             {
-                name: langStringDefault("jobs.cc733d6a5828683a9cd9e4f9c48b3b2b"), desc: langStringDefault("jobs.bc1c7b68d26bfdba85f25b26f4d72b8b"), money: 55, type: 0, points: [
+                name: langStringDefault("jobs.cc733d6a5828683a9cd9e4f9c48b3b2b"), desc: langStringDefault("jobs.bc1c7b68d26bfdba85f25b26f4d72b8b"), money: 55, type: 0, points: [ // 🈶 "Pick oranges"
                     { time: 1, task: ["amb@code_human_wander_texting@male@base", "static"], x: 2391.99, y: 5005.22, z: 44.81, h: 103, minigame: MINIGAME_TYPE.ORANGE },
                     { time: 1, task: ["amb@code_human_wander_texting@male@base", "static"], x: 2389.22, y: 4993.22, z: 44.14, h: 225, minigame: MINIGAME_TYPE.ORANGE },
                     { time: 1, task: ["amb@code_human_wander_texting@male@base", "static"], x: 2375.40, y: 4989.58, z: 43.16, h: 120, minigame: MINIGAME_TYPE.ORANGE },
@@ -257,7 +257,7 @@ export const jobsList: jobData[] = [
                 ], exp: 1
             },
             {
-                name: langStringDefault("jobs.94d053594407a95841d2cfaa6f052f72"), level:1,  desc: langStringDefault("jobs.695d2a374ecd2bbdeae66315b7b2889d"), money: 65, type: 0, points: [
+                name: langStringDefault("jobs.94d053594407a95841d2cfaa6f052f72"), level:1,  desc: langStringDefault("jobs.695d2a374ecd2bbdeae66315b7b2889d"), money: 65, type: 0, points: [ // 🈶 "Trim the leaves"
                     { time: 1, task: ["amb@code_human_wander_texting@male@base", "static"], x: 2391.99, y: 5005.22, z: 44.81, h: 103, minigame: MINIGAME_TYPE.SCISSORS },
                     { time: 1, task: ["amb@code_human_wander_texting@male@base", "static"], x: 2389.22, y: 4993.22, z: 44.14, h: 225, minigame: MINIGAME_TYPE.SCISSORS },
                     { time: 1, task: ["amb@code_human_wander_texting@male@base", "static"], x: 2375.40, y: 4989.58, z: 43.16, h: 120, minigame: MINIGAME_TYPE.SCISSORS },
@@ -275,7 +275,7 @@ export const jobsList: jobData[] = [
                 ], exp: 1
             },
             {
-                name: langStringDefault("jobs.b1e9d4c6fa8c1097cc43201cbcb6d4c7"), level: 1, desc: langStringDefault("jobs.f90025cb0f403df88b8d05a0b7a2e75d"), money: 60, type: 0, points: [
+                name: langStringDefault("jobs.b1e9d4c6fa8c1097cc43201cbcb6d4c7"), level: 1, desc: langStringDefault("jobs.f90025cb0f403df88b8d05a0b7a2e75d"), money: 60, type: 0, points: [ // 🈶 "Water the tree"
                     { time: 1, task: ["amb@code_human_wander_texting@male@base", "static"], x: 2391.99, y: 5005.22, z: 44.81, h: 103, minigame: MINIGAME_TYPE.WATERPOT },
                     { time: 1, task: ["amb@code_human_wander_texting@male@base", "static"], x: 2389.22, y: 4993.22, z: 44.14, h: 225, minigame: MINIGAME_TYPE.WATERPOT },
                     { time: 1, task: ["amb@code_human_wander_texting@male@base", "static"], x: 2375.40, y: 4989.58, z: 43.16, h: 120, minigame: MINIGAME_TYPE.WATERPOT },
@@ -317,9 +317,9 @@ export const jobsList: jobData[] = [
             [101,5,0],
             [106,1,0],
         ],
-         id: "cleaning", name: langStringDefault("jobs.2e6165b55f6d62d4247dd7b75b619d33"), pos: { x: -1534.21, y: -452.88, z: 34.888 }, desc: langStringDefault("jobs.59a8107bcd68fa516f5806a57b32a426"), full_desc: langStringDefault("jobs.fullDescWindow"), tasks: [
+         id: "cleaning", name: langStringDefault("jobs.2e6165b55f6d62d4247dd7b75b619d33"), pos: { x: -1534.21, y: -452.88, z: 34.888 }, desc: langStringDefault("jobs.59a8107bcd68fa516f5806a57b32a426"), full_desc: langStringDefault("jobs.fullDescWindow"), tasks: [ // 🈶 "Cleaning company"
             {
-                name: langStringDefault("jobs.6688e62c4a727c6de54bfb6341ce4296"), desc: langStringDefault("jobs.19c532d5aad3cfe6bf71cc4f2c8bdbe3"), money: 100, type: 0, points: [
+                name: langStringDefault("jobs.6688e62c4a727c6de54bfb6341ce4296"), desc: langStringDefault("jobs.19c532d5aad3cfe6bf71cc4f2c8bdbe3"), money: 100, type: 0, points: [ // 🈶 "Window cleaning"
                     { time: 1, task: ["amb@world_human_maid_clean@", "base"], x: -1536.07, y: -457.72, z: 39.52, h: 138, minigame: MINIGAME_TYPE.WINDOW },
                     { time: 1, task: ["amb@world_human_maid_clean@", "base"], x: -1538.97, y: -455.77, z: 39.52, h: 135, minigame: MINIGAME_TYPE.WINDOW },
                     { time: 1, task: ["amb@world_human_maid_clean@", "base"], x: -1541.56, y: -453.25, z: 39.52, h: 129, minigame: MINIGAME_TYPE.WINDOW },
@@ -364,9 +364,9 @@ export const jobsList: jobData[] = [
             [100,120,0],
             [101,5,0],
         ],
-         id: "marihuana", name: langStringDefault("jobs.10f6bbafd9d6d90571ad967244ecbc82"), pos: { x: 1966.38, y: 5184.26, z: 46.95 }, desc: langStringDefault("jobs.7d914f3376f4b63ee4ad3b23e87207c5"), full_desc: langStringDefault("jobs.fullDescGarageTony"), tasks: [
+         id: "marihuana", name: langStringDefault("jobs.10f6bbafd9d6d90571ad967244ecbc82"), pos: { x: 1966.38, y: 5184.26, z: 46.95 }, desc: langStringDefault("jobs.7d914f3376f4b63ee4ad3b23e87207c5"), full_desc: langStringDefault("jobs.fullDescGarageTony"), tasks: [ // 🈶 "Tony`s Garage"
             {
-                name: langStringDefault("jobs.28297d786118c635be026c43328c1903"), desc: langStringDefault("jobs.244cc8621b04237c6b09a24145b3880d"), money: 50, type: 0, points: [
+                name: langStringDefault("jobs.28297d786118c635be026c43328c1903"), desc: langStringDefault("jobs.244cc8621b04237c6b09a24145b3880d"), money: 50, type: 0, points: [ // 🈶 "Marijuana processing"
                     { time: 1, task: ["amb@code_human_wander_texting@male@base", "static"], x: 1938.76, y: 5175.07, z: 47.00, h: 88, minigame: MINIGAME_TYPE.GRASS },
                     { time: 1, task: ["amb@code_human_wander_texting@male@base", "static"], x: 1938.75, y: 5176.46, z: 47.00, h: 91, minigame: MINIGAME_TYPE.GRASS },
                     { time: 1, task: ["amb@code_human_wander_texting@male@base", "static"], x: 1938.65, y: 5177.78, z: 47.00, h: 91, minigame: MINIGAME_TYPE.GRASS },
@@ -379,7 +379,7 @@ export const jobsList: jobData[] = [
                 ], exp: 1
             },
             {
-                name: langStringDefault("jobs.6970d2816e9fc74b1d764bc8cc4e57c4"), level: 1,  desc: langStringDefault("jobs.ded6ca825379b994ba9ff52dfd0ee306"), money: 60, type: 0, points: [
+                name: langStringDefault("jobs.6970d2816e9fc74b1d764bc8cc4e57c4"), level: 1,  desc: langStringDefault("jobs.ded6ca825379b994ba9ff52dfd0ee306"), money: 60, type: 0, points: [ // 🈶 "Marijuana harvest"
                     { time: 1, task: ["amb@code_human_wander_texting@male@base", "static"],x: 1994.96, y: 5128.82, z: 43.16, h: 226, minigame: MINIGAME_TYPE.SCISSORS_GRASS },
                     { time: 1, task: ["amb@code_human_wander_texting@male@base", "static"], x: 1996.32, y: 5130.33, z: 43.42, h: 243, minigame: MINIGAME_TYPE.SCISSORS_GRASS },
                     { time: 1, task: ["amb@code_human_wander_texting@male@base", "static"], x: 1998.28, y: 5132.49, z: 43.82, h: 235, minigame: MINIGAME_TYPE.SCISSORS_GRASS },
@@ -392,7 +392,7 @@ export const jobsList: jobData[] = [
                 ], exp: 1
             },
             {
-                name: langStringDefault("jobs.35a726d567eb0b7fee9bfa0fa33e0a78"), desc: langStringDefault("jobs.e452cb13ab673791011565c7b446d9a4"), money: 45, type: 0, points: [
+                name: langStringDefault("jobs.35a726d567eb0b7fee9bfa0fa33e0a78"), desc: langStringDefault("jobs.e452cb13ab673791011565c7b446d9a4"), money: 45, type: 0, points: [ // 🈶 "Marijuana packaging"
                     { time: 1, task: ["amb@code_human_wander_texting@male@base", "static"], x: 1944.76, y: 5178.13, z: 47.00, h: 0, minigame: MINIGAME_TYPE.BOX_GRASS },
                     { time: 1, task: ["amb@code_human_wander_texting@male@base", "static"], x: 1947.15, y: 5177.98, z: 47.00, h: 359, minigame: MINIGAME_TYPE.BOX_GRASS },
                     { time: 1, task: ["amb@code_human_wander_texting@male@base", "static"], x: 1950.39, y: 5178.00, z: 47.00, h: 1, minigame: MINIGAME_TYPE.BOX_GRASS },

@@ -11,7 +11,7 @@ import { inventoryShared } from '../../shared/inventory'
 import { Family } from './families/family'
 import {fractionCfg} from "./fractions/main";
 
-CustomEvent.registerClient('jail:sync', (player, time: number, admin: boolean) => {
+CustomEvent.registerClient('jail:sync', (player, time: number, admin: boolean) => { // 🈶 "You have served your time at the demolition yard."
     if (!player.user) return;
     const user = player.user;
     if (admin) {
@@ -21,12 +21,12 @@ CustomEvent.registerClient('jail:sync', (player, time: number, admin: boolean) =
     }
     if (time === 0) {
         if (admin) {
-            player.notify(player.user.LangString("jail.265ff4880c444ba51d52f832f759e1c9"), 'success');
+            player.notify(player.user.LangString("jail.265ff4880c444ba51d52f832f759e1c9"), 'success'); // 🈶 "You have served your time at the demolition yard."
             user.jail_time_admin = 0;
             user.jail_reason_admin = "";
             user.returnToOldPos();
         } else {
-            player.notify(player.user.LangString("jail.3fcb04981c064c492b531f6f432ab63b"), 'success');
+            player.notify(player.user.LangString("jail.3fcb04981c064c492b531f6f432ab63b"), 'success'); // 🈶 "You have served your time in prison"
             user.jail_time = 0;
             user.jail_reason = "";
             user.teleport(PRISON_DATA[2].x, PRISON_DATA[2].y, PRISON_DATA[2].z, 0, 0);
@@ -46,12 +46,12 @@ const jailSync = (player: PlayerMp, time: number, admin: boolean) => {
     }
     if (time === 0) {
         if (admin) {
-            player.notify(player.user.LangString("jail.1ed2ec1c8df144c0d321bdbe96955f92"), 'success');
+            player.notify(player.user.LangString("jail.1ed2ec1c8df144c0d321bdbe96955f92"), 'success'); // 🈶 "You have served your time in prison."
             user.jail_time_admin = 0;
             user.jail_reason_admin = "";
             user.returnToOldPos();
         } else {
-            player.notify(player.user.LangString("jail.8e68e6bc2a9af46535f6f7a3e71b8c81"), 'success');
+            player.notify(player.user.LangString("jail.8e68e6bc2a9af46535f6f7a3e71b8c81"), 'success'); // 🈶 "You have served your time in prison"
             user.jail_time = 0;
             user.jail_reason = "";
             user.teleport(PRISON_DATA[2].x, PRISON_DATA[2].y, PRISON_DATA[2].z, 0, 0);
@@ -188,13 +188,13 @@ CustomEvent.registerCef('tablet:clearWanted', (player, id: number) => {
         })
     }
 })
-CustomEvent.registerCef('tablet:setWanted', (player, id: number, lvl: number, reason: string) => {
+CustomEvent.registerCef('tablet:setWanted', (player, id: number, lvl: number, reason: string) => { // 🈶 "It is impossible to put a person on the wanted list if they are in a coma"
     const user = player.user;
     if(!user) return;
     if(!user.is_police) return;
     const target = User.get(id);
     if(target){
-        if(target.user.dead) return player.notify(player.user.LangString("jail.fa910de4ec34a6dd385cdd35123f8829"))
+        if(target.user.dead) return player.notify(player.user.LangString("jail.fa910de4ec34a6dd385cdd35123f8829")) // 🈶 "It is impossible to put a person on the wanted list if they are in a coma"
         target.user.giveWanted(lvl as any, reason, user)
     } else {
         User.getData(id).then(data => {

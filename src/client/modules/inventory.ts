@@ -82,14 +82,14 @@ CustomEvent.register("invopen", () => {
 let sendHotkeyCommand = false
 
 for(let i = 0; i < 5; i++) {
-    CustomEvent.register(`invslot${i + 1}`, () => {
+    CustomEvent.register(`invslot${i + 1}`, () => { // 🈶 "Not available when moving an item"
         if (gui.is_block_keys) return;
         // if (phoneOpened) return;
         if (terminalOpened) return;
         if (inputOnFocus) return;
         //if (sendHotkeyCommand) return user.notify('Не нажимайте на хоткей так часто', 'error')
         if(user.cuffed) return user.notify("Kann nicht in Handschellen verwendet werden");
-        if(user.walkingWithObject) return user.notify(LangString("inventory.a7aecb45d73481d41ec21bf3cc436597"), "error");
+        if(user.walkingWithObject) return user.notify(LangString("inventory.a7aecb45d73481d41ec21bf3cc436597"), "error"); // 🈶 "Not available when moving an item"
         CustomEvent.triggerServer("inventory:hotkey:user", i)
         sendHotkeyCommand = true;
         setTimeout(() => {
@@ -98,7 +98,7 @@ for(let i = 0; i < 5; i++) {
     })
 }
 
-CustomEvent.register("phoneSlot", () => {
+CustomEvent.register("phoneSlot", () => { // 🈶 "Not available when moving an item"
     if (!user.login) return;
     if (currentMenu) return;
     if (terminalOpened) return;
@@ -107,7 +107,7 @@ CustomEvent.register("phoneSlot", () => {
     if (!furniturePlace.lockControls) return;
     //if (sendHotkeyCommand) return user.notify('Не нажимайте на хоткей так часто', 'error')
     if (user.cuffed) return user.notify("Нельзя использовать в наручниках");
-    if (user.walkingWithObject) return user.notify(LangString("inventory.5e100725f3dc237821d1a89a862bb962"), "error");
+    if (user.walkingWithObject) return user.notify(LangString("inventory.5e100725f3dc237821d1a89a862bb962"), "error"); // 🈶 "Not available when moving an item"
         //if (gui.is_block_keys) return;
         if (gui.currentGui === "phone") {
             CustomEvent.triggerServer("phone:openPhone");
@@ -125,7 +125,7 @@ CustomEvent.register("phoneSlot", () => {
     }, 500)
 })
 
-CustomEvent.register("tabletSlot", () => {
+CustomEvent.register("tabletSlot", () => { // 🈶 "Not available when moving an item"
     if (!user.login) return;
     if (currentMenu) return;
     if (terminalOpened) return;
@@ -134,17 +134,17 @@ CustomEvent.register("tabletSlot", () => {
     if (!furniturePlace.lockControls) return;
     //if (sendHotkeyCommand) return user.notify('Не нажимайте на хоткей так часто', 'error')
     if (user.cuffed) return user.notify("Kann nicht in Handschellen verwendet werden");
-    if (user.walkingWithObject) return user.notify(LangString("inventory.c0397e65c513466c26379a836cf124da"), "error");
+    if (user.walkingWithObject) return user.notify(LangString("inventory.c0397e65c513466c26379a836cf124da"), "error"); // 🈶 "Not available when moving an item"
 
         //if (gui.is_block_keys) return;
     if (gui.currentGui === "tablet") {
         gui.setGui(null)
-        mp.console.logInfo(LangString("inventory.670a8c86f342f9e40a54133821e8b03c"));
+        mp.console.logInfo(LangString("inventory.670a8c86f342f9e40a54133821e8b03c")); // 🈶 "Tablet closed"
     } else {
         if (!gui.currentGui && !mp.game.ui.isPauseMenuActive()) {
         CustomEvent.triggerServer("tablet:openTablet");
         gui.setGui("tablet");
-        mp.console.logInfo(LangString("inventory.5fa07fb2745c7141737f578d6254bb91"));
+        mp.console.logInfo(LangString("inventory.5fa07fb2745c7141737f578d6254bb91")); // 🈶 "Tablet open"
         mp.console.logInfo(LangString("inventory.ce3f89471298f639ab8bdfadf77136e3", gui.currentGui));
         }
     }
@@ -246,22 +246,22 @@ export const selectItem = (disabled: number[] = [], disableName?: string): Promi
     return new Promise((resolve, reject) => {
         const select = (name?: string, category: ITEM_TYPE = ITEM_TYPE_ARRAY.length) => {
             if (name) name = name.toLowerCase();
-            let m = new MenuClass(LangString("inventory.a533eacf8d8065439c7d80823da53647"))
+            let m = new MenuClass(LangString("inventory.a533eacf8d8065439c7d80823da53647")) // 🈶 "Select an item"
             m.onclose = () => { resolve(null) }
-            m.newItem({
-                name: LangString("inventory.8aee4abca503dff3ba1b220b7ec63a6b"),
+            m.newItem({ // 🈶 "Search"
+                name: LangString("inventory.8aee4abca503dff3ba1b220b7ec63a6b"), // 🈶 "Search"
                 more: name,
                 onpress: () => {
-                    DialogInput(LangString("inventory.0ed406d2c454fde67a7a1b32f9c8c567"), name ? name : "").then(val => {
+                    DialogInput(LangString("inventory.0ed406d2c454fde67a7a1b32f9c8c567"), name ? name : "").then(val => { // 🈶 "Enter a name or ID"
                         if (val === null) return select(name)
                         else return select(val);
                     })
                 }
             })
-            m.newItem({
-                name: LangString("inventory.fd5a8e93b03f87c3787a2b5588b21999"),
+            m.newItem({ // 🈶 "Category"
+                name: LangString("inventory.fd5a8e93b03f87c3787a2b5588b21999"), // 🈶 "Category"
                 type: "list",
-                list: [...ITEM_TYPE_ARRAY, LangString("inventory.2fb089e0792edb1dfe87322eb1542d07")],
+                list: [...ITEM_TYPE_ARRAY, LangString("inventory.2fb089e0792edb1dfe87322eb1542d07")], // 🈶 "All topics"
                 listSelected: category,
                 onpress: (itm) => {
                     select(name, itm.listSelected);
@@ -287,7 +287,7 @@ export const selectItem = (disabled: number[] = [], disableName?: string): Promi
                 }
             });
             if (name) m.subtitle = LangString("inventory.73fe9e61c2105a0e21ee458bacfde7a3", m.items.length, inventoryShared.items.length)
-            else m.subtitle = LangString("inventory.24d18e81e65e91b96aa2e53211cc2bd2")
+            else m.subtitle = LangString("inventory.24d18e81e65e91b96aa2e53211cc2bd2") // 🈶 "List of all available items"
             m.open();
         }
         select();

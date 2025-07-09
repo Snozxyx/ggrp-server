@@ -33,18 +33,18 @@ export class GreetingScreenClass extends Component<{}, {}> {
                 <div className="text-wrap">
                   <div className="title-wrap">
                     <p>
-                      {LangString(
+                      {LangString( // 🈶 "Welcome"
                         "components.StartScreen.index.f13863f0476a5764ede405f10ce4bb21"
                       )}{" "}
                       <span>
-                        {LangString(
+                        {LangString( // 🈶 "Welcome"
                           "components.StartScreen.index.dae5334e6c7fddbf52156e7234dbc84b"
                         )}
                       </span>
                     </p>
                     <div className="logo-wrapper">
                       <p>
-                        {LangString(
+                        {LangString( // 🈶 "to"
                           "components.StartScreen.index.010d6f22adeed34917d25d1faef14793"
                         )}
                       </p>
@@ -61,7 +61,7 @@ export class GreetingScreenClass extends Component<{}, {}> {
                   }}
                 >
                   <p>
-                    {LangString(
+                    {LangString( // 🈶 "Then let`s get started!"
                       "components.StartScreen.index.dbc43be19104d4b3b5786b0e45b308dc"
                     )}
                   </p>

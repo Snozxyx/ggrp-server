@@ -49,7 +49,7 @@ const setStatusObject = (index: number, status: ROULETTE_STATENAMES_ID) => {
     mp.objects.at(tables.get(index)?.table)?.setVariable("casinoStatus", status)
 }
 
-ROULETTE_TABLE_POSITIONS.map((table, index) => {
+ROULETTE_TABLE_POSITIONS.map((table, index) => { // 🈶 "Win at roulette"
 
     const tableObject = mp.objects.new(mp.joaat(ROULETTE_TABLE_MODEL), table.position, {
         dimension: table.dimension,
@@ -82,10 +82,10 @@ ROULETTE_TABLE_POSITIONS.map((table, index) => {
     })
 
 
-    setTimeout(() => {
+    setTimeout(() => { // 🈶 "Win at roulette"
         const intervalTime = system.getRandomInt(1000, mp.config.announce ? 90000 : 5000)
-        setTimeout(() => {
-            setInterval(() => {
+        setTimeout(() => { // 🈶 "Win at roulette"
+            setInterval(() => { // 🈶 "Win at roulette"
                 const currentWinNumber = tables.get(index).winNumber;
                 
                 let allBetsOwners: number[] = [];
@@ -105,11 +105,11 @@ ROULETTE_TABLE_POSITIONS.map((table, index) => {
                 })
                 
                 if(currentWinNumber !== 9999){
-                    winSums.forEach((sum, owner) => {
+                    winSums.forEach((sum, owner) => { // 🈶 "Win at roulette"
                         const player = User.get(owner);
                         if(!player) return;
                         roulleteDailyWinning += sum
-                        player.user.addChips(sum, false, player.user.LangString("roulette.536a06fabb02a60ec14b341b2697e6a1"))
+                        player.user.addChips(sum, false, player.user.LangString("roulette.536a06fabb02a60ec14b341b2697e6a1")) // 🈶 "Win at roulette"
                         runCasinoAchievWin(player, "Roulette", sum)
                     })
                     looseList.forEach((sum, owner) => {
@@ -182,18 +182,18 @@ const nearestPlayers = (tableId: number) => {
     return User.getNearestPlayersByCoord(ROULETTE_TABLE_POSITIONS[tableId].position, 20, ROULETTE_TABLE_POSITIONS[tableId].dimension)
 }
 
-CustomEvent.registerClient("casino:roulette:removeBet", (player, tableId: number, betKey: string, x: number, y: number, z: number, ChipType: number) => {
+CustomEvent.registerClient("casino:roulette:removeBet", (player, tableId: number, betKey: string, x: number, y: number, z: number, ChipType: number) => { // 🈶 "Bets are in"
     const user = player.user;
     if (!user) return 0;
     checkTable(tableId);
     const table = tables.get(tableId);
     if (!table) return 0;
     if (table.status !== ROULETTE_STATENAMES_ID.WAIT) {
-        player.notify(player.user.LangString("roulette.08be990a7f73cf3a4ad9cc57bee5ed6a"), "error")
+        player.notify(player.user.LangString("roulette.08be990a7f73cf3a4ad9cc57bee5ed6a"), "error") // 🈶 "Bets are in"
         return 0;
     }
     if (table.winNumber === 9999) {
-        player.notify(player.user.LangString("roulette.e66745d6ff4ea28fc2888343c4a3b852"), "error")
+        player.notify(player.user.LangString("roulette.e66745d6ff4ea28fc2888343c4a3b852"), "error") // 🈶 "No more bets accepted"
         return 0;
     }
 
@@ -203,29 +203,29 @@ CustomEvent.registerClient("casino:roulette:removeBet", (player, tableId: number
     })
     const mybet = system.sortArrayObjects(mybets, [{id: "dist", type: "ASC"}])[0];
     if (!mybet) {
-        player.notify(player.user.LangString("roulette.6c56f7c476b7c7654f27e49cf0d73bc9"), "error");
+        player.notify(player.user.LangString("roulette.6c56f7c476b7c7654f27e49cf0d73bc9"), "error"); // 🈶 "You have no interest in this area"
         return 0;
     }
     if (mybet.object && mp.objects.exists(mybet.object)) mybet.object.destroy();
     bets.splice(bets.findIndex(q => q.id === mybet.id), 1)
     table.bets = [...bets];
-    user.addChips(mybet.chip, false, user.LangString("roulette.db98b179d2deafcf3e7d58b1a26078ec"))
+    user.addChips(mybet.chip, false, user.LangString("roulette.db98b179d2deafcf3e7d58b1a26078ec")) // 🈶 "Cancel bet"
     tables.set(tableId, table);
     return mybet.id;
     // table.bets.push({owner: user.id, chip: sum, pos: {x: pos.x, y: pos.y, z: pos.z}, object: chipObject})
 })
-CustomEvent.registerClient("casino:roulette:setBet", (player, tableId: number, betKey: string, x: number, y: number, z: number, ChipType: number) => {
+CustomEvent.registerClient("casino:roulette:setBet", (player, tableId: number, betKey: string, x: number, y: number, z: number, ChipType: number) => { // 🈶 "No more bets accepted"
     const user = player.user;
     if (!user) return false;
     checkTable(tableId);
     const table = tables.get(tableId);
     if (!table) return 0;
     if (table.status !== ROULETTE_STATENAMES_ID.WAIT) {
-        player.notify(player.user.LangString("roulette.20e259b24a5dde0212ab4fdca557289d"), "error")
+        player.notify(player.user.LangString("roulette.20e259b24a5dde0212ab4fdca557289d"), "error") // 🈶 "No more bets accepted"
         return 0;
     }
     if (table.winNumber === 9999) {
-        player.notify(player.user.LangString("roulette.e7bbc077d009afada766f5df401d200d"), "error")
+        player.notify(player.user.LangString("roulette.e7bbc077d009afada766f5df401d200d"), "error") // 🈶 "No bets accepted yet"
         return 0;
     }
     const count = table.getBetsCount(player);
@@ -234,12 +234,12 @@ CustomEvent.registerClient("casino:roulette:setBet", (player, tableId: number, b
         return 0;
     }
     if (table.bets.length >= ROULETTE_MAX_BETS_TABLE) {
-        player.notify(player.user.LangString("roulette.42405eafdd34b7d04b4ef3d05f79354b"), "error");
+        player.notify(player.user.LangString("roulette.42405eafdd34b7d04b4ef3d05f79354b"), "error"); // 🈶 "There are already a maximum number of bets on the table"
         return 0;
     }
     const sum = CHIPS_TYPE[ChipType]
     if(user.chips < sum){
-        player.notify(player.user.LangString("roulette.6925f9569cb29e8a8416203d28441744"), "error");
+        player.notify(player.user.LangString("roulette.6925f9569cb29e8a8416203d28441744"), "error"); // 🈶 "You don`t have enough chips for this bet"
         return 0;
     }
     const sumTotal = table.getBetsSum(player) + sum;
@@ -270,21 +270,21 @@ CustomEvent.registerClient("casino:roulette:setBet", (player, tableId: number, b
     betid++;
     bets.push({owner: user.id, chip: sum, pos: {x: pos.x, y: pos.y, z: pos.z}, object: chipObject, betKey, id: betid})
     table.bets = [...bets]
-    user.removeChips(sum, false, user.LangString("roulette.6c7723d1d7120e031ed33a1abfb9f3eb"))
+    user.removeChips(sum, false, user.LangString("roulette.6c7723d1d7120e031ed33a1abfb9f3eb")) // 🈶 "Roulette bet"
 
     tables.set(tableId, table);
     // }
     return betid;
 })
 
-CustomEvent.registerClient("casino:roulette:entertable", (player, tableId: number, mySeat: number) => {
+CustomEvent.registerClient("casino:roulette:entertable", (player, tableId: number, mySeat: number) => { // 🈶 "Take off your work clothes before you start playing"
     checkTable(tableId);
     const cfg = ROULETTE_TABLE_POSITIONS[tableId];
     if(!cfg) return null;
     if(cfg.isVip && (!player.user.vipData || !player.user.vipData.casino)) return null;
     const table = tables.get(tableId);
     if (!table) return null;
-    if(player.user.getJobDress) return player.user.LangString("roulette.540f5952ddb35ef762acc53f3625c312");
+    if(player.user.getJobDress) return player.user.LangString("roulette.540f5952ddb35ef762acc53f3625c312"); // 🈶 "Take off your work clothes before you start playing"
     let seatEnter: number = null;
     if(!table.seats[mySeat]) seatEnter = mySeat
 

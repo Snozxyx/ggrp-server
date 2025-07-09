@@ -22,7 +22,7 @@ export class Footer extends Component<{
 
             <div className="footer__leftText">
                 <span>
-                    {LangString("components.BattlePass.components.Footer.Footer.9d0cc81a834ab48e037979add6303ce7")}
+                    {LangString("components.BattlePass.components.Footer.Footer.9d0cc81a834ab48e037979add6303ce7")} // 🈶 "Battle Pass End"
                 </span>
                 {this.props.expires}
             </div>
@@ -36,26 +36,26 @@ export class Footer extends Component<{
                 <img src={svg["star"]} alt="" className="footer-button__star"/>
                 <img src={svg["star"]} alt="" className="footer-button__star"/>
                 <img src={svg["star"]} alt="" className="footer-button__star"/>
-                {LangString("components.BattlePass.components.Footer.Footer.a7101fad63fc089792ca267c3234abad")}
+                {LangString("components.BattlePass.components.Footer.Footer.a7101fad63fc089792ca267c3234abad")} // 🈶 "Buy Levels"
             </div>
 
             <div className="footer-button footer-buttonTransparent"
             onClick={() => this.props.changeShowGiftLevelBlock(true)}>
                 <img src={svg["gift"]} alt="" className="footer-button__icon"/>
-                {LangString("components.BattlePass.components.Footer.Footer.132ac3c185c26e7ab8722d989334c644")}
+                {LangString("components.BattlePass.components.Footer.Footer.132ac3c185c26e7ab8722d989334c644")} // 🈶 "Gift Levels"
             </div>
 
             <div className="footer-button footer-buttonTransparent"
                  onClick={() => this.props.changeShowGiftBlock(true)}>
                 <img src={svg["gift"]} alt="" className="footer-button__icon"/>
-                {LangString("components.BattlePass.components.Footer.Footer.9f318bd62725b1acec0f82815a107205")}
+                {LangString("components.BattlePass.components.Footer.Footer.9f318bd62725b1acec0f82815a107205")} // 🈶 "Gift Pass"
             </div>
 
 
             <div className="footer__rightText">
                 <div>
                     <span>
-                        {LangString("components.BattlePass.components.Footer.Footer.ade573dc0e3359bd1cb28cdec4771a8f")} <br/> {LangString("components.BattlePass.components.Footer.Footer.22e0dd6e3a1b441cff131f3a4b77bdf8")}
+                        {LangString("components.BattlePass.components.Footer.Footer.ade573dc0e3359bd1cb28cdec4771a8f")} <br/> {LangString("components.BattlePass.components.Footer.Footer.22e0dd6e3a1b441cff131f3a4b77bdf8")} // 🈶 "Until Daily"
                     </span>
                     {this.props.everyDayExp}
                 </div>

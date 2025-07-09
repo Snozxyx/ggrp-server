@@ -24,30 +24,30 @@ import { fractionCfg } from "../../modules/fractions";
 
 const Line = [
   {
-    name: LangString(
+    name: LangString( // 🈶 "Slippery Slope"
       "components.NewAuth.NewPersonage.950d11c739373c61e78de04420c1d576"
     ),
-    text: LangString(
+    text: LangString( // 🈶 "Living honestly by the laws of others is not for everyone. Why live that way when you can make your own laws? If these words resonate with you, then this path is right for you. Play as a resident of a poor neighborhood where the law is the street. Meet criminal bosses, start from the bottom and climb to the top of the underworld, leading your gang and controlling territories."
       "components.NewAuth.NewPersonage.b56abdf886c9fe27b89e88937c3a5793"
     ),
     bg: line_bg1,
     img: line_1,
   },
   {
-    name: LangString(
+    name: LangString( // 🈶 "The American Dream"
       "components.NewAuth.NewPersonage.f5cbb9d64194940753634385242d419c"
     ),
-    text: LangString(
+    text: LangString( // 🈶 "Do you respect honest work and want to achieve everything yourself? Then the American Dream is for you. Do a good job with your efforts and lead your life independently. Work made a man out of a monkey, don`t forget that. So if you are ready to face life`s challenges and fulfill your dreams, following the law, you can climb to the top of the government or other state structures."
       "components.NewAuth.NewPersonage.a8616891d1b502371ba33bcd73fdf62f"
     ),
     bg: line_bg2,
     img: line_2,
   },
   {
-    name: LangString(
+    name: LangString( // 🈶 "You can`t stop living the good life"
       "components.NewAuth.NewPersonage.9f5077e0260c993f65c305eeb5c91b49"
     ),
-    text: LangString(
+    text: LangString( // 🈶 "There are so many moments in life when you want to try something. And since we only have one, it`s not worth waiting. That`s why clubs, entertainment, and fast speeds are made for you. But everything has its price and during another trip you lost everything. If you think your success was no accident and you want your former life back with expensive cars and the best companies, with branded clothes and all the trappings, then go from the bottom rung of the ladder to the top of Olympus."
       "components.NewAuth.NewPersonage.b043a7a36700e4d352b0f9466ded3b0a"
     ),
     bg: line_bg3,
@@ -86,7 +86,7 @@ export default class NewPersonage extends React.Component<
       data: this.props.data ? this.props.data : [], //[{id:1,name:"test name", money: 111}],
       error: {
         id: 0,
-        text: LangString(
+        text: LangString( // 🈶 "Authorization error"
           "components.NewAuth.NewPersonage.0c4347f879ee05c83c5b721d52277146"
         ),
       },
@@ -223,12 +223,12 @@ const persComponent = (
           >
             <div className="newpers_sinfo">
               <h3>
-                {LangString(
+                {LangString( // 🈶 "Choose"
                   "components.NewAuth.NewPersonage.f52fb84454710cb865077fde9f21e9a8"
                 )}
               </h3>
               <h3>
-                {LangString(
+                {LangString( // 🈶 "Character"
                   "components.NewAuth.NewPersonage.c4caaab8381f08d32cd2bdd96f17f95f"
                 )}
               </h3>
@@ -269,39 +269,39 @@ const persComponent = (
             <img src={persinfo} />
             <div className="newpers_info">
               <h1>
-                {LangString(
+                {LangString( // 🈶 "Most"
                   "components.NewAuth.NewPersonage.02c10290b5d1727b17e6d6e9e521552d"
                 )}
               </h1>
               <br />
               <h1>
-                {LangString(
+                {LangString( // 🈶 "are responsible..."
                   "components.NewAuth.NewPersonage.e73943f971518e21723c98475f2f0b8c"
                 )}
               </h1>
               <h2>
-                {LangString(
+                {LangString( // 🈶 "Select a storyline"
                   "components.NewAuth.NewPersonage.9fcba7f6b44538ab6b9d7bffac0204f7"
                 )}
               </h2>
               <p>
-                {LangString(
+                {LangString( // 🈶 "You must now choose one of three storylines."
                   "components.NewAuth.NewPersonage.d060f9f93a2b2d22877c8e05a53558b2"
                 )}
               </p>
               <p>
-                {LangString(
+                {LangString( // 🈶 "You define your role, your actions will intersect with your prominent personality traits."
                   "components.NewAuth.NewPersonage.2da20e5fdb1a23c0270349a22047874b"
                 )}
               </p>
               <div>
                 <p>
-                  {LangString(
+                  {LangString( // 🈶 "Good luck with the game!"
                     "components.NewAuth.NewPersonage.b812123198ab2732aa7a11e37d08f8f0"
                   )}
                 </p>
                 <div onClick={prev_selectLine}>
-                  {LangString(
+                  {LangString( // 🈶 "Thank you, I understand."
                     "components.NewAuth.NewPersonage.cb44c821a5d584c6c8db79b1bbbbe788"
                   )}
                 </div>
@@ -321,7 +321,7 @@ const persComponent = (
           <div
             className={`newpers_line ${state.page_loading > 0 ? "show" : ""}`}
           >
-            {Line.map((data, index: number) => (
+            {Line.map((data, index: number) => ( // 🈶 "Attention: For experienced users only"
               <div
                 key={index}
                 className="line_box"
@@ -335,19 +335,19 @@ const persComponent = (
                 {index === 2 ? (
                   <div className="newpers_free">
                     <p>
-                      {LangString(
+                      {LangString( // 🈶 "Attention: For experienced users only"
                         "components.NewAuth.NewPersonage.3da5531460fb5d99d2eb7dd3804179a0"
                       )}
                     </p>
                     <p style={{ fontWeight: "normal" }}>
-                      {LangString(
+                      {LangString( // 🈶 "With this choice, you have no story quests"
                         "components.NewAuth.NewPersonage.feead7f33a213fffe6aa3dbb14901fe1"
                       )}
                     </p>
                   </div>
                 ) : null}
                 <div className="line_key" onClick={() => acceptLine(index)}>
-                  {LangString(
+                  {LangString( // 🈶 "Select"
                     "components.NewAuth.NewPersonage.b539334011f9c8a4843c5260669cc4f6"
                   )}
                 </div>
@@ -358,13 +358,13 @@ const persComponent = (
             <div className="newpers_modal_select">
               <div className="newpers_modal_box">
                 <h1>
-                  {LangString(
+                  {LangString( // 🈶 "You have chosen a storyline"
                     "components.NewAuth.NewPersonage.632ca4d1b2a40be250f02001211c0e77"
                   )}
                 </h1>
                 <h1>"{Line[state.accept_line].name}"</h1>
                 <p>
-                  {LangString(
+                  {LangString( // 🈶 "Are you sure?"
                     "components.NewAuth.NewPersonage.46b00c1b0c2b34fdf8f1d1390303bfbb"
                   )}
                 </p>
@@ -374,7 +374,7 @@ const persComponent = (
                     onClick={() => selectLine(state.accept_line)}
                   >
                     <img src={check} alt={""} />
-                    {LangString(
+                    {LangString( // 🈶 "Select"
                       "components.NewAuth.NewPersonage.78df1c54e90b5d7e2ef6ac9912f95ad8"
                     )}
                   </div>
@@ -383,7 +383,7 @@ const persComponent = (
                     onClick={() => acceptLine(-1)}
                   >
                     <img src={exitsvg} alt={""} />
-                    {LangString(
+                    {LangString( // 🈶 "Cancel"
                       "components.NewAuth.NewPersonage.e93468143a449b6b5c5cc36fd6d4fec7"
                     )}
                   </div>
@@ -416,12 +416,12 @@ const persBox = (
         <div className="newpers_paybox">
           <img src={paysvg} />
           <h1>
-            {LangString(
+            {LangString( // 🈶 "Unlock"
               "components.NewAuth.NewPersonage.939b0b82ac68ffcbbae08ff7041382bc"
             )}
           </h1>
           <p>
-            {LangString(
+            {LangString( // 🈶 "to create a third character"
               "components.NewAuth.NewPersonage.cb3de9cd61e4ab10734aa873d82e83fa"
             )}
           </p>
@@ -439,17 +439,17 @@ const persBox = (
               }}
             >
               {donate >= DONATE_SLOT_PERSONAGE_COST
-                ? LangString(
+                ? LangString( // 🈶 "unlock"
                     "components.NewAuth.NewPersonage.52e5471929ba8709850ad49aa45d3cc4"
                   )
-                : LangString(
+                : LangString( // 🈶 "not enough coins"
                     "components.NewAuth.NewPersonage.73b650124f2e769876e455673c29bde9"
                   )}
             </p>
           </div>
           <h2>
             {systemUtil.numberFormat(DONATE_SLOT_PERSONAGE_COST)}{" "}
-            {LangString(
+            {LangString( // 🈶 "$."
               "components.NewAuth.NewPersonage.b40b64fd967903b3faeb701d34ea1454"
             )}
           </h2>
@@ -462,12 +462,12 @@ const persBox = (
         <div className="newpers_newbox" onClick={() => createPers()}>
           <img src={newsvg} />
           <p>
-            {LangString(
+            {LangString( // 🈶 "Create"
               "components.NewAuth.NewPersonage.37173157d861d13faeb6f46e3d9ea67a"
             )}
           </p>
           <p>
-            {LangString(
+            {LangString( // 🈶 "a new character"
               "components.NewAuth.NewPersonage.bc2266c151a3245a36906c931c813044"
             )}
           </p>
@@ -483,7 +483,7 @@ const persBox = (
             <div>
               <h1>{data.level}</h1>
               <p>
-                {LangString(
+                {LangString( // 🈶 "Level"
                   "components.NewAuth.NewPersonage.52b83241a00b3f3074c435cf56333da5"
                 )}
               </p>
@@ -503,7 +503,7 @@ const persBox = (
           </div>
           <div className="newpers_keys">
             <div className="newpers_select" onClick={() => selectPers(data.id)}>
-              {LangString(
+              {LangString( // 🈶 "Select"
                 "components.NewAuth.NewPersonage.bbdb96e66fe7fac07c97d70fe8571b4e"
               )}
             </div>

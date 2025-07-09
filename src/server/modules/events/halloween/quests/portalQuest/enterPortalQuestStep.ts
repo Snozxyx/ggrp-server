@@ -15,7 +15,7 @@ class EnterPortalQuestStep extends QuestStep {
 
     get hudDto(): QuestStepDto {
         return {
-            name: langStringDefault("enterPortalQuestStep.2431d0357893ea41c8b734c480ade432"),
+            name: langStringDefault("enterPortalQuestStep.2431d0357893ea41c8b734c480ade432"), // 🈶 "Enter the portal"
             completed: this.isComplete
         };
     }

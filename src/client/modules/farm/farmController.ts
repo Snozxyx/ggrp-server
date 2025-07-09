@@ -38,14 +38,14 @@ export class FarmController {
             CustomEvent.triggerCef("farmHud:hide")
         })
 
-        mp.events.add("playerStartedEnterVehicle", (handle: number) => {
+        mp.events.add("playerStartedEnterVehicle", (handle: number) => { // 🈶 "You do not work on the farm that owns this vehicle."
             const vehicle = mp.vehicles.atHandle(handle)
             const vehicleFarmActivityId = vehicle.getVariable("farm")
 
             if (!vehicleFarmActivityId) return
 
             if (!this.currentActivity || vehicleFarmActivityId != this.currentActivity.id) {
-                user.notify(LangString("farmController.1289be26ce813ff69f3925a618082fae"), "warning")
+                user.notify(LangString("farmController.1289be26ce813ff69f3925a618082fae"), "warning") // 🈶 "You do not work on the farm that owns this vehicle."
                 mp.players.local.clearTasksImmediately()
             }
         })

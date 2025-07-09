@@ -21,10 +21,10 @@ export class FieldFarmActivity extends FarmActivityBase {
         CustomEvent.triggerCef("farmHud:show", ActivityType.Field, this.data.stage)
         
         if (this.data.stage === FieldStage.Collection) {
-            points.map((point, idx) => {
+            points.map((point, idx) => { // 🈶 "Harvest"
                 if (!point.processed) {
                     const z = mp.game.gameplay.getGroundZFor3dCoord(point.pos.x, point.pos.y, 1000, 0, true);
-                    this.workColshapes.set(idx, colshapes.new(new mp.Vector3(point.pos.x, point.pos.y, z + 0.1), LangString("field.b8e1851ebdb3e6242807332fd59c5357"), player => {
+                    this.workColshapes.set(idx, colshapes.new(new mp.Vector3(point.pos.x, point.pos.y, z + 0.1), LangString("field.b8e1851ebdb3e6242807332fd59c5357"), player => { // 🈶 "Harvest"
                         CustomEvent.triggerServer("farm:workPoint:enter", idx)
                     },
                     {type: -1, radius: 2.5}))

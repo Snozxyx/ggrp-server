@@ -10,9 +10,9 @@ CustomEvent.registerServer("market:setSellerPosition", (position: Vector3Mp) => 
     sellerPosition = position;
 });
 
-CustomEvent.registerServer("market:calledByCop", () => {
+CustomEvent.registerServer("market:calledByCop", () => { // 🈶 "The market manager has asked you to come to his stall"
     moveToSellerPos();
-    user.notify(LangString("index.d0bdcaa0755370b65ffbbaa0d383393b"), "warning");
+    user.notify(LangString("index.d0bdcaa0755370b65ffbbaa0d383393b"), "warning"); // 🈶 "The market manager has asked you to come to his stall"
 });
 
 function checkPlayerPosition() {
@@ -26,7 +26,7 @@ function checkPlayerPosition() {
     }
 
     moveToSellerPos();
-    user.notify(LangString("index.02f558e58d89f86d0b38a325820e00eb"), "warning");
+    user.notify(LangString("index.02f558e58d89f86d0b38a325820e00eb"), "warning"); // 🈶 "You must not move far from the tent"
 }
 
 function moveToSellerPos() {

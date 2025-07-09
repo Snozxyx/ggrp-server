@@ -92,24 +92,24 @@ export class IslandBattle {
             this.finishBattle();
             clearInterval(this.interval);
             this.saveData(winner[0]);
-            this.fractions.forEach((fraction, key) => {
-                fraction.finishBattle(
+            this.fractions.forEach((fraction, key) => { // 🈶 "Congratulations! Your team has won the war"
+                fraction.finishBattle( // 🈶 "Congratulations! Your team has won the war"
                     key === winner[0] ?
-                        langStringDefault("islandBattle.aebe4fd7aa0525b5dbfc1b28b073ed8a")
+                        langStringDefault("islandBattle.aebe4fd7aa0525b5dbfc1b28b073ed8a") // 🈶 "Congratulations! Your team has won the war"
                         :
-                        langStringDefault("islandBattle.b44fc8fa33e998f2a6a348f8fca45ad9"));
+                        langStringDefault("islandBattle.b44fc8fa33e998f2a6a348f8fca45ad9")); // 🈶 "Unfortunately, your team lost this war."
             })
         } else {
-            this.fractions.forEach((fraction, key) => {
+            this.fractions.forEach((fraction, key) => { // 🈶 "Unfortunately, your team lost this war."
                 if (winner.includes(fraction.config.id)) return;
-                fraction.finishBattle(langStringDefault("islandBattle.1973f063561bf161e0c1ee3e0962fcce"));
+                fraction.finishBattle(langStringDefault("islandBattle.1973f063561bf161e0c1ee3e0962fcce")); // 🈶 "Unfortunately, your team lost this war."
                 this.fractions.delete(key);
             })
 
             this.state = ISLAND_BATTLE_STATE.EXTRA;
             this.ticks = 0;
 
-            this.battleNotify(langStringDefault("islandBattle.18f4f3be423e7c8a4e0293fa69f266d2"), "info");
+            this.battleNotify(langStringDefault("islandBattle.18f4f3be423e7c8a4e0293fa69f266d2"), "info"); // 🈶 "We could not find a winner, the war continues!"
         }
     }
 
@@ -267,7 +267,7 @@ export class IslandBattle {
     }
 
     protected notifyPlayer(player: PlayerMp) {
-        player.notify(player.user.LangString("islandBattle.ebde62befa21058da9ef7479d50352f8"),
+        player.notify(player.user.LangString("islandBattle.ebde62befa21058da9ef7479d50352f8"), // 🈶 "The battle for the island begins, seize the day and make your way!"
             "info", ISLAND_BATTLE_NOTIFY_IMAGE);
 
         const cfg = this.getCommandConfigById(player.user.fraction);

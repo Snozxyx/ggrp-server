@@ -22,7 +22,7 @@ export class ContactInfoComponent extends Component<
   constructor(props: any) {
     super(props);
     this.state = {
-      userName: LangString("components.new-phone.components.contacts-page.compoents.contact-info-component.contact-info-component.01c6217d7147c09f917782990c931a47"),
+      userName: LangString("components.new-phone.components.contacts-page.compoents.contact-info-component.contact-info-component.01c6217d7147c09f917782990c931a47"), // 🈶 "The longest nickname in the game"
     };
   }
 
@@ -53,7 +53,7 @@ export class ContactInfoComponent extends Component<
                 strokeLinejoin="round"
               />
             </svg>
-            {LangString("components.new-phone.components.contacts-page.compoents.contact-info-component.contact-info-component.7c11601006f4dc769a53d5faf4871675")}
+            {LangString("components.new-phone.components.contacts-page.compoents.contact-info-component.contact-info-component.7c11601006f4dc769a53d5faf4871675")} // 🈶 "Recent"
           </button>
         </div>
         <div className="np-contact-info-user">
@@ -92,7 +92,7 @@ export class ContactInfoComponent extends Component<
                 </linearGradient>
               </defs>
             </svg>
-            {LangString("components.new-phone.components.contacts-page.compoents.contact-info-component.contact-info-component.31f6c4656cab6405e29c5cdd344ced66")}
+            {LangString("components.new-phone.components.contacts-page.compoents.contact-info-component.contact-info-component.31f6c4656cab6405e29c5cdd344ced66")} // 🈶 "Write"
           </button>
           <button className="np-contact-info-btn large" onClick={
               (e) => {
@@ -125,15 +125,15 @@ export class ContactInfoComponent extends Component<
                 </linearGradient>
               </defs>
             </svg>
-            {LangString("components.new-phone.components.contacts-page.compoents.contact-info-component.contact-info-component.e3914348cdf766007cf30261c22661cf")}
+            {LangString("components.new-phone.components.contacts-page.compoents.contact-info-component.contact-info-component.e3914348cdf766007cf30261c22661cf")} // 🈶 "Call"
           </button>
         </div>
         <div className="np-contact-info-user-info">
           {this.props.type !== ContactInfoType.SHORT_INFO ? (
             <div className="np-contact-info-user-calls">
               <ul>
-                <li>{LangString("components.new-phone.components.contacts-page.compoents.contact-info-component.contact-info-component.7054a6c6e99f9d02903071d6002a02a5")}</li>
-                {this.props.user.calls
+                <li>{LangString("components.new-phone.components.contacts-page.compoents.contact-info-component.contact-info-component.7054a6c6e99f9d02903071d6002a02a5")}</li> // 🈶 "Today"
+                {this.props.user.calls // 🈶 "Missed call"
                   .filter((c) => c.time === system.timeStampStringTime(system.timestamp))
                   .map((c) => {
                     return (
@@ -143,13 +143,13 @@ export class ContactInfoComponent extends Component<
                         </span>
                         <span className="np-contact-info-call-type">
                           {c.type === CallType.DISMISSED
-                            ? LangString("components.new-phone.components.contacts-page.compoents.contact-info-component.contact-info-component.52ddd8fbec356f2ad48e812513c13b7f")
+                            ? LangString("components.new-phone.components.contacts-page.compoents.contact-info-component.contact-info-component.52ddd8fbec356f2ad48e812513c13b7f") // 🈶 "Missed call"
                             : c.type === CallType.MISSED
-                            ? LangString("components.new-phone.components.contacts-page.compoents.contact-info-component.contact-info-component.1f532ff64aed03e1f8d3ceb3547f1d21")
+                            ? LangString("components.new-phone.components.contacts-page.compoents.contact-info-component.contact-info-component.1f532ff64aed03e1f8d3ceb3547f1d21") // 🈶 "Missed Call"
                             : c.type === CallType.INCOMING
-                            ? LangString("components.new-phone.components.contacts-page.compoents.contact-info-component.contact-info-component.55bcc71c071077415ccb52d60b4d4d0a")
+                            ? LangString("components.new-phone.components.contacts-page.compoents.contact-info-component.contact-info-component.55bcc71c071077415ccb52d60b4d4d0a") // 🈶 "Incoming"
                             : c.type === CallType.OUTGOING
-                            ? LangString("components.new-phone.components.contacts-page.compoents.contact-info-component.contact-info-component.c201ee6a303cc9af70632aa43b29fba9")
+                            ? LangString("components.new-phone.components.contacts-page.compoents.contact-info-component.contact-info-component.c201ee6a303cc9af70632aa43b29fba9") // 🈶 "Outgoing"
                             : ""}
                         </span>
                       </li>
@@ -159,17 +159,17 @@ export class ContactInfoComponent extends Component<
             </div>
           ) : null}
           <div className="np-contact-info-phone-wrap">
-            <p>{LangString("components.new-phone.components.contacts-page.compoents.contact-info-component.contact-info-component.79a507432776db18efd82bd363eef19e")}</p>
+            <p>{LangString("components.new-phone.components.contacts-page.compoents.contact-info-component.contact-info-component.79a507432776db18efd82bd363eef19e")}</p> // 🈶 "Phone number"
             <p className="np-contact-info-phone">{this.props.user.phone}</p>
           </div>
         </div>
         <div className="np-contact-info-btn-wrap">
-          <button className="np-btn">{LangString("components.new-phone.components.contacts-page.compoents.contact-info-component.contact-info-component.8021842ff56584284c7003dbc0341a3e")}</button>
+          <button className="np-btn">{LangString("components.new-phone.components.contacts-page.compoents.contact-info-component.contact-info-component.8021842ff56584284c7003dbc0341a3e")}</button> // 🈶 "Block a contact"
         </div>
         <div className="np-contact-info-btn-wrap">
           <button className="np-btn red" onClick={(e) => {
             CustomEvent.triggerServer("phone:removeContact", this.props.phoneId, this.props.user.phone)
-          }}>{LangString("components.new-phone.components.contacts-page.compoents.contact-info-component.contact-info-component.1c869d163e4a65e1d78243e8bcd1ff74")}</button>
+          }}>{LangString("components.new-phone.components.contacts-page.compoents.contact-info-component.contact-info-component.1c869d163e4a65e1d78243e8bcd1ff74")}</button> // 🈶 "Delete a contact"
         </div>
       </div>
     );

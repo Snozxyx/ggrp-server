@@ -154,16 +154,16 @@ export class Buyers extends Component<{}, {
             <div className="buyers-content">
 
                 <div className="buyers-content__title">
-                    <h1>{LangString("components.Buyers.Buyers.96346acffb9f1e9361786664c60d5a06")}</h1>
-                    <h2>{LangString("components.Buyers.Buyers.a9808e3ddb8124e601f29873903a6216")}</h2>
+                    <h1>{LangString("components.Buyers.Buyers.96346acffb9f1e9361786664c60d5a06")}</h1> // 🈶 "— HELLO!"
+                    <h2>{LangString("components.Buyers.Buyers.a9808e3ddb8124e601f29873903a6216")}</h2> // 🈶 "WHAT DO YOU HAVE?"
                 </div>
 
                 <div className="buyers-content-status">
-                    <h1>{LangString("components.Buyers.Buyers.336725acfe849f7daa2cdf66086f181e")}</h1>
+                    <h1>{LangString("components.Buyers.Buyers.336725acfe849f7daa2cdf66086f181e")}</h1> // 🈶 "YOUR PRODUCTS"
                     <div className="buyers-content-status-right">
                         <h2> $ {this.normalizeMoney(this.getCostForAll())} </h2>
                         <div className="buyers-content-status-right-button" onClick={() => this.sellAllItems()}>
-                            {LangString("components.Buyers.Buyers.5e1e96c4457f2822674a9f8d31ba4b3e")}
+                            {LangString("components.Buyers.Buyers.5e1e96c4457f2822674a9f8d31ba4b3e")} // 🈶 "SELL ALL"
                         </div>
                     </div>
                 </div>
@@ -173,7 +173,7 @@ export class Buyers extends Component<{}, {
                 <div className="buyers-content-footer">
 
 
-                    {this.state.items.map((item, key) => {
+                    {this.state.items.map((item, key) => { // 🈶 "Piece"
                         const itemInfo = this.getInventoryItem(item.id);
 
 
@@ -192,13 +192,13 @@ export class Buyers extends Component<{}, {
                                     <div className="buyers-content-footer-goods-right-quantity__button" onClick={() => this.updateCountForSell(false, key)}>
                                         —
                                     </div>
-                                    <span> { item.countForSell } {LangString("components.Buyers.Buyers.838d0e31f83eb130629524a3d7dbcc29")} </span>
+                                    <span> { item.countForSell } {LangString("components.Buyers.Buyers.838d0e31f83eb130629524a3d7dbcc29")} </span> // 🈶 "Piece"
                                     <div className="buyers-content-footer-goods-right-quantity__button" onClick={() => this.updateCountForSell(true, key)}>
                                         +
                                     </div>
                                 </div>
                                 <div className="buyers-content-footer-goods-right__sell" onClick={() => this.sellItem(key)}>
-                                    {LangString("components.Buyers.Buyers.4995252ddd11be83a53d72085f718c25")}
+                                    {LangString("components.Buyers.Buyers.4995252ddd11be83a53d72085f718c25")} // 🈶 "SELL"
                                 </div>
                                 <div className="buyers-content-footer-goods-right__price">
                                     $ {this.normalizeMoney(item.countForSell * item.price)}

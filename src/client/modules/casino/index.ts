@@ -9,9 +9,9 @@ import {
 import {system} from "../system";
 import {gui} from "../gui";
 
-system.createBlipInterrior(628, 0, new mp.Vector3(CASINO_CASHIER.pedPos.x, CASINO_CASHIER.pedPos.y, CASINO_CASHIER.pedPos.z), LangString("index.744857d6d94996c7ef4c4b94bfd75f07"), CASINO_CASHIER.dimension)
-system.createBlipInterrior(366, 0, new mp.Vector3(DICE_TABLE_SETTINGS.DRESS_POS.x, DICE_TABLE_SETTINGS.DRESS_POS.y, DICE_TABLE_SETTINGS.DRESS_POS.z), LangString("index.6a95a8e6db34ed8384f95d76f97dfff5"), CASINO_MAIN_DIMENSION)
-system.createBlip(679,0, new mp.Vector3(CASINO_ENTER.x, CASINO_ENTER.y, CASINO_ENTER.z), LangString("index.5da8d6fd98c34cdd22014fcddb5a3ae3"), 0);
+system.createBlipInterrior(628, 0, new mp.Vector3(CASINO_CASHIER.pedPos.x, CASINO_CASHIER.pedPos.y, CASINO_CASHIER.pedPos.z), LangString("index.744857d6d94996c7ef4c4b94bfd75f07"), CASINO_CASHIER.dimension) // 🈶 "Cash office"
+system.createBlipInterrior(366, 0, new mp.Vector3(DICE_TABLE_SETTINGS.DRESS_POS.x, DICE_TABLE_SETTINGS.DRESS_POS.y, DICE_TABLE_SETTINGS.DRESS_POS.z), LangString("index.6a95a8e6db34ed8384f95d76f97dfff5"), CASINO_MAIN_DIMENSION) // 🈶 "Changing room"
+system.createBlip(679,0, new mp.Vector3(CASINO_ENTER.x, CASINO_ENTER.y, CASINO_ENTER.z), LangString("index.5da8d6fd98c34cdd22014fcddb5a3ae3"), 0); // 🈶 "Casino"
 let npcCash = new NpcSpawn(new mp.Vector3(CASINO_CASHIER.pedPos.x, CASINO_CASHIER.pedPos.y, CASINO_CASHIER.pedPos.z), CASINO_CASHIER.pedPos.h, CASINO_CASHIER.model, CASINO_CASHIER.name, () => {
     gui.setGuiWithEvent("casino");
 }, 7, CASINO_CASHIER.dimension, 4);

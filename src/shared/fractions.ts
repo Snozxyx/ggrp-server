@@ -2,14 +2,14 @@ import { langStringDefault } from "./lang/index";
 import {ArmorNames} from "./cloth";
 
 export const TENCODES_LIST:[string, string][] = [
-    ["Code 0", langStringDefault("fractions.de969c489c38281ebe3a66ce868f05ac")],
-    ["Code 1", langStringDefault("fractions.2e47d33b9ba4ce3aa5e9e49ffc627dec")],
-    ["Code 2", langStringDefault("fractions.e9ae365d981f8420b0c239db83dc6302")],
-    ["Code 3", langStringDefault("fractions.a05b7166bc5cfc353898ff204ac3d8b4")],
-    ["Code 4", langStringDefault("fractions.30b33e2363c4c898eb473f790eda17fe")],
-    ["Code 5", langStringDefault("fractions.6dee0ef83dbb997f1b6fb60f96759751")],
-    ["Code 6", langStringDefault("fractions.f3eee4502615a9d76b1d653d4041c60e")],
-    ["Code 7", langStringDefault("fractions.aa01203657a78a9a4ed22b90bbe28249")],
+    ["Code 0", langStringDefault("fractions.de969c489c38281ebe3a66ce868f05ac")], // 🈶 "Killed or Wounded Officer"
+    ["Code 1", langStringDefault("fractions.2e47d33b9ba4ce3aa5e9e49ffc627dec")], // 🈶 "Officer in Distress (Officers Under Fire)"
+    ["Code 2", langStringDefault("fractions.e9ae365d981f8420b0c239db83dc6302")], // 🈶 "Arrive on Scene Without Sirens or Strobe Lights"
+    ["Code 3", langStringDefault("fractions.a05b7166bc5cfc353898ff204ac3d8b4")], // 🈶 "Emergency Call with Siren and Beacons"
+    ["Code 4", langStringDefault("fractions.30b33e2363c4c898eb473f790eda17fe")], // 🈶 "It`s Okay"
+    ["Code 5", langStringDefault("fractions.6dee0ef83dbb997f1b6fb60f96759751")], // 🈶 "False Alarm"
+    ["Code 6", langStringDefault("fractions.f3eee4502615a9d76b1d653d4041c60e")], // 🈶 "Mass Riots"
+    ["Code 7", langStringDefault("fractions.aa01203657a78a9a4ed22b90bbe28249")], // 🈶 "A Bunch of Armed Men"
 ]
 
 export const GOS_INVITE_RANKS_MINUS = 3;

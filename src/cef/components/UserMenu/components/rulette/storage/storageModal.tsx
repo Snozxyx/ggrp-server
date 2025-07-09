@@ -36,7 +36,7 @@ export class StorageModal extends Component<
             <div className="modalText-wrap">
               <span>
                 {LangString("components.UserMenu.components.rulette.storage.storageModal.e10ab59bdf699fd3c273c27c65a17e26", this.props.itemsCount)}
-                {LangString("components.UserMenu.components.rulette.storage.storageModal.c993ac5882310ddc8989100276c3bbba")}{" "}
+                {LangString("components.UserMenu.components.rulette.storage.storageModal.c993ac5882310ddc8989100276c3bbba")}{" "} // 🈶 "for"
                 {this.props.totalDonate ? (
                   <svg
                     width="20"
@@ -65,13 +65,13 @@ export class StorageModal extends Component<
                 onClick={this.props.sellPressed}
                 className="modal-btn sell"
               >
-                {LangString("components.UserMenu.components.rulette.storage.storageModal.4b445a284e2703fdf97b2e9ac237103d")}
+                {LangString("components.UserMenu.components.rulette.storage.storageModal.4b445a284e2703fdf97b2e9ac237103d")} // 🈶 "Sell"
               </button>
               <button
                 onClick={this.props.closeModal}
                 className="modal-btn cancel"
               >
-                {LangString("components.UserMenu.components.rulette.storage.storageModal.3550f304b9b62709fbe36069d7114a07")}
+                {LangString("components.UserMenu.components.rulette.storage.storageModal.3550f304b9b62709fbe36069d7114a07")} // 🈶 "Cancel"
               </button>
             </div>
           </div>

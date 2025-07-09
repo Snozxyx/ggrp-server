@@ -27,7 +27,7 @@ export interface ExchangeServerData {
 
 export async function sendExchangeRequest(player: PlayerMp, target: PlayerMp) {
     if (player.user.exchangeData || target.user.exchangeData) {
-        return player.notify(player.user.LangString("inventory.exchange.6a48356515e2ccac3a3461ce4f0efafe"), 'error');
+        return player.notify(player.user.LangString("inventory.exchange.6a48356515e2ccac3a3461ce4f0efafe"), 'error'); // 🈶 "You cannot offer this player a trade at the moment"
     }
 
     player.notify(player.user.LangString("inventory.exchange.7fb89348a6edffedbf096315c0c007ba", target.user.name));
@@ -39,7 +39,7 @@ export async function sendExchangeRequest(player: PlayerMp, target: PlayerMp) {
     }
 
     if (!isAccepted) {
-        return player.notify(player.user.LangString("inventory.exchange.b637f0d547abb2623619e5ce015a6735"), 'error');
+        return player.notify(player.user.LangString("inventory.exchange.b637f0d547abb2623619e5ce015a6735"), 'error'); // 🈶 "The player did not agree to trade with you"
     }
 
     player.user.exchangeData = {
@@ -83,7 +83,7 @@ function convertExchangeServerToCef(player: PlayerMp, target: PlayerMp): Exchang
 
 function openExchange(player: PlayerMp, exchangeData: ExchangeData) {
     const myInventory: InventoryDataCef = {
-        name: langStringDefault("inventory.exchange.e76a891704ba1db41fd108bfe08f63ea"),
+        name: langStringDefault("inventory.exchange.e76a891704ba1db41fd108bfe08f63ea"), // 🈶 "Your inventory"
         desc: player.user.name,
         owner_id: player.dbid,
         owner_type: OWNER_TYPES.PLAYER,
@@ -108,7 +108,7 @@ CustomEvent.registerCef('inventory::exchange::moneyChange', (player, money) => {
     updateExchangeMenu(target, player);
 });
 
-CustomEvent.registerCef('inventory::exchange::add', (player, itemId) => {
+CustomEvent.registerCef('inventory::exchange::add', (player, itemId) => { // 🈶 "An error has occurred"
 
     const target = getExchangeTarget(player);
     if (!target) {
@@ -118,22 +118,22 @@ CustomEvent.registerCef('inventory::exchange::add', (player, itemId) => {
 
     const item = inventory.get(itemId);
     if (!item) {
-        return player.notify(player.user.LangString("inventory.exchange.d7c1e69e90ab1887e6f0cd9ba4e59efa"));
+        return player.notify(player.user.LangString("inventory.exchange.d7c1e69e90ab1887e6f0cd9ba4e59efa")); // 🈶 "An error has occurred"
     }
 
     if (!player.user.inventory.find(itemEntity => itemEntity.id === itemId)) {
-        return player.notify(player.user.LangString("inventory.exchange.2fa417aea3501faa0beb3741e3fd4c91"));
+        return player.notify(player.user.LangString("inventory.exchange.2fa417aea3501faa0beb3741e3fd4c91")); // 🈶 "The item is not available"
     }
 
     if (isBattlePassItem(item.advancedString) || item.advancedString === 'BATTLE_PASS_CLOTHES')
-        return player.notify(player.user.LangString("inventory.exchange.90994de6e74c573c3dd182547a1cfffc"));
+        return player.notify(player.user.LangString("inventory.exchange.90994de6e74c573c3dd182547a1cfffc")); // 🈶 "The item cannot be exchanged"
 
     if (donateStorage.isDonateItem(item)) {
-        return player.notify(player.user.LangString("inventory.exchange.6a8895497c589ff590e5c2025f3b97db"));
+        return player.notify(player.user.LangString("inventory.exchange.6a8895497c589ff590e5c2025f3b97db")); // 🈶 "The item cannot be traded"
     }
 
     if (player.user.exchangeData.itemsToExchange.length >= MAXIMUM_ITEMS_IN_ONE_EXCHANGE) {
-        return player.notify(player.user.LangString("inventory.exchange.0eaf7abcaaa4d9eeb60b5ecbb2df2b4b"), 'error');
+        return player.notify(player.user.LangString("inventory.exchange.0eaf7abcaaa4d9eeb60b5ecbb2df2b4b"), 'error'); // 🈶 "Maximum items reached"
     }
 
     const bags = inventory.getItemsCountByType(target, ITEM_TYPE.BAGS) +
@@ -141,7 +141,7 @@ CustomEvent.registerCef('inventory::exchange::add', (player, itemId) => {
             && inventoryShared.get(el.item_id).type === ITEM_TYPE.BAGS).length;
 
     if (inventoryShared.get(item.item_id).type === ITEM_TYPE.BAGS && bags >= 2) {
-        return player.notify(player.user.LangString("inventory.exchange.95c4226186dce183e803cee924237b9f"), 'error');
+        return player.notify(player.user.LangString("inventory.exchange.95c4226186dce183e803cee924237b9f"), 'error'); // 🈶 "The player already has the maximum number of bags"
     }
 
     if (inventoryShared.get(item.item_id) && inventoryShared.get(item.item_id).type === ITEM_TYPE.BAGS) {
@@ -161,10 +161,10 @@ CustomEvent.registerCef('inventory::exchange::add', (player, itemId) => {
 
 
         if (haveBattlePassItems)
-            return player.notify(player.user.LangString("inventory.exchange.61c55b0688f4e9f4634aecbe1849a697"), 'error');
+            return player.notify(player.user.LangString("inventory.exchange.61c55b0688f4e9f4634aecbe1849a697"), 'error'); // 🈶 "The bag contains an item from the battle pass, you must remove it first"
 
         if (haveDonateStorageItems)
-            return player.notify(player.user.LangString("inventory.exchange.94894b729dcbbbb46fb1bcf03c075197"), 'error');
+            return player.notify(player.user.LangString("inventory.exchange.94894b729dcbbbb46fb1bcf03c075197"), 'error'); // 🈶 "The bag contains a donated item, you must remove it first."
     }
 
     if (player.user.entity.selectedBag === item.item_id) {
@@ -185,7 +185,7 @@ function updateExchangeMenu(player: PlayerMp, target: PlayerMp) {
     CustomEvent.triggerCef(player, 'inventory:exchange:update', convertExchangeServerToCef(player, target));
 }
 
-CustomEvent.registerCef('inventory::exchange::delete', (player, itemId) => {
+CustomEvent.registerCef('inventory::exchange::delete', (player, itemId) => { // 🈶 "An error has occurred"
     const target = getExchangeTarget(player);
     if (!target) {
         return;
@@ -193,12 +193,12 @@ CustomEvent.registerCef('inventory::exchange::delete', (player, itemId) => {
 
     const item = inventory.get(itemId);
     if (!item) {
-        return player.notify(player.user.LangString("inventory.exchange.3fa1dc13ac365a0f94bbe9d7915908a7"));
+        return player.notify(player.user.LangString("inventory.exchange.3fa1dc13ac365a0f94bbe9d7915908a7")); // 🈶 "An error has occurred"
     }
 
     const itemIdx = player.user.exchangeData.itemsToExchange.findIndex(itemTmp => itemTmp === item);
     if (itemIdx === -1) {
-        return player.notify(player.user.LangString("inventory.exchange.9efe613c82f05c5bec4f9c086ec7c824"));
+        return player.notify(player.user.LangString("inventory.exchange.9efe613c82f05c5bec4f9c086ec7c824")); // 🈶 "An error has occurred"
     }
 
     player.user.exchangeData.itemsToExchange.splice(itemIdx, 1);
@@ -244,16 +244,16 @@ function finishExchange(player: PlayerMp, target: PlayerMp) {
 
     const checkMoneyAndWeight = (player: PlayerMp, target: PlayerMp): boolean => {
         if (!checkInventoryWeight(player, player.user.exchangeData.itemsToExchange, target.user.exchangeData.itemsToExchange)) {
-            player.notify(player.user.LangString("inventory.exchange.4b3c88695ed2251f6b7c7eef7c6bfc4b"), 'error');
-            target.notify(player.user.LangString("inventory.exchange.1033ef748c9f8c8ebfae0763c3c8d676"), 'error')
+            player.notify(player.user.LangString("inventory.exchange.4b3c88695ed2251f6b7c7eef7c6bfc4b"), 'error'); // 🈶 "Exchange canceled due to insufficient storage space"
+            target.notify(player.user.LangString("inventory.exchange.1033ef748c9f8c8ebfae0763c3c8d676"), 'error') // 🈶 "Exchange canceled due to insufficient storage space"
             forceCloseExchange(player);
             forceCloseExchange(target);
             return false;
         }
 
         if (player.user.money < player.user.exchangeData.moneySum) {
-            player.notify(player.user.LangString("inventory.exchange.1deec4a4d712186ca623d85ebf85ff06"), 'error');
-            target.notify(player.user.LangString("inventory.exchange.9150ed795a1a17034a8959319dcb1e8c"), 'error')
+            player.notify(player.user.LangString("inventory.exchange.1deec4a4d712186ca623d85ebf85ff06"), 'error'); // 🈶 "Exchange canceled because you don`t have enough money"
+            target.notify(player.user.LangString("inventory.exchange.9150ed795a1a17034a8959319dcb1e8c"), 'error') // 🈶 "Exchange canceled because you don`t have enough money"
             forceCloseExchange(player);
             forceCloseExchange(target);
             return false;
@@ -302,7 +302,7 @@ function exchangeMoneyItems(player: PlayerMp, target: PlayerMp) {
     });
 }
 
-CustomEvent.registerCef('inventory::exchange::decline', (player) => {
+CustomEvent.registerCef('inventory::exchange::decline', (player) => { // 🈶 "You declined the trade"
     const target = getExchangeTarget(player);
     if (!target) {
         return;
@@ -311,7 +311,7 @@ CustomEvent.registerCef('inventory::exchange::decline', (player) => {
     forceCloseExchange(player);
     forceCloseExchange(target);
 
-    player.notify(player.user.LangString("inventory.exchange.8488abbbf1926c8a24a0e22ec173e391"));
+    player.notify(player.user.LangString("inventory.exchange.8488abbbf1926c8a24a0e22ec173e391")); // 🈶 "You declined the trade"
     target.notify(target.user.LangString("inventory.exchange.f5a6ca4ca1263b3c2656d96dd5ef7f78", player.user.name), 'warning');
 });
 
@@ -324,7 +324,7 @@ function closeExchangeIfExists(player: PlayerMp) {
         const target = User.get(player.user.exchangeData.targetUserId);
         if (target && mp.players.exists(target)) {
             forceCloseExchange(target);
-            target.notify(target.user.LangString("inventory.exchange.2c9d5dfefcb2c0ad825e9bc63a0e8ac9"), 'error');
+            target.notify(target.user.LangString("inventory.exchange.2c9d5dfefcb2c0ad825e9bc63a0e8ac9"), 'error'); // 🈶 "The player interrupted the trade"
         }
 
         forceCloseExchange(player);

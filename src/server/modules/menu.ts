@@ -155,7 +155,7 @@ export const menu = {
     /** Карта со всеми сгенерированными меню */
     menumap: <Map<number, MenuClass>>new Map(),
     new: (player: PlayerMp, title: string, subtitle?: string, items?: MenuItem[]) => {
-        return new MenuClass(player, title, subtitle ? subtitle : player.user.LangString("menu.07706013579d5592a4d5376780d60cde"), items);
+        return new MenuClass(player, title, subtitle ? subtitle : player.user.LangString("menu.07706013579d5592a4d5376780d60cde"), items); // 🈶 "List"
     },
     close: (player: PlayerMp) => {
         if (!mp.players.exists(player)) return;
@@ -168,7 +168,7 @@ export const menu = {
     },
     input,
     selector,
-    accept: (player: PlayerMp, text: string = langStringDefault("menu.c4f63351725ae6cf04acdd6d9ab49f20"), type: "big" | "small" = "big", time = 10000, accept: string = langStringDefault("menu.e39d60435c003b7b5e28e17666472a75"), cancel: string = langStringDefault("menu.676f7e128e71ec49568ed7a8243319e0")): Promise<boolean> => {
+    accept: (player: PlayerMp, text: string = langStringDefault("menu.c4f63351725ae6cf04acdd6d9ab49f20"), type: "big" | "small" = "big", time = 10000, accept: string = langStringDefault("menu.e39d60435c003b7b5e28e17666472a75"), cancel: string = langStringDefault("menu.676f7e128e71ec49568ed7a8243319e0")): Promise<boolean> => { // 🈶 "Are you sure?"
         if(!type) type = 'small';
         return new Promise((resolve, reject) => {
             if(!mp.players.exists(player)) return reject();
@@ -183,7 +183,7 @@ export const menu = {
             if (!mp.players.exists(player))
                 return reject("selectFraction player leave server")
 
-            const fMenu = menu.new(player, player.user.LangString("menu.f76de78a4be64e3ec6ed3b4f6417c4b8"), player.user.LangString("menu.81ca9ff065e67b650db6a6fb69cb8b1d"));
+            const fMenu = menu.new(player, player.user.LangString("menu.f76de78a4be64e3ec6ed3b4f6417c4b8"), player.user.LangString("menu.81ca9ff065e67b650db6a6fb69cb8b1d")); // 🈶 "Select a family"
             fMenu.exitProtect = true;
             fMenu.onclose = () => { resolve(null) };
 
@@ -202,12 +202,12 @@ export const menu = {
     selectFraction: (player: PlayerMp, type: "all" | "gos" | "mafia" | "gang" = "all", current?:number):Promise<number> => {
         return new Promise((resolve, reject) => {
             if (!mp.players.exists(player)) return reject("selectFraction player leave server")
-            const m = menu.new(player, player.user.LangString("menu.88a40e54e05c3f6b4cd852f5a54512b7"), player.user.LangString("menu.48cdc0fed2e0f906af3bdfed26e8ec44"));
+            const m = menu.new(player, player.user.LangString("menu.88a40e54e05c3f6b4cd852f5a54512b7"), player.user.LangString("menu.48cdc0fed2e0f906af3bdfed26e8ec44")); // 🈶 "Select a faction"
             m.exitProtect = true;
             m.onclose = () => {resolve(null);}
             let sel = 0;
             let selids = 0;
-            fractionCfg.list.map((fraction, index) => {
+            fractionCfg.list.map((fraction, index) => { // 🈶 "Current"
                 if(type !== "all"){
                     if (type === "gos" && !fraction.gos) return;
                     if (type === "gang" && !fraction.gang) return;
@@ -216,9 +216,9 @@ export const menu = {
                 
                 const iscurrent = current === fraction.id;
                 if (iscurrent) sel = selids;
-                m.newItem({
+                m.newItem({ // 🈶 "Current"
                     name: fraction.name,
-                    more: `${iscurrent ? player.user.LangString("menu.da5482cb7815a75d2694fedcec71debb") : ''}`,
+                    more: `${iscurrent ? player.user.LangString("menu.da5482cb7815a75d2694fedcec71debb") : ''}`, // 🈶 "Current"
                     onpress: () => {
                         m.close();
                         resolve(fraction.id);
@@ -232,17 +232,17 @@ export const menu = {
     selectRank: (player: PlayerMp, fraction: number, current?:number):Promise<number> => {
         return new Promise((resolve, reject) => {
             if (!mp.players.exists(player)) return reject("selectFraction player leave server")
-            const m = menu.new(player, player.user.LangString("menu.9ac1d5ca63a513fc845d198ce3f3a26a"), player.user.LangString("menu.00309aec5cf78143c13997a9ce790cd2"));
+            const m = menu.new(player, player.user.LangString("menu.9ac1d5ca63a513fc845d198ce3f3a26a"), player.user.LangString("menu.00309aec5cf78143c13997a9ce790cd2")); // 🈶 "Select a rank"
             m.exitProtect = true;
             m.onclose = () => {resolve(null);}
             let sel = 0;
             let selids = 0;
-            fractionCfg.getFractionRanks(fraction).map((name, index) => {
+            fractionCfg.getFractionRanks(fraction).map((name, index) => { // 🈶 "Current"
                 const iscurrent = current === (index + 1);
                 if (iscurrent) sel = selids;
-                m.newItem({
+                m.newItem({ // 🈶 "Current"
                     name: name,
-                    more: `${iscurrent ? player.user.LangString("menu.62f8c97ff2a3b85f7fdf2b67af571465") : ''}`,
+                    more: `${iscurrent ? player.user.LangString("menu.62f8c97ff2a3b85f7fdf2b67af571465") : ''}`, // 🈶 "Current"
                     onpress: () => {
                         m.close();
                         resolve((index + 1));
@@ -256,17 +256,17 @@ export const menu = {
     selectJob: (player: PlayerMp, current?:string):Promise<JobId> => {
         return new Promise((resolve, reject) => {
             if (!mp.players.exists(player)) return reject("selectFraction player leave server")
-            const m = menu.new(player, player.user.LangString("menu.8d676ea1d5155a4c1f070dfa5cd7dcb5"), player.user.LangString("menu.76596ff4f6a85a7aca7656ff4d71af78"));
+            const m = menu.new(player, player.user.LangString("menu.8d676ea1d5155a4c1f070dfa5cd7dcb5"), player.user.LangString("menu.76596ff4f6a85a7aca7656ff4d71af78")); // 🈶 "Select a faction"
             m.onclose = () => {resolve(null);}
             m.exitProtect = true;
             let sel = 0;
             let selids = 0;
-            jobsList.map(job => {
+            jobsList.map(job => { // 🈶 "Current"
                 const iscurrent = current === job.id;
                 if (iscurrent) sel = selids;
-                m.newItem({
+                m.newItem({ // 🈶 "Current"
                     name: job.name,
-                    more: `${iscurrent ? player.user.LangString("menu.d075c4215e24644d080a75b7bbc6c96f") : ''}`,
+                    more: `${iscurrent ? player.user.LangString("menu.d075c4215e24644d080a75b7bbc6c96f") : ''}`, // 🈶 "Current"
                     onpress: () => {
                         m.close();
                         resolve(job.id);
@@ -282,22 +282,22 @@ export const menu = {
         return new Promise((resolve, reject) => {
             const select = (name?: string, category: ITEM_TYPE = ITEM_TYPE_ARRAY.length) => {
                 if (name) name = name.toLowerCase();
-                let m = menu.new(player, player.user.LangString("menu.d788e0690ffe4b5685679155181493e6"))
+                let m = menu.new(player, player.user.LangString("menu.d788e0690ffe4b5685679155181493e6")) // 🈶 "Select a topic"
                 m.onclose = () => { resolve(null) }
-                m.newItem({
-                    name: player.user.LangString("menu.ead0d7ff7c429d8f32257758b52fc96c"),
+                m.newItem({ // 🈶 "Search"
+                    name: player.user.LangString("menu.ead0d7ff7c429d8f32257758b52fc96c"), // 🈶 "Search"
                     more: name,
                     onpress: () => {
-                        menu.input(player, player.user.LangString("menu.9d573065d05f0d6e68513a7802f56f02"), name ? name : "").then(val => {
+                        menu.input(player, player.user.LangString("menu.9d573065d05f0d6e68513a7802f56f02"), name ? name : "").then(val => { // 🈶 "Enter a name or ID"
                             if (val === null) return select(name)
                             else return select(val);
                         })
                     }
                 })
-                m.newItem({
-                    name: player.user.LangString("menu.d00b992ca99265ada89a3d16dedfbf53"),
+                m.newItem({ // 🈶 "Category"
+                    name: player.user.LangString("menu.d00b992ca99265ada89a3d16dedfbf53"), // 🈶 "Category"
                     type: "list",
-                    list: [...ITEM_TYPE_ARRAY, player.user.LangString("menu.0a1e939d9b062bc92cf56d917f553649")],
+                    list: [...ITEM_TYPE_ARRAY, player.user.LangString("menu.0a1e939d9b062bc92cf56d917f553649")], // 🈶 "All topics"
                     listSelected: category,
                     onpress: (itm) => {
                         select(name, itm.listSelected);
@@ -323,7 +323,7 @@ export const menu = {
                     }
                 });
                 if (name) m.subtitle = player.user.LangString("menu.efc8bd5788511d67067a7490ed2fbd42", m.items.length, inventoryShared.items.length)
-                else m.subtitle = player.user.LangString("menu.2472d24d2dcd035384ab6b9b76f5a434")
+                else m.subtitle = player.user.LangString("menu.2472d24d2dcd035384ab6b9b76f5a434") // 🈶 "List of all available items"
                 m.open();
             }
             select();
@@ -333,13 +333,13 @@ export const menu = {
         return new Promise((resolve, reject) => {
             const select = (name?: string, category: ITEM_TYPE = ITEM_TYPE.WEAPON) => {
                 if (name) name = name.toLowerCase();
-                let m = menu.new(player, player.user.LangString("menu.58d7577622a0f7c3b5a58eef5b872c31"))
+                let m = menu.new(player, player.user.LangString("menu.58d7577622a0f7c3b5a58eef5b872c31")) // 🈶 "Select a weapon"
                 m.onclose = () => { resolve(null) }
-                m.newItem({
-                    name: player.user.LangString("menu.375b08a5e469f7fe92956536e55a5397"),
+                m.newItem({ // 🈶 "Search"
+                    name: player.user.LangString("menu.375b08a5e469f7fe92956536e55a5397"), // 🈶 "Search"
                     more: name,
                     onpress: () => {
-                        menu.input(player, player.user.LangString("menu.e87b4c581ca765456f528e9cbfb45bc8"), name ? name : "").then(val => {
+                        menu.input(player, player.user.LangString("menu.e87b4c581ca765456f528e9cbfb45bc8"), name ? name : "").then(val => { // 🈶 "Enter a name or ID"
                             if (val === null) return select(name)
                             else return select(val);
                         })
@@ -365,7 +365,7 @@ export const menu = {
                     }
                 });
                 if (name) m.subtitle = player.user.LangString("menu.ee3e89a51cb236ab2da1877f0ee2463f", m.items.length, inventoryShared.items.length)
-                else m.subtitle = player.user.LangString("menu.4c67c63ee5188bf81cf6108969c07f0f")
+                else m.subtitle = player.user.LangString("menu.4c67c63ee5188bf81cf6108969c07f0f") // 🈶 "List of all available items"
                 m.open();
             }
             select();
@@ -413,10 +413,10 @@ function selector(player: PlayerMp, name: string, list: string[], returnid: true
             m.exitProtect = colshapeProtect
             m.onclose = () => { resolve(null); }
             if(needSearch()){
-                m.newItem({
-                    name: player.user.LangString("menu.93e047683b3066d344b223eed5704fac"),
+                m.newItem({ // 🈶 "Search"
+                    name: player.user.LangString("menu.93e047683b3066d344b223eed5704fac"), // 🈶 "Search"
                     onpress: () => {
-                        menu.input(player, player.user.LangString("menu.55b4d6de84ea754c92b834c336e79e02"), filter).then(val => {
+                        menu.input(player, player.user.LangString("menu.55b4d6de84ea754c92b834c336e79e02"), filter).then(val => { // 🈶 "Search"
                             if(typeof val !== "string") return;
                             filter = val || "";
                             q();

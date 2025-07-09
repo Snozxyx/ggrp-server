@@ -52,29 +52,29 @@ export type FamilyLogType =
 
 export const logTypesList: [FileLogType, string][] = [
     ["codeInjection", "CodeInjection"],
-    ["anticheat", langStringDefault("log.84b7240ad2d75b0b0ded5e0178d5d706")],
-    ["AdminJob", langStringDefault("log.9208daff304dee74d104dc5c4fd66ac9")],
-    ["AdminBan", langStringDefault("log.ffc976d4268e6cdcf4cbb6669edadfca")],
-    ["PlayerBuy", langStringDefault("log.3d145ba24314ecc8b2b86f4c5de89464")],
-    ["PlayerKill", langStringDefault("log.9d96a7dbf3184f1dd5e640a5a64f9448")],
-    ["PlayerDeath", langStringDefault("log.b50d87a73719a20162ca88ecd4d7c0c4")],
-    ["news", langStringDefault("log.0d4ff8048439fa83a2c551ef2c1ee907")],
-    ["news", langStringDefault("log.fa84e8b54bbfc7ec9a37e041bd7e9ac3")],
-    ["addMoney", langStringDefault("log.67198bbededc8427483a4ca74ec205db")],
-    ["removeMoney", langStringDefault("log.c00b2d99c87f9f70828e540d9791b249")],
-    ["addChips", langStringDefault("log.e9af0876d7a75eba5df8fc2200be8860")],
-    ["removeChips", langStringDefault("log.c0cad53085a658680e2837f8ae67785e")],
-    ["addBankMoney", langStringDefault("log.40ecc85fc0450e6230f1ca56e53b90fd")],
-    ["removeBankMoney", langStringDefault("log.a698bff1750bb856b0d29e36ee3740a0")],
-    ["gosJob", langStringDefault("log.eee99f0b189849a6cfae8626d7c07a04")],
-    ["fpsDebug", langStringDefault("log.98058ac7768ba21e5ecbf203f48f5a75")],
-    ["fractionKick", langStringDefault("log.ce7261dbcf1d3cb8a3fe94b7d19d46f0")],
-    ["fractionInvite", langStringDefault("log.59e60a7c4006f051dad70b3d191823f2")],
-    ["fractionRank", langStringDefault("log.e534032d768770423602bb14324fb657")],
-    ["PlayerJoin", langStringDefault("log.c9a8bb717b952dc9b48e82529b3bee07")],
-    ["PlayerLeave", langStringDefault("log.ff644c0d148f8aa88aca068201732130")],
-    ["fractionChest", langStringDefault("log.c160f9cbab2d9f0cb9c0febd4e833ea9")],
-    ["DonateMoney", langStringDefault("log.9c9eb52cde6b7453645bb811bf2d4f07")]
+    ["anticheat", langStringDefault("log.84b7240ad2d75b0b0ded5e0178d5d706")], // 🈶 "Antichit"
+    ["AdminJob", langStringDefault("log.9208daff304dee74d104dc5c4fd66ac9")], // 🈶 "Admin actions"
+    ["AdminBan", langStringDefault("log.ffc976d4268e6cdcf4cbb6669edadfca")], // 🈶 "Lockouts"
+    ["PlayerBuy", langStringDefault("log.3d145ba24314ecc8b2b86f4c5de89464")], // 🈶 "Player purchase"
+    ["PlayerKill", langStringDefault("log.9d96a7dbf3184f1dd5e640a5a64f9448")], // 🈶 "Murder"
+    ["PlayerDeath", langStringDefault("log.b50d87a73719a20162ca88ecd4d7c0c4")], // 🈶 "Death"
+    ["news", langStringDefault("log.0d4ff8048439fa83a2c551ef2c1ee907")], // 🈶 "Messages"
+    ["news", langStringDefault("log.fa84e8b54bbfc7ec9a37e041bd7e9ac3")], // 🈶 "Messages"
+    ["addMoney", langStringDefault("log.67198bbededc8427483a4ca74ec205db")], // 🈶 "Receiving money"
+    ["removeMoney", langStringDefault("log.c00b2d99c87f9f70828e540d9791b249")], // 🈶 "Chargeback"
+    ["addChips", langStringDefault("log.e9af0876d7a75eba5df8fc2200be8860")], // 🈶 "Receiving chips"
+    ["removeChips", langStringDefault("log.c0cad53085a658680e2837f8ae67785e")], // 🈶 "Chip write-off"
+    ["addBankMoney", langStringDefault("log.40ecc85fc0450e6230f1ca56e53b90fd")], // 🈶 "Receiving money from the bank"
+    ["removeBankMoney", langStringDefault("log.a698bff1750bb856b0d29e36ee3740a0")], // 🈶 "Bank withdrawal"
+    ["gosJob", langStringDefault("log.eee99f0b189849a6cfae8626d7c07a04")], // 🈶 "Actions of a public servant"
+    ["fpsDebug", langStringDefault("log.98058ac7768ba21e5ecbf203f48f5a75")], // 🈶 "FPS troubleshooting"
+    ["fractionKick", langStringDefault("log.ce7261dbcf1d3cb8a3fe94b7d19d46f0")], // 🈶 "Kick from the faction"
+    ["fractionInvite", langStringDefault("log.59e60a7c4006f051dad70b3d191823f2")], // 🈶 "Faction invite"
+    ["fractionRank", langStringDefault("log.e534032d768770423602bb14324fb657")], // 🈶 "Faction rank"
+    ["PlayerJoin", langStringDefault("log.c9a8bb717b952dc9b48e82529b3bee07")], // 🈶 "A player has logged into the server"
+    ["PlayerLeave", langStringDefault("log.ff644c0d148f8aa88aca068201732130")], // 🈶 "The player has left the server"
+    ["fractionChest", langStringDefault("log.c160f9cbab2d9f0cb9c0febd4e833ea9")], // 🈶 "Fractional warehouses"
+    ["DonateMoney", langStringDefault("log.9c9eb52cde6b7453645bb811bf2d4f07")] // 🈶 "Coin manipulation"
 ]
 
 export const getLogTypeName = (id: FileLogType) => {

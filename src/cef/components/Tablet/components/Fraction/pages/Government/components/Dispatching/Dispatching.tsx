@@ -32,18 +32,18 @@ export class Dispatching extends React.Component<{
         return <>
             <div className="government__title">
                 <img src={svg["rudder"]} alt=""/>
-                {LangString("components.Tablet.components.Fraction.pages.Government.components.Dispatching.Dispatching.8d52d2daa6b415b27eede22583e68248")}
+                {LangString("components.Tablet.components.Fraction.pages.Government.components.Dispatching.Dispatching.8d52d2daa6b415b27eede22583e68248")} // 🈶 "Control room"
             </div>
             <div className="government-dispatching">
 
                 <div className="government-dispatching-navigation">
                     <div className={classNames({"government-dispatching-navigation-active": this.state.isDepartment})}
                     onClick={() => this.setState({isDepartment: true})}>
-                        {LangString("components.Tablet.components.Fraction.pages.Government.components.Dispatching.Dispatching.993b87243b90225b5f7c24d07849185d")}
+                        {LangString("components.Tablet.components.Fraction.pages.Government.components.Dispatching.Dispatching.993b87243b90225b5f7c24d07849185d")} // 🈶 "Department"
                     </div>
                     <div className={classNames({"government-dispatching-navigation-active": !this.state.isDepartment})}
                          onClick={() => this.setState({isDepartment: false})}>
-                        {LangString("components.Tablet.components.Fraction.pages.Government.components.Dispatching.Dispatching.8b93f13542399c6e52e2471387f62517")}
+                        {LangString("components.Tablet.components.Fraction.pages.Government.components.Dispatching.Dispatching.8b93f13542399c6e52e2471387f62517")} // 🈶 "Internal"
                     </div>
                 </div>
 
@@ -72,7 +72,7 @@ export class Dispatching extends React.Component<{
                     <div className="government-dispatching-code__button" onClick={() => {
                         CustomEvent.triggerServer("dispatch:tencode", Number(this.state.tenCode || 0), !this.state.isDepartment)
                     }}>
-                        {LangString("components.Tablet.components.Fraction.pages.Government.components.Dispatching.Dispatching.5cb17ebfed3aa64c624573e5b686d334")}
+                        {LangString("components.Tablet.components.Fraction.pages.Government.components.Dispatching.Dispatching.5cb17ebfed3aa64c624573e5b686d334")} // 🈶 "Send code"
                     </div>
 
                 </div>
@@ -80,15 +80,15 @@ export class Dispatching extends React.Component<{
                 <div className="government-dispatching-list">
 
                     {
-                        this.props.fractionData.alerts.sort((a, b) => b.id - a.id).map(gosData => {
+                        this.props.fractionData.alerts.sort((a, b) => b.id - a.id).map(gosData => { // 🈶 "Kasumi More"
                             if (gosData.type === 0 && this.state.isDepartment) {
                                 return <div className="government-dispatching-list-block">
                                     <div className="government-dispatching-list-block-left">
                                         <div className="government-dispatching-list-block-left__name">
-                                            {LangString("components.Tablet.components.Fraction.pages.Government.components.Dispatching.Dispatching.3902b6125ea5bf2348c5eac1fabea9cc")}
+                                            {LangString("components.Tablet.components.Fraction.pages.Government.components.Dispatching.Dispatching.3902b6125ea5bf2348c5eac1fabea9cc")} // 🈶 "Kasumi More"
                                         </div>
                                         <div className="government-dispatching-list-block-left__status">
-                                            {LangString("components.Tablet.components.Fraction.pages.Government.components.Dispatching.Dispatching.471a2be93b95cd8dda534cb47813bf3c")}
+                                            {LangString("components.Tablet.components.Fraction.pages.Government.components.Dispatching.Dispatching.471a2be93b95cd8dda534cb47813bf3c")} // 🈶 "I got a call from the department"
                                         </div>
                                         <div className="government-dispatching-list-block-left__information">
                                             #{gosData.id} | {systemUtil.timeStampString(gosData.timestamp)} {gosData.pos[0] ? ` | ${Math.round(systemUtil.distanceToPos2D({
@@ -103,14 +103,14 @@ export class Dispatching extends React.Component<{
                                     <div className="government-dispatching-list-block-right">
                                         {gosData.callAnswered ?
                                             <div className="government-dispatching-list-block-right__accept">
-                                                {LangString("components.Tablet.components.Fraction.pages.Government.components.Dispatching.Dispatching.1b89df133eae37539c2a18724eb8c18d")} <div>{String(gosData.callAnswered)}</div>
+                                                {LangString("components.Tablet.components.Fraction.pages.Government.components.Dispatching.Dispatching.1b89df133eae37539c2a18724eb8c18d")} <div>{String(gosData.callAnswered)}</div> // 🈶 "Accepted"
                                             </div> : <></>}
                                         {!gosData.actual ?
                                             <div className="government-dispatching-list-block-right__time">
-                                                {LangString("components.Tablet.components.Fraction.pages.Government.components.Dispatching.Dispatching.fd307f1e1d9ccf293ccbaab3a136bdc8")}
+                                                {LangString("components.Tablet.components.Fraction.pages.Government.components.Dispatching.Dispatching.fd307f1e1d9ccf293ccbaab3a136bdc8")} // 🈶 "The call has expired"
                                             </div> : <div className="government-dispatching-code__button"
                                                           onClick={() => CustomEvent.triggerServer("dispatch:answer", gosData.id)}>
-                                                {LangString("components.Tablet.components.Fraction.pages.Government.components.Dispatching.Dispatching.a0cf3e67287d45458a6e3aaf93b05052")}
+                                                {LangString("components.Tablet.components.Fraction.pages.Government.components.Dispatching.Dispatching.a0cf3e67287d45458a6e3aaf93b05052")} // 🈶 "Take the call"
                                             </div>}
                                     </div>
                                 </div>
@@ -127,7 +127,7 @@ export class Dispatching extends React.Component<{
                                             {tenCode[0]} - {tenCode[1]}
                                         </div>
                                         <div className="government-dispatching-list-block-left__status">
-                                            {LangString("components.Tablet.components.Fraction.pages.Government.components.Dispatching.Dispatching.81e7d64649b4b3e5caee4e807ac73d37")}
+                                            {LangString("components.Tablet.components.Fraction.pages.Government.components.Dispatching.Dispatching.81e7d64649b4b3e5caee4e807ac73d37")} // 🈶 "There is an internal call"
                                         </div>
                                         <div className="government-dispatching-list-block-left__information">
                                             #{gosData.id} | {systemUtil.timeStampString(gosData.timestamp)} {gosData.pos[0] ? ` | ${Math.round(systemUtil.distanceToPos2D({
@@ -142,7 +142,7 @@ export class Dispatching extends React.Component<{
                                     <div className="government-dispatching-list-block-right">
                                         <div className="government-dispatching-code__button"
                                              onClick={() => CEF.setGPS(gosData.pos[0], gosData.pos[1])}>
-                                            {LangString("components.Tablet.components.Fraction.pages.Government.components.Dispatching.Dispatching.892ee4165419ed39d3929b1014702721")}
+                                            {LangString("components.Tablet.components.Fraction.pages.Government.components.Dispatching.Dispatching.892ee4165419ed39d3929b1014702721")} // 🈶 "GPS - Tag"
                                         </div>
                                     </div>
                                 </div> : <></>

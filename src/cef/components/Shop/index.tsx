@@ -37,7 +37,7 @@ export class ShopBlock extends Component<{}, {
 
         this.state = {
             active: true,
-            name: LangString("components.Shop.index.c5ee28ab8a00be7cf0a89c436b4265e3"),
+            name: LangString("components.Shop.index.c5ee28ab8a00be7cf0a89c436b4265e3"), // 🈶 "Premium Deluxe Shopper"
             items: CEF.test ? [...inventoryShared.items.map(q => {
                 return {
                     item_id: q.item_id,
@@ -138,7 +138,7 @@ export class ShopBlock extends Component<{}, {
                             <div className="shop_paybox_box">
                                 <PayBox ref={this._child} />
                                 <div className="shop_buy" onClick={this.buyItem} >
-                                    <img src={check}/>{LangString("components.Shop.index.e3c2ff0204841b4c75665114dee649ee")}
+                                    <img src={check}/>{LangString("components.Shop.index.e3c2ff0204841b4c75665114dee649ee")} // 🈶 "Pay"
                                 </div>
                             </div>
                         </div>
@@ -149,7 +149,7 @@ export class ShopBlock extends Component<{}, {
                             CEF.gui.setGui(null);
                         }}>
                             <div><img src={close} alt="" /></div>
-                            <p>{LangString("components.Shop.index.2feab7be1e1048eb9928f957996c348d")}</p>
+                            <p>{LangString("components.Shop.index.2feab7be1e1048eb9928f957996c348d")}</p> // 🈶 "Close"
                         </button>
                         <h1>{BUSINESS_SUBTYPE_NAMES[this.state.shopType[0]][this.state.shopType[1]]}</h1>
                         <h2>{this.state.name}</h2>
@@ -163,7 +163,7 @@ export class ShopBlock extends Component<{}, {
                                 </div>
                             </div>
                             <div className="shop_center">
-                                {items.map((data,index) => {
+                                {items.map((data,index) => { // 🈶 "Volume:"
                                     const desc = getItemDesc(data.item_id)
                                             const cfg = inventoryShared.get(data.item_id),
                                                   cfgWeapon = ITEM_TYPE.WEAPON == cfg.type ? inventoryShared.getWeaponConfigByItemId(data.item_id) :
@@ -174,7 +174,7 @@ export class ShopBlock extends Component<{}, {
                                                          onClick={()=>this.putInCart(data.item_id, 1)}>
                                         <div><img src={icons[`Item_${data.item_id}`]} alt="" /></div>
                                         <p>{getBaseItemNameById(data.item_id)}</p>
-                                        {[ITEM_TYPE.WATER, ITEM_TYPE.FOOD].includes(cfg.type) ? <p className={"desc"}>{LangString("components.Shop.index.479d788b62a90202ec036c704407784d")} {cfg.default_count} {cfg.type == ITEM_TYPE.WATER ? "ml" : "gr"}</p> : <></>}
+                                        {[ITEM_TYPE.WATER, ITEM_TYPE.FOOD].includes(cfg.type) ? <p className={"desc"}>{LangString("components.Shop.index.479d788b62a90202ec036c704407784d")} {cfg.default_count} {cfg.type == ITEM_TYPE.WATER ? "ml" : "gr"}</p> : <></>} // 🈶 "Volume:"
                                         <h3>{this.state.donate ? <img className={"shop-logo__coin"} src={coin}/> : "$"}{data.price}</h3>
 
                                         {cfg.type === ITEM_TYPE.BAGS && <div className="shop_item_button" onClick={(e) => {
@@ -182,7 +182,7 @@ export class ShopBlock extends Component<{}, {
                                                 CustomEvent.triggerClient("shop::tryOnBackpack", data.item_id);
                                             }
                                         }>
-                                            <p>{LangString("components.Shop.index.4c0be829724fc8876406b00e3bfe6426")}</p>
+                                            <p>{LangString("components.Shop.index.4c0be829724fc8876406b00e3bfe6426")}</p> // 🈶 "Try on"
                                         </div>
                                         }
                                     </div>
@@ -195,12 +195,12 @@ export class ShopBlock extends Component<{}, {
                                 })}
                             </div>
                             <div className="shop_right">
-                                <h6>{LangString("components.Shop.index.be77c0deab9db00376df06b2f522f51c")}</h6>
+                                <h6>{LangString("components.Shop.index.be77c0deab9db00376df06b2f522f51c")}</h6> // 🈶 "Balance:"
                                 <div className="money-wrap-shop mb12">
                                     <p className="p-big">${system.numberFormat(CEF.user.money)}</p>
                                     <p className="p-small">${system.numberFormat(CEF.user.bank)}</p>
                                 </div>
-                                <h6>{LangString("components.Shop.index.7e5a8b920b987b4119e117a0cec7e886")}</h6>
+                                <h6>{LangString("components.Shop.index.7e5a8b920b987b4119e117a0cec7e886")}</h6> // 🈶 "Total:"
                                 {this.getAllPrice() ? <>
                                     <h5>${this.getAllPrice()}</h5>
                                     <div className="shop_buy" onClick={(e)=>{
@@ -211,10 +211,10 @@ export class ShopBlock extends Component<{}, {
                                             this.setState( {...this.state, showPay:true})
                                         }
                                     }} >
-                                        <img src={check}/>{LangString("components.Shop.index.53ae8d426f3f74519865bfaacbf0a492")}
+                                        <img src={check}/>{LangString("components.Shop.index.53ae8d426f3f74519865bfaacbf0a492")} // 🈶 "Buy"
                                     </div>
                                 </>: <h5>{this.state.donate ? <img className={"shop-logo__coin"} src={coin}/> : "$"}0</h5>}
-                                <div className="shop_buyinfo"><img src={cart}></img><h6>{LangString("components.Shop.index.3a2cd46433ce5c6a5f883e6833a902ee")} <strong>{LangString("components.Shop.index.208765551603b85b8d4d297c96fe7b83")}</strong></h6></div>
+                                <div className="shop_buyinfo"><img src={cart}></img><h6>{LangString("components.Shop.index.3a2cd46433ce5c6a5f883e6833a902ee")} <strong>{LangString("components.Shop.index.208765551603b85b8d4d297c96fe7b83")}</strong></h6></div> // 🈶 "Your"
                                 <div className="shop_buyitems">
                                     {inCart.map((data,index) => {
                                         return <div key={index} className={"shop_buyitem"}>

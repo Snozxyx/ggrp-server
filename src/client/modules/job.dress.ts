@@ -22,7 +22,7 @@ const getCurrent = (): [number, number, number][] => {
 
 
 
-CustomEvent.registerServer("jobdress:edit", (id:number, index?:number, data?: [number, number, number][], name?:string) => {
+CustomEvent.registerServer("jobdress:edit", (id:number, index?:number, data?: [number, number, number][], name?:string) => { // 🈶 "Edit clothing"
     if (oldClothData.length == 0) generateClothData();
     // resetCloth();
     undress()
@@ -48,17 +48,17 @@ CustomEvent.registerServer("jobdress:edit", (id:number, index?:number, data?: [n
 
     const q = (z = 0) => {
 
-        let m = new MenuClass("", typeof index === "number" ? LangString("job.dress.76ecd5fc0a1deea137ad21574b777ed0") : LangString("job.dress.557986b18da7ffaf4891efe3165e1abd"));
+        let m = new MenuClass("", typeof index === "number" ? LangString("job.dress.76ecd5fc0a1deea137ad21574b777ed0") : LangString("job.dress.557986b18da7ffaf4891efe3165e1abd")); // 🈶 "Edit clothing"
         m.onclose = () => {
             close();
         }
         m.exitProtect = true;
 
-        m.newItem({
-            name: LangString("job.dress.b1667d09aac5e3a18a7ecef80cf69470"),
+        m.newItem({ // 🈶 "Title"
+            name: LangString("job.dress.b1667d09aac5e3a18a7ecef80cf69470"), // 🈶 "Title"
             more: name,
             onpress: (_, i) => {
-                DialogInput(LangString("job.dress.5a9dd541134e73a0d37c8345da75090f"), name || "", 10).then(val => {
+                DialogInput(LangString("job.dress.5a9dd541134e73a0d37c8345da75090f"), name || "", 10).then(val => { // 🈶 "Enter a value"
                     if(!val) return;
                     name = system.filterInput(val);
                     q(i);
@@ -66,14 +66,14 @@ CustomEvent.registerServer("jobdress:edit", (id:number, index?:number, data?: [n
             }
         })
 
-        getCurrent().map((item, i) => {
-            m.newItem({name: LangString("job.dress.5ee83b5395089ddbee637488b39475bb")})
-            m.newItem({
-                name: LangString("job.dress.1db0b52781d14aafec173cfd7869a1d1"),
+        getCurrent().map((item, i) => { // 🈶 "--------------"
+            m.newItem({name: LangString("job.dress.5ee83b5395089ddbee637488b39475bb")}) // 🈶 "--------------"
+            m.newItem({ // 🈶 "Component"
+                name: LangString("job.dress.1db0b52781d14aafec173cfd7869a1d1"), // 🈶 "Component"
                 more: item[0],
             })
-            m.newItem({
-                name: LangString("job.dress.9295f0150b530df6aecccd5fea060f5b"),
+            m.newItem({ // 🈶 "See"
+                name: LangString("job.dress.9295f0150b530df6aecccd5fea060f5b"), // 🈶 "See"
                 type: "range",
                 rangeselect: [-1, 9999],
                 listSelected: item[1] + 1,
@@ -82,7 +82,7 @@ CustomEvent.registerServer("jobdress:edit", (id:number, index?:number, data?: [n
                     setComponent(item[0], item[1], item[2]);
                 },
                 onpress: (_, i) => {
-                    DialogInput(LangString("job.dress.2c4afebfdd4d2bd3c87436b9ea2fe9b8"), item[1], 4, "int").then(val => {
+                    DialogInput(LangString("job.dress.2c4afebfdd4d2bd3c87436b9ea2fe9b8"), item[1], 4, "int").then(val => { // 🈶 "Enter a value"
                         if(typeof val !== "number") return;
                         item[1] = val;
                         setComponent(item[0], item[1], item[2]);
@@ -90,8 +90,8 @@ CustomEvent.registerServer("jobdress:edit", (id:number, index?:number, data?: [n
                     })
                 }
             })
-            m.newItem({
-                name: LangString("job.dress.3f968277e6ba44b79ffced35fbcb6926"),
+            m.newItem({ // 🈶 "Texture"
+                name: LangString("job.dress.3f968277e6ba44b79ffced35fbcb6926"), // 🈶 "Texture"
                 type: "range",
                 rangeselect: [-1, 9999],
                 listSelected: item[2] + 1,
@@ -100,7 +100,7 @@ CustomEvent.registerServer("jobdress:edit", (id:number, index?:number, data?: [n
                     setComponent(item[0], item[1], item[2]);
                 },
                 onpress: (_, i) => {
-                    DialogInput(LangString("job.dress.bf64c5759e9d8dd8ad6ab3bb0aa6618a"), item[1], 4, "int").then(val => {
+                    DialogInput(LangString("job.dress.bf64c5759e9d8dd8ad6ab3bb0aa6618a"), item[1], 4, "int").then(val => { // 🈶 "Enter a value"
                         if(typeof val !== "number") return;
                         item[2] = val;
                         setComponent(item[0], item[1], item[2]);
@@ -110,10 +110,10 @@ CustomEvent.registerServer("jobdress:edit", (id:number, index?:number, data?: [n
             })
         })
 
-        m.newItem({
-            name: LangString("job.dress.c56ed52aa28434c1d384257b06e47c87"),
+        m.newItem({ // 🈶 "Save"
+            name: LangString("job.dress.c56ed52aa28434c1d384257b06e47c87"), // 🈶 "Save"
             onpress: () => {
-                if(!name) return user.notify(LangString("job.dress.8c3051f6f33f83cd0eec5ceed0b6d01d"), "error")
+                if(!name) return user.notify(LangString("job.dress.8c3051f6f33f83cd0eec5ceed0b6d01d"), "error") // 🈶 "You must specify the name"
                 const current = getCurrent();
                 close();
                 CustomEvent.triggerServer("job:dress:save", id, index, current, name)

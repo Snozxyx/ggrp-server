@@ -80,7 +80,7 @@ CustomEvent.registerCef('drift:set', (player, data: {ids: number, status: boolea
     })
 })
 
-CustomEvent.registerCef('vehicle:requestrespawn', (player, id: number) => {
+CustomEvent.registerCef('vehicle:requestrespawn', (player, id: number) => { // 🈶 "You cannot order the delivery of this vehicle"
     const user = player.user;
     if(!user) return;
     if(user.spam(1000)) return;
@@ -91,7 +91,7 @@ CustomEvent.registerCef('vehicle:requestrespawn', (player, id: number) => {
     }
 
     if (veh.data.carSharing)
-        return player.notify(user.LangString('vehicles.requestrespawn.carSharing'))
+        return player.notify(user.LangString('vehicles.requestrespawn.carSharing')) // 🈶 "You cannot order the delivery of this vehicle"
     
     if (veh.familyOwner) {
         const familyVehicle = user.family.cars.find(q => q.id == id)
@@ -100,31 +100,31 @@ CustomEvent.registerCef('vehicle:requestrespawn', (player, id: number) => {
             return;
 
         if (!user.family.isCan(user.familyRank, 'car_park'))
-            return player.notify(user.LangString('vehicles.requestrespawn.family'))
+            return player.notify(user.LangString('vehicles.requestrespawn.family')) // 🈶 "You do not have the authority to send the car to the workshop"
     }
 
     const inSpawn = veh.inSpawnPoint;
-    menu.accept(player, user.LangString(!inSpawn ? `vehicles.requestrespawn.accept1` : 'vehicles.requestrespawn.accept2', system.numberFormat(inSpawn ? DELIVER_COST : VEHICLE_RESPAWN_COST)), 'small').then(async status => {
+    menu.accept(player, user.LangString(!inSpawn ? `vehicles.requestrespawn.accept1` : 'vehicles.requestrespawn.accept2', system.numberFormat(inSpawn ? DELIVER_COST : VEHICLE_RESPAWN_COST)), 'small').then(async status => { // 🈶 "Cannot be delivered to this location"
         if(!status) return;
         const myPos = {...player.position};
         if(!mp.players.exists(player)) return;
         if(inSpawn){
             if(veh.familyOwner && !user.family.isCan(user.familyRank, 'car_teleport')) return player.notify('Du hast nicht die Befugnis')
-            if(player.dimension) return player.notify(user.LangString('vehicles.requestrespawn.err.dimension'), 'error');
-            if(user.attachedToPlace) return player.notify(user.LangString('vehicles.requestrespawn.err.attachedToPlace'), 'error');
-            if(user.bank_money < DELIVER_COST) return player.notify(user.LangString('vehicles.requestrespawn.err.money'))
-            if(user.inSaveZone) return player.notify(user.LangString('vehicles.requestrespawn.err.savezone'), 'error')
-            if(orderCd.has(user.id) && orderCd.get(user.id) - system.timestamp > 0) return player.notify(user.LangString('vehicles.requestrespawn.notify_1', (orderCd.get(user.id) - system.timestamp > 0 ? orderCd.get(user.id) - system.timestamp : user.LangString("vehicles.requestrespawn.notify_2"))), 'error')
-            if(player.vehicle) return player.notify(user.LangString("vehicles.requestrespawn.veh"), 'error')
-            player.notify(user.LangString('vehicles.requestrespawn.veh.not'), 'success')
-            if(!await user.waitTimer(10, DELIVER_SECONDS, user.LangString('vehicles.requestrespawn.timer'))) return;
-            if(player.vehicle) return player.notify(user.LangString("vehicles.requestrespawn.veh"), 'error')
+            if(player.dimension) return player.notify(user.LangString('vehicles.requestrespawn.err.dimension'), 'error'); // 🈶 "Cannot be delivered to this location"
+            if(user.attachedToPlace) return player.notify(user.LangString('vehicles.requestrespawn.err.attachedToPlace'), 'error'); // 🈶 "You cannot order car delivery at this time"
+            if(user.bank_money < DELIVER_COST) return player.notify(user.LangString('vehicles.requestrespawn.err.money')) // 🈶 "You do not have enough money to pay for the delivery"
+            if(user.inSaveZone) return player.notify(user.LangString('vehicles.requestrespawn.err.savezone'), 'error') // 🈶 "Deliveries cannot be made to this zone"
+            if(orderCd.has(user.id) && orderCd.get(user.id) - system.timestamp > 0) return player.notify(user.LangString('vehicles.requestrespawn.notify_1', (orderCd.get(user.id) - system.timestamp > 0 ? orderCd.get(user.id) - system.timestamp : user.LangString("vehicles.requestrespawn.notify_2"))), 'error') // 🈶 "multiple"
+            if(player.vehicle) return player.notify(user.LangString("vehicles.requestrespawn.veh"), 'error') // 🈶 "Leave the vehicle"
+            player.notify(user.LangString('vehicles.requestrespawn.veh.not'), 'success') // 🈶 "Expect to be nearby"
+            if(!await user.waitTimer(10, DELIVER_SECONDS, user.LangString('vehicles.requestrespawn.timer'))) return; // 🈶 "Waiting for delivery"
+            if(player.vehicle) return player.notify(user.LangString("vehicles.requestrespawn.veh"), 'error') // 🈶 "Leave the vehicle"
         }
         if(inSpawn !== veh.inSpawnPoint) return;
-        if(veh.onParkingFine) return player.notify(user.LangString('vehicles.requestrespawn.onParkingFine'), 'error');
+        if(veh.onParkingFine) return player.notify(user.LangString('vehicles.requestrespawn.onParkingFine'), 'error'); // 🈶 "Vehicle on the parking lot"
         if(!veh.exists) return;
-        if(veh.vehicle.getOccupants().length) return player.notify(user.LangString('vehicles.requestrespawn.occupants'), "error");
-        if(!user.tryRemoveBankMoney(inSpawn ? DELIVER_COST : VEHICLE_RESPAWN_COST, true, user.LangString(!inSpawn ? `vehicles.requestrespawn.removeMoneyReason1` : 'vehicles.requestrespawn.removeMoneyReason2', veh.name, veh.number), user.LangString("vehicles.requestrespawn.removeMoneyWho"))) return;
+        if(veh.vehicle.getOccupants().length) return player.notify(user.LangString('vehicles.requestrespawn.occupants'), "error"); // 🈶 "There is someone in the car"
+        if(!user.tryRemoveBankMoney(inSpawn ? DELIVER_COST : VEHICLE_RESPAWN_COST, true, user.LangString(!inSpawn ? `vehicles.requestrespawn.removeMoneyReason1` : 'vehicles.requestrespawn.removeMoneyReason2', veh.name, veh.number), user.LangString("vehicles.requestrespawn.removeMoneyWho"))) return; // 🈶 "Evacuation service"
         if(inSpawn) {
             orderCd.set(user.id, system.timestamp + DELIVER_COOLDOWN_SECONDS)
             const ids = user.id;
@@ -607,12 +607,12 @@ export class Vehicle {
             if(isFamilyMoney){
                 const family = user.family;
                 if(!family) {
-                    player.notify(user.LangString('vehicles.selectParkPlace.family'), 'error');
+                    player.notify(user.LangString('vehicles.selectParkPlace.family'), 'error'); // 🈶 "You are not a family member"
                     return resolve(null);
                 }
                 const house = family.house;
                 if(!house) {
-                    player.notify(user.LangString('vehicles.selectParkPlace.house'), 'error');
+                    player.notify(user.LangString('vehicles.selectParkPlace.house'), 'error'); // 🈶 "Your family does not have a home"
                     return resolve(null);
                 }
                 const slot = houses.getFreeVehicleSlot(house, avia);
@@ -623,17 +623,17 @@ export class Vehicle {
                 resolve({type: "house", id: house.id, pos: slot})
                 return;
             }
-            const m = menu.new(player, user.LangString('vehicles.selectParkPlace.menu.title'), user.LangString('vehicles.selectParkPlace.menu.subtitle'));
+            const m = menu.new(player, user.LangString('vehicles.selectParkPlace.menu.title'), user.LangString('vehicles.selectParkPlace.menu.subtitle')); // 🈶 "Selecting a parking place"
             m.onclose = () => {
                 resolve(null);
             }
 
             const houseEnt = user.houseEntityLive;
             if (houseEnt && (houseEnt.car_interrior || avia)){
-                m.newItem({
+                m.newItem({ // 🈶 "There is no garage in this house"
                     name: `${houseEnt.name} #${houseEnt.id}`,
                     onpress: () => {
-                        if(!houseEnt.car_interrior) return player.notify(user.LangString('vehicles.selectParkPlace.menu.select.err'), "error");
+                        if(!houseEnt.car_interrior) return player.notify(user.LangString('vehicles.selectParkPlace.menu.select.err'), "error"); // 🈶 "There is no garage in this house"
                         const slot = houses.getFreeVehicleSlot(houseEnt, avia);
                         if (!slot) return player.notify(user.LangString(avia ? 'vehicles.selectParkPlace.menu.select.err.slotAvia' : 'vehicles.selectParkPlace.menu.select.err.slot'))
                         m.close();
@@ -641,33 +641,33 @@ export class Vehicle {
                     }
                 })
             } else {
-                m.newItem({
-                    name: houseEnt ? `${houseEnt.name} #${houseEnt.id}` : user.LangString('vehicles.selectParkPlace.menu.select.house'),
-                    more: user.LangString('vehicles.selectParkPlace.menu.select.more'),
-                    desc: user.LangString("vehicles.selectParkPlace.menu.select.desc")
+                m.newItem({ // 🈶 "House"
+                    name: houseEnt ? `${houseEnt.name} #${houseEnt.id}` : user.LangString('vehicles.selectParkPlace.menu.select.house'), // 🈶 "House"
+                    more: user.LangString('vehicles.selectParkPlace.menu.select.more'), // 🈶 "Not available"
+                    desc: user.LangString("vehicles.selectParkPlace.menu.select.desc") // 🈶 "To choose a house, you must have a house with a garage"
                 })
             }
 
             const allVehs = parking.allVehsInAllParking()
             const myCarsOnParks = allVehs.filter(veh => veh.entity.owner === (userEntity ? userEntity.id : user.id)).length
             if (myCarsOnParks >= (userEntity ? User.parkingMax(userEntity) : user.parkingMax)){
-                m.newItem({
-                    name: user.LangString('vehicles.selectParkPlace.menu.1'),
-                    desc: user.LangString('vehicles.selectParkPlace.menu.1.desc')
+                m.newItem({ // 🈶 "Parking places are not available"
+                    name: user.LangString('vehicles.selectParkPlace.menu.1'), // 🈶 "Parking places are not available"
+                    desc: user.LangString('vehicles.selectParkPlace.menu.1.desc') // 🈶 "New parking places are not available to you because you already have %1% vehicle on the parking lot"
                 })
             } else {
-                business.data.filter(q => q.type === BUSINESS_TYPE.PARKING && (q.sub_type === 1) === avia).map(biz => {
+                business.data.filter(q => q.type === BUSINESS_TYPE.PARKING && (q.sub_type === 1) === avia).map(biz => { // 🈶 "No spaces available"
                     let dims: number[] = [];
                     for (let id = 0; id <= biz.upgrade; id++) {
                         dims.push(parking.getFloorForDimension(biz, id));
                     }
-                    m.newItem({
+                    m.newItem({ // 🈶 "No spaces available"
                         name: `${BUSINESS_SUBTYPE_NAMES[biz.type][biz.sub_type]} #${biz.id}`,
                         desc: user.LangString('vehicles.selectParkPlace.menu.2.desc', biz.name, system.numberFormat(PARKING_START_COST), system.numberFormat(PARKING_DAY_COST)),
                         more: user.LangString('vehicles.selectParkPlace.menu.2.more', (PARKING_CARS.length * dims.length) - allVehs.filter(q => dims.includes(q.entity.position.d)).length),
                         onpress: () => {
                             let slot = parking.getFreeSlot(biz);
-                            if(!slot) return player.notify(user.LangString('vehicles.selectParkPlace.menu.2.errslot'), "error");
+                            if(!slot) return player.notify(user.LangString('vehicles.selectParkPlace.menu.2.errslot'), "error"); // 🈶 "No spaces available"
                             m.close();
                             return resolve({type: "parking", id: biz.id, pos: parking.getFreeSlot(biz)})
                         }
@@ -1148,12 +1148,12 @@ export class Vehicle {
     static lockVehStatusChange(player: PlayerMp, veh: VehicleMp){
         const user = player.user;
         if(!user) return;
-        if (!mp.vehicles.exists(veh)) return player.notify(user.LangString("vehicles.lockVehStatusChange.noveh"), "error");
-        if (veh.dimension != player.dimension) return player.notify(user.LangString("vehicles.lockVehStatusChange.dimension"), "error");
-        if (system.distanceToPos2D(veh.position, player.position) > 200) return player.notify(user.LangString("vehicles.lockVehStatusChange.dist"), "error");
+        if (!mp.vehicles.exists(veh)) return player.notify(user.LangString("vehicles.lockVehStatusChange.noveh"), "error"); // 🈶 "The selected vehicle is not found nearby"
+        if (veh.dimension != player.dimension) return player.notify(user.LangString("vehicles.lockVehStatusChange.dimension"), "error"); // 🈶 "The selected vehicle is not found in this location"
+        if (system.distanceToPos2D(veh.position, player.position) > 200) return player.notify(user.LangString("vehicles.lockVehStatusChange.dist"), "error"); // 🈶 "The selected transport is too far away"
         let haveAccess = this.hasAccessToVehicle(player, veh);
         if (!haveAccess) {
-            player.notify(user.LangString("vehicles.lockVehStatusChange.access"), "error");
+            player.notify(user.LangString("vehicles.lockVehStatusChange.access"), "error"); // 🈶 "You do not have the keys for this vehicle"
         } else {
             let newLockStatus = !Vehicle.getLocked(veh);
             Vehicle.setLocked(veh, newLockStatus);
@@ -1191,15 +1191,15 @@ export class Vehicle {
     }
 }
 
-CustomEvent.registerClient('admins:vehicle:color', player => {
+CustomEvent.registerClient('admins:vehicle:color', player => { // 🈶 "Vehicle painting"
     if(!player.vehicle) return;
     if(!player.user.isAdminNow()) return;
     const user = player.user;
-    let m = menu.new(player, player.user.LangString("vehicles.admins.color.menu.title"), player.user.LangString("vehicles.admins.color.menu.subtitle"));
+    let m = menu.new(player, player.user.LangString("vehicles.admins.color.menu.title"), player.user.LangString("vehicles.admins.color.menu.subtitle")); // 🈶 "Vehicle painting"
     const primaryColor = player.vehicle.getColorRGB(0)
     const secondaryColor = player.vehicle.getColorRGB(1)
-    m.newItem({
-        name: player.user.LangString('vehicles.admins.color.menu.1'),
+    m.newItem({ // 🈶 "Main color"
+        name: player.user.LangString('vehicles.admins.color.menu.1'), // 🈶 "Main color"
         type: "color",
         color: {r: primaryColor[0], g: primaryColor[1], b: primaryColor[2]},
         onchangeColor: (val) => {
@@ -1207,8 +1207,8 @@ CustomEvent.registerClient('admins:vehicle:color', player => {
             Vehicle.setPrimaryColor(player.vehicle, val.r, val.g, val.b)
         }
     })
-    m.newItem({
-        name: user.LangString('vehicles.admins.color.menu.2'),
+    m.newItem({ // 🈶 "Additional color"
+        name: user.LangString('vehicles.admins.color.menu.2'), // 🈶 "Additional color"
         type: "color",
         color: { r: secondaryColor[0], g: secondaryColor[1], b: secondaryColor[2]},
         onchangeColor: (val) => {
@@ -1217,8 +1217,8 @@ CustomEvent.registerClient('admins:vehicle:color', player => {
         }
     })
     if (typeof player.vehicle.livery !== "number") player.vehicle.livery = 0;
-    m.newItem({
-        name: user.LangString('vehicles.admins.color.menu.3'),
+    m.newItem({ // 🈶 "Vinyl"
+        name: user.LangString('vehicles.admins.color.menu.3'), // 🈶 "Vinyl"
         type: "range",
         rangeselect: [-1, 260],
         listSelected: player.vehicle.livery + 1,
@@ -1229,22 +1229,22 @@ CustomEvent.registerClient('admins:vehicle:color', player => {
     })
     m.open();
 })
-CustomEvent.registerClient('admins:vehicle:info', async player => {
+CustomEvent.registerClient('admins:vehicle:info', async player => { // 🈶 "Vehicle"
     if(!player.vehicle) return;
     if(!player.user.isAdminNow()) return;
     const user = player.user;
     const veh = player.vehicle;
-    let m = menu.new(player, user.LangString('vehicles.admins.info.menu.title'), user.LangString('vehicles.admins.info.menu.subtitle'));
+    let m = menu.new(player, user.LangString('vehicles.admins.info.menu.title'), user.LangString('vehicles.admins.info.menu.subtitle')); // 🈶 "Vehicle"
     if(veh.entity){
-        m.newItem({
-            name: user.LangString('vehicles.admins.info.menu.1'),
-            more: user.LangString('vehicles.admins.info.menu.1.more')
+        m.newItem({ // 🈶 "Type of vehicle"
+            name: user.LangString('vehicles.admins.info.menu.1'), // 🈶 "Type of vehicle"
+            more: user.LangString('vehicles.admins.info.menu.1.more') // 🈶 "Player/Family"
         })
         if(veh.entity.owner){
             const owner = await User.getData(veh.entity.owner);
             if(owner){
-                m.newItem({
-                    name: user.LangString('vehicles.admins.info.menu.2'),
+                m.newItem({ // 🈶 "Player"
+                    name: user.LangString('vehicles.admins.info.menu.2'), // 🈶 "Player"
                     more: `${owner.rp_name} ${owner.id}`,
                     desc: user.LangString('vehicles.admins.info.menu.2.desc', veh.entity.id),
                     onpress: () => {
@@ -1255,45 +1255,45 @@ CustomEvent.registerClient('admins:vehicle:info', async player => {
         } else if(veh.entity.familyOwner){
             const owner = Family.getByID(veh.entity.familyOwner)
             if(owner){
-                m.newItem({
-                    name: user.LangString('vehicles.admins.info.menu.3'),
+                m.newItem({ // 🈶 "Family"
+                    name: user.LangString('vehicles.admins.info.menu.3'), // 🈶 "Family"
                     more: `${owner.name} ${owner.id}`,
                     desc: user.LangString('vehicles.admins.info.menu.3.desc', veh.entity.id)
                 })
             }
         }
-        m.newItem({
-            name: user.LangString("vehicles.admins.info.menu.4"),
+        m.newItem({ // 🈶 "Trunk logs"
+            name: user.LangString("vehicles.admins.info.menu.4"), // 🈶 "Trunk logs"
             onpress: () => {
                 Logs.open(player, `vehicle_${veh.entity.id}`, `KFR ${veh.entity.name} #${veh.entity.id}`)
             }
         })
     } else if(veh.npc){
-        m.newItem({
-            name: user.LangString('vehicles.admins.info.menu.5'),
+        m.newItem({ // 🈶 "Type of vehicle"
+            name: user.LangString('vehicles.admins.info.menu.5'), // 🈶 "Type of vehicle"
             more: `NPC`,
-            desc: user.LangString('vehicles.admins.info.menu.5.desc')
+            desc: user.LangString('vehicles.admins.info.menu.5.desc') // 🈶 "This vehicle was automatically created at the start of the server"
         })
     } else if(veh.fraction){
-        m.newItem({
-            name: user.LangString('vehicles.admins.info.menu.6'),
+        m.newItem({ // 🈶 "Type of vehicle"
+            name: user.LangString('vehicles.admins.info.menu.6'), // 🈶 "Type of vehicle"
             more: user.LangString('vehicles.admins.info.menu.6.more', veh.fraction),
         })
     }
-    m.newItem({
-        name: user.LangString('vehicles.admins.info.menu.7'),
+    m.newItem({ // 🈶 "Model"
+        name: user.LangString('vehicles.admins.info.menu.7'), // 🈶 "Model"
         more: `${veh.modelname}`
     })
-    m.newItem({
-        name: user.LangString('vehicles.admins.info.menu.8'),
+    m.newItem({ // 🈶 "License plate"
+        name: user.LangString('vehicles.admins.info.menu.8'), // 🈶 "License plate"
         more: veh.numberPlate
     })
     if(player.user.isAdminNow(5)){
         const status = !!veh.getVariable('driftAdmin')
-        m.newItem({
-            name: user.LangString('vehicles.admins.info.menu.9'),
+        m.newItem({ // 🈶 "Admin drift mode"
+            name: user.LangString('vehicles.admins.info.menu.9'), // 🈶 "Admin drift mode"
             more: user.LangString(status ? "vehicles.admins.info.menu.9.status" : 'vehicles.admins.info.menu.9.unstatus'),
-            desc: `${!DRIFT_PARAMS.includes(veh.modelname) ? user.LangString("vehicles.admins.info.menu.9.desc") : ''}`,
+            desc: `${!DRIFT_PARAMS.includes(veh.modelname) ? user.LangString("vehicles.admins.info.menu.9.desc") : ''}`, // 🈶 "There is no drift mod for this vehicle"
             onpress: () => {
                 if(!mp.vehicles.exists(veh)) return;
                 const status = !!veh.getVariable('driftAdmin')
@@ -1325,33 +1325,33 @@ mp.events.add('playerQuit', player => {
     })
 });
 
-CustomEvent.registerClient('admins:vehicle:fuel', player => {
+CustomEvent.registerClient('admins:vehicle:fuel', player => { // 🈶 "Vehicle fuel"
     if(!player.vehicle) return;
     if(!player.user.isAdminNow()) return;
     const user = player.user;
-    let m = menu.new(player, user.LangString("vehicles.admins.fuel.menu.title"));
-    m.newItem({
-        name: user.LangString('vehicles.admins.fuel.menu.1'),
+    let m = menu.new(player, user.LangString("vehicles.admins.fuel.menu.title")); // 🈶 "Vehicle fuel"
+    m.newItem({ // 🈶 "Current level"
+        name: user.LangString('vehicles.admins.fuel.menu.1'), // 🈶 "Current level"
         more: `${Vehicle.getFuel(player.vehicle)} / ${Vehicle.getFuelMax(player.vehicle)}`,
         onpress: () => {
             if (!player.vehicle) return;
             if (!player.user.isAdminNow()) return;
-            menu.input(player, user.LangString('vehicles.admins.fuel.menu.1.input'), Vehicle.getFuel(player.vehicle), 4, 'int').then(val => {
+            menu.input(player, user.LangString('vehicles.admins.fuel.menu.1.input'), Vehicle.getFuel(player.vehicle), 4, 'int').then(val => { // 🈶 "Enter the new fuel level"
                 if(typeof val !== "number") return;
-                if(val < 0) return player.notify(user.LangString('vehicles.admins.fuel.menu.1.input.err'), "error")
-                if(val > Vehicle.getFuelMax(player.vehicle)) return player.notify(user.LangString('vehicles.admins.fuel.menu.1.input.err.f'), "error");
+                if(val < 0) return player.notify(user.LangString('vehicles.admins.fuel.menu.1.input.err'), "error") // 🈶 "The fuel level cannot be negative"
+                if(val > Vehicle.getFuelMax(player.vehicle)) return player.notify(user.LangString('vehicles.admins.fuel.menu.1.input.err.f'), "error"); // 🈶 "The fuel level cannot be higher than the maximum level"
                 Vehicle.setFuel(player.vehicle, val);
-                player.notify(user.LangString('vehicles.admins.fuel.menu.1.input.notify'), "success");
+                player.notify(user.LangString('vehicles.admins.fuel.menu.1.input.notify'), "success"); // 🈶 "Level set"
             })
         }
     })
-    m.newItem({
-        name: user.LangString('vehicles.admins.fuel.menu.2'),
+    m.newItem({ // 🈶 "~g~Full tank"
+        name: user.LangString('vehicles.admins.fuel.menu.2'), // 🈶 "~g~Full tank"
         onpress: () => {
             if (!player.vehicle) return;
             if (!player.user.isAdminNow()) return;
             Vehicle.setFuel(player.vehicle, Vehicle.getFuelMax(player.vehicle));
-            player.notify(user.LangString('vehicles.admins.fuel.menu.2.notify'), "success");
+            player.notify(user.LangString('vehicles.admins.fuel.menu.2.notify'), "success"); // 🈶 "Level set"
         }
     })   
     m.open();
@@ -1363,16 +1363,16 @@ CustomEvent.registerClient('admins:vehicle:respawnRange', (player) => {
         Vehicle.respawn(vehicle, false);
     })
 })
-CustomEvent.registerClient('admins:vehicle:respawn', (player, id: number, onlyRespawn: boolean) => {
+CustomEvent.registerClient('admins:vehicle:respawn', (player, id: number, onlyRespawn: boolean) => { // 🈶 "No vehicle detected nearby"
     if (!player.user.isAdminNow()) return;
     const vehicle = mp.vehicles.at(id);
-    if(!vehicle) return player.notify(player.user.LangString('vehicles.admins.noveh'), "error");
+    if(!vehicle) return player.notify(player.user.LangString('vehicles.admins.noveh'), "error"); // 🈶 "No vehicle detected nearby"
     Vehicle.respawn(vehicle, onlyRespawn);
 })
-CustomEvent.registerClient('admins:vehicle:fullFix', (player, id: number) => {
+CustomEvent.registerClient('admins:vehicle:fullFix', (player, id: number) => { // 🈶 "No vehicle detected nearby"
     if (!player.user.isAdminNow()) return;
     const vehicle = mp.vehicles.at(id);
-    if(!vehicle) return player.notify(player.user.LangString('vehicles.admins.noveh'), "error");
+    if(!vehicle) return player.notify(player.user.LangString('vehicles.admins.noveh'), "error"); // 🈶 "No vehicle detected nearby"
     Vehicle.repair(vehicle, true);
     Vehicle.setFuel(vehicle, Vehicle.getFuelMax(vehicle));
     if (vehicle.getOccupants().length == 0 || vehicle.getOccupant(0) === player) vehicle.rotation = new mp.Vector3(0, 0, vehicle.rotation.z)
@@ -1387,7 +1387,7 @@ function checkForLevel(player: PlayerMp, vehicle: VehicleMp) {
     if (player.user.haveActiveLicense("car") || player.user.haveActiveLicense("truck") || player.user.haveActiveLicense("moto")) return;
 
     player.removeFromVehicle();
-    player.notify(player.user.LangString('vehicles.checkForLevel.notify'));
+    player.notify(player.user.LangString('vehicles.checkForLevel.notify')); // 🈶 "Until level 3, vehicles can only be driven with a driver`s license"
 }
 
 mp.events.add("playerEnterVehicle", (player: PlayerMp, vehicle) => {
@@ -1396,9 +1396,9 @@ mp.events.add("playerEnterVehicle", (player: PlayerMp, vehicle) => {
     vehicle.afkTime = 0;
 });
 
-setInterval(() => {
+setInterval(() => { // 🈶 "Rent transport"
     let respVehs = 0;
-    mp.vehicles.forEachInDimension(0, veh => {
+    mp.vehicles.forEachInDimension(0, veh => { // 🈶 "Rent transport"
         if(!mp.vehicles.exists(veh)) return;
         if(!veh.usedAfterRespawn) return;
         const occupants = veh.getOccupants().length
@@ -1415,7 +1415,7 @@ setInterval(() => {
             else if ((veh.afkTime % 5 === 0 || ([1,2,3,4].includes(maxAfkRentCarTime - veh.afkTime))) && veh.afkTime > 0){
                 const owner = mp.players.toArray().find(target => target.dbid === veh.rentCarOwner);
                 if(owner){
-                    owner.user.notifyPhone(owner.user.LangString("vehicles.rent.app"), owner.user.LangString("vehicles.rent.title"), owner.user.LangString("vehicles.rent.text", Math.floor(maxAfkRentCarTime - veh.afkTime)), "error")
+                    owner.user.notifyPhone(owner.user.LangString("vehicles.rent.app"), owner.user.LangString("vehicles.rent.title"), owner.user.LangString("vehicles.rent.text", Math.floor(maxAfkRentCarTime - veh.afkTime)), "error") // 🈶 "Rent transport"
                 }
             }
         }
@@ -1499,7 +1499,7 @@ CustomEvent.registerClient('lockveh', (player, vehid: number) => {
     const veh = player.vehicle || mp.vehicles.at(vehid);
     Vehicle.lockVehStatusChange(player, veh);
 })
-CustomEvent.registerClient('engineveh', (player, vehId: number) => {
+CustomEvent.registerClient('engineveh', (player, vehId: number) => { // 🈶 "You need to be in the vehicle"
     if(!player.user) return;
     /*
     const veh = player.vehicle
@@ -1508,11 +1508,11 @@ CustomEvent.registerClient('engineveh', (player, vehId: number) => {
      */
     const veh = mp.vehicles.at(vehId);
 
-    if (!veh) return player.notify(player.user.LangString('vehicles.engine'), "error");
+    if (!veh) return player.notify(player.user.LangString('vehicles.engine'), "error"); // 🈶 "You need to be in the vehicle"
 
     if(veh.brIndexUser) return;
     //if (veh.getOccupant(0) !== player) return player.notify("Вы должны находится за рулём", "error");
-    if (!Vehicle.hasAccessToVehicle(player, veh)) return player.notify(player.user.LangString('vehicles.engine.access'), "error");
+    if (!Vehicle.hasAccessToVehicle(player, veh)) return player.notify(player.user.LangString('vehicles.engine.access'), "error"); // 🈶 "You do not have the keys for this vehicle"
     Vehicle.setEngine(player.vehicle, !Vehicle.getEngine(player.vehicle))
     const cfg = Vehicle.getVehicleConfig(veh);
     if(cfg){
@@ -1552,23 +1552,23 @@ setInterval(() => {
 
 /* Команда, выгнать игрока из автомобиля */
 
-gui.chat.registerCommand("eject", (player: PlayerMp, str: string) => {
+gui.chat.registerCommand("eject", (player: PlayerMp, str: string) => { // 🈶 "You need to be in the car"
     const vehicle = player.vehicle,
         id = parseInt(str);
 
 
     if (isNaN(id) || id < 1 || id > 99999999) return;
     if (!vehicle)
-        return player.notify(player.user.LangString("vehicles.eject.vehicle"), "error");
+        return player.notify(player.user.LangString("vehicles.eject.vehicle"), "error"); // 🈶 "You need to be in the car"
     if (!vehicle.getOccupant(0) || vehicle.getOccupant(0) !== player)
-        return player.notify(player.user.LangString("vehicles.eject.getOccupant"), "error");
+        return player.notify(player.user.LangString("vehicles.eject.getOccupant"), "error"); // 🈶 "You need to sit behind the wheel of a car"
 
 
     const target = User.get(id);
-    if (!target) return player.notify(player.user.LangString('vehicles.eject.target'), "error");
-    if (!vehicle.getOccupants().find(el => el.user.id === target.user.id)) return player.notify(player.user.LangString('vehicles.eject.occ'), "error");
-    if (target.user.id === player.user.id) return player.notify(player.user.LangString('vehicles.eject.sameID'), "error");
+    if (!target) return player.notify(player.user.LangString('vehicles.eject.target'), "error"); // 🈶 "This player is absent from the vehicle"
+    if (!vehicle.getOccupants().find(el => el.user.id === target.user.id)) return player.notify(player.user.LangString('vehicles.eject.occ'), "error"); // 🈶 "This player is absent from the vehicle"
+    if (target.user.id === player.user.id) return player.notify(player.user.LangString('vehicles.eject.sameID'), "error"); // 🈶 "You cannot push yourself out"
 
-    target.notify(target.user.LangString('vehicles.eject.ok'));
+    target.notify(target.user.LangString('vehicles.eject.ok')); // 🈶 "The driver pushed you out of the vehicle"
     target.removeFromVehicle();
 });

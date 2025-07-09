@@ -47,7 +47,7 @@ export class DivingGames extends Component<{}, {
 
                 <div className="exit" onClick={() => DivingGames.close()}>
                     <div className="exit__icon"><img src={svg["closeIcon"]} alt="#"/></div>
-                    <div className="exit__title">{LangString("components.DivingGames.DivingGames.df1d2740732888a16e481232c66681e3")}</div>
+                    <div className="exit__title">{LangString("components.DivingGames.DivingGames.df1d2740732888a16e481232c66681e3")}</div> // 🈶 "Close"
                 </div>
             </>}
 

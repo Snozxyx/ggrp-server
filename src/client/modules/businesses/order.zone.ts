@@ -10,17 +10,17 @@ ORDER_LOAD_COORDS.map((item, index) => {
         type: "front"
     })
 })
-ORDER_CAR_POS.map(item => {
+ORDER_CAR_POS.map(item => { // 🈶 "Company vehicle rental"
     // Пожалуйста, не пропадай при мерджах
-    system.createBlip(85, 1, item, LangString("order.zone.5b3d94afb4371d2d45462f7e0c79d37d"), 0);
-    new ScaleformTextMp(new mp.Vector3(item.x, item.y, item.z + 1), LangString("order.zone.8d18577420a6229ff38fa830690be7fc"), {
+    system.createBlip(85, 1, item, LangString("order.zone.5b3d94afb4371d2d45462f7e0c79d37d"), 0); // 🈶 "Company vehicle rental"
+    new ScaleformTextMp(new mp.Vector3(item.x, item.y, item.z + 1), LangString("order.zone.8d18577420a6229ff38fa830690be7fc"), { // 🈶 "Company vehicle rental"
         range: 20,
         type: "front"
     })
 })
-ORDER_MENU_POS.map(item => {
-    system.createBlip(616, 26, item, LangString("order.zone.94a4978da6a2caa6489d4ad80961de59"))
-    new ScaleformTextMp(new mp.Vector3(item.x, item.y, item.z + 1), LangString("order.zone.91784b17ef07b6d516736cf7b7f0911c"), {
+ORDER_MENU_POS.map(item => { // 🈶 "Delivery service"
+    system.createBlip(616, 26, item, LangString("order.zone.94a4978da6a2caa6489d4ad80961de59")) // 🈶 "Delivery service"
+    new ScaleformTextMp(new mp.Vector3(item.x, item.y, item.z + 1), LangString("order.zone.91784b17ef07b6d516736cf7b7f0911c"), { // 🈶 "Delivery service"
         range: 25,
         type: "front"
     })

@@ -82,11 +82,11 @@ export class FishThrowing extends Component<{}, {
 
             <div className="fishing__helpImage">
                 <img src={png["helpImage"]} alt=""/>
-                <span>{LangString("components.Fishing.throwing.throwing.111d4e61f34894503923f98dcf08a173")}</span>
+                <span>{LangString("components.Fishing.throwing.throwing.111d4e61f34894503923f98dcf08a173")}</span> // 🈶 "Cast your line"
             </div>
 
             <div className="fishing__help">
-                {LangString("components.Fishing.throwing.throwing.63b21ca6eb2db09a1fe7a56bb51f0c5b")} <span>{LangString("components.Fishing.throwing.throwing.8b8ce62ed74ec8e9b4d9ecb1ae5fa2bf")}</span> {LangString("components.Fishing.throwing.throwing.fc4d5be0dd7eddf86e8a824a27ed82be")}
+                {LangString("components.Fishing.throwing.throwing.63b21ca6eb2db09a1fe7a56bb51f0c5b")} <span>{LangString("components.Fishing.throwing.throwing.8b8ce62ed74ec8e9b4d9ecb1ae5fa2bf")}</span> {LangString("components.Fishing.throwing.throwing.fc4d5be0dd7eddf86e8a824a27ed82be")} // 🈶 "Click on"
             </div>
 
             <div className="fishing-progress">

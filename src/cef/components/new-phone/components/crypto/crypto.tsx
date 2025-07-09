@@ -62,7 +62,7 @@ export class Crypto extends Component<
         <div className="np-crypto-balance-wrap">
           {this.state.isTransaction !== true ? (
             <div className="np-crypto-title">
-              <span>{LangString("components.new-phone.components.crypto.crypto.9f613e8937d14b64374477dc82ec393d")}</span>{LangString("components.new-phone.components.crypto.crypto.dfce9f33d25572ece5290a11c6057636")}
+              <span>{LangString("components.new-phone.components.crypto.crypto.9f613e8937d14b64374477dc82ec393d")}</span>{LangString("components.new-phone.components.crypto.crypto.dfce9f33d25572ece5290a11c6057636")} // 🈶 "Crypto"
             </div>
           ) : (
             <button
@@ -89,11 +89,11 @@ export class Crypto extends Component<
                   strokeLinejoin="round"
                 />
               </svg>
-              {LangString("components.new-phone.components.crypto.crypto.6e1d88628469ac4b5106d190e1021c68")}
+              {LangString("components.new-phone.components.crypto.crypto.6e1d88628469ac4b5106d190e1021c68")} // 🈶 "Back"
             </button>
           )}
 
-          <div className="np-crypto-balance-label">{LangString("components.new-phone.components.crypto.crypto.26f282798878e8bd31a4917067fa35c3")}</div>
+          <div className="np-crypto-balance-label">{LangString("components.new-phone.components.crypto.crypto.26f282798878e8bd31a4917067fa35c3")}</div> // 🈶 "Balance"
           <div className="np-crypto-balance">
             <svg
               width="40"
@@ -141,9 +141,9 @@ export class Crypto extends Component<
                     fill="#514F7A"
                   />
                 </svg>
-                {LangString("components.new-phone.components.crypto.crypto.5cbf561ac43d0acefaac83c692f5189c")}
+                {LangString("components.new-phone.components.crypto.crypto.5cbf561ac43d0acefaac83c692f5189c")} // 🈶 "Statistics"
               </div>
-              <div className="np-crypto-stats-label">{LangString("components.new-phone.components.crypto.crypto.76cf54c307ada58d8fabed1bbddac37c")}</div>
+              <div className="np-crypto-stats-label">{LangString("components.new-phone.components.crypto.crypto.76cf54c307ada58d8fabed1bbddac37c")}</div> // 🈶 "Today they withdrew"
               <div className="np-crypto-withdrawn-balance">
                 <svg
                   width="26"
@@ -213,10 +213,10 @@ export class Crypto extends Component<
               </div>
               <div className="np-crypto-transaction-desc">
                 <div className="np-crypto-transaction-name">
-                  {LangString("components.new-phone.components.crypto.crypto.746fb621b80372604a6cc2e57513c016")}
+                  {LangString("components.new-phone.components.crypto.crypto.746fb621b80372604a6cc2e57513c016")} // 🈶 "Exchange and sale"
                 </div>
                 <div className="np-crypto-transaction-label">
-                  {LangString("components.new-phone.components.crypto.crypto.affdc21d425ce747d9674f5a9dbfd907")}
+                  {LangString("components.new-phone.components.crypto.crypto.affdc21d425ce747d9674f5a9dbfd907")} // 🈶 "Withdrawals and purchases of cryptocurrencies"
                 </div>
               </div>
               <svg

@@ -10,7 +10,7 @@ class Sort {
         if (!player.user) return;
 
         if (player.user.sanitationSquad)
-            return player.notify(player.user.LangString("sort.04fede3c58946a47e19f03b6ab804020"), "error");
+            return player.notify(player.user.LangString("sort.04fede3c58946a47e19f03b6ab804020"), "error"); // 🈶 "You are already working, you must leave the session first"
         player.user.setGui(null);
         player.user.setJobDress(player.user.male ? DRESS_CONFIG_MALE_SORT : DRESS_CONFIG_FEMALE_SORT);
 
@@ -38,7 +38,7 @@ class Sort {
             time: system.timestamp
         }
 
-        player.user.addMoney(50, true, player.user.LangString("sort.35e4d5317977f61e065b325e7253feee"));
+        player.user.addMoney(50, true, player.user.LangString("sort.35e4d5317977f61e065b325e7253feee")); // 🈶 "I make money sorting trash"
 
         this.addInteraction(player);
     }

@@ -16,9 +16,9 @@ const Collection = (props: {firmIds: number[], hide: () => void}) => {
 
         <img src={svg["arrows"]} className="monopoly-dropCard__arrows" alt=""/>
 
-        <div className="monopoly-dropCard__title">{LangString("components.Monopoly.components.Collection.Collection.a05cff8892b7b4c32a84041690ffc4e3")}</div>
-        <div className="monopoly-dropCard__text">{LangString("components.Monopoly.components.Collection.Collection.d1ff4929f8a868ed02b7646b826e34fd")}</div>
-        <div className="monopoly-dropCard__bonus">{LangString("components.Monopoly.components.Collection.Collection.5a43264f9cd2085f4770d4843d069816")}</div>
+        <div className="monopoly-dropCard__title">{LangString("components.Monopoly.components.Collection.Collection.a05cff8892b7b4c32a84041690ffc4e3")}</div> // 🈶 "You collected the street!"
+        <div className="monopoly-dropCard__text">{LangString("components.Monopoly.components.Collection.Collection.d1ff4929f8a868ed02b7646b826e34fd")}</div> // 🈶 "Now the tax on brands has doubled"
+        <div className="monopoly-dropCard__bonus">{LangString("components.Monopoly.components.Collection.Collection.5a43264f9cd2085f4770d4843d069816")}</div> // 🈶 "X2"
 
        <div className="monopoly-dropCard-list">
 
@@ -40,7 +40,7 @@ const Collection = (props: {firmIds: number[], hide: () => void}) => {
        </div>
 
         <div className="monopoly-dropCard__description">
-            {LangString("components.Monopoly.components.Collection.Collection.e2b1288e3cd0f4f370da7cf9c71c09e0")} <br/>{LangString("components.Monopoly.components.Collection.Collection.30a9eeb17c9983936a9c9378ca4b5f0a")}
+            {LangString("components.Monopoly.components.Collection.Collection.e2b1288e3cd0f4f370da7cf9c71c09e0")} <br/>{LangString("components.Monopoly.components.Collection.Collection.30a9eeb17c9983936a9c9378ca4b5f0a")} // 🈶 "Click anywhere,"
         </div>
 
     </div>

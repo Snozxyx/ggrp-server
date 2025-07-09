@@ -43,9 +43,9 @@ export class DestinationComponent extends Component<
               strokeLinejoin="round"
             />
           </svg>
-          {LangString("components.new-phone.components.gps-page.components.destination-component.destination-component.006ab79d865986e5ece38e9542a03a01")}
+          {LangString("components.new-phone.components.gps-page.components.destination-component.destination-component.006ab79d865986e5ece38e9542a03a01")} // 🈶 "Back"
         </button>
-        <div className="np-gps-page-title">{LangString("components.new-phone.components.gps-page.components.destination-component.destination-component.57a35e87ec801e407f5dfa9688aa9847")}</div>
+        <div className="np-gps-page-title">{LangString("components.new-phone.components.gps-page.components.destination-component.destination-component.57a35e87ec801e407f5dfa9688aa9847")}</div> // 🈶 "Destination"
         <div className="np-gps-destination-point-wrap">
           <div className="np-gps-point-icon">
             {this.props.getIcon(this.props.point.category)}
@@ -53,7 +53,7 @@ export class DestinationComponent extends Component<
           <div className="np-gps-point-info">
             <div className="np-gps-point-name">{this.props.point.name}</div>
             <div className="np-gps-point-distance">
-              {LangString("components.new-phone.components.gps-page.components.destination-component.destination-component.d9beab1d38d3ca6510ba1b4fe04bbd4a")} {this.props.point.distance}m
+              {LangString("components.new-phone.components.gps-page.components.destination-component.destination-component.d9beab1d38d3ca6510ba1b4fe04bbd4a")} {this.props.point.distance}m // 🈶 "Distance:"
             </div>
           </div>
         </div>
@@ -69,7 +69,7 @@ export class DestinationComponent extends Component<
         <button className="np-gps-page-btn blue" onClick={() => {
             this.props.onPageChange(GPSPages.DESTINATION_IS_SET)
             CustomEvent.triggerServer("phone:setGps", this.props.point.id)
-        }}>{LangString("components.new-phone.components.gps-page.components.destination-component.destination-component.5ec4462c163fec7c75acbc197aaf4957")}</button>
+        }}>{LangString("components.new-phone.components.gps-page.components.destination-component.destination-component.5ec4462c163fec7c75acbc197aaf4957")}</button> // 🈶 "Let`s go!"
       </div>
     );
   }

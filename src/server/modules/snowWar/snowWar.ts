@@ -204,9 +204,9 @@ export class SnowWar {
     }
 
     private registerPlayer(player: PlayerMp): void {
-        if (this.battleStarted) return player.user.notify(player.user.LangString("snowWar.13e305b642c953d062e0ca4fd3760573"), "error");
+        if (this.battleStarted) return player.user.notify(player.user.LangString("snowWar.13e305b642c953d062e0ca4fd3760573"), "error"); // 🈶 "The battle has already begun"
         if (this.players.length >= this.maxPlayers)
-            return player.notify(player.user.LangString("snowWar.d406da29f94c0d1ccc4351f649b926da"), "error");
+            return player.notify(player.user.LangString("snowWar.d406da29f94c0d1ccc4351f649b926da"), "error"); // 🈶 "All seats are occupied"
         if (this.getPlayerSnowWarrior(player) !== null) return;
 
         this.players.push(new SnowWarrior(player));

@@ -38,7 +38,7 @@ export class RecentComponent extends Component<
       <div className="np-contacts">
         <div className="np-contacts-title-wrap">
           <div className="np-contacts-title">
-            <span>{LangString("components.new-phone.components.contacts-page.compoents.recent-component.recent-component.523b9f5e6fc3ba80d501f051247f27bb")}</span>
+            <span>{LangString("components.new-phone.components.contacts-page.compoents.recent-component.recent-component.523b9f5e6fc3ba80d501f051247f27bb")}</span> // 🈶 "Recent"
           </div>
           {/*<button className="np-btn" onClick={() => this.clearHistory()}>*/}
           {/*  Очистить*/}
@@ -49,7 +49,7 @@ export class RecentComponent extends Component<
           <ul className="np-contacts-list">
             {!this.props.history || this.props.history.length === 0 ? (
               <li className="np-contact-item bbn color-gray">
-                {LangString("components.new-phone.components.contacts-page.compoents.recent-component.recent-component.e9d0a08b314c0f9ff099733ab1ef2f93")}
+                {LangString("components.new-phone.components.contacts-page.compoents.recent-component.recent-component.e9d0a08b314c0f9ff099733ab1ef2f93")} // 🈶 "Your call log has been deleted or you have not received any calls yet"
               </li>
             ) : (
               this.props.history.map((c) => {

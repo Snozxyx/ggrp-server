@@ -25,10 +25,10 @@ const getTasksOnKey = (key: number): (keyof typeof defaultHotkeys)[] => {
     }
     return tasks;
 }
-mp.events.add("hotkeys:set", (task: keyof typeof currentHotkeys, key:number, notify = true) => {
+mp.events.add("hotkeys:set", (task: keyof typeof currentHotkeys, key:number, notify = true) => { // 🈶 "Hotkey assigned"
     currentHotkeys[task] = key;
     mp.storage.data.hotkeys[task] = key;
-    if (notify) user.notify(LangString("hotkeys.62bb21c83e511ca4f1cf0e1ec501f662"), "success")
+    if (notify) user.notify(LangString("hotkeys.62bb21c83e511ca4f1cf0e1ec501f662"), "success") // 🈶 "Hotkey assigned"
     syncHotkeys();
 })
 

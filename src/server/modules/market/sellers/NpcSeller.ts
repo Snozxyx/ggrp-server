@@ -24,6 +24,6 @@ export class NpcSeller implements ISeller {
     }
 
     public callToTent(caller: PlayerMp): void {
-        caller.notify(caller.user.LangString("NpcSeller.f04926e17c22559f3adda40124a20ffd"));
+        caller.notify(caller.user.LangString("NpcSeller.f04926e17c22559f3adda40124a20ffd")); // 🈶 "At the moment the shop owner cannot come near it"
     }
 }

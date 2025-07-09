@@ -73,7 +73,7 @@ export class BattlePass extends Component<{
             showGiftLevelBlock: false,
             coins: 0,
             discountActive: false,
-            everyDayExp: LangString("components.BattlePass.BattlePass.4496e4c3167b35bcafd796ce9ba79fa0")
+            everyDayExp: LangString("components.BattlePass.BattlePass.4496e4c3167b35bcafd796ce9ba79fa0") // 🈶 "Receive"
         }
 
         this.ev = CustomEvent.register("battlePass:setComponent", (component: component) => {
@@ -164,7 +164,7 @@ export class BattlePass extends Component<{
 
             <div className="exit" onClick={() => this.exit()}>
                 <div className="exit__icon"><img src={svg["closeIcon"]} alt="#"/></div>
-                <div className="exit__title">{LangString("components.BattlePass.BattlePass.ea619d5e63448e4e83cafac673695573")}</div>
+                <div className="exit__title">{LangString("components.BattlePass.BattlePass.ea619d5e63448e4e83cafac673695573")}</div> // 🈶 "Close"
             </div>
 
             {this.state.component === "purchase" && <Enter changeShowBlock={this.changeShowGiftBlock}

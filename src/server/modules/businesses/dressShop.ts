@@ -15,30 +15,30 @@ import {getAchievConfigBiz} from "../../../shared/achievements";
 import {canUserStartBizWar, createBizMenuBizWarItem, startBizWar} from "../bizwar";
 import {writeClientRatingLog} from "./tablet";
 
-CustomEvent.registerCef("cloth:buy", async (player, shopId: number, itemId: number, variationId: number) => {
+CustomEvent.registerCef("cloth:buy", async (player, shopId: number, itemId: number, variationId: number) => { // 🈶 "This item is no longer for sale"
     if (!player.user) return;
     const user = player.user;
     let shop = business.get(shopId);
     if (!shop) return;
     if (shop.type !== BUSINESS_TYPE.DRESS_SHOP) return;
     const conf = shop.catalog.find(q => q.item == itemId);
-    if (!conf || !conf.price) return player.notify(player.user.LangString("dressShop.a2c1a153cee24c9a1b94ad97d15e1ae4"), "error"), reloadShopData(player, shop);
+    if (!conf || !conf.price) return player.notify(player.user.LangString("dressShop.a2c1a153cee24c9a1b94ad97d15e1ae4"), "error"), reloadShopData(player, shop); // 🈶 "This item is no longer for sale"
     let dressCfg = dress.get(itemId);
-    if (!dressCfg) return player.notify(player.user.LangString("dressShop.1978a261a88df8f1e5475acad74951f6"), "error"), reloadShopData(player, shop);
-    if(!dressCfg.data[variationId]) return player.notify(player.user.LangString("dressShop.4301beeb2d569130dc85841e29b3dca3"), "error");
+    if (!dressCfg) return player.notify(player.user.LangString("dressShop.1978a261a88df8f1e5475acad74951f6"), "error"), reloadShopData(player, shop); // 🈶 "This clothing item is no longer in production"
+    if(!dressCfg.data[variationId]) return player.notify(player.user.LangString("dressShop.4301beeb2d569130dc85841e29b3dca3"), "error"); // 🈶 "The wrong variant of this clothing item was selected"
     const price = conf.count > 0 ? conf.price : businessDefaultCostItem(shop, conf.item)
     let canPay: boolean;
     if (!shop.donate) {
-        canPay = await user.tryPayment(
+        canPay = await user.tryPayment( // 🈶 "Clothing shop"
             price,
             "all",
             null, 
             user.LangString("dressShop.4c7a952318831ac6d82b75453d4852d3", shop.id, itemId, dressCfg.name),
-            user.LangString("dressShop.24c902e9d349e6aa8ec28d808f519be0")
+            user.LangString("dressShop.24c902e9d349e6aa8ec28d808f519be0") // 🈶 "Clothing shop"
         )
     }
     else canPay = user.donate_money >= price
-    if (!canPay) return player.notify(player.user.LangString("dressShop.63e4bfe2c963fee9751233b318d4458e"), "error");
+    if (!canPay) return player.notify(player.user.LangString("dressShop.63e4bfe2c963fee9751233b318d4458e"), "error"); // 🈶 "Insufficient funds to pay"
     if (conf.count > 0) {
         business.addMoney(shop, price, langStringDefault("dressShop.9b7d04ce2faeeb9b54325bb806f411ab", player.dbid, dressCfg.name), false,
             false, true, true, businessDefaultCostItem(shop, conf.item));
@@ -51,7 +51,7 @@ CustomEvent.registerCef("cloth:buy", async (player, shopId: number, itemId: numb
         //user.removeMoney(price, true, `Покупка одежды в магазине ${shop.id} одежду ${itemId} ${dressCfg.name}`);
         player.user.achiev.setAchievTickBiz(shop.type, shop.sub_type, price)
     }
-    player.notify(player.user.LangString("dressShop.365af72df406fcd2c85373f9dc6a6003"), "success");
+    player.notify(player.user.LangString("dressShop.365af72df406fcd2c85373f9dc6a6003"), "success"); // 🈶 "The clothes were successfully purchased"
     writeClientRatingLog(player, shopId, price, dressCfg.name, 1);
     user.quests.map(quest => {
         if (quest[2]) return;
@@ -114,9 +114,9 @@ export const dressMenu = (player: PlayerMp, item: BusinessEntity) => {
     if (!player.user) return;
     const user = player.user;
     const openShop = () => {
-        if (item.catalog.length == 0) return player.notify(player.user.LangString("dressShop.dde3dc4a295a8e516c1240985f619b33"), "error");
-        if(user.getJobDress) return player.notify(player.user.LangString("dressShop.b166347f2f4876c38307acb0e411833c"), "error")
-        if(!user.mp_character) return player.notify(player.user.LangString("dressShop.dbe9e03e12e22540e48e73d3dd4d562b"), "error")
+        if (item.catalog.length == 0) return player.notify(player.user.LangString("dressShop.dde3dc4a295a8e516c1240985f619b33"), "error"); // 🈶 "The shop catalog is currently empty"
+        if(user.getJobDress) return player.notify(player.user.LangString("dressShop.b166347f2f4876c38307acb0e411833c"), "error") // 🈶 "You cannot use the clothing shop while wearing a uniform."
+        if(!user.mp_character) return player.notify(player.user.LangString("dressShop.dbe9e03e12e22540e48e73d3dd4d562b"), "error") // 🈶 "You can only go to a clothing shop if you`re using a non-standard skin"
         reloadShopData(player, item)
     }
     if (!user.isAdminNow(6) && item.userId !== user.id && !needUnload(player, item) && !canUserStartBizWar(user))
@@ -141,8 +141,8 @@ export const dressMenu = (player: PlayerMp, item: BusinessEntity) => {
     m.sprite = sprite as any;
 
 
-    m.newItem({
-        name: langStringDefault("dressShop.94d53599ad97040bf82afa9aac73bafc"),
+    m.newItem({ // 🈶 "Product catalog"
+        name: langStringDefault("dressShop.94d53599ad97040bf82afa9aac73bafc"), // 🈶 "Product catalog"
         onpress: () => {
             m.close();
             openShop()
@@ -150,8 +150,8 @@ export const dressMenu = (player: PlayerMp, item: BusinessEntity) => {
     })
 
     if (needUnload(player, item)) {
-        m.newItem({
-            name: langStringDefault("dressShop.4cfd0a8fc2710ea028bc4e8d361fb0ab"),
+        m.newItem({ // 🈶 "~g~Order unload"
+            name: langStringDefault("dressShop.4cfd0a8fc2710ea028bc4e8d361fb0ab"), // 🈶 "~g~Order unload"
             onpress: () => {
                 m.close();
                 deliverSet(player)
@@ -162,16 +162,16 @@ export const dressMenu = (player: PlayerMp, item: BusinessEntity) => {
     createBizMenuBizWarItem(user, m, item);
     
     if (user.isAdminNow(6) || item.userId === user.id) {
-        m.newItem({
-            name: langStringDefault("dressShop.5b2be828c009dfb44d8b1309c384b92e"),
+        m.newItem({ // 🈶 "~b~Business Management"
+            name: langStringDefault("dressShop.5b2be828c009dfb44d8b1309c384b92e"), // 🈶 "~b~Business Management"
             onpress: () => {
                 businessCatalogMenu(player, item, () => {
                     dressMenu(player, item)
                 })
             },
         })
-        m.newItem({
-            name: langStringDefault("dressShop.643f813990a191b07e9247ba06713c75"),
+        m.newItem({ // 🈶 "~g~Product order"
+            name: langStringDefault("dressShop.643f813990a191b07e9247ba06713c75"), // 🈶 "~g~Product order"
             onpress: () => {
                 orderDeliverMenu(player, item)
             }

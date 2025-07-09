@@ -49,7 +49,7 @@ CustomEvent.registerServer("survival:init", (food: number, water: number) => {
 
 const selectIll = (heal: boolean = false): Promise<IllId> => {
     return new Promise((resolve) => {
-        const m = new MenuClass(LangString("survival.42eaa1b3741029c9c93f2eba1735c888"));
+        const m = new MenuClass(LangString("survival.42eaa1b3741029c9c93f2eba1735c888")); // 🈶 "Select the desired disease"
         m.onclose = () => {resolve(null);}
 
         m.workAnyTime = true;
@@ -70,20 +70,20 @@ const selectIll = (heal: boolean = false): Promise<IllId> => {
     })
 }
 
-colshapes.new(HEAL_MEDIC_POSITION, LangString("survival.795bf22cfaf9d450133e824072381704"), () => {
-    if(user.fraction != 16) return user.notify(LangString("survival.b1f13535a062c46e387c0ad99a8e88ef"), "error");
-    const m = new MenuClass(LangString("survival.82c7da7e1b1b8e3a3cd691d69beb302b"));
-    m.newItem({
-        name: LangString("survival.7bbd70f3b71a28ed1d83822b86ae3cc6"),
-        desc: LangString("survival.46391d3ff512d908f90114d40af3247d"),
+colshapes.new(HEAL_MEDIC_POSITION, LangString("survival.795bf22cfaf9d450133e824072381704"), () => { // 🈶 "A place to cure diseases"
+    if(user.fraction != 16) return user.notify(LangString("survival.b1f13535a062c46e387c0ad99a8e88ef"), "error"); // 🈶 "You must be a doctor to treat patients"
+    const m = new MenuClass(LangString("survival.82c7da7e1b1b8e3a3cd691d69beb302b")); // 🈶 "Addiction treatment"
+    m.newItem({ // 🈶 "Survey"
+        name: LangString("survival.7bbd70f3b71a28ed1d83822b86ae3cc6"), // 🈶 "Survey"
+        desc: LangString("survival.46391d3ff512d908f90114d40af3247d"), // 🈶 "If you select this point, you will examine the patient"
         onpress: () => {
             const target = user.getNearestPlayer();
-            if(!target) return user.notify(LangString("survival.73cdc8af130a9df0d640324e254167e4"), "error");
-            CustomEvent.callServer("illdata:data", target.remoteId).then((res: {[p: string]: number}) => {
+            if(!target) return user.notify(LangString("survival.73cdc8af130a9df0d640324e254167e4"), "error"); // 🈶 "There is no one nearby"
+            CustomEvent.callServer("illdata:data", target.remoteId).then((res: {[p: string]: number}) => { // 🈶 "Information"
                 if(!res) return;
                 // const val = res[ill];
                 // user.notify(`Текущее состояние болезни: ${val.toFixed(0)}% / ${data.max}%. Критическое значение: ${data.critical}%`, 'error');
-                const s = new MenuClass(LangString("survival.8b4f3534b213a3bdc98f9577e7e5ea28"));
+                const s = new MenuClass(LangString("survival.8b4f3534b213a3bdc98f9577e7e5ea28")); // 🈶 "Information"
 
                 for(let q in res){
                     const data = getIllConfig(q as IllId);
@@ -115,18 +115,18 @@ colshapes.new(HEAL_MEDIC_POSITION, LangString("survival.795bf22cfaf9d450133e8240
 })
 
 
-HEAL_ZONE_POS.map(item => {
-    colshapes.new(item, `${langStringDefault("interaction.8233af0e55dacdab5aa6cdf4d1e9ec65")} $${system.numberFormat(QUICK_HEAL_COST.AUTO)}`, async () => {
-        if (healTimer <= 0) return user.notify(LangString("survival.b7f6e9768c95c7310cb90768c53b9bac"), "error");
+HEAL_ZONE_POS.map(item => { // 🈶 "Discharge from the hospital"
+    colshapes.new(item, `${langStringDefault("interaction.8233af0e55dacdab5aa6cdf4d1e9ec65")} $${system.numberFormat(QUICK_HEAL_COST.AUTO)}`, async () => { // 🈶 "Discharge from the hospital"
+        if (healTimer <= 0) return user.notify(LangString("survival.b7f6e9768c95c7310cb90768c53b9bac"), "error"); // 🈶 "You don`t need an explanation"
         const sum = (await user.haveActiveLicense("med")) ? QUICK_HEAL_COST.AUTO_LICENSE : QUICK_HEAL_COST.AUTO;
-        DialogAccept(LangString("survival.18caa6eda471e787593ea5dab4d12c9c", system.numberFormat(sum)), "big").then(status => {
+        DialogAccept(LangString("survival.18caa6eda471e787593ea5dab4d12c9c", system.numberFormat(sum)), "big").then(status => { // 🈶 "You don`t need an explanation"
             if(!status) return;
-            if (healTimer <= 0) return user.notify(LangString("survival.ce705c88413e08f6cb25721468aa254a"), "error");
-            if (user.money < sum) return user.notify(LangString("survival.69ac8ecb0b3a7ba69ac1d3e583079a92"), "error");
-            CustomEvent.callServer("heal:payauto").then(q => {
+            if (healTimer <= 0) return user.notify(LangString("survival.ce705c88413e08f6cb25721468aa254a"), "error"); // 🈶 "You don`t need an explanation"
+            if (user.money < sum) return user.notify(LangString("survival.69ac8ecb0b3a7ba69ac1d3e583079a92"), "error"); // 🈶 "You don`t have enough money to pay"
+            CustomEvent.callServer("heal:payauto").then(q => { // 🈶 "You have been discharged"
                 if(!q) return;
                 setHealTimer(0);
-                user.notify(LangString("survival.52b42f8be87052caa0934d19c2411df5"), "success");
+                user.notify(LangString("survival.52b42f8be87052caa0934d19c2411df5"), "success"); // 🈶 "You have been discharged"
             })
         })
     }, {
@@ -161,8 +161,8 @@ const startTimer = 120;
 CustomEvent.registerServer("hospital:healTimer", () => {
     return healTimer
 })
-CustomEvent.registerServer("hospital:clearHealTimer", () => {
-    if(healTimer) user.notify(LangString("survival.0569cf494164fcb7b567622242d811a8"), "success");
+CustomEvent.registerServer("hospital:clearHealTimer", () => { // 🈶 "You have been discharged"
+    if(healTimer) user.notify(LangString("survival.0569cf494164fcb7b567622242d811a8"), "success"); // 🈶 "You have been discharged"
     setHealTimer(0);
     return true
 })
@@ -251,7 +251,7 @@ const callDeath = async (killerName?: string,  killerId?: number) => {
         if (qs !== qs2) return;
         if (!status) {
             if (hospitalTimer < 60) setDeathTimer(60);
-            dispatch.call(16, LangString("survival.1310c997b7e8d00b764c9b383b4591f9"), true, hospitalTimer);
+            dispatch.call(16, LangString("survival.1310c997b7e8d00b764c9b383b4591f9"), true, hospitalTimer); // 🈶 "Emergency resuscitation"
         } else if (hospitalTimer > 60) {
             const vipConfig = getVipConfig(player.getVariable("vip"));
             const deathTime = (vipConfig?.deathScreenTime) ? vipConfig.deathScreenTime / 1000 : 180;
@@ -268,10 +268,10 @@ const callDeath = async (killerName?: string,  killerId?: number) => {
 }
 
 export let healTimer = 0;
-CustomEvent.registerServer("heal:start", (time: number) => {
+CustomEvent.registerServer("heal:start", (time: number) => { // 🈶 "Do not leave the room during treatment, the stitches may come loose"
     healTimer = time;
     currentHealHash = system.encryptCodes(healTimer.toString(), currentHealHashCode)
-    user.notify(LangString("survival.63c4a39afd298641dbf6e641d74b868d"), "info", null, 12000);
+    user.notify(LangString("survival.63c4a39afd298641dbf6e641d74b868d"), "info", null, 12000); // 🈶 "Do not leave the room during treatment, the stitches may come loose"
 })
 
 setInterval(() => {
@@ -304,7 +304,7 @@ export const getNearestHealPoint = () => {
     })
     return posvec
 }
-let healerTimer = new TextTimerBar(LangString("survival.dc892c04ed42f8859f4af1c26df918f5"), "");
+let healerTimer = new TextTimerBar(LangString("survival.dc892c04ed42f8859f4af1c26df918f5"), ""); // 🈶 "Time until discharge"
 healerTimer.hidden = true;
 const setHealTimer = (time: number) => {
     let hack = false;
@@ -312,7 +312,7 @@ const setHealTimer = (time: number) => {
         if(currentHealHash != system.encryptCodes(healTimer.toString(), currentHealHashCode)){
             healTimer = 1000
             hack = true;
-            user.cheatDetect("memory", LangString("survival.6d19baf64d21791e92ab7e3f9bd2f02d"))
+            user.cheatDetect("memory", LangString("survival.6d19baf64d21791e92ab7e3f9bd2f02d")) // 🈶 "Replacement of the duration of hospital treatment"
             CustomEvent.triggerServer("heal:setTime", healTimer);
         }
     }
@@ -320,7 +320,7 @@ const setHealTimer = (time: number) => {
     currentHealHash = system.encryptCodes(healTimer.toString(), currentHealHashCode)
     if (healTimer == 0) {
         healerTimer.hidden = true;
-        user.notify(LangString("survival.ab3566ddf5ed56890c26d6e5df15f001"), "success");
+        user.notify(LangString("survival.ab3566ddf5ed56890c26d6e5df15f001"), "success"); // 🈶 "You have been successfully treated"
         currentHealHash = null;
         CustomEvent.triggerServer("heal:end");
         return;
@@ -347,7 +347,7 @@ const setDeathTimer = (time: number) => {
     let hack = false;
     if (hospitalTimer && currentRespawnHash){
         if (currentRespawnHash != system.encryptCodes(hospitalTimer.toString(), currentRespawnHashCode)) {
-            user.cheatDetect("memory", LangString("survival.c54c516a21a4b3fff4c80cf255ebc6ff"))
+            user.cheatDetect("memory", LangString("survival.c54c516a21a4b3fff4c80cf255ebc6ff")) // 🈶 "Replacement of the resuscitation period"
             hospitalTimer = 1000;
             hack = true
         }

@@ -43,13 +43,13 @@ const takeBoxFromPlayer = () => {
 
 let localBlip: BlipMp
 
-CustomEvent.registerServer("family:quest:setBlip", (pos) => {
+CustomEvent.registerServer("family:quest:setBlip", (pos) => { // 🈶 "Unloading family cargo"
     if(!pos || !pos.x || !pos.y || !pos.z) return;
     if(localBlip) localBlip.destroy()
 
-    localBlip = mp.blips.new(615, new mp.Vector3(pos.x, pos.y, pos.z),
+    localBlip = mp.blips.new(615, new mp.Vector3(pos.x, pos.y, pos.z), // 🈶 "Unloading family cargo"
         {
-            name: LangString("family.c594960108b4915366da463e91ba0af8"),
+            name: LangString("family.c594960108b4915366da463e91ba0af8"), // 🈶 "Unloading family cargo"
             scale: 0.9,
             color: 3,
             shortRange: false,
@@ -64,13 +64,13 @@ mp.events.add("playerLeaveVehicle", (vehicle, seat) => {
     }
 })
 
-FamilyTasksLoading.map(questSettings => {
-    questSettings.carRegisterCoords.map(coords => {
-        system.createBlipNearest(620, 29, new mp.Vector3(coords.x, coords.y, coords.z), LangString("family.c580d9012640399c1b8a7c07ee5fdae1"), 100, 0)
+FamilyTasksLoading.map(questSettings => { // 🈶 "Loading for families"
+    questSettings.carRegisterCoords.map(coords => { // 🈶 "Loading for families"
+        system.createBlipNearest(620, 29, new mp.Vector3(coords.x, coords.y, coords.z), LangString("family.c580d9012640399c1b8a7c07ee5fdae1"), 100, 0) // 🈶 "Loading for families"
     })
 
-    questSettings.loadingBlip.map(coords => {
-        system.createBlipNearest(618, 29, new mp.Vector3(coords.x, coords.y, coords.z), LangString("family.9f879abcaa7996a71915a04ef7344823"), 100, 0)
+    questSettings.loadingBlip.map(coords => { // 🈶 "Acceptance of goods for families"
+        system.createBlipNearest(618, 29, new mp.Vector3(coords.x, coords.y, coords.z), LangString("family.9f879abcaa7996a71915a04ef7344823"), 100, 0) // 🈶 "Acceptance of goods for families"
     })
 })
 /* temporary fix vehicle 

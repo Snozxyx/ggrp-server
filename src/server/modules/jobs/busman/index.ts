@@ -29,8 +29,8 @@ function CreateWorkVehicle(player: PlayerMp, type: number) {
     return vehicle;
 }
 
-CustomEvent.registerCef("busman:startWork", (player, type: number) => {
-    if (!player.user.haveActiveLicense("truck")) return player.notify(player.user.LangString("index.dc3899414f79ce29a236e6e688a67357"));
+CustomEvent.registerCef("busman:startWork", (player, type: number) => { // 🈶 "You don`t have a valid truck driver`s license"
+    if (!player.user.haveActiveLicense("truck")) return player.notify(player.user.LangString("index.dc3899414f79ce29a236e6e688a67357")); // 🈶 "You don`t have a valid truck driver`s license"
 
     player.user.setJobDress(player.user.male ? DRESS_CONFIG_MALE : DRESS_CONFIG_FEMALE);
 
@@ -51,7 +51,7 @@ CustomEvent.registerClient("busman:addEXP", (player) => {
     player.user.addJobExp("busman");
 });
 
-CustomEvent.registerClient("busman:salary", (player, index) => {
+CustomEvent.registerClient("busman:salary", (player, index) => { // 🈶 "Earned for stopping at the bus stop"
 
     if (coolDown.get(player.user.id) && coolDown.get(player.user.id) >= system.timestamp) return;
     coolDown.set(player.user.id, system.timestamp + 12);
@@ -70,7 +70,7 @@ CustomEvent.registerClient("busman:salary", (player, index) => {
         amount = 500
     }
 
-    player.user.addMoney(amount, false, player.user.LangString("index.be18815a7470428e1e97bcd941fefea6"));
+    player.user.addMoney(amount, false, player.user.LangString("index.be18815a7470428e1e97bcd941fefea6")); // 🈶 "Earned for stopping at the bus stop"
     mp.events.call(JOB_TASK_MANAGER_EVENT, player, "bus");
 });
 
@@ -80,7 +80,7 @@ mp.events.add("playerQuit", (player) => {
     veh.destroy();
 })
 
-mp.events.add("vehicleDeath", (vehicle) => {
+mp.events.add("vehicleDeath", (vehicle) => { // 🈶 "Your transport has been destroyed - the working day is over!"
     const id = vehicle.getVariable("busman");
     if (!id) return;
     let player = User.get(id);
@@ -89,7 +89,7 @@ mp.events.add("vehicleDeath", (vehicle) => {
     if (!player) return;
     player.user.setJobDress(null);
     CustomEvent.triggerClient(player, "busman:finishWork");
-    player.notify(player.user.LangString("index.6ee5367ba2cc1f24724b503368cc9edb"));
+    player.notify(player.user.LangString("index.6ee5367ba2cc1f24724b503368cc9edb")); // 🈶 "Your transport has been destroyed - the working day is over!"
 })
 
 

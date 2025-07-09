@@ -160,13 +160,13 @@ export class ClipsGame extends Component<{
             <div className="provoda_browser" style={ {userSelect:"none", background: "radial-gradient(50% 50% at 50% 50%, rgba(48, 71, 31, 0.64) 0%, rgba(35, 25, 17, 0.94) 100%)"}}>
                 <div className="provoda_info">
                     <div>
-                        <h1>{LangString("components.MiniGame.Clips.index.5a95877fe4c915dc7fa8b890d8b9d831")}</h1>
-                        <h2>{LangString("components.MiniGame.Clips.index.eddfff6517760b49eccb9bdca80a043a")}</h2>
-                        <h3>{LangString("components.MiniGame.Clips.index.065634e97dcc81d994470ba9f9f49c1e")}  {this.props.type === 1 ? "" : LangString("components.MiniGame.Clips.index.0a3689f37567dcb9b24dc367f7ca9d1c")} {LangString("components.MiniGame.Clips.index.1c93a8abf307083e5d68d7820d7ee261")}</h3>
+                        <h1>{LangString("components.MiniGame.Clips.index.5a95877fe4c915dc7fa8b890d8b9d831")}</h1> // 🈶 "Trim"
+                        <h2>{LangString("components.MiniGame.Clips.index.eddfff6517760b49eccb9bdca80a043a")}</h2> // 🈶 "Leaves"
+                        <h3>{LangString("components.MiniGame.Clips.index.065634e97dcc81d994470ba9f9f49c1e")}  {this.props.type === 1 ? "" : LangString("components.MiniGame.Clips.index.0a3689f37567dcb9b24dc367f7ca9d1c")} {LangString("components.MiniGame.Clips.index.1c93a8abf307083e5d68d7820d7ee261")}</h3> // 🈶 "You need to trim the following"
                     </div>
                     <div className="provoda_bottom">
                         <img src={Mouse}/>
-                        <h4>{LangString("components.MiniGame.Clips.index.6ff379f18b59ab03a6887efa42c5a213")}</h4>
+                        <h4>{LangString("components.MiniGame.Clips.index.6ff379f18b59ab03a6887efa42c5a213")}</h4> // 🈶 "Press to cut"
                     </div>
                 </div>
                 <div style={{zIndex:( this.state.clips.filter( (data)=>data.attached === true).length >= this.state.clips.length ? 99999 : -1), display:"flex", position: "absolute", justifyContent:"center", width:"20vh", height:"20vh"}}>

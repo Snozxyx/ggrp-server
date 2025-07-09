@@ -432,7 +432,7 @@ export class SpinnerPage extends Component<
           </div>
         </div>
         <div id="spinner-container" className="spinner-wrapper">
-          <div className="spinner-page-title">{this.props.type} {LangString("components.UserMenu.components.rulette.spinner.spinner.61e7edd933a574e5eabe8f87914a65af")}</div>
+          <div className="spinner-page-title">{this.props.type} {LangString("components.UserMenu.components.rulette.spinner.spinner.61e7edd933a574e5eabe8f87914a65af")}</div> // 🈶 "Roulette"
           <img className="spinner-bg" src={png["roulette-top-bg"]} alt="" />
 
           <div
@@ -478,7 +478,7 @@ export class SpinnerPage extends Component<
                 })}
               </div>
               <button className="spinn" onClick={this.requestSpin}>
-                {LangString("components.UserMenu.components.rulette.spinner.spinner.90328478299221a34898d024ed56aaa8")}
+                {LangString("components.UserMenu.components.rulette.spinner.spinner.90328478299221a34898d024ed56aaa8")} // 🈶 "Spins for"
                 <svg
                   width="18"
                   height="18"
@@ -512,13 +512,13 @@ export class SpinnerPage extends Component<
                 <div className="checkbox">
                   <img src={png["checkmark"]} alt="" />
                 </div>
-                {LangString("components.UserMenu.components.rulette.spinner.spinner.dc8115eb0e7b1d5b675b3116d10c0583")} <br /> <small>{LangString("components.UserMenu.components.rulette.spinner.spinner.1f99f329a0bac2345c18ec4052d5a675")}</small>
+                {LangString("components.UserMenu.components.rulette.spinner.spinner.dc8115eb0e7b1d5b675b3116d10c0583")} <br /> <small>{LangString("components.UserMenu.components.rulette.spinner.spinner.1f99f329a0bac2345c18ec4052d5a675")}</small> // 🈶 "Quick opening"
               </label>
             </div>
           </div>
         </div>
         <div className="dr-items-wrap">
-          <div className="dr-roulette-items-title">{LangString("components.UserMenu.components.rulette.spinner.spinner.9692aa5a9cf51792aec9ddf0ab0c9a8b")}</div>
+          <div className="dr-roulette-items-title">{LangString("components.UserMenu.components.rulette.spinner.spinner.9692aa5a9cf51792aec9ddf0ab0c9a8b")}</div> // 🈶 "Roulette contents"
           <div className="dr-roulette-items">
             {this.state.itemList
               .sort((a, b) => {

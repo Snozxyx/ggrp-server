@@ -23,7 +23,7 @@ export class Hud extends Component<{}, {
         this.state = {
             stage: 2,
             show: false,
-            activity: LangString("components.Farm.components.Hud.Hud.d746bfc93a411b6c992557d035d96177")
+            activity: LangString("components.Farm.components.Hud.Hud.d746bfc93a411b6c992557d035d96177") // 🈶 "Greenhouse"
         }
         
         this._ev = CustomEvent.register("farmHud:show", (activity: ActivityType, stage: FieldStage) => {

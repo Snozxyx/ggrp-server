@@ -26,7 +26,7 @@ class DestroyPortalZombiesQuestStep extends QuestStep implements IQuestSavable {
 
     get hudDto(): QuestStepDto {
         return {
-            name: langStringDefault("destroyZombiesQuestStep.efa0abaf79bfa4a878f38107c69e0259"),
+            name: langStringDefault("destroyZombiesQuestStep.efa0abaf79bfa4a878f38107c69e0259"), // 🈶 "Exterminate all zombies"
             completed: this.isComplete,
             countGoal: this._zombiesGoal,
             count: this._zombiesKilled

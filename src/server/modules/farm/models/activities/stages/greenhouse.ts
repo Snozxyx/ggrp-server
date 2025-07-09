@@ -22,7 +22,7 @@ export class Landing implements IGreenhouseStage {
 
     private async suggestSelectSupply(player: PlayerMp): Promise<ItemEntity> {
         return new Promise(async (resolve, reject) => {
-            const m = menu.new(player, "", player.user.LangString("greenhouse.1269859f71620edf5107574105c7a81e"));
+            const m = menu.new(player, "", player.user.LangString("greenhouse.1269859f71620edf5107574105c7a81e")); // 🈶 "Select seeds for sowing"
             m.sprite = "farm"
             m.onclose = () => {
                 resolve(null)

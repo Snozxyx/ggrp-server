@@ -106,13 +106,13 @@ export class Storage extends Component<{
                 </div>
                 <div className="storage-menu__button" onClick={() => this.transfer()}>
                     <img src={svg["arrow"]} alt=""/>
-                    {LangString("components.BattlePass.Pages.Storage.Storage.2fbb345f1ae4b1456f5083946f5bf80d")} {this.store.toStorage ? LangString("components.BattlePass.Pages.Storage.Storage.14adb01a0acaa4365076a9225bc8fdff") : LangString("components.BattlePass.Pages.Storage.Storage.0b33fe83d24fba60b3080e5ef6b63eea")}
+                    {LangString("components.BattlePass.Pages.Storage.Storage.2fbb345f1ae4b1456f5083946f5bf80d")} {this.store.toStorage ? LangString("components.BattlePass.Pages.Storage.Storage.14adb01a0acaa4365076a9225bc8fdff") : LangString("components.BattlePass.Pages.Storage.Storage.0b33fe83d24fba60b3080e5ef6b63eea")} // 🈶 "Store It In"
                 </div>
             </div>
 
             <div className="storage-block">
                 <div className="storage-block__title">
-                    {LangString("components.BattlePass.Pages.Storage.Storage.9c2e78b0b774eb512fe939cd45b23d1d")}
+                    {LangString("components.BattlePass.Pages.Storage.Storage.9c2e78b0b774eb512fe939cd45b23d1d")} // 🈶 "Inventory"
                 </div>
                 <div className="storage-block-list">
                     {this.store.inventory.map((el, key) => {
@@ -128,7 +128,7 @@ export class Storage extends Component<{
 
             <div className="storage-block">
                 <div className="storage-block__title">
-                    {LangString("components.BattlePass.Pages.Storage.Storage.075746ae174b33add1b7b6dcba0fcd08")}
+                    {LangString("components.BattlePass.Pages.Storage.Storage.075746ae174b33add1b7b6dcba0fcd08")} // 🈶 "Repository"
                 </div>
                 <div className="storage-block-list">
                     {this.store.storage.map((el, key) => {

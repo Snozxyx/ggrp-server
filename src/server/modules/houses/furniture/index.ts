@@ -20,7 +20,7 @@ class Furniture {
     private placementHandler = (player: PlayerMp, id: number, toggle: boolean) => {
         if (!player.user || toggle === undefined || !player.user.houseEntity) return;
         if (!this.isInteriorForFurniture(player.user.houseEntity.interrior))
-            return player.notify(player.user.LangString("index.a9834ed93c38e83aa733c856c453abc5"));
+            return player.notify(player.user.LangString("index.a9834ed93c38e83aa733c856c453abc5")); // 🈶 "Your interior does not support furniture"
 
         const house = player.user.houseEntity,
             item = house.furnitureData.find(el => el.id === id);
@@ -39,17 +39,17 @@ class Furniture {
         if (!player.user) return;
 
         if (!player.user.houseEntity)
-            return player.notify(player.user.LangString("index.e11356cbb2db74bf63f28aaa2acf5164"), "error");
+            return player.notify(player.user.LangString("index.e11356cbb2db74bf63f28aaa2acf5164"), "error"); // 🈶 "You don`t have a home"
 
         if (!this.isInteriorForFurniture(player.user.houseEntity.interrior))
-            return player.notify(player.user.LangString("index.12df6ba974791aa511a074ddc984f99f"), "error");
+            return player.notify(player.user.LangString("index.12df6ba974791aa511a074ddc984f99f"), "error"); // 🈶 "The interior of your home does not support furniture"
 
         const cfg = furnitureList.find(el => cfgId === el.id);
 
         if (!cfg) return;
 
         if (player.user.money < cfg.cost)
-            return player.notify(player.user.LangString("index.37a3dbfb32d550068a2dec8e9a53bb17"), "error");
+            return player.notify(player.user.LangString("index.37a3dbfb32d550068a2dec8e9a53bb17"), "error"); // 🈶 "You don`t have enough money"
 
         player.user.removeMoney(cfg.cost, false, player.user.LangString("index.cd14a301e19e249a9a8bf675ae558734", cfgId));
 
@@ -68,7 +68,7 @@ class Furniture {
 
         house.furnitureData = furnitureData;
 
-        player.user.log(langStringDefault("index.419f290c549b14c711a5349c5cdbb28a"), langStringDefault("index.4bf18058349a8eebd31dbf0d128a6968", cfg.id, cfg.cost));
+        player.user.log(langStringDefault("index.419f290c549b14c711a5349c5cdbb28a"), langStringDefault("index.4bf18058349a8eebd31dbf0d128a6968", cfg.id, cfg.cost)); // 🈶 "houses"
         player.notify(player.user.LangString("index.b4f0d45d0229a9e6b59d557f9a042c89", cfg.name), "success");
     }
 
@@ -83,7 +83,7 @@ class Furniture {
         if (!item) return;
 
         if (item.pos)
-            return player.notify(player.user.LangString("index.168c129a49244bf844fe4065b0aead35"));
+            return player.notify(player.user.LangString("index.168c129a49244bf844fe4065b0aead35")); // 🈶 "We must first clear the furniture out of the way"
 
         const cfgId = item.cfgId,
             index = furniture.indexOf(item);

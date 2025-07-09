@@ -27,7 +27,7 @@ export class CloseButton extends Component<{
             "exit-left": !this.isRightPosition
         })} onClick={() => this.click()}>
             <div className="exit__icon"><img src={closeIcon} alt="#"/></div>
-            <div className="exit__title">{LangString("components.CloseButton.CloseButton.66924376f6860ed3747438bdf0a9ffeb")}</div>
+            <div className="exit__title">{LangString("components.CloseButton.CloseButton.66924376f6860ed3747438bdf0a9ffeb")}</div> // 🈶 "Close"
         </div>
     }
 

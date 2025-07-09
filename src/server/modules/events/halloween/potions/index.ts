@@ -12,8 +12,8 @@ import {CustomEvent} from "../../../custom.event";
 
 import "./item.use.hook";
 
-KETTLES_POSITIONS.forEach((position) => {
-    new colshapeHandle(position, player => player?.user?.LangString("index.067839aa6b8a97f54bc7eb5f814ea250") ?? langStringDefault("index.067839aa6b8a97f54bc7eb5f814ea250"), openPotionsCook, {
+KETTLES_POSITIONS.forEach((position) => { // 🈶 "Potion brewing"
+    new colshapeHandle(position, player => player?.user?.LangString("index.067839aa6b8a97f54bc7eb5f814ea250") ?? langStringDefault("index.067839aa6b8a97f54bc7eb5f814ea250"), openPotionsCook, { // 🈶 "Potion brewing"
         type: -1,
         radius: 3
     })
@@ -36,7 +36,7 @@ function getPotionsDto(player: PlayerMp) {
         }));
 }
 
-CustomEvent.registerCef("halloween::potions::finish", (
+CustomEvent.registerCef("halloween::potions::finish", ( // 🈶 "You don`t have enough ingredients for the potion"
     player,
     isSuccess: boolean,
     potionType?: PotionType
@@ -47,7 +47,7 @@ CustomEvent.registerCef("halloween::potions::finish", (
         const recipe = POTIONS_RECIPES.find((recipe) => recipe.type === potionType);
 
         if (!tryRemoveIngredientsItems(player, recipe)) {
-            return player.notify(player.user.LangString("index.93a79e928a4f1394cdbccb39ac4f8aca"), "error");
+            return player.notify(player.user.LangString("index.93a79e928a4f1394cdbccb39ac4f8aca"), "error"); // 🈶 "You don`t have enough ingredients for the potion"
         }
 
         player.user.giveItem({
@@ -57,7 +57,7 @@ CustomEvent.registerCef("halloween::potions::finish", (
 
         mp.events.call(COOK_POTION_EVENT, player, potionType);
     } else {
-        player.notify(player.user.LangString("index.2aa2f7d3af8920ef2806309ae20bfb14"), "error");
+        player.notify(player.user.LangString("index.2aa2f7d3af8920ef2806309ae20bfb14"), "error"); // 🈶 "Try again!"
     }
 });
 

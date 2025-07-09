@@ -86,13 +86,13 @@ export class BabloGame extends Component<{
             <div className="provoda_browser" style={ {background: "radial-gradient(50% 50% at 50% 50%, rgba(58, 71, 31, 0.64) 0%, rgba(25, 31, 18, 0.94) 100%)"}}>
                 <div className="provoda_info">
                     <div>
-                        <h1>{LangString("components.MiniGame.Bablo.index.b37c35102b2574fac5eb7662bcb9d358")}</h1>
-                        <h2>{LangString("components.MiniGame.Bablo.index.09d2f5f219a689afa672cb583fa03c68")}</h2>
-                        <h3>{LangString("components.MiniGame.Bablo.index.dc062e597ea29f1eb4375c45cb98645b")}</h3>
+                        <h1>{LangString("components.MiniGame.Bablo.index.b37c35102b2574fac5eb7662bcb9d358")}</h1> // 🈶 "Collect the"
+                        <h2>{LangString("components.MiniGame.Bablo.index.09d2f5f219a689afa672cb583fa03c68")}</h2> // 🈶 "Money"
+                        <h3>{LangString("components.MiniGame.Bablo.index.dc062e597ea29f1eb4375c45cb98645b")}</h3> // 🈶 "You need to collect the money in the bag"
                     </div>
                     <div className="provoda_bottom">
                         <img src={Mouse}/>
-                        <h4>{LangString("components.MiniGame.Bablo.index.de714c55b33ae424d521e1d1a2aa08a7")}</h4>
+                        <h4>{LangString("components.MiniGame.Bablo.index.de714c55b33ae424d521e1d1a2aa08a7")}</h4> // 🈶 "Move the mouse to put the money in the bag."
                     </div>
                 </div>
                 <div style={{zIndex:( this.state.bablo.filter( (data)=>data.attached === true).length >= this.state.bablo.length ? 99999 : -1), display:"flex", position: "absolute", justifyContent:"center", width:"20vh", height:"20vh"}}>
@@ -100,7 +100,7 @@ export class BabloGame extends Component<{
                 </div>
                 <div className="bablo_time">
                     <h5>{time[0]}:{time[1]}</h5>
-                    <h3>{LangString("components.MiniGame.Bablo.index.9065889475ad12eb5dddb8b0361bedd9")}</h3>
+                    <h3>{LangString("components.MiniGame.Bablo.index.9065889475ad12eb5dddb8b0361bedd9")}</h3> // 🈶 "Time"
                 </div>
                 <img src={Bag} style={{zIndex:10000, position: "absolute", bottom: 0, width: "70vh"}}/>
                 <img src={Bag_full} style={{position: "absolute", bottom: 0, width: "70vh"}}/>

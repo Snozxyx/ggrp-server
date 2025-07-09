@@ -16,43 +16,43 @@ let fov: number = 70;
 export default class SplineCameraGUI {
     /** Создать нативное меню управления */ 
     public static createMenu(): void {
-        let menu = new MenuClass(LangString("splineCamera.a881cea42ea88ca67775889ccc2b032a"));
+        let menu = new MenuClass(LangString("splineCamera.a881cea42ea88ca67775889ccc2b032a")); // 🈶 "Keilwellenkammer"
         menu.exitProtect = true;
-        menu.newItem({
-            name: LangString("splineCamera.28aff9636cc68dd04b3dcdca4b74de81"),
-            desc: LangString("splineCamera.faee5d8cb223ed252772d160dee4fa66"),
+        menu.newItem({ // 🈶 "Setpoint 1"
+            name: LangString("splineCamera.28aff9636cc68dd04b3dcdca4b74de81"), // 🈶 "Setpoint 1"
+            desc: LangString("splineCamera.faee5d8cb223ed252772d160dee4fa66"), // 🈶 "The position and rotation of the figure are used"
             onpress: () => {
                 point1 = mp.players.local.position;
                 rot1 = mp.game.cam.getGameplayCamRot(0)
             }
         })
 
-        menu.newItem({
-            name: LangString("splineCamera.f186b4f47c6dd8ea95e4f0a27c42f3a7"),
-            desc: LangString("splineCamera.75750a81bd4085bfcc721387bb6c9a6e"),
+        menu.newItem({ // 🈶 "Setpoint 2"
+            name: LangString("splineCamera.f186b4f47c6dd8ea95e4f0a27c42f3a7"), // 🈶 "Setpoint 2"
+            desc: LangString("splineCamera.75750a81bd4085bfcc721387bb6c9a6e"), // 🈶 "The position and rotation of the figure are used"
             onpress: () => {
                 point2 = mp.players.local.position;
                 rot2 = mp.game.cam.getGameplayCamRot(0)
             }
         })
 
-        menu.newItem({
-            name: LangString("splineCamera.fa5f3df52c3af35ad0fa4a83c3e96317"),
-            desc: LangString("splineCamera.c9496c72a59d91565e188900b367c41d"),
+        menu.newItem({ // 🈶 "FOV"
+            name: LangString("splineCamera.fa5f3df52c3af35ad0fa4a83c3e96317"), // 🈶 "FOV"
+            desc: LangString("splineCamera.c9496c72a59d91565e188900b367c41d"), // 🈶 "Camera field of view (70 silent)"
             onpress: () => {
-                DialogInput(LangString("splineCamera.fdf7eba74b84124a32fbd09b5bb09f1a"), 0, 1000, "int").then(val => {
+                DialogInput(LangString("splineCamera.fdf7eba74b84124a32fbd09b5bb09f1a"), 0, 1000, "int").then(val => { // 🈶 "Enter field of view"
                     if (!val || isNaN(val) || val <= 0) return;
                     fov = val;
                 })
             }
         })
 
-        menu.newItem({
-            name: LangString("splineCamera.e5e5df30c2d6b89480248ac9ffe097a3"),
-            desc: LangString("splineCamera.e01cfdc4bd200c7bb6de5687367ab86c"),
+        menu.newItem({ // 🈶 "Start the flyby"
+            name: LangString("splineCamera.e5e5df30c2d6b89480248ac9ffe097a3"), // 🈶 "Start the flyby"
+            desc: LangString("splineCamera.e01cfdc4bd200c7bb6de5687367ab86c"), // 🈶 "Start a span from point 1 to point 2"
             onpress: () => {
                 MenuClass.closeMenu()
-                DialogInput(LangString("splineCamera.f651079db973e5d975ac989076bd3d8b"), 0, 1000000, "int").then(val => {
+                DialogInput(LangString("splineCamera.f651079db973e5d975ac989076bd3d8b"), 0, 1000000, "int").then(val => { // 🈶 "Enter transition time in ms"
                     if (!val || isNaN(val) || val <= 0) return;
                     drawCamera(point1, rot1, point2, rot2, fov, val)
                     hideHud(true)

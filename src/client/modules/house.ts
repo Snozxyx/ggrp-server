@@ -10,18 +10,18 @@ import {CustomEvent} from "./custom.event";
 import {system} from "./system";
 
 const player = mp.players.local
-colshapes.new(HOUSE_STOCK_POS, LangString("house.81c585e887c36cd0493134a439a972a8"), () => {
-    const m = new MenuClass(LangString("house.9675800a142b15ec08af5ec36060bbec"));
-    m.newItem({
-        name: LangString("house.f8d351656d3a3bddc537b86b61c56974"),
+colshapes.new(HOUSE_STOCK_POS, LangString("house.81c585e887c36cd0493134a439a972a8"), () => { // 🈶 "Warehouse"
+    const m = new MenuClass(LangString("house.9675800a142b15ec08af5ec36060bbec")); // 🈶 "Warehouse"
+    m.newItem({ // 🈶 "Open"
+        name: LangString("house.f8d351656d3a3bddc537b86b61c56974"), // 🈶 "Open"
         onpress: () => {
             inventory.open();
         }
     })
-    m.newItem({
-        name: LangString("house.78fe2cef9f30ca57b3aca3835a13418a"),
+    m.newItem({ // 🈶 "Records"
+        name: LangString("house.78fe2cef9f30ca57b3aca3835a13418a"), // 🈶 "Records"
         onpress: () => {
-            user.openLogs(`house_${OWNER_TYPES.STOCK_SAFE}_${player.dimension}`, LangString("house.f20a8cf20c24e80a0df79898ad9bfc5c"))
+            user.openLogs(`house_${OWNER_TYPES.STOCK_SAFE}_${player.dimension}`, LangString("house.f20a8cf20c24e80a0df79898ad9bfc5c")) // 🈶 "Warehouse"
         }
     })
     m.open()
@@ -38,50 +38,50 @@ let homeBlip: BlipMp;
 let warehouseBlip: BlipMp;
 let familyHomeBlip: BlipMp;
 
-CustomEvent.registerServer("warehouseBlip:create", (pos: { x: number, y: number, z: number }) => {
-    warehouseBlip = system.createBlip(50, 3, pos, LangString("house.17f08e277789f7179064b996cfa5e1e5"), 0);
+CustomEvent.registerServer("warehouseBlip:create", (pos: { x: number, y: number, z: number }) => { // 🈶 "Your warehouse"
+    warehouseBlip = system.createBlip(50, 3, pos, LangString("house.17f08e277789f7179064b996cfa5e1e5"), 0); // 🈶 "Your warehouse"
 })
 CustomEvent.registerServer("warehouseBlip:destroy", () => {
     if (warehouseBlip)
         warehouseBlip.destroy()
 })
-CustomEvent.registerServer("house:homeBlip:create", (positionData) => {
+CustomEvent.registerServer("house:homeBlip:create", (positionData) => { // 🈶 "Your home"
     const pos = JSON.parse(positionData);
-    homeBlip = system.createBlip(40, 3, pos, LangString("house.a279cfbca218a1facb026155a43a955d"), 0);
+    homeBlip = system.createBlip(40, 3, pos, LangString("house.a279cfbca218a1facb026155a43a955d"), 0); // 🈶 "Your home"
 })
 CustomEvent.registerServer("house:homeBlip:delete", () => {
     if (homeBlip) 
         homeBlip.destroy()
 })
 
-CustomEvent.registerServer("familyHome:createBlip", (positionData) => {
+CustomEvent.registerServer("familyHome:createBlip", (positionData) => { // 🈶 "Family home"
     const pos = JSON.parse(positionData);
-    familyHomeBlip = system.createBlip(40, 3, pos, LangString("house.9b2ce8de098e06f3b844b8beea581de9"), 0);
+    familyHomeBlip = system.createBlip(40, 3, pos, LangString("house.9b2ce8de098e06f3b844b8beea581de9"), 0); // 🈶 "Family home"
 })
 CustomEvent.registerServer("familyHome:deleteBlip", (positionData) => {
     if (familyHomeBlip)
         familyHomeBlip.destroy()
 })
 
-interriors.map((item, index) => {
+interriors.map((item, index) => { // 🈶 "Repository"
     if (item.type === "house") {
         if (item.stock) {
             // mp.markers.new(1, new mp.Vector3(item.stock.x, item.stock.y, item.stock.z), 1, {
             //     color: [100, 203, 63, 100],
             //     dimension: -1,
             // })
-            colshapes.new(new mp.Vector3(item.stock.x, item.stock.y, item.stock.z), LangString("house.fe5ca486e3b388cb6c6f06ef0d97add0"), () => {
-                const m = new MenuClass(LangString("house.38fcb705a5e74883f1987b8d7bd44eb0"));
-                m.newItem({
-                    name: LangString("house.c5bf32bd6722bf52dcca1f2c93fe512c"),
+            colshapes.new(new mp.Vector3(item.stock.x, item.stock.y, item.stock.z), LangString("house.fe5ca486e3b388cb6c6f06ef0d97add0"), () => { // 🈶 "Repository"
+                const m = new MenuClass(LangString("house.38fcb705a5e74883f1987b8d7bd44eb0")); // 🈶 "Repository"
+                m.newItem({ // 🈶 "Reveal"
+                    name: LangString("house.c5bf32bd6722bf52dcca1f2c93fe512c"), // 🈶 "Reveal"
                     onpress: () => {
                         inventory.open();
                     }
                 })
-                m.newItem({
-                    name: LangString("house.751746ccf4d2396fd71129826659ecc0"),
+                m.newItem({ // 🈶 "Records"
+                    name: LangString("house.751746ccf4d2396fd71129826659ecc0"), // 🈶 "Records"
                     onpress: () => {
-                        user.openLogs(`house_${OWNER_TYPES.HOUSE}_${player.dimension}`, LangString("house.2c340231e272424ac5f4e27ba7f97dc7"))
+                        user.openLogs(`house_${OWNER_TYPES.HOUSE}_${player.dimension}`, LangString("house.2c340231e272424ac5f4e27ba7f97dc7")) // 🈶 "Repository"
                     }
                 })
                 m.open()

@@ -48,11 +48,11 @@ const handle = (player: PlayerMp) => {
     if (!user) return;
     const vehicle = player.vehicle;
     if (vehicle) {
-        if (blockReward.has(user.id)) return player.notifyWithPicture(player.user.LangString("vehicle.grab.blockreward.title"), "Lamar", player.user.LangString("vehicle.grab.blockreward.reason"), "DIA_LAMAR");
+        if (blockReward.has(user.id)) return player.notifyWithPicture(player.user.LangString("vehicle.grab.blockreward.title"), "Lamar", player.user.LangString("vehicle.grab.blockreward.reason"), "DIA_LAMAR"); // 🈶 "Vehicle transfer"
         const model = vehicle.modelname;
-        if (!user.isDriver) return player.notifyWithPicture(player.user.LangString("vehicle.grab.blockreward.title"), "Lamar", player.user.LangString("vehicle.grab.driver"), "DIA_LAMAR");
+        if (!user.isDriver) return player.notifyWithPicture(player.user.LangString("vehicle.grab.blockreward.title"), "Lamar", player.user.LangString("vehicle.grab.driver"), "DIA_LAMAR"); // 🈶 "Vehicle transfer"
         if (!vehicle.npc || !activeCars.find(q => q.model === model && q.number === vehicle.numberPlate)) {
-            return player.notifyWithPicture(player.user.LangString("vehicle.grab.blockreward.title"), "Lamar", system.randomArrayElement(npcGrabCarSetting.incorrectCarText), "DIA_LAMAR");
+            return player.notifyWithPicture(player.user.LangString("vehicle.grab.blockreward.title"), "Lamar", system.randomArrayElement(npcGrabCarSetting.incorrectCarText), "DIA_LAMAR"); // 🈶 "Vehicle transfer"
         }
         system.debug.debug("Der TC für Lamar wurde eingereicht", model, vehicle.numberPlate)
         Vehicle.destroy(vehicle);
@@ -73,7 +73,7 @@ const handle = (player: PlayerMp) => {
                 if (safe) safe.money = safe.money + Math.floor(sum * 0.2);
             }
             user.addMoney(sum, false, player.user.LangString("vehicle.grab.add", model));
-            player.notifyWithPicture(player.user.LangString("vehicle.grab.blockreward.title"), "Lamar", player.user.LangString("vehicle.grab.sumnot", sum)
+            player.notifyWithPicture(player.user.LangString("vehicle.grab.blockreward.title"), "Lamar", player.user.LangString("vehicle.grab.sumnot", sum) // 🈶 "Vehicle transfer"
             , "DIA_LAMAR");
         }
         player.user.achiev.achievTickByType("vehJackLamar")
@@ -85,7 +85,7 @@ const handle = (player: PlayerMp) => {
         }, VEHICLE_GRAB_COOLDOWN_MINUTES * 60000);
         return;
     }
-    if (activeCars.length === 0) return player.notifyWithPicture(player.user.LangString("vehicle.grab.blockreward.title"), "Lamar", player.user.LangString("vehicle.grab.notactivecars"), "DIA_LAMAR");
+    if (activeCars.length === 0) return player.notifyWithPicture(player.user.LangString("vehicle.grab.blockreward.title"), "Lamar", player.user.LangString("vehicle.grab.notactivecars"), "DIA_LAMAR"); // 🈶 "Vehicle transfer"
     let canWork = false;
     user.quests.map(quest => {
         if (quest[2]) return;
@@ -98,23 +98,23 @@ const handle = (player: PlayerMp) => {
     if (!canWork) canWork = player.user.fractionData.gang
     
     if (canWork) {
-        const m = menu.new(player, "Lamar", player.user.LangString("vehicle.grab.menu.subtitle"));
-        m.newItem({
-            name: player.user.LangString("vehicle.grab.menu.1"),
-            desc: player.user.LangString("vehicle.grab.menu.1.desc")
+        const m = menu.new(player, "Lamar", player.user.LangString("vehicle.grab.menu.subtitle")); // 🈶 "List of ordered vehicles"
+        m.newItem({ // 🈶 "How to steal a vehicle"
+            name: player.user.LangString("vehicle.grab.menu.1"), // 🈶 "How to steal a vehicle"
+            desc: player.user.LangString("vehicle.grab.menu.1.desc") // 🈶 "Open the interaction menu next to the desired car and select the [Open doors] option at the top. You need a lock pick"
         })
-        activeCars.map((item, itemid) => {
+        activeCars.map((item, itemid) => { // 🈶 "According to my information, this TC is now on its way to me."
             if (!mp.vehicles.exists(item.veh) || item.veh.deleted) return activeCars.splice(itemid, 1);
             if(item.veh.usedAfterRespawn) return;
             const cfg = getVehicleConfig(item.model)
             const name = cfg ? cfg.name : item.model;
 
-            m.newItem({
+            m.newItem({ // 🈶 "According to my information, this TC is now on its way to me."
                 name,
-                desc: `${item.veh && item.veh.usedAfterRespawn ? player.user.LangString("vehicle.grab.menu.usedReason") : ""}`,
+                desc: `${item.veh && item.veh.usedAfterRespawn ? player.user.LangString("vehicle.grab.menu.usedReason") : ""}`, // 🈶 "According to my information, this TC is now on its way to me."
                 more: `$${system.numberFormat(getModelCost(item.model))}`,
                 onpress: () => {
-                    player.notifyWithPicture(player.user.LangString("vehicle.grab.blockreward.title"), "Lamar", player.user.LangString("vehicle.grab.menu.notify", name, item.number)
+                    player.notifyWithPicture(player.user.LangString("vehicle.grab.blockreward.title"), "Lamar", player.user.LangString("vehicle.grab.menu.notify", name, item.number) // 🈶 "Vehicle transfer"
                     , "DIA_LAMAR");
                     player.outputChatBox(player.user.LangString("vehicle.grab.menu.chat", name, item.number)
                     )
@@ -125,7 +125,7 @@ const handle = (player: PlayerMp) => {
         })
         m.open();
     }
-    else return player.notifyWithPicture(player.user.LangString("vehicle.grab.blockreward.title"), "Lamar", player.user.LangString("vehicle.grab.menu.cantwork"), "DIA_LAMAR");
+    else return player.notifyWithPicture(player.user.LangString("vehicle.grab.blockreward.title"), "Lamar", player.user.LangString("vehicle.grab.menu.cantwork"), "DIA_LAMAR"); // 🈶 "Vehicle transfer"
 }
 
 colshapes.new(new mp.Vector3(npcGrabCarSetting.vehiclePos.x, npcGrabCarSetting.vehiclePos.y, npcGrabCarSetting.vehiclePos.z), "Lamar", player => {

@@ -13,7 +13,7 @@ export const DEATHMATH_HEADING = 236;
 /** Максимальная ставка */
 export const DEATHMATH_LIMIT_BET_MAX = 5000
 /** Название системы*/
-export const DEATHMATH_NAME = langStringDefault("gungame.bb42bff57234eec35d853b5e1f50aac6");
+export const DEATHMATH_NAME = langStringDefault("gungame.bb42bff57234eec35d853b5e1f50aac6"); // 🈶 "Matches"
 export const DEATHMATH_MAPS:{
     /** Название карты */
     name: string,
@@ -30,7 +30,7 @@ export const DEATHMATH_MAPS:{
         r?:number
     }[]
 }[] = [
-        {name: langStringDefault("gungame.ca4995f60e1f0b8c66c9cead46d7d820"), center: {x: -1120.00, y: 4922.87, z: 218.31, r:50}, spawnPoints: [
+        {name: langStringDefault("gungame.ca4995f60e1f0b8c66c9cead46d7d820"), center: {x: -1120.00, y: 4922.87, z: 218.31, r:50}, spawnPoints: [ // 🈶 "Altruist Camp"
 
         {x:-1153.24,y:4908.54,z:219.78,h:299},
         {x:-1112.37,y:4952.74,z:218.56,h:205},
@@ -56,7 +56,7 @@ export const DEATHMATH_MAPS:{
         {x:-1164.53,y:4929.66,z:223.25,h:173},
         {x:-1168.56,y:4916.73,z:222.15,h:158}]},
 
-    {name: langStringDefault("gungame.ccc60a81f801d1638557fed609d108dc"), center: {x: 2393.20, y: 3092.34, z: 48.15, r:50}, spawnPoints: [
+    {name: langStringDefault("gungame.ccc60a81f801d1638557fed609d108dc"), center: {x: 2393.20, y: 3092.34, z: 48.15, r:50}, spawnPoints: [ // 🈶 "Aircraft Graveyard"
         {x:2430.30,y:3106.33,z:48.15,h:293},
         {x:2419.74,y:3115.56,z:48.23,h:71},
         {x:2407.95,y:3136.30,z:48.17,h:95},
@@ -79,7 +79,7 @@ export const DEATHMATH_MAPS:{
         {x:2421.16,y:3040.78,z:48.15,h:54}
     ]},
 
-    {name: langStringDefault("gungame.4437e0f40cc5918171c8c0d2980cc66e"), center: {x: 76.57, y: 3691.32, z: 39.70, r:50}, spawnPoints: [
+    {name: langStringDefault("gungame.4437e0f40cc5918171c8c0d2980cc66e"), center: {x: 76.57, y: 3691.32, z: 39.70, r:50}, spawnPoints: [ // 🈶 "Bars in Sandy Shores"
         {x:59.50,y:3756.86,z:39.71,h:114},
         {x:39.82,y:3751.87,z:39.64,h:113},
         {x:27.84,y:3748.71,z:39.63,h:133},
@@ -115,7 +115,7 @@ export const DEATHMATH_MAPS:{
         
     ]},
 
-    {name: langStringDefault("gungame.5c1b99a27cc83ee335b3bdd29c8e7587"), center: {x: 288.34, y: -1601.21, z: 31.27, r:50}, spawnPoints: [
+    {name: langStringDefault("gungame.5c1b99a27cc83ee335b3bdd29c8e7587"), center: {x: 288.34, y: -1601.21, z: 31.27, r:50}, spawnPoints: [ // 🈶 "Fountain (Fast Map)"
         {x:288.34,y:-1601.21,z:31.27,h:220},
         {x:298.72,y:-1608.34,z:30.53,h:305}
         ,{x:296.91,y:-1591.15,z:30.53,h:40},
@@ -158,7 +158,7 @@ export const enum DEATHMATH_MODE {
 }
 /** Сколько регена давать при убийстве, если включено */
 export const DEATHMATH_REGEN_POINTS = 50;
-export const DEATHMATH_MODE_NAMES = [langStringDefault("gungame.f06207dc78727323ddb7fbbb3d5763f1"), "GunGame", langStringDefault("gungame.09f4603f0eb179f01b330b60bca4fe41"), "Team DM (Normal)"]
+export const DEATHMATH_MODE_NAMES = [langStringDefault("gungame.f06207dc78727323ddb7fbbb3d5763f1"), "GunGame", langStringDefault("gungame.09f4603f0eb179f01b330b60bca4fe41"), "Team DM (Normal)"] // 🈶 "DeathMatch (Regular)"
 /** Сколько игроков максимум может принять участие */
 export const DEATHMATH_MAX_PLAYERS = 20;
 /** Этот параметр отвечает за то, сколько можно указать необходимого количества убийств чтобы игра завершилась. Хост указывает этот параметр самостоятельно */
@@ -173,7 +173,7 @@ export const DEATHMATH_REWARD_2 = 10;
 //TODO Блок с командами
 
 /** Название первой команды */
-export const DEATHMATH_TEAM_1_NAME = langStringDefault("gungame.ca8672bf5a86a35f8dabe18efe63c35d");
+export const DEATHMATH_TEAM_1_NAME = langStringDefault("gungame.ca8672bf5a86a35f8dabe18efe63c35d"); // 🈶 "Red"
 /** Мужская одежда первой команды */
 export const DEATHMATH_DRESS_MALE_TEAM_1 = <[number, number, number][]>[
     [0,0,0],
@@ -247,7 +247,7 @@ export interface IGunGameLobbySettings {
 }
 
 /** Название второй команды */
-export const DEATHMATH_TEAM_2_NAME = langStringDefault("gungame.0cc2daf6a44658579021afa57079df2f");
+export const DEATHMATH_TEAM_2_NAME = langStringDefault("gungame.0cc2daf6a44658579021afa57079df2f"); // 🈶 "Blue"
 /** Женская одежда первой команды */
 export const DEATHMATH_DRESS_FEMALE_TEAM_1 = <[number, number, number][]>[
 [0,0,0],
@@ -290,24 +290,24 @@ export const DEATHMATH_GUNGAME_WEAPONS:{
     name: string,
     /** Сколько убийств нужно выполнить с него чтобы перейти к следующему оружия (ну либо победить, если это последнее оружие в списке) */
     kills: number,
-}[] = [{weapon: "weapon_machinepistol", name: langStringDefault("gungame.6805f31308a55fb74760c92ff8b94b8f"), kills:2},
-    {weapon: "weapon_combatpdw", name: langStringDefault("gungame.90d7a519125b5e22f623ff45efbcebdc"), kills:2},
-    {weapon: "weapon_smg", name: langStringDefault("gungame.8423f3fafae804ba19374d1cf8a7cc73"), kills:3},
-    {weapon: "weapon_musket", name: langStringDefault("gungame.92023d47c1ed5cc3d4d0eb3739559853"), kills:1},
-    {weapon: "weapon_dbshotgun", name: langStringDefault("gungame.916f33d69fdcc8143d90852ac072d072"), kills:1},
-    {weapon: "weapon_heavyshotgun", name: langStringDefault("gungame.c4631773de285f4cff67772a4833b75a"), kills:2},
-    {weapon: "weapon_bullpuprifle_mk2", name: langStringDefault("gungame.facfa9372668015f4bee26ed2c8e3bbf"), kills:2},
-    {weapon: "weapon_militaryrifle", name: langStringDefault("gungame.808ca4771fdd2f8ad90dc3eb1b201f60"), kills:2},
-    {weapon: "weapon_carbinerifle", name: langStringDefault("gungame.edf8b2dad9d71f44abe22c5bd3d14685"), kills:3},
-    {weapon: "weapon_assaultrifle_mk2", name: langStringDefault("gungame.6d7fdecf3ff897a628ac71d4d188b692"), kills:4},
-    {weapon: "weapon_sniperrifle", name: langStringDefault("gungame.9022a8b886f184362934f78b4ae465d8"), kills:1},
+}[] = [{weapon: "weapon_machinepistol", name: langStringDefault("gungame.6805f31308a55fb74760c92ff8b94b8f"), kills:2}, // 🈶 "Machine Pistol"
+    {weapon: "weapon_combatpdw", name: langStringDefault("gungame.90d7a519125b5e22f623ff45efbcebdc"), kills:2}, // 🈶 "Combat PDW"
+    {weapon: "weapon_smg", name: langStringDefault("gungame.8423f3fafae804ba19374d1cf8a7cc73"), kills:3}, // 🈶 "MP5K"
+    {weapon: "weapon_musket", name: langStringDefault("gungame.92023d47c1ed5cc3d4d0eb3739559853"), kills:1}, // 🈶 "Musket"
+    {weapon: "weapon_dbshotgun", name: langStringDefault("gungame.916f33d69fdcc8143d90852ac072d072"), kills:1}, // 🈶 "Double Barrel Shotgun"
+    {weapon: "weapon_heavyshotgun", name: langStringDefault("gungame.c4631773de285f4cff67772a4833b75a"), kills:2}, // 🈶 "Saiga"
+    {weapon: "weapon_bullpuprifle_mk2", name: langStringDefault("gungame.facfa9372668015f4bee26ed2c8e3bbf"), kills:2}, // 🈶 "Bullpup Rifle Mk II"
+    {weapon: "weapon_militaryrifle", name: langStringDefault("gungame.808ca4771fdd2f8ad90dc3eb1b201f60"), kills:2}, // 🈶 "Military Rifle"
+    {weapon: "weapon_carbinerifle", name: langStringDefault("gungame.edf8b2dad9d71f44abe22c5bd3d14685"), kills:3}, // 🈶 "HK-416"
+    {weapon: "weapon_assaultrifle_mk2", name: langStringDefault("gungame.6d7fdecf3ff897a628ac71d4d188b692"), kills:4}, // 🈶 "Assault Rifle Mk II"
+    {weapon: "weapon_sniperrifle", name: langStringDefault("gungame.9022a8b886f184362934f78b4ae465d8"), kills:1}, // 🈶 "Sniper Rifle"
     // {weapon: 'weapon_heavysniper_mk2', name: 'Heavy Sniper Mk II', kills:3},
-    {weapon: "weapon_mg", name: langStringDefault("gungame.e8ea49d71d2eec0b97004ade919b39f8"), kills:3},
-    {weapon: "weapon_combatmg_mk2", name: langStringDefault("gungame.abf3a04b538ae3261832d9add751d35b"), kills:4},
-    {weapon: "weapon_pistol50", name: langStringDefault("gungame.fb0aa6266df82a44ac9b1cb5849f504b"), kills:1},
+    {weapon: "weapon_mg", name: langStringDefault("gungame.e8ea49d71d2eec0b97004ade919b39f8"), kills:3}, // 🈶 "Pecheneg"
+    {weapon: "weapon_combatmg_mk2", name: langStringDefault("gungame.abf3a04b538ae3261832d9add751d35b"), kills:4}, // 🈶 "Combat MG Mk II"
+    {weapon: "weapon_pistol50", name: langStringDefault("gungame.fb0aa6266df82a44ac9b1cb5849f504b"), kills:1}, // 🈶 "Pistol .50"
     // {weapon: 'weapon_vintagepistol', name: 'Vintage Pistol', kills:2},
-    {weapon: "weapon_revolver_mk2", name: langStringDefault("gungame.ed01e4f15e10be132fef2cd2e2734842"), kills:3},
-    {weapon: "weapon_switchblade", name: langStringDefault("gungame.2be0b9a4d5fd3937d8cf56b902f14646"), kills:1}
+    {weapon: "weapon_revolver_mk2", name: langStringDefault("gungame.ed01e4f15e10be132fef2cd2e2734842"), kills:3}, // 🈶 "Revolver"
+    {weapon: "weapon_switchblade", name: langStringDefault("gungame.2be0b9a4d5fd3937d8cf56b902f14646"), kills:1} // 🈶 "Knife"
 ].filter(q => weapon_hashes.find(z => z[0].toLowerCase() === q.weapon.toLowerCase()))
 
 /** Список доступного оружия для DEATHMATH режима */
@@ -316,22 +316,22 @@ export const DEATHMATH_DM_WEAPONS:{
     weapon: string,
     /** Название оружия */
     name: string,
-}[] = [
-    {weapon: "weapon_machinepistol", name: langStringDefault("gungame.a2156e57d1f5be34783871d4350ab9fe")},
-    {weapon: "weapon_combatpdw", name: langStringDefault("gungame.b4af9cc4700c34d587c19442a413d20e")},
-    {weapon: "weapon_smg", name: langStringDefault("gungame.cdeae54f32fedef8e007727b639baf94")},
-    {weapon: "weapon_musket", name: langStringDefault("gungame.1809849f84eb5b141187e5e3db5bcfc1")},
-    {weapon: "weapon_dbshotgun", name: langStringDefault("gungame.de3c5c2d0451e8e415364facf6b0f7b6")},
-    {weapon: "weapon_heavyshotgun", name: langStringDefault("gungame.5cf3bb1299da22107ab6279ec79032e1")},
-    {weapon: "weapon_bullpuprifle_mk2", name: langStringDefault("gungame.ca14d2f800a6eb6f0517fab698c8c3bb")},
-    {weapon: "weapon_militaryrifle", name: langStringDefault("gungame.cef71f42a02b8a8a6ad20f25d2777491")},
-    {weapon: "weapon_carbinerifle", name: langStringDefault("gungame.a0cf688d4103c680ac9001ba945fb7df")},
-    {weapon: "weapon_assaultrifle_mk2", name: langStringDefault("gungame.335c44ca984e2d9c7743ec2d96615a57")},
-    {weapon: "weapon_sniperrifle", name: langStringDefault("gungame.cef952d745c1ec9b4c552a22d2417a30")},
+}[] = [ // 🈶 "Machine Pistol"
+    {weapon: "weapon_machinepistol", name: langStringDefault("gungame.a2156e57d1f5be34783871d4350ab9fe")}, // 🈶 "Machine Pistol"
+    {weapon: "weapon_combatpdw", name: langStringDefault("gungame.b4af9cc4700c34d587c19442a413d20e")}, // 🈶 "Combat PDW"
+    {weapon: "weapon_smg", name: langStringDefault("gungame.cdeae54f32fedef8e007727b639baf94")}, // 🈶 "MP5K"
+    {weapon: "weapon_musket", name: langStringDefault("gungame.1809849f84eb5b141187e5e3db5bcfc1")}, // 🈶 "Musket"
+    {weapon: "weapon_dbshotgun", name: langStringDefault("gungame.de3c5c2d0451e8e415364facf6b0f7b6")}, // 🈶 "Double Barrel Shotgun"
+    {weapon: "weapon_heavyshotgun", name: langStringDefault("gungame.5cf3bb1299da22107ab6279ec79032e1")}, // 🈶 "Saiga"
+    {weapon: "weapon_bullpuprifle_mk2", name: langStringDefault("gungame.ca14d2f800a6eb6f0517fab698c8c3bb")}, // 🈶 "Bullpup Rifle Mk II"
+    {weapon: "weapon_militaryrifle", name: langStringDefault("gungame.cef71f42a02b8a8a6ad20f25d2777491")}, // 🈶 "Military Rifle"
+    {weapon: "weapon_carbinerifle", name: langStringDefault("gungame.a0cf688d4103c680ac9001ba945fb7df")}, // 🈶 "HK-416"
+    {weapon: "weapon_assaultrifle_mk2", name: langStringDefault("gungame.335c44ca984e2d9c7743ec2d96615a57")}, // 🈶 "Assault Rifle Mk II"
+    {weapon: "weapon_sniperrifle", name: langStringDefault("gungame.cef952d745c1ec9b4c552a22d2417a30")}, // 🈶 "Sniper Rifle"
     // {weapon: 'weapon_heavysniper_mk2', name: 'Heavy Sniper Mk II'},
-    {weapon: "weapon_mg", name: langStringDefault("gungame.ad437d603f2042095feacf8d7b54fd83")},
-    {weapon: "weapon_combatmg_mk2", name: langStringDefault("gungame.ab0daf998a051af78e320ac9d8a33cf0")},
-    {weapon: "weapon_pistol50", name: langStringDefault("gungame.0309dd776e98f1da15e22473b8273752")},
+    {weapon: "weapon_mg", name: langStringDefault("gungame.ad437d603f2042095feacf8d7b54fd83")}, // 🈶 "Pecheneg"
+    {weapon: "weapon_combatmg_mk2", name: langStringDefault("gungame.ab0daf998a051af78e320ac9d8a33cf0")}, // 🈶 "Combat MG Mk II"
+    {weapon: "weapon_pistol50", name: langStringDefault("gungame.0309dd776e98f1da15e22473b8273752")}, // 🈶 "Pistol .50"
     // {weapon: 'weapon_vintagepistol', name: 'Vintage Pistol'},
-    {weapon: "weapon_revolver", name: langStringDefault("gungame.9828f08406e4702e3b2d32aff9a5aa82")},
+    {weapon: "weapon_revolver", name: langStringDefault("gungame.9828f08406e4702e3b2d32aff9a5aa82")}, // 🈶 "Revolver"
 ].filter(q => weapon_hashes.find(z => z[0].toLowerCase() === q.weapon.toLowerCase()))

@@ -35,16 +35,16 @@ export class ChatDialogClass extends Component<{
         this.state = {
             messages: CEF.test ? [
                 {
-                    name: LangString("components.Chat.chatBlock.8d165d2aa663eda6d1dd69802ec64903"),
+                    name: LangString("components.Chat.chatBlock.8d165d2aa663eda6d1dd69802ec64903"), // 🈶 "You"
                     id: CEF.id,
                     time: system.timestamp,
-                    text: LangString("components.Chat.chatBlock.3b25eaa1a2d438323faf4bb5081ee3d7")
+                    text: LangString("components.Chat.chatBlock.3b25eaa1a2d438323faf4bb5081ee3d7") // 🈶 "Message Text"
                 },
                 {
-                    name: LangString("components.Chat.chatBlock.14885516f02790ecde55780df688530a"),
+                    name: LangString("components.Chat.chatBlock.14885516f02790ecde55780df688530a"), // 🈶 "I Didn`t"
                     id: CEF.id + 100,
                     time: system.timestamp,
-                    text: LangString("components.Chat.chatBlock.fbc6d6b7138d8f5231f7dcc3245fe3da")
+                    text: LangString("components.Chat.chatBlock.fbc6d6b7138d8f5231f7dcc3245fe3da") // 🈶 "Text Message"
                 },
             ] : [],
             chatText: ""
@@ -76,7 +76,7 @@ export class ChatDialogClass extends Component<{
         if (!this.state.chatText) return;
         if (this.state.blockSend) return;
         CustomEvent.triggerServer("dialogchat:sendmessage", this.id, system.filterInput(this.state.chatText))
-        if (CEF.test) this.pushMessage({ name: LangString("components.Chat.chatBlock.f4f10364b8a24c2f07034968c352f261"), id: CEF.id, time: system.timestamp, text: this.state.chatText})
+        if (CEF.test) this.pushMessage({ name: LangString("components.Chat.chatBlock.f4f10364b8a24c2f07034968c352f261"), id: CEF.id, time: system.timestamp, text: this.state.chatText}) // 🈶 "❌ MISSING"
         this.setState({ chatText: "", blockSend: true }, () => {
             setTimeout(() => {
                 this.setState({ blockSend: false});

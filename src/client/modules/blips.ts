@@ -3,7 +3,7 @@ import {BLIPS_DATA} from "../../shared/blips";
 import {system} from "./system";
 import {CustomEvent} from "./custom.event";
 
-system.createBlip(60, 4, new mp.Vector3(434.95, -981.83, 30.69), LangString("blips.7b8ce30cba1aabfe1d0bd011208aed4f"))
+system.createBlip(60, 4, new mp.Vector3(434.95, -981.83, 30.69), LangString("blips.7b8ce30cba1aabfe1d0bd011208aed4f")) // 🈶 "LSPD"
 
 let blid = 0;
 BLIPS_DATA.map(blip => {

@@ -16,11 +16,11 @@ export class MoneyBonus implements IBonus<MoneyBonusData> {
             data.amount = 0
         }
 
-        _menu.newItem({
-            name: langStringDefault("MoneyBonus.53f2fbe5b016ebcffcb81553ea19cc66"),
+        _menu.newItem({ // 🈶 "Amount"
+            name: langStringDefault("MoneyBonus.53f2fbe5b016ebcffcb81553ea19cc66"), // 🈶 "Amount"
             more: data.amount,
             onpress: async () => {
-                const amount = await menu.input(player, player.user.LangString("MoneyBonus.f4f308d1687046db0891200987c27119"), 0, 7, "int");
+                const amount = await menu.input(player, player.user.LangString("MoneyBonus.f4f308d1687046db0891200987c27119"), 0, 7, "int"); // 🈶 "Enter the amount"
                 if (amount && !isNaN(amount)) {
                     data.amount = amount;
                 }

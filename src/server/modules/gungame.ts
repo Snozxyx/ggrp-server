@@ -40,40 +40,40 @@ const mainMenu = (player: PlayerMp) => {
 
     const myLobby = DeathMathLobby.getByPlayer(player);
     if(myLobby){
-        m.newItem({
-            name: player.user.LangString("gungame.377b2b858086de938f593ed6ee16dccf"),
+        m.newItem({ // 🈶 "~r~Leave the lobby"
+            name: player.user.LangString("gungame.377b2b858086de938f593ed6ee16dccf"), // 🈶 "~r~Leave the lobby"
             onpress: () => {
-                menu.accept(player).then(status => {
+                menu.accept(player).then(status => { // 🈶 "You have successfully left the lobby"
                     if(!status) return;
                     myLobby.leavePlayer(player);
-                    player.notify(player.user.LangString("gungame.e65fff39abc0a456e2b9244ba505ffa6"), 'success');
+                    player.notify(player.user.LangString("gungame.e65fff39abc0a456e2b9244ba505ffa6"), 'success'); // 🈶 "You have successfully left the lobby"
                     if(!myLobby.started) mainMenu(player);
                 })
             }
         })
         if(myLobby.ownerId === user.id){
-            m.newItem({
-                name: player.user.LangString("gungame.e4fe63a1763bf7127395849497cdb622"),
+            m.newItem({ // 🈶 "Start the lobby"
+                name: player.user.LangString("gungame.e4fe63a1763bf7127395849497cdb622"), // 🈶 "Start the lobby"
                 onpress: () => {
-                    if(myLobby.ownerId !== user.id) return player.notify(player.user.LangString("gungame.daa0b6c7aae17395597f080c871e98b7"), 'error');
-                    if(myLobby.players.length < 2) return player.notify(player.user.LangString("gungame.5adde6e2504899319a0da75194764b58"), 'error');
+                    if(myLobby.ownerId !== user.id) return player.notify(player.user.LangString("gungame.daa0b6c7aae17395597f080c871e98b7"), 'error'); // 🈶 "You do not have a lobby to operate"
+                    if(myLobby.players.length < 2) return player.notify(player.user.LangString("gungame.5adde6e2504899319a0da75194764b58"), 'error'); // 🈶 "Not enough participants to start"
                     myLobby.start();
                 }
             })
         }
-        m.newItem({
-            name: player.user.LangString("gungame.69c65c47e48318d74f5fb11697dc6ddb"),
+        m.newItem({ // 🈶 "Number of participants"
+            name: player.user.LangString("gungame.69c65c47e48318d74f5fb11697dc6ddb"), // 🈶 "Number of participants"
             more: `${myLobby.players.length} / ${Math.min(myLobby.points.length, DEATHMATH_MAX_PLAYERS)}`,
         })
         if(myLobby.bet){
-            m.newItem({
-                name: player.user.LangString("gungame.8f7857abb1f43f2c47261e397de9c6b9"),
+            m.newItem({ // 🈶 "Bets"
+                name: player.user.LangString("gungame.8f7857abb1f43f2c47261e397de9c6b9"), // 🈶 "Bets"
                 more: `${system.numberFormat(myLobby.bet)}`,
             })
         }
     } else {
-        m.newItem({
-            name: player.user.LangString("gungame.f2c76737c3ad3331ebcce47c841d0bee"),
+        m.newItem({ // 🈶 "~g~Create a lobby"
+            name: player.user.LangString("gungame.f2c76737c3ad3331ebcce47c841d0bee"), // 🈶 "~g~Create a lobby"
             onpress: () => {
 
                 let mode = 0;
@@ -88,20 +88,20 @@ const mainMenu = (player: PlayerMp) => {
 
             }
         })
-        DeathMathLobby.list.filter(q => q.canJoin(player, 0)).map(item => {
-            m.newItem({
+        DeathMathLobby.list.filter(q => q.canJoin(player, 0)).map(item => { // 🈶 "Choose the command"
+            m.newItem({ // 🈶 "Choose the command"
                 name: `${item.ownerName} (${item.ownerId})`,
                 more: `${item.bet ? `($${system.numberFormat(item.bet)}) ` : ''}${item.players.length} / ${Math.min(item.points.length, DEATHMATH_MAX_PLAYERS)}`,
                 onpress: async () => {
-                    let team = item.mode === DEATHMATH_MODE.TEAM ? await menu.selector(player, player.user.LangString("gungame.dc18b04d31deefaa2f319872fb5c1caf"), [DEATHMATH_TEAM_1_NAME, DEATHMATH_TEAM_2_NAME], true) : 0;
-                    if(typeof team !== "number" || team < 0) return player.notify(player.user.LangString("gungame.49ecb86587a82e5a30c768a284caa9f0"), 'error')
-                    if(item.password && item.password !== (await menu.input(player, player.user.LangString("gungame.d7f3664f868a0a1b593af5afe6630bfc"), '', 6, 'password'))) return player.notify(player.user.LangString("gungame.f84b1b15a7aac21f2f1df06603e85458"), 'error');
-                    if(!item.canJoin(player, team as any)) return player.notify(player.user.LangString("gungame.0038d4de280756a21305573afcb4b140"), 'error');
+                    let team = item.mode === DEATHMATH_MODE.TEAM ? await menu.selector(player, player.user.LangString("gungame.dc18b04d31deefaa2f319872fb5c1caf"), [DEATHMATH_TEAM_1_NAME, DEATHMATH_TEAM_2_NAME], true) : 0; // 🈶 "Choose the command"
+                    if(typeof team !== "number" || team < 0) return player.notify(player.user.LangString("gungame.49ecb86587a82e5a30c768a284caa9f0"), 'error') // 🈶 "You must choose the command"
+                    if(item.password && item.password !== (await menu.input(player, player.user.LangString("gungame.d7f3664f868a0a1b593af5afe6630bfc"), '', 6, 'password'))) return player.notify(player.user.LangString("gungame.f84b1b15a7aac21f2f1df06603e85458"), 'error'); // 🈶 "Enter the lobby password"
+                    if(!item.canJoin(player, team as any)) return player.notify(player.user.LangString("gungame.0038d4de280756a21305573afcb4b140"), 'error'); // 🈶 "The lobby is no longer available"
                     if(item.bet){
                         menu.close(player)
-                        if(!await user.tryPayment(item.bet, 'all', () => item.canJoin(player, team as any), user.LangString("gungame.ed955a4e4e7f168dccc37031a1807da8"), user.LangString("gungame.d6719809ad07c7891aca661e75cc791c"))) return mainMenu(player);
+                        if(!await user.tryPayment(item.bet, 'all', () => item.canJoin(player, team as any), user.LangString("gungame.ed955a4e4e7f168dccc37031a1807da8"), user.LangString("gungame.d6719809ad07c7891aca661e75cc791c"))) return mainMenu(player); // 🈶 "Participation in DM"
                     }
-                    if(!item.newPlayer(player, team as any)) player.notify(player.user.LangString("gungame.4aad384ff9443b74e53ef4275c228ae5"), 'error');
+                    if(!item.newPlayer(player, team as any)) player.notify(player.user.LangString("gungame.4aad384ff9443b74e53ef4275c228ae5"), 'error'); // 🈶 "You could not join the lobby. You are probably participating in another event"
                     mainMenu(player);
                 }
             })
@@ -112,34 +112,34 @@ const mainMenu = (player: PlayerMp) => {
     m.open()
 }
 
-CustomEvent.registerCef('gg:join', async (player, sessionId: number, password: string) => {
+CustomEvent.registerCef('gg:join', async (player, sessionId: number, password: string) => { // 🈶 "Lobby not found"
     const lobby = DeathMathLobby.get(sessionId);
     const user = player.user;
-    if (!lobby) return player.notify(player.user.LangString("gungame.4765102af39f9349967a80b4e1ae9192"), 'error')
-    if (lobby.password && lobby.password != password) return player.notify(player.user.LangString("gungame.ba7fd089e2f025222220d026138a50de"), 'error');
+    if (!lobby) return player.notify(player.user.LangString("gungame.4765102af39f9349967a80b4e1ae9192"), 'error') // 🈶 "Lobby not found"
+    if (lobby.password && lobby.password != password) return player.notify(player.user.LangString("gungame.ba7fd089e2f025222220d026138a50de"), 'error'); // 🈶 "Incorrect password entered"
 
-    let team = lobby.mode === DEATHMATH_MODE.TEAM ? await menu.selector(player, player.user.LangString("gungame.43c761567f41317980369277769f2fcd"), [DEATHMATH_TEAM_1_NAME, DEATHMATH_TEAM_2_NAME], true) : 0;
-    if (typeof team !== "number" || team < 0) return player.notify(player.user.LangString("gungame.33fff4c2925d0a365318b291572ea019"), 'error')
-    if (!lobby.canJoin(player, team as any)) return player.notify(player.user.LangString("gungame.9fa03ab5b641e7c2bca6cd88c3b42be1"), 'error');
+    let team = lobby.mode === DEATHMATH_MODE.TEAM ? await menu.selector(player, player.user.LangString("gungame.43c761567f41317980369277769f2fcd"), [DEATHMATH_TEAM_1_NAME, DEATHMATH_TEAM_2_NAME], true) : 0; // 🈶 "Choose the command"
+    if (typeof team !== "number" || team < 0) return player.notify(player.user.LangString("gungame.33fff4c2925d0a365318b291572ea019"), 'error') // 🈶 "You must choose the command"
+    if (!lobby.canJoin(player, team as any)) return player.notify(player.user.LangString("gungame.9fa03ab5b641e7c2bca6cd88c3b42be1"), 'error'); // 🈶 "The lobby is no longer available"
     if (lobby.bet > 0) {
-        if (!await user.tryPayment(lobby.bet, 'all', () => lobby.canJoin(player, team as any), user.LangString("gungame.274cdb71189528b5b7f4fc7d6a4a1273"), user.LangString("gungame.d3e3dafa812f37b180aa436812d5b7cf")))
-            return player.notify(player.user.LangString("gungame.767728e2513ca53e2a2925de9e8c3d1c"), 'error');
+        if (!await user.tryPayment(lobby.bet, 'all', () => lobby.canJoin(player, team as any), user.LangString("gungame.274cdb71189528b5b7f4fc7d6a4a1273"), user.LangString("gungame.d3e3dafa812f37b180aa436812d5b7cf"))) // 🈶 "Participation in DM"
+            return player.notify(player.user.LangString("gungame.767728e2513ca53e2a2925de9e8c3d1c"), 'error'); // 🈶 "Insufficient funds"
     }
-    if (!lobby.newPlayer(player, team as any)) player.notify(player.user.LangString("gungame.c57f23bf046b0928c79063dc4cf84293"), 'error');
+    if (!lobby.newPlayer(player, team as any)) player.notify(player.user.LangString("gungame.c57f23bf046b0928c79063dc4cf84293"), 'error'); // 🈶 "You could not join the lobby. You are probably participating in another event"
     updateSessionsData(player)
 })
 
-CustomEvent.registerCef('gg:start', (player) => {
+CustomEvent.registerCef('gg:start', (player) => { // 🈶 "You are not the creator of the lobby"
     const myLobby = DeathMathLobby.getByPlayer(player);
-    if (!myLobby || myLobby.owner != player) return player.notify(player.user.LangString("gungame.c57b8d68e0fad066b7585ff16ebfbee8"), 'error')
-    if (myLobby.players.length < 2) return player.notify(player.user.LangString("gungame.ddfb27f2f85c878ecbc34bc9b857bb79"), 'error');
+    if (!myLobby || myLobby.owner != player) return player.notify(player.user.LangString("gungame.c57b8d68e0fad066b7585ff16ebfbee8"), 'error') // 🈶 "You are not the creator of the lobby"
+    if (myLobby.players.length < 2) return player.notify(player.user.LangString("gungame.ddfb27f2f85c878ecbc34bc9b857bb79"), 'error'); // 🈶 "Not enough participants to start"
     player.user.setGui(null)
     myLobby.start()
 })
 
-CustomEvent.registerCef('gg:leave', (player) => {
+CustomEvent.registerCef('gg:leave', (player) => { // 🈶 "You are not in the lobby"
     const myLobby = DeathMathLobby.getByPlayer(player);
-    if (!myLobby) return player.notify(player.user.LangString("gungame.3b544b19ac20e11069b96f63ce16b311"), 'error')
+    if (!myLobby) return player.notify(player.user.LangString("gungame.3b544b19ac20e11069b96f63ce16b311"), 'error') // 🈶 "You are not in the lobby"
     myLobby.leavePlayer(player);
     updateSessionsData(player)
 })
@@ -167,12 +167,12 @@ const getSessionsData = (player: PlayerMp): IGunGameSession[] => {
 
 const createDmLobby = async (player: PlayerMp, settings: IGunGameLobbySettings) => {
     const user = player.user;
-    if (!user || user.attachedToPlace) return player.notify(player.user.LangString("gungame.6558edf8bf41c6d4db474a9430b6fb90"), 'error');
+    if (!user || user.attachedToPlace) return player.notify(player.user.LangString("gungame.6558edf8bf41c6d4db474a9430b6fb90"), 'error'); // 🈶 "You cannot create a lobby"
     if (settings.bet && (settings.bet > DEATHMATH_LIMIT_BET_MAX || settings.bet < 0 || isNaN(settings.bet)) )
         return player.notify(player.user.LangString("gungame.5b237146d6b1ee0b25aa1b413bf199ea", DEATHMATH_LIMIT_BET_MAX), 'error');
     if (settings.bet > 0) {
-        if (!await user.tryPayment(system.parseInt(settings.bet), 'all', () => !user.attachedToPlace, user.LangString("gungame.1267c827ec74ea294cf86a5977343648"), user.LangString("gungame.d1dd262481484f048431c4b021fb3ebe"))) 
-            return player.notify(player.user.LangString("gungame.ac61363b6fb7f147f35651e8351cf744"), 'error');
+        if (!await user.tryPayment(system.parseInt(settings.bet), 'all', () => !user.attachedToPlace, user.LangString("gungame.1267c827ec74ea294cf86a5977343648"), user.LangString("gungame.d1dd262481484f048431c4b021fb3ebe")))  // 🈶 "Participation in DM"
+            return player.notify(player.user.LangString("gungame.ac61363b6fb7f147f35651e8351cf744"), 'error'); // 🈶 "Insufficient funds"
     }
     new DeathMathLobby(
         settings.name,
@@ -339,7 +339,7 @@ export class DeathMathLobby {
                 let target = User.get(winner[2].id);
                 if(target) {
                     let sum = ((finalBank / 100) * DEATHMATH_REWARD_3);
-                    target.user.addMoney(sum, true, target.user.LangString("gungame.26c21e83e6a55bfc27c7bd44268fe38e"));
+                    target.user.addMoney(sum, true, target.user.LangString("gungame.26c21e83e6a55bfc27c7bd44268fe38e")); // 🈶 "Third place in DM"
                     finalBank -= sum;
                 }
             }
@@ -347,14 +347,14 @@ export class DeathMathLobby {
                 let target = User.get(winner[1].id);
                 if(target) {
                     let sum = ((finalBank / 100) * DEATHMATH_REWARD_2);
-                    target.user.addMoney(sum, true, target.user.LangString("gungame.459598113c478120f08515c3fa7b7345"));
+                    target.user.addMoney(sum, true, target.user.LangString("gungame.459598113c478120f08515c3fa7b7345")); // 🈶 "Second place in DM"
                     finalBank -= sum;
                 }
             }
             if(winner[0]){
                 let target = User.get(winner[0].id);
                 if(target) {
-                    target.user.addMoney(finalBank, true, target.user.LangString("gungame.459a4f35db6ccf5b88609349e9c7817e"));
+                    target.user.addMoney(finalBank, true, target.user.LangString("gungame.459a4f35db6ccf5b88609349e9c7817e")); // 🈶 "First place in DM"
                 }
             }
         } else {
@@ -366,10 +366,10 @@ export class DeathMathLobby {
             })
             let winners = (team1score > team2score ? [...this.playersScore].map(q => q[1]).filter(q => this.team1.includes(q.id)) : [...this.playersScore].map(q => q[1]).filter(q => this.team2.includes(q.id))).map(q => q.id)
             let sumPerOne = finalBank / winners.length;
-            winners.map(targetid => {
+            winners.map(targetid => { // 🈶 "Your team won in DM"
                 let target = User.get(targetid);
                 if(target) {
-                    target.user.addMoney(sumPerOne, true, target.user.LangString("gungame.4e7e1d1dd8f14054236a97c8d5921cd2"));
+                    target.user.addMoney(sumPerOne, true, target.user.LangString("gungame.4e7e1d1dd8f14054236a97c8d5921cd2")); // 🈶 "Your team won in DM"
                 }
             })
             this.players.map(target =>
@@ -385,7 +385,7 @@ export class DeathMathLobby {
         this.check()
         this.started = true;
         let pos = new Array(this.points.length)
-        this.players.map(target => {
+        this.players.map(target => { // 🈶 "Use the command /exit to leave the program early"
             target.user.currentWeapon = null;
             target.user.cuffed = false;
             this.playersScore.set(target.dbid, {id: target.dbid, kills: 0, death: 0, weapon: 0, weaponKills: 0});
@@ -400,7 +400,7 @@ export class DeathMathLobby {
                     return { name: p.user.name, kills: 0 }
                 })
             } as IGunGamePlayerScores)
-            target.outputChatBox(target.user.LangString("gungame.54c385f7eb911a7edcb4852414d6a5cc"))
+            target.outputChatBox(target.user.LangString("gungame.54c385f7eb911a7edcb4852414d6a5cc")) // 🈶 "Use the command /exit to leave the program early"
         });
     }
     canJoin(player: PlayerMp, team: 0 | 1){

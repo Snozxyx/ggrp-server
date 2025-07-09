@@ -38,15 +38,15 @@ export class EnterWord extends Component<{}, {
 
             <div className="inputScreen__blur"/>
 
-            <div className="inputScreen__title">{LangString("components.AdvancedQuests.components.EnterWord.index.c84d4c4bd6dea7fd077f9deb10bc83ca")}</div>
+            <div className="inputScreen__title">{LangString("components.AdvancedQuests.components.EnterWord.index.c84d4c4bd6dea7fd077f9deb10bc83ca")}</div> // 🈶 "❌ MISSING"
 
 
 
             <input ref={this.state.inputRef} type="text" className="inputScreen__input"/>
 
             <div className="inputScreen__buttons">
-                <div onClick={() => this.send()}>{LangString("components.AdvancedQuests.components.EnterWord.index.c8c869b0097231ef97d32a67d4c075ba")}</div>
-                <div onClick={() => this.exit()}>{LangString("components.AdvancedQuests.components.EnterWord.index.a45dc0b94735013b27345ef2e409c055")}</div>
+                <div onClick={() => this.send()}>{LangString("components.AdvancedQuests.components.EnterWord.index.c8c869b0097231ef97d32a67d4c075ba")}</div> // 🈶 "❌ MISSING"
+                <div onClick={() => this.exit()}>{LangString("components.AdvancedQuests.components.EnterWord.index.a45dc0b94735013b27345ef2e409c055")}</div> // 🈶 "❌ MISSING"
             </div>
 
 

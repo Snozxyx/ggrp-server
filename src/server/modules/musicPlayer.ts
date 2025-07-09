@@ -39,7 +39,7 @@ gui.chat.registerCommand('snd', ((player, q) => {
 let playerBlockDWN = new Map<number, boolean>()
 let dwnOneTime = 0;
 
-CustomEvent.registerClient('boombox:removeIgnore', (player, id) => {
+CustomEvent.registerClient('boombox:removeIgnore', (player, id) => { // 🈶 "The song was removed from the block"
     const user = player.user;
     if(!user) return;
     if(!user.hasPermission('admin:boomboxblock')) return;
@@ -47,23 +47,23 @@ CustomEvent.registerClient('boombox:removeIgnore', (player, id) => {
     if(indexB > -1){
         songsBlock.data.splice(indexB, 1)
         songsBlock.save()
-        player.notify(player.user.LangString("musicPlayer.740d1c2911ca5a68144d11e3fe67af3b"), 'success')
+        player.notify(player.user.LangString("musicPlayer.740d1c2911ca5a68144d11e3fe67af3b"), 'success') // 🈶 "The song was removed from the block"
     } else {
-        player.notify(player.user.LangString("musicPlayer.7b6dbe24295551ebb55e49c7883ad3d0"), 'error')
+        player.notify(player.user.LangString("musicPlayer.7b6dbe24295551ebb55e49c7883ad3d0"), 'error') // 🈶 "Song not found in the block list"
     }
 })
 
-CustomEvent.registerCef('boombox:take', ((player, id: string) => {
+CustomEvent.registerCef('boombox:take', ((player, id: string) => { // 🈶 "The player was already taken"
     const user = player.user;
     if(!user) return;
     const item = BoxPlayer.get(id);
     if(!item || !item.isExists())
-        return player.notify(player.user.LangString("musicPlayer.a0b07e8164027bd419c970300d6bc6f9"), 'error');
+        return player.notify(player.user.LangString("musicPlayer.a0b07e8164027bd419c970300d6bc6f9"), 'error'); // 🈶 "The player was already taken"
 
     item.takePlayer(player);
 }))
 
-CustomEvent.registerCef('boombox:load', (player, id: string, type: MUSIC_GUI_SONG_TYPE, url: string) => {
+CustomEvent.registerCef('boombox:load', (player, id: string, type: MUSIC_GUI_SONG_TYPE, url: string) => { // 🈶 "You do not have access to the private player"
     return new Promise(resolve => {
         const user = player.user;
         if (!user) return resolve(false);
@@ -72,7 +72,7 @@ CustomEvent.registerCef('boombox:load', (player, id: string, type: MUSIC_GUI_SON
         if (!item) return resolve(false);
 
         if (!item.isPlayerHasAccess(player)) {
-            player.notify(player.user.LangString("musicPlayer.98de4eabcf98aec1f86112a0514f1dd7"), 'error')
+            player.notify(player.user.LangString("musicPlayer.98de4eabcf98aec1f86112a0514f1dd7"), 'error') // 🈶 "You do not have access to the private player"
             return resolve(false);
         }
 
@@ -100,11 +100,11 @@ CustomEvent.registerCef('boombox:load', (player, id: string, type: MUSIC_GUI_SON
             return resolve(true);
         } else {
             if(playerBlockDWN.has(player.dbid) && mp.config.announce){
-                player.notify(player.user.LangString("musicPlayer.f24d67d9f7c341cc4b03ab20b19211d3"), 'error');
+                player.notify(player.user.LangString("musicPlayer.f24d67d9f7c341cc4b03ab20b19211d3"), 'error'); // 🈶 "Wait a few minutes before downloading a new song"
                 return resolve(false)
             }
             if(dwnOneTime >= MUSIC_NEW_DOWNLOAD_ONE_TIME){
-                player.notify(player.user.LangString("musicPlayer.a326fc62db535edf29c115861b79f3f6"), 'error');
+                player.notify(player.user.LangString("musicPlayer.a326fc62db535edf29c115861b79f3f6"), 'error'); // 🈶 "There are too many players adding new songs right now, just wait a few minutes"
                 return resolve(false)
             }
             const ids = player.dbid
@@ -142,7 +142,7 @@ CustomEvent.registerCef('boombox:load', (player, id: string, type: MUSIC_GUI_SON
     })
 })
 
-CustomEvent.registerCef('boombox:task', (player, id: string, task: MUSIC_GUI_TASKS, ...args: any[]) => {
+CustomEvent.registerCef('boombox:task', (player, id: string, task: MUSIC_GUI_TASKS, ...args: any[]) => { // 🈶 "You do not have access to the private player"
 
     const user = player.user;
     if (!user) return;
@@ -151,7 +151,7 @@ CustomEvent.registerCef('boombox:task', (player, id: string, task: MUSIC_GUI_TAS
     if (!musicPlayer) return;
     
     if (!musicPlayer.isPlayerHasAccess(player))
-        return player.notify(player.user.LangString("musicPlayer.9d5c254741820705d8d1137c4b890642"), 'error');
+        return player.notify(player.user.LangString("musicPlayer.9d5c254741820705d8d1137c4b890642"), 'error'); // 🈶 "You do not have access to the private player"
 
     const moveSongs = (playlist: string[], index: number, nextIndex: number) => {
         const i = musicPlayer.playList[index];
@@ -542,7 +542,7 @@ export class BoxPlayer extends MusicPlayer {
 
         player.user.playAnimation([["anim@mp_fireworks", "place_firework_3_box"]])
         this.colshape = mp.colshapes.newSphere(this.position.x, this.position.y, this.position.z, MUSIC_PLAYER_DIST, this.dimension);
-        this.handleColshape = colshapes.new(this.position, player => player?.user?.LangString("musicPlayer.49e76fd04f68fcf82937520dce04d77c") ?? langStringDefault("musicPlayer.49e76fd04f68fcf82937520dce04d77c"), player => {
+        this.handleColshape = colshapes.new(this.position, player => player?.user?.LangString("musicPlayer.49e76fd04f68fcf82937520dce04d77c") ?? langStringDefault("musicPlayer.49e76fd04f68fcf82937520dce04d77c"), player => { // 🈶 "Music center"
             this.openForPlayer(player);
         }, {
             color: [0,0,0,0],
@@ -582,10 +582,10 @@ export class BoxPlayer extends MusicPlayer {
         super.tick();
 
         if (!this.playList.length)
-            return this.text = langStringDefault("musicPlayer.275e577d38e744f85f15da7b6e25fd3c");
+            return this.text = langStringDefault("musicPlayer.275e577d38e744f85f15da7b6e25fd3c"); // 🈶 "Playlist is empty"
 
         if (!this.currentSongUrl)
-            return this.text = langStringDefault("musicPlayer.232ee2f0430ec7889c1c253cac3ec111");
+            return this.text = langStringDefault("musicPlayer.232ee2f0430ec7889c1c253cac3ec111"); // 🈶 "Waiting for a song"
 
         if (![...this.players].length)
             return this.text = '';
@@ -597,7 +597,7 @@ export class BoxPlayer extends MusicPlayer {
         const user = player.user;
 
         if(!user.isAdminNow() && this.ownerId !== user.id)
-            return player.notify(player.user.LangString("musicPlayer.6ada2d82b4f43bb9a8a072f9e5fc1e4f"), 'error');
+            return player.notify(player.user.LangString("musicPlayer.6ada2d82b4f43bb9a8a072f9e5fc1e4f"), 'error'); // 🈶 "You cannot pick up the player"
 
         inventory.updateItemOwner(this.item, OWNER_TYPES.PLAYER, user.id);
         player.user.playAnimation([["anim@mp_fireworks", "place_firework_3_box"]])

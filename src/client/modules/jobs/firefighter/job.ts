@@ -9,10 +9,10 @@ CustomEvent.registerServer("firefighter:deleteBlip", () => {
     }
 });
 
-CustomEvent.registerServer("firefighter:setBlip", (position: Vector3Mp) => {
-    blip = mp.blips.new(1, position, {
+CustomEvent.registerServer("firefighter:setBlip", (position: Vector3Mp) => { // 🈶 "Fire"
+    blip = mp.blips.new(1, position, { // 🈶 "Fire"
         color: 1,
-        name: LangString("job.3d1a036711b3ffd7f7822d217d8e2892"),
+        name: LangString("job.3d1a036711b3ffd7f7822d217d8e2892"), // 🈶 "Fire"
         shortRange: false
     });
 

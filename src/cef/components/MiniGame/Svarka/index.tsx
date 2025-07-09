@@ -75,13 +75,13 @@ export class SvarkaGame extends Component<{
 
                 <div className="provoda_info">
                     <div>
-                        <h1>{LangString("components.MiniGame.Svarka.index.acc817d93045b594556648f8fe0a0562")}</h1>
-                        <h2>{LangString("components.MiniGame.Svarka.index.cdddcb326de1ec17eff0739d82478890")}</h2>
-                        <h3>{LangString("components.MiniGame.Svarka.index.84885f7ed3c754cde2284e13466b8cc8")}</h3>
+                        <h1>{LangString("components.MiniGame.Svarka.index.acc817d93045b594556648f8fe0a0562")}</h1> // 🈶 "Cook"
+                        <h2>{LangString("components.MiniGame.Svarka.index.cdddcb326de1ec17eff0739d82478890")}</h2> // 🈶 "Sheets"
+                        <h3>{LangString("components.MiniGame.Svarka.index.84885f7ed3c754cde2284e13466b8cc8")}</h3> // 🈶 "Weld two sheets with a welding machine"
                     </div>
                     <div className="provoda_bottom">
                         <img src={Mouse}/>
-                        <h4>{LangString("components.MiniGame.Svarka.index.b412bbc5716d11207ba91578ed82c89f")}</h4>
+                        <h4>{LangString("components.MiniGame.Svarka.index.b412bbc5716d11207ba91578ed82c89f")}</h4> // 🈶 "Move the mouse to move the welding machine"
                     </div>
                 </div>
                 <div style={{zIndex:( this.state.svarka.progress[0] >= this.state.svarka.progress[1] ? 99999 : -1), display:"flex", position: "absolute", justifyContent:"center", width:"20vh", height:"20vh"}}>

@@ -107,7 +107,7 @@ export class Dots extends Component<{}, {
 
             <div className="exit" onClick={() => this.close()}>
                 <div className="exit__icon"><img src={svg["closeIcon"]} alt="#"/></div>
-                <div className="exit__title">{LangString("components.Farm.components.Dots.Dots.74c8bea186ea3f25adb5e4d2da2261ed")}</div>
+                <div className="exit__title">{LangString("components.Farm.components.Dots.Dots.74c8bea186ea3f25adb5e4d2da2261ed")}</div> // 🈶 "Close"
             </div>
     
             <img src={png["logo"]} className="farm-entrance__logo" alt=""/>
@@ -124,12 +124,12 @@ export class Dots extends Component<{}, {
 
                     <div className="farm-dotGame-block-content-nav">
                         <div className="farm-dotGame-block-content-nav__title">
-                            <span>{LangString("components.Farm.components.Dots.Dots.f54e336172d2669203456931a96d05f7")}</span>{LangString("components.Farm.components.Dots.Dots.c49d009c55d9e1725015a4555d1130fa")}
+                            <span>{LangString("components.Farm.components.Dots.Dots.f54e336172d2669203456931a96d05f7")}</span>{LangString("components.Farm.components.Dots.Dots.c49d009c55d9e1725015a4555d1130fa")} // 🈶 "COLLECT"
                         </div>
                         <div className="farm-dotGame-block-content-nav__line"/>
 
                         <div className="farm-dotGame-block-content-nav__description">
-                            {LangString("components.Farm.components.Dots.Dots.915ee76cdc7d75b14870884bad8b40cc")} <br/> {LangString("components.Farm.components.Dots.Dots.5f37cd7f589b88d048a64413f75eed83")}
+                            {LangString("components.Farm.components.Dots.Dots.915ee76cdc7d75b14870884bad8b40cc")} <br/> {LangString("components.Farm.components.Dots.Dots.5f37cd7f589b88d048a64413f75eed83")} // 🈶 "Press"
                         </div>
                     </div>
 

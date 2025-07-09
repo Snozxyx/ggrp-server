@@ -155,17 +155,17 @@ export class JailWashing extends React.Component<{
             <img src={png["backgroundImage"]} className="jail-washing__backgroundImage" alt=""/>
 
             <div className="jail-washing-titleTopLeft">
-                <span>{LangString("components.MiniGame.JailWashing.JailWashing.3270fd8fd0de5bbe180c0f0b7e46b50a")}<br/> {LangString("components.MiniGame.JailWashing.JailWashing.1b572fb47c165dff7ee98bfcf92cbc27")}</span>
+                <span>{LangString("components.MiniGame.JailWashing.JailWashing.3270fd8fd0de5bbe180c0f0b7e46b50a")}<br/> {LangString("components.MiniGame.JailWashing.JailWashing.1b572fb47c165dff7ee98bfcf92cbc27")}</span> // 🈶 "Sort it out"
                 <p>
-                    {LangString("components.MiniGame.JailWashing.JailWashing.740ded81d060a3cd6154829454493249")} <br/>
-                    {LangString("components.MiniGame.JailWashing.JailWashing.fe44f0be135cae6781d906fcaaea23da")}
+                    {LangString("components.MiniGame.JailWashing.JailWashing.740ded81d060a3cd6154829454493249")} <br/> // 🈶 "Take the right color of clothes"
+                    {LangString("components.MiniGame.JailWashing.JailWashing.fe44f0be135cae6781d906fcaaea23da")} // 🈶 "and put it in the drawer of the washing machine"
                 </p>
                 <div className="jail-washing-titleTopLeft-mission">
                     <div className="jail-washing-titleTopLeft-mission__color">
                         <div className={`jail-washing-titleTopLeft-mission__color-${this.state.color}`}>
                             <div/>
                         </div>
-                        {LangString("components.MiniGame.JailWashing.JailWashing.2522ba58f5017bd44639c2c37846eb2d")}
+                        {LangString("components.MiniGame.JailWashing.JailWashing.2522ba58f5017bd44639c2c37846eb2d")} // 🈶 "- Color"
                     </div>
                 </div>
             </div>
@@ -191,8 +191,8 @@ export class JailWashing extends React.Component<{
 
             <div className="jail-washing__bottomLeft">
                 <img src={svg["mouse"]} alt=""/>
-                {LangString("components.MiniGame.JailWashing.JailWashing.294a2d0f1db97f33e7be8037a32c1056")} <br/>
-                {LangString("components.MiniGame.JailWashing.JailWashing.9d39fdca71783ec575cac09f49b8764e")}
+                {LangString("components.MiniGame.JailWashing.JailWashing.294a2d0f1db97f33e7be8037a32c1056")} <br/> // 🈶 "Hold LCM,"
+                {LangString("components.MiniGame.JailWashing.JailWashing.9d39fdca71783ec575cac09f49b8764e")} // 🈶 "to drag things around"
             </div>
 
             <div className="jail-washing-containers">
@@ -205,7 +205,7 @@ export class JailWashing extends React.Component<{
                                                       onPointerEnter={() => this.pointerEnter()}
                                                       onPointerLeave={() => this.pointerLeave()}
                     >
-                        {LangString("components.MiniGame.JailWashing.JailWashing.28a137d0c8425b060527c0477574dcb9")}
+                        {LangString("components.MiniGame.JailWashing.JailWashing.28a137d0c8425b060527c0477574dcb9")} // 🈶 "Place the item in this window"
                     </div>}
                     <img src={png["washing"]} alt="" className="jail-washing-containers-block__container"/>
                 </div>

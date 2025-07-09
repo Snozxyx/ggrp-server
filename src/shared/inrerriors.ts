@@ -56,7 +56,7 @@ export interface interriorGarageData extends interriorBasicData {
 }
 
 export const interriors: (interriorGarageData | interriorHouseData)[] = [
-    { id: 1, name: langStringDefault("inrerriors.7b93a20f54628d0e579bd2a043bbbc71"), enter: { x: 346.75, y: -1012.27, z: -100.20, h: 353 }, type: "house", stock: { x: 350.79, y: -993.68, z: -100.20 }, mining: {x: 344.76, y: -993.93, z: -100.20, h: 171 + 90}, craftpos: [
+    { id: 1, name: langStringDefault("inrerriors.7b93a20f54628d0e579bd2a043bbbc71"), enter: { x: 346.75, y: -1012.27, z: -100.20, h: 353 }, type: "house", stock: { x: 350.79, y: -993.68, z: -100.20 }, mining: {x: 344.76, y: -993.93, z: -100.20, h: 171 + 90}, craftpos: [ // 🈶 "A Classic House with Green Interior"
         {x:352.38,y:-995.36,z:-100.20},
         {x:352.40,y:-996.20,z:-100.20},
         {x:352.36,y:-997.22,z:-100.20},
@@ -64,7 +64,7 @@ export const interriors: (interriorGarageData | interriorHouseData)[] = [
     ], robberyPoints: [
         {x: 351.48, y: -998.79, z: -100.20}, {x: 350.69, y: -993.73, z: -100.20},{x: 349.18, y: -994.86, z: -100.20},{x: 345.04, y: -996.75, z: -100.20}
     ] },
-    { id: 3, name: langStringDefault("inrerriors.75f33e525ac4ec003dd789f2bc5f5988"), enter: { x: -786.49, y: 315.86, z: 216.64, h: 264.76 }, type: "house", stock: { x: -796.06, y: 327.93, z: 216.04 }, mining: {x: -799.577, y: 325.8, z: 216.8356, h: 268 + 90}, craftpos: [
+    { id: 3, name: langStringDefault("inrerriors.75f33e525ac4ec003dd789f2bc5f5988"), enter: { x: -786.49, y: 315.86, z: 216.64, h: 264.76 }, type: "house", stock: { x: -796.06, y: 327.93, z: 216.04 }, mining: {x: -799.577, y: 325.8, z: 216.8356, h: 268 + 90}, craftpos: [ // 🈶 "The Interior of Apartment №1"
         {x:-795.57,y:326.15,z:216.04},
         {x:-795.22,y:322.44,z:216.04},
         {x:-796.35,y:322.36,z:216.04},
@@ -72,7 +72,7 @@ export const interriors: (interriorGarageData | interriorHouseData)[] = [
     ], robberyPoints: [
         {x: -788.64, y: 320.84, z: 216.04}, {x: -798.34, y: 322.47, z: 216.04},{x: -798.74, y: 327.46, z: 216.04},{x: -792.09, y: 328.56, z: 216.04},{x: 792.43, y: 331.87, z: 216.04},{x: -799.88, y: 338.29, z: 219.44}
     ]   },
-    { id: 4, name: langStringDefault("inrerriors.13b5aafc092aaa690882b6f7867dc00d"), enter: { x: -786.42, y: 315.73, z: 186.91, h: 265 }, type: "house", stock: { x: -795.97, y: 328.12, z: 186.31 }, mining: {x: -799.5821, y: 325.88, z: 187.1087, h: 270 + 90}, craftpos: [
+    { id: 4, name: langStringDefault("inrerriors.13b5aafc092aaa690882b6f7867dc00d"), enter: { x: -786.42, y: 315.73, z: 186.91, h: 265 }, type: "house", stock: { x: -795.97, y: 328.12, z: 186.31 }, mining: {x: -799.5821, y: 325.88, z: 187.1087, h: 270 + 90}, craftpos: [ // 🈶 "The Interior of Apartment №2"
         {x:-799.21,y:323.73,z:186.31},
         {x:-798.61,y:322.46,z:186.31},
         {x:-796.46,y:322.24,z:186.31},
@@ -80,7 +80,7 @@ export const interriors: (interriorGarageData | interriorHouseData)[] = [
     ], robberyPoints: [
         {x:-788.69,y:320.91,z:186.31},{x:-792.10,y:330.26,z:186.31},{x:-781.66,y:340.66,z:186.11},{x:-792.68,y:341.79,z:186.11},{x:-796.59,y:328.22,z:189.71},{x:-799.88,y:338.63,z:189.71}
     ]  },
-    { id: 5, name: langStringDefault("inrerriors.b43187f61aa6aba6ee7dd1b02eba3684"), enter: { x: -774.09, y: 341.98, z: 195.69, h: 91.13 }, type: "house", stock: { x: -765.30, y: 329.66, z: 195.09 }, mining: {x: -761.4208, y: 331.99, z: 195.8836, h: 88 + 90}, craftpos: [
+    { id: 5, name: langStringDefault("inrerriors.b43187f61aa6aba6ee7dd1b02eba3684"), enter: { x: -774.09, y: 341.98, z: 195.69, h: 91.13 }, type: "house", stock: { x: -765.30, y: 329.66, z: 195.09 }, mining: {x: -761.4208, y: 331.99, z: 195.8836, h: 88 + 90}, craftpos: [ // 🈶 "The Interior of Apartment №3"
         {x:-761.30,y:334.04,z:195.09},
         {x:-762.28,y:335.63,z:195.09},
         {x:-764.63,y:335.44,z:195.09},
@@ -88,7 +88,7 @@ export const interriors: (interriorGarageData | interriorHouseData)[] = [
     ], robberyPoints: [
         {x:-772.60,y:336.71,z:195.09},{x:-771.48,y:322.14,z:194.89},{x:-764.48,y:329.23,z:198.49},{x:-760.90,y:320.05,z:198.49},{x:-762.28,y:327.90,z:198.49},{x:-778.53,y:324.13,z:195.09}
     ]  },
-    { id: 6, name: langStringDefault("inrerriors.ef63dde09d3b3b8636d56baa9c85876d"), enter: { x: -31.19, y: -595.08, z: 79.03, h: 243.02 }, type: "house", stock: { x: -12.49, y: -598.71, z: 78.43 }, mining: {x: -7.982438, y: -597.7199, z: 79.22951, h: 70 + 90}, craftpos: [
+    { id: 6, name: langStringDefault("inrerriors.ef63dde09d3b3b8636d56baa9c85876d"), enter: { x: -31.19, y: -595.08, z: 79.03, h: 243.02 }, type: "house", stock: { x: -12.49, y: -598.71, z: 78.43 }, mining: {x: -7.982438, y: -597.7199, z: 79.22951, h: 70 + 90}, craftpos: [ // 🈶 "The Interior of Apartment №4"
         {x:-7.40,y:-595.86,z:78.43},
         {x:-8.00,y:-594.17,z:78.43},
         {x:-9.86,y:-593.42,z:78.43},
@@ -96,7 +96,7 @@ export const interriors: (interriorGarageData | interriorHouseData)[] = [
     ], robberyPoints: [
         {x:-22.85,y:-589.46,z:78.43},{x:-36.98,y:-583.95,z:77.83},{x:-32.66,y:-583.62,z:77.87},{x:-35.65,y:-580.60,z:77.83},{x:-37.51,y:-590.02,z:77.83},{x:-38.69,y:-588.18,z:77.83}
     ] },
-    { id: 7, name: langStringDefault("inrerriors.1c5b232e8ab5d3331542b11ac4901c75"), enter: { x: -18.47, y: -591.79, z: 89.11, h: 336.67 }, type: "house", stock: {x: -27.08, y: -588.49, z: 89.12 }, mining: {x: -26.99229, y: -592.1089, z: 89.91925, h: 332 + 90}, craftpos: [
+    { id: 7, name: langStringDefault("inrerriors.1c5b232e8ab5d3331542b11ac4901c75"), enter: { x: -18.47, y: -591.79, z: 89.11, h: 336.67 }, type: "house", stock: {x: -27.08, y: -588.49, z: 89.12 }, mining: {x: -26.99229, y: -592.1089, z: 89.91925, h: 332 + 90}, craftpos: [ // 🈶 "The Interior of Apartment №5"
         {x:-24.91,y:-593.02,z:89.12},
         {x:-22.92,y:-591.41,z:89.11},
         {x:-22.58,y:-590.35,z:89.11},
@@ -104,14 +104,14 @@ export const interriors: (interriorGarageData | interriorHouseData)[] = [
     ], robberyPoints: [
         {x:-39.38,y:-572.66,z:87.71},{x:-45.84,y:-586.60,z:87.71},{x:-35.89,y:-586.29,z:87.71},{x:-30.20,y:-576.87,z:87.71},{x:-34.66,y:-580.35,z:82.91},{x:-37.97,y:-584.59,z:82.92}
     ] },
-    { id: 8, name: langStringDefault("inrerriors.4703b6c48080787f42c61604eb503e46"), enter: { x: -1908.79, y: -572.79, z: 18.11, h: 237.01 }, type: "house", stock: { x: -1903.22, y: -573.43, z: 18.10 }, mining: {x: -1905.52, y: -570.93, z: 18.10, h: 136 + 90}, robberyPoints: [
+    { id: 8, name: langStringDefault("inrerriors.4703b6c48080787f42c61604eb503e46"), enter: { x: -1908.79, y: -572.79, z: 18.11, h: 237.01 }, type: "house", stock: { x: -1903.22, y: -573.43, z: 18.10 }, mining: {x: -1905.52, y: -570.93, z: 18.10, h: 136 + 90}, robberyPoints: [ // 🈶 "Classic Interior"
         {x:-1904.44,y:-574.74,z:18.10},{x:-1906.42,y:-577.36,z:18.08},{x:-1911.45,y:-569.83,z:18.10},{x:-1910.10,y:-570.98,z:18.10}
     ], cryptoWithdrawalTax: 0.15 },
     // { id: 9, name: "Интерьер ранчо", enter: { x: 1398.04, y: 1164.07, z: 113.33, h: 260.44 }, type: "house", stock: { x: 1407.24, y: 1145.41, z: 113.33 } },
-    { id: 10, name: langStringDefault("inrerriors.3b4a70a8f0e5002d0ca28e0945c26187"), enter: { x: 151.44, y: -1007.05, z: -100.00, h: 339 }, type: "house", stock: { x: 151.54, y: -1003.30, z: -100.00 }, mining: {x: 152.41, y: -1000.61, z: -99.00, h: 176 + 90}, robberyPoints: [
+    { id: 10, name: langStringDefault("inrerriors.3b4a70a8f0e5002d0ca28e0945c26187"), enter: { x: 151.44, y: -1007.05, z: -100.00, h: 339 }, type: "house", stock: { x: 151.54, y: -1003.30, z: -100.00 }, mining: {x: 152.41, y: -1000.61, z: -99.00, h: 176 + 90}, robberyPoints: [ // 🈶 "Cheap Apartment Interior"
         {x:154.66,y:-1005.98,z:-100.00},{x:154.34,y:-1003.28,z:-100.00},{x:151.68,y:-1004.91,z:-100.00},{x:151.72,y:-1003.21,z:-100.00}
     ]   },
-    { id: 11, name: langStringDefault("inrerriors.7cf5ffd4445ee3f2ea5eeab915f8924f"), enter: { x: -174.18, y: 497.72, z: 136.67, h: 197.71 }, type: "house", stock: { x: -175.59, y: 492.74, z: 129.04 }, mining: {x: -172.9775, y: 489.5455, z: 129.831, h: 9 + 90}, craftpos: [
+    { id: 11, name: langStringDefault("inrerriors.7cf5ffd4445ee3f2ea5eeab915f8924f"), enter: { x: -174.18, y: 497.72, z: 136.67, h: 197.71 }, type: "house", stock: { x: -175.59, y: 492.74, z: 129.04 }, mining: {x: -172.9775, y: 489.5455, z: 129.831, h: 9 + 90}, craftpos: [ // 🈶 "Luxurious 3-Storey Interior"
         {x:-171.00,y:490.11,z:129.04},
         {x:-169.75,y:491.40,z:129.04},
         {x:-170.27,y:493.41,z:129.04},
@@ -119,19 +119,19 @@ export const interriors: (interriorGarageData | interriorHouseData)[] = [
     ], robberyPoints: [
         {x:-171.08,y:486.86,z:136.44},{x:-170.44,y:482.72,z:136.24},{x:-164.62,y:485.46,z:136.24},{x:-173.21,y:500.26,z:129.04},{x:-174.65,y:496.12,z:129.04},{x:-170.23,y:482.23,z:132.88}
     ]  },
-    { id: 12, name: langStringDefault("inrerriors.4a042798abbdd9b8751523d436c80cfc"), enter: { x: 266.09, y: -1007.37, z: -102.01, h: 6 }, type: "house", stock: { x: 259.94, y: -1003.80, z: -100.01 }, mining: {x: 256.87, y: -997.40, z: -100.01, h: 267 + 90}, robberyPoints: [
+    { id: 12, name: langStringDefault("inrerriors.4a042798abbdd9b8751523d436c80cfc"), enter: { x: 266.09, y: -1007.37, z: -102.01, h: 6 }, type: "house", stock: { x: 259.94, y: -1003.80, z: -100.01 }, mining: {x: 256.87, y: -997.40, z: -100.01, h: 267 + 90}, robberyPoints: [ // 🈶 "Budget Interior"
         {x:265.54,y:-998.95,z:-100.01},{x:262.20,y:-996.28,z:-100.01},{x:257.13,y:-995.75,z:-100.01},{x:256.95,y:-997.72,z:-100.01}
     ], cryptoWithdrawalTax: 0.15  },
-    { id: 13, name: langStringDefault("inrerriors.4209626292d4e4b56fedf14174b1862e"), enter: { x: -1150.55, y: -1520.95, z: 9.63, h: 32.35 }, type: "house", stock: { x: -1152.98, y: -1516.87, z: 9.63 }, mining: {x: -1158.92, y: -1518.15, z: 9.63, h: 218 + 90}, robberyPoints: [
+    { id: 13, name: langStringDefault("inrerriors.4209626292d4e4b56fedf14174b1862e"), enter: { x: -1150.55, y: -1520.95, z: 9.63, h: 32.35 }, type: "house", stock: { x: -1152.98, y: -1516.87, z: 9.63 }, mining: {x: -1158.92, y: -1518.15, z: 9.63, h: 218 + 90}, robberyPoints: [ // 🈶 "Budget Interior №2"
         {x:-1151.50,y:-1518.55,z:9.63},{x:-1145.54,y:-1514.62,z:9.63},{x:-1144.41,y:-1515.17,z:9.63},{x:-1152.25,y:-1516.88,z:9.63}
     ], cryptoWithdrawalTax: 0.15  },
-    { id: 14, name: langStringDefault("inrerriors.94ca16fc53e2155308b5bf78b28a2d6b"), enter: { x: -1150.55, y: -1520.95, z: 9.63, h: 32.35 }, type: "house", stock: { x: -1152.98, y: -1516.87, z: 9.63 }, mining: {x: -1158.92, y: -1518.15, z: 9.63, h: 218 + 90}, robberyPoints: [
+    { id: 14, name: langStringDefault("inrerriors.94ca16fc53e2155308b5bf78b28a2d6b"), enter: { x: -1150.55, y: -1520.95, z: 9.63, h: 32.35 }, type: "house", stock: { x: -1152.98, y: -1516.87, z: 9.63 }, mining: {x: -1158.92, y: -1518.15, z: 9.63, h: 218 + 90}, robberyPoints: [ // 🈶 "Budget Interior №3"
         {x:-1151.50,y:-1518.55,z:9.63},{x:-1145.54,y:-1514.62,z:9.63},{x:-1144.41,y:-1515.17,z:9.63},{x:-1152.25,y:-1516.88,z:9.63}
     ], cryptoWithdrawalTax: 0.15 },
-    { id: 2, name: langStringDefault("inrerriors.ed325aa75e36e8f7e8984e14a8239cb8"), enter: { x: 179.11, y: -1001.16, z: -100.00, h: 174.02 }, type: "garage", cars: [{ x: 171.45, y: -1003.70, z: -99.90, h: 180 }, { x: 175.45, y: -1003.70, z: -99.90, h: 180 }] },
-    { id: 15, name: langStringDefault("inrerriors.1c0d1ba1577b32e48ed5236bae839644"), enter: { x: 206.89, y: -999.10, z: -99.90, h: 147 }, type: "garage", cars: [{ x: 202.75, y: -1004.67, z: -99.90, h: 90 }, { x: 197.76, y: -997.00, z: -99.90, h: 180 }, { x: 192.76, y: -997.00, z: -99.90, h: 180 }, { x: 202.75, y: -998.94, z: -99.90, h: 135 }] },
-    { id: 16, name: langStringDefault("inrerriors.e0de1e35b9ad551db81a97309a20e541"), enter: { x: 240.54, y: -1004.87, z: -100.00, h: 91 }, type: "garage", cars: [{ x: 223.60, y: -980.75, z: -99.90, h: 240 }, { x: 223.60, y: -985.75, z: -99.90, h: 240 }, { x: 223.60, y: -990.75, z: -99.90, h: 240 }, { x: 223.60, y: -995.75, z: -99.90, h: 240 }, { x: 233.40, y: -985.75, z: -99.90, h: 120 }, { x: 233.40, y: -990.75, z: -99.90, h: 120 }, { x: 233.40, y: -995.75, z: -99.90, h: 120 }, { x: 233.40, y: -1000.75, z: -99.90, h: 120 }] },
-    { id: 17, name: langStringDefault("inrerriors.ebd13c67d6c0860d493e291848123336"), enter: { x: 833.01, y: -1308.94, z: -84.81, h: 270 }, type: "garage", cars: [
+    { id: 2, name: langStringDefault("inrerriors.ed325aa75e36e8f7e8984e14a8239cb8"), enter: { x: 179.11, y: -1001.16, z: -100.00, h: 174.02 }, type: "garage", cars: [{ x: 171.45, y: -1003.70, z: -99.90, h: 180 }, { x: 175.45, y: -1003.70, z: -99.90, h: 180 }] }, // 🈶 "Garage for 2 Cars"
+    { id: 15, name: langStringDefault("inrerriors.1c0d1ba1577b32e48ed5236bae839644"), enter: { x: 206.89, y: -999.10, z: -99.90, h: 147 }, type: "garage", cars: [{ x: 202.75, y: -1004.67, z: -99.90, h: 90 }, { x: 197.76, y: -997.00, z: -99.90, h: 180 }, { x: 192.76, y: -997.00, z: -99.90, h: 180 }, { x: 202.75, y: -998.94, z: -99.90, h: 135 }] }, // 🈶 "Garage for 4 Cars"
+    { id: 16, name: langStringDefault("inrerriors.e0de1e35b9ad551db81a97309a20e541"), enter: { x: 240.54, y: -1004.87, z: -100.00, h: 91 }, type: "garage", cars: [{ x: 223.60, y: -980.75, z: -99.90, h: 240 }, { x: 223.60, y: -985.75, z: -99.90, h: 240 }, { x: 223.60, y: -990.75, z: -99.90, h: 240 }, { x: 223.60, y: -995.75, z: -99.90, h: 240 }, { x: 233.40, y: -985.75, z: -99.90, h: 120 }, { x: 233.40, y: -990.75, z: -99.90, h: 120 }, { x: 233.40, y: -995.75, z: -99.90, h: 120 }, { x: 233.40, y: -1000.75, z: -99.90, h: 120 }] }, // 🈶 "Garage for 8 Cars"
+    { id: 17, name: langStringDefault("inrerriors.ebd13c67d6c0860d493e291848123336"), enter: { x: 833.01, y: -1308.94, z: -84.81, h: 270 }, type: "garage", cars: [ // 🈶 "Garage for 120 Cars (for Families)"
             { x: 859.57, y: -1264.53, z: -84.71, h: 92 },
             { x: 859.70, y: -1271.33, z: -84.71, h: 92 },
             { x: 859.80, y: -1277.74, z: -84.71, h: 92 },
@@ -255,7 +255,7 @@ export const interriors: (interriorGarageData | interriorHouseData)[] = [
             {x:-198.03,y:-1306.99,z:-84.71,h:271},
 
         ] },
-        { id: 18, name: langStringDefault("inrerriors.c5dba1c0ba3972144fd046b7503088a0"), enter: { x: 969.65, y: 63.11, z: 111.56, h: 240 }, type: "house", stock: { x: 976.94, y: 78.67, z: 115.16 }, robberyPoints: [
+        { id: 18, name: langStringDefault("inrerriors.c5dba1c0ba3972144fd046b7503088a0"), enter: { x: 969.65, y: 63.11, z: 111.56, h: 240 }, type: "house", stock: { x: 976.94, y: 78.67, z: 115.16 }, robberyPoints: [ // 🈶 "Casino Interior"
             {x:977.71,y:69.28,z:115.16},
             {x:970.81,y:74.85,z:115.16},
             {x:973.20,y:76.30,z:115.18},
@@ -263,12 +263,12 @@ export const interriors: (interriorGarageData | interriorHouseData)[] = [
             {x:961.27,y:33.73,z:115.18},
             {x:961.54,y:25.69,z:115.16}
         ] },
-        { id: 19, name: langStringDefault("inrerriors.d879b694259aca0d6d9e618968a6f3fb"), enter: { x: 179.11, y: -1001.16, z: -100.00, h: 174.02 }, type: "garage", cars: [{ x: 173.25, y: -1003.66, z: -99.90, h: 182 }] },
-        { id: 20, name: langStringDefault("inrerriors.f8e0d552bf55244240b5e72c453ed113"), enter: { x: 206.89, y: -999.10, z: -99.90, h: 147 }, type: "garage", cars: [{ x: 197.76, y: -997.00, z: -99.90, h: 180 }, { x: 192.76, y: -997.00, z: -99.90, h: 180 }, { x: 202.75, y: -998.94, z: -99.90, h: 135 }] },
-        { id: 21, name: langStringDefault("inrerriors.a0e685b9054accfe62a5bcf7aed9a8db"), enter: { x: 240.54, y: -1004.87, z: -100.00, h: 91 }, type: "garage", cars: [{x: 222.82, y: -1000.20, z: -99.90, h: 248}, { x: 223.60, y: -985.75, z: -99.90, h: 240 }, { x: 223.60, y: -990.75, z: -99.90, h: 240 }, { x: 223.60, y: -995.75, z: -99.90, h: 240 }, {x: 223.70, y: -980.70, z: -99.90, h: 228}] },
-        { id: 22, name: langStringDefault("inrerriors.e1086bb2b6f452deab5e715df1b16eb4"), enter: { x: 240.54, y: -1004.87, z: -100.00, h: 91 }, type: "garage", cars: [{ x: 223.60, y: -980.75, z: -99.90, h: 240 }, { x: 223.60, y: -985.75, z: -99.90, h: 240 }, { x: 223.60, y: -990.75, z: -99.90, h: 240 }, { x: 223.60, y: -995.75, z: -99.90, h: 240 }, { x: 222.69, y: -1000.26, z: -99.90, h: 245 }, { x: 233.57, y: -980.67, z: -99.90, h: 128 }] },
-        { id: 23, name: langStringDefault("inrerriors.e7fdb81231661529bdb7af27a0c0ea7f"), enter: { x: 240.54, y: -1004.87, z: -100.00, h: 91 }, type: "garage", cars: [{ x: 223.60, y: -980.75, z: -99.90, h: 240 }, { x: 223.60, y: -985.75, z: -99.90, h: 240 }, { x: 223.60, y: -990.75, z: -99.90, h: 240 }, { x: 223.60, y: -995.75, z: -99.90, h: 240 }, { x: 233.40, y: -985.75, z: -99.90, h: 120 }, { x: 233.40, y: -990.75, z: -99.90, h: 120 }, { x: 233.40, y: -995.75, z: -99.90, h: 120 }, { x: 233.40, y: -1000.75, z: -99.90, h: 120 },{x: 222.82, y: -1000.20, z: -99.90, h: 248},{x: 233.54, y: -980.72, z: -99.90, h: 74}] },
-        { id: 24, name: langStringDefault("inrerriors.20d57617f81f67c70a16c9c6a1ca991f"), enter: { x: 38.12, y: -1919.08, z: -1.53, h: 358 }, type: "house", stock: { x: 29.95, y: -1910.88, z: -1.53 }, mining: {x: 40.77, y: -1918.13, z: -1.53, h: 218 + 143}, robberyPoints: [
+        { id: 19, name: langStringDefault("inrerriors.d879b694259aca0d6d9e618968a6f3fb"), enter: { x: 179.11, y: -1001.16, z: -100.00, h: 174.02 }, type: "garage", cars: [{ x: 173.25, y: -1003.66, z: -99.90, h: 182 }] }, // 🈶 "Garage for 1 Car"
+        { id: 20, name: langStringDefault("inrerriors.f8e0d552bf55244240b5e72c453ed113"), enter: { x: 206.89, y: -999.10, z: -99.90, h: 147 }, type: "garage", cars: [{ x: 197.76, y: -997.00, z: -99.90, h: 180 }, { x: 192.76, y: -997.00, z: -99.90, h: 180 }, { x: 202.75, y: -998.94, z: -99.90, h: 135 }] }, // 🈶 "Garage for 3 Cars"
+        { id: 21, name: langStringDefault("inrerriors.a0e685b9054accfe62a5bcf7aed9a8db"), enter: { x: 240.54, y: -1004.87, z: -100.00, h: 91 }, type: "garage", cars: [{x: 222.82, y: -1000.20, z: -99.90, h: 248}, { x: 223.60, y: -985.75, z: -99.90, h: 240 }, { x: 223.60, y: -990.75, z: -99.90, h: 240 }, { x: 223.60, y: -995.75, z: -99.90, h: 240 }, {x: 223.70, y: -980.70, z: -99.90, h: 228}] }, // 🈶 "Garage for 5 Cars"
+        { id: 22, name: langStringDefault("inrerriors.e1086bb2b6f452deab5e715df1b16eb4"), enter: { x: 240.54, y: -1004.87, z: -100.00, h: 91 }, type: "garage", cars: [{ x: 223.60, y: -980.75, z: -99.90, h: 240 }, { x: 223.60, y: -985.75, z: -99.90, h: 240 }, { x: 223.60, y: -990.75, z: -99.90, h: 240 }, { x: 223.60, y: -995.75, z: -99.90, h: 240 }, { x: 222.69, y: -1000.26, z: -99.90, h: 245 }, { x: 233.57, y: -980.67, z: -99.90, h: 128 }] }, // 🈶 "Garage for 6 Cars"
+        { id: 23, name: langStringDefault("inrerriors.e7fdb81231661529bdb7af27a0c0ea7f"), enter: { x: 240.54, y: -1004.87, z: -100.00, h: 91 }, type: "garage", cars: [{ x: 223.60, y: -980.75, z: -99.90, h: 240 }, { x: 223.60, y: -985.75, z: -99.90, h: 240 }, { x: 223.60, y: -990.75, z: -99.90, h: 240 }, { x: 223.60, y: -995.75, z: -99.90, h: 240 }, { x: 233.40, y: -985.75, z: -99.90, h: 120 }, { x: 233.40, y: -990.75, z: -99.90, h: 120 }, { x: 233.40, y: -995.75, z: -99.90, h: 120 }, { x: 233.40, y: -1000.75, z: -99.90, h: 120 },{x: 222.82, y: -1000.20, z: -99.90, h: 248},{x: 233.54, y: -980.72, z: -99.90, h: 74}] }, // 🈶 "Garage for 10 Cars"
+        { id: 24, name: langStringDefault("inrerriors.20d57617f81f67c70a16c9c6a1ca991f"), enter: { x: 38.12, y: -1919.08, z: -1.53, h: 358 }, type: "house", stock: { x: 29.95, y: -1910.88, z: -1.53 }, mining: {x: 40.77, y: -1918.13, z: -1.53, h: 218 + 143}, robberyPoints: [ // 🈶 "Custom №1"
             {x:30.36,y:-1913.40,z:-1.53},
             {x:32.04,y:-1910.66,z:-1.53},
             {x:34.75,y:-1910.64,z:-1.53},
@@ -276,123 +276,123 @@ export const interriors: (interriorGarageData | interriorHouseData)[] = [
 
 
         ], cryptoWithdrawalTax: 0.15 },
-        { id: 25, name: langStringDefault("inrerriors.6e0c4aee6bba316941191aa6e5606882"), enter: { x: 38.12, y: -1919.08, z: -1.53, h: 358 }, type: "house", stock: { x: 29.95, y: -1910.88, z: -1.53 }, mining: {x: 40.77, y: -1918.13, z: -1.53, h: 218 + 143}, robberyPoints: [
+        { id: 25, name: langStringDefault("inrerriors.6e0c4aee6bba316941191aa6e5606882"), enter: { x: 38.12, y: -1919.08, z: -1.53, h: 358 }, type: "house", stock: { x: 29.95, y: -1910.88, z: -1.53 }, mining: {x: 40.77, y: -1918.13, z: -1.53, h: 218 + 143}, robberyPoints: [ // 🈶 "Custom №2"
             {x:30.36,y:-1913.40,z:-1.53},
             {x:32.04,y:-1910.66,z:-1.53},
             {x:34.75,y:-1910.64,z:-1.53},
             {x:37.83,y:-1910.56,z:-1.53}
 
         ], cryptoWithdrawalTax: 0.15 },
-        { id: 26, name: langStringDefault("inrerriors.a7c61633183d47bf59a2d1e9b9461aaf"), enter: { x: 38.12, y: -1919.08, z: -1.53, h: 358 }, type: "house", stock: { x: 29.95, y: -1910.88, z: -1.53 }, mining: {x: 40.77, y: -1918.13, z: -1.53, h: 218 + 143}, robberyPoints: [
+        { id: 26, name: langStringDefault("inrerriors.a7c61633183d47bf59a2d1e9b9461aaf"), enter: { x: 38.12, y: -1919.08, z: -1.53, h: 358 }, type: "house", stock: { x: 29.95, y: -1910.88, z: -1.53 }, mining: {x: 40.77, y: -1918.13, z: -1.53, h: 218 + 143}, robberyPoints: [ // 🈶 "Custom №3"
             {x:30.36,y:-1913.40,z:-1.53},
             {x:32.04,y:-1910.66,z:-1.53},
             {x:34.75,y:-1910.64,z:-1.53},
             {x:37.83,y:-1910.56,z:-1.53}
 
         ], cryptoWithdrawalTax: 0.15 },
-        { id: 27, name: langStringDefault("inrerriors.6e7f867b56f9bb9c5a34ddc6e5fc7855"), enter: { x: -135.78, y: -1041.83, z: -10.29, h: 88 }, type: "house", stock: { x: -147.40, y: -1033.71, z: -10.29 }, mining: {x: -146.59, y: -1038.28, z: -10.29, h: 90}, robberyPoints: [
+        { id: 27, name: langStringDefault("inrerriors.6e7f867b56f9bb9c5a34ddc6e5fc7855"), enter: { x: -135.78, y: -1041.83, z: -10.29, h: 88 }, type: "house", stock: { x: -147.40, y: -1033.71, z: -10.29 }, mining: {x: -146.59, y: -1038.28, z: -10.29, h: 90}, robberyPoints: [ // 🈶 "Custom №4"
                 {x:-144.53,y:-1047.16,z:-10.29},
                 {x:-147.12,y:-1047.17,z:-10.29},
                 {x:-148.02,y:-1043.90,z:-10.29},
                 {x:-140.51,y:-1043.51,z:-10.29}
         ] },
-        { id: 28, name: langStringDefault("inrerriors.68d4842387db4bb5c9454c5ca3b653ff"), enter: { x: -135.78, y: -1041.83, z: -10.29, h: 88 }, type: "house", stock: { x: -147.40, y: -1033.71, z: -10.29 }, mining: {x: -146.59, y: -1038.28, z: -10.29, h: 90}, robberyPoints: [
+        { id: 28, name: langStringDefault("inrerriors.68d4842387db4bb5c9454c5ca3b653ff"), enter: { x: -135.78, y: -1041.83, z: -10.29, h: 88 }, type: "house", stock: { x: -147.40, y: -1033.71, z: -10.29 }, mining: {x: -146.59, y: -1038.28, z: -10.29, h: 90}, robberyPoints: [ // 🈶 "Custom №5"
             {x:-144.53,y:-1047.16,z:-10.29},
             {x:-147.12,y:-1047.17,z:-10.29},
             {x:-148.02,y:-1043.90,z:-10.29},
             {x:-140.51,y:-1043.51,z:-10.29}
         ] },
-        { id: 29, name: langStringDefault("inrerriors.724d037c014ea525f329e7bc11189740"), enter: { x: -135.78, y: -1041.83, z: -10.29, h: 88 }, type: "house", stock: { x: -147.40, y: -1033.71, z: -10.29 }, mining: {x: -146.59, y: -1038.28, z: -10.29, h: 90}, robberyPoints: [
+        { id: 29, name: langStringDefault("inrerriors.724d037c014ea525f329e7bc11189740"), enter: { x: -135.78, y: -1041.83, z: -10.29, h: 88 }, type: "house", stock: { x: -147.40, y: -1033.71, z: -10.29 }, mining: {x: -146.59, y: -1038.28, z: -10.29, h: 90}, robberyPoints: [ // 🈶 "Custom №6"
             {x:-144.53,y:-1047.16,z:-10.29},
             {x:-147.12,y:-1047.17,z:-10.29},
             {x:-148.02,y:-1043.90,z:-10.29},
             {x:-140.51,y:-1043.51,z:-10.29}
         ] },
-        { id: 30, name: langStringDefault("inrerriors.d00940eab62c27f59bbbbf4cbe664fbd"), enter: {  x: -828.79, y: -715.36, z: 100.58, h: 183 }, type: "house", stock: { x: -817.01, y: -728.03, z: 103.97 }, mining: {x: -821.1531, y: -730.7302, z: 104.7615, h: 89}, robberyPoints: [
+        { id: 30, name: langStringDefault("inrerriors.d00940eab62c27f59bbbbf4cbe664fbd"), enter: {  x: -828.79, y: -715.36, z: 100.58, h: 183 }, type: "house", stock: { x: -817.01, y: -728.03, z: 103.97 }, mining: {x: -821.1531, y: -730.7302, z: 104.7615, h: 89}, robberyPoints: [ // 🈶 "Custom №7"
             {x:-831.61,y:-729.73,z:101.17},
             {x:-826.22,y:-722.29,z:100.58},
             {x:-832.78,y:-727.87,z:100.58},
             {x:-836.65,y:-721.51,z:100.58},
         ] },
-        { id: 31, name: langStringDefault("inrerriors.dd97327c06a6d7c56b673ba37cb81711"), enter: {  x: -828.79, y: -715.36, z: 100.58, h: 183 }, type: "house", stock: { x: -817.01, y: -728.03, z: 103.97 }, mining: {x: -821.1531, y: -730.7302, z: 104.7615, h: 89}, robberyPoints: [
+        { id: 31, name: langStringDefault("inrerriors.dd97327c06a6d7c56b673ba37cb81711"), enter: {  x: -828.79, y: -715.36, z: 100.58, h: 183 }, type: "house", stock: { x: -817.01, y: -728.03, z: 103.97 }, mining: {x: -821.1531, y: -730.7302, z: 104.7615, h: 89}, robberyPoints: [ // 🈶 "Custom №8"
             {x:-831.61,y:-729.73,z:101.17},
             {x:-826.22,y:-722.29,z:100.58},
             {x:-832.78,y:-727.87,z:100.58},
             {x:-836.65,y:-721.51,z:100.58},
         ] },
-        { id: 32, name: langStringDefault("inrerriors.28b6226fbfa0fc41bbc880b0ef0165b8"), enter: { x: -828.79, y: -715.36, z: 100.58, h: 183 }, type: "house", stock: { x: -817.01, y: -728.03, z: 103.97 }, mining: {x: -821.1531, y: -730.7302, z: 104.7615, h: 89}, robberyPoints: [
+        { id: 32, name: langStringDefault("inrerriors.28b6226fbfa0fc41bbc880b0ef0165b8"), enter: { x: -828.79, y: -715.36, z: 100.58, h: 183 }, type: "house", stock: { x: -817.01, y: -728.03, z: 103.97 }, mining: {x: -821.1531, y: -730.7302, z: 104.7615, h: 89}, robberyPoints: [ // 🈶 "Custom №9"
             {x:-831.61,y:-729.73,z:101.17},
             {x:-826.22,y:-722.29,z:100.58},
             {x:-832.78,y:-727.87,z:100.58},
             {x:-836.65,y:-721.51,z:100.58},
         ], cryptoWithdrawalTax: 0.15 },
-        { id: 33, name: langStringDefault("inrerriors.ddb8fac76c4fda451a8dafd70dc0fd1f"), enter: { x: -835.76, y: -715.60, z: 86.77, h: 183 }, type: "house", stock: { x: -820.64, y: -719.71, z: 91.05 }, mining: {x: -824.97, y: -723.67, z: 92.05, h: 7}, robberyPoints: [
+        { id: 33, name: langStringDefault("inrerriors.ddb8fac76c4fda451a8dafd70dc0fd1f"), enter: { x: -835.76, y: -715.60, z: 86.77, h: 183 }, type: "house", stock: { x: -820.64, y: -719.71, z: 91.05 }, mining: {x: -824.97, y: -723.67, z: 92.05, h: 7}, robberyPoints: [ // 🈶 "Custom №10"
             {x: -824.08, y: -728.32, z: 86.97},
             {x: -831.05, y: -720.38, z: 86.97},
             {x: -823.20, y: -719.57, z: 91.05},
             {x: -823.20, y: -719.57, z: 91.05},
         ], cryptoWithdrawalTax: 0.15 },
-        { id: 34, name: langStringDefault("inrerriors.178af0e3bb6a32bb56016080a181e057"), enter: { x: -835.76, y: -715.60, z: 86.77, h: 183 }, type: "house", stock: { x: -820.64, y: -719.71, z: 91.05 }, mining: {x: -824.97, y: -723.67, z: 92.05, h: 7}, robberyPoints: [
+        { id: 34, name: langStringDefault("inrerriors.178af0e3bb6a32bb56016080a181e057"), enter: { x: -835.76, y: -715.60, z: 86.77, h: 183 }, type: "house", stock: { x: -820.64, y: -719.71, z: 91.05 }, mining: {x: -824.97, y: -723.67, z: 92.05, h: 7}, robberyPoints: [ // 🈶 "Custom №11"
             {x: -824.08, y: -728.32, z: 86.97},
             {x: -831.05, y: -720.38, z: 86.97},
             {x: -823.20, y: -719.57, z: 91.05},
             {x: -823.20, y: -719.57, z: 91.05},
         ], cryptoWithdrawalTax: 0.15 },
-        { id: 35, name: langStringDefault("inrerriors.5eb48f366a81c555e4b364a1d84a5080"), enter: { x: -835.76, y: -715.60, z: 86.77, h: 183 }, type: "house", stock: { x: -820.64, y: -719.71, z: 91.05 }, mining: {x: -824.97, y: -723.67, z: 92.05, h: 7}, robberyPoints: [
+        { id: 35, name: langStringDefault("inrerriors.5eb48f366a81c555e4b364a1d84a5080"), enter: { x: -835.76, y: -715.60, z: 86.77, h: 183 }, type: "house", stock: { x: -820.64, y: -719.71, z: 91.05 }, mining: {x: -824.97, y: -723.67, z: 92.05, h: 7}, robberyPoints: [ // 🈶 "Custom №12"
             {x: -824.08, y: -728.32, z: 86.97},
             {x: -831.05, y: -720.38, z: 86.97},
             {x: -823.20, y: -719.57, z: 91.05},
             {x: -823.20, y: -719.57, z: 91.05},
         ], cryptoWithdrawalTax: 0.15 },
-        { id: 36, name: langStringDefault("inrerriors.c81ec8f54768a98b5f0b953d76fb7d4b"), enter: { x: -830.71, y: -728.84, z: 81.80, h: 183 }, type: "house", stock: { x: -825.16, y: -724.55, z: 81.76 }, mining: {x: -824.77, y: -715.71, z: 82.76, h: 267}, robberyPoints: [
+        { id: 36, name: langStringDefault("inrerriors.c81ec8f54768a98b5f0b953d76fb7d4b"), enter: { x: -830.71, y: -728.84, z: 81.80, h: 183 }, type: "house", stock: { x: -825.16, y: -724.55, z: 81.76 }, mining: {x: -824.77, y: -715.71, z: 82.76, h: 267}, robberyPoints: [ // 🈶 "Custom №13"
             {x: -813.60, y: -716.47, z: 81.76},
             {x: -825.45, y: -718.12, z: 81.76},
             {x: -831.67, y: -719.26, z: 81.76},
             {x: -828.59, y: -724.31, z: 81.76},
         ], cryptoWithdrawalTax: 0.15 },
-        { id: 37, name: langStringDefault("inrerriors.5e9a6f1b9f3dcb74ad59d7a95ed4407a"), enter: { x: -830.71, y: -728.84, z: 81.80, h: 183 }, type: "house", stock: { x: -825.16, y: -724.55, z: 81.76 }, mining: {x: -824.77, y: -715.71, z: 82.76, h: 267}, robberyPoints: [
+        { id: 37, name: langStringDefault("inrerriors.5e9a6f1b9f3dcb74ad59d7a95ed4407a"), enter: { x: -830.71, y: -728.84, z: 81.80, h: 183 }, type: "house", stock: { x: -825.16, y: -724.55, z: 81.76 }, mining: {x: -824.77, y: -715.71, z: 82.76, h: 267}, robberyPoints: [ // 🈶 "Custom №14"
             {x: -813.60, y: -716.47, z: 81.76},
             {x: -825.45, y: -718.12, z: 81.76},
             {x: -831.67, y: -719.26, z: 81.76},
             {x: -828.59, y: -724.31, z: 81.76},
         ], cryptoWithdrawalTax: 0.15 },
-        { id: 38, name: langStringDefault("inrerriors.1ded67dda2627c53a0fb8b0d5483278b"), enter: { x: -830.71, y: -728.84, z: 81.80,h: 183 }, type: "house", stock: { x: -825.16, y: -724.55, z: 81.76 }, mining: {x: -824.77, y: -715.71, z: 82.76, h: 267}, robberyPoints: [
+        { id: 38, name: langStringDefault("inrerriors.1ded67dda2627c53a0fb8b0d5483278b"), enter: { x: -830.71, y: -728.84, z: 81.80,h: 183 }, type: "house", stock: { x: -825.16, y: -724.55, z: 81.76 }, mining: {x: -824.77, y: -715.71, z: 82.76, h: 267}, robberyPoints: [ // 🈶 "Custom №15"
             {x: -813.60, y: -716.47, z: 81.76},
             {x: -825.45, y: -718.12, z: 81.76},
             {x: -831.67, y: -719.26, z: 81.76},
             {x: -828.59, y: -724.31, z: 81.76},
         ], cryptoWithdrawalTax: 0.15 },
-        { id: 39, name: langStringDefault("inrerriors.aa2428587f8c08d4c29803390cd1d7c7"), enter: { x: -36.03, y: -575.10, z: 49.02,h: 183 }, type: "house", stock: { x: -33.21, y: -600.17, z: 53.42 }, mining: {x: -12.38, y: -595.86, z: 54.42, h: 251}, robberyPoints: [
+        { id: 39, name: langStringDefault("inrerriors.aa2428587f8c08d4c29803390cd1d7c7"), enter: { x: -36.03, y: -575.10, z: 49.02,h: 183 }, type: "house", stock: { x: -33.21, y: -600.17, z: 53.42 }, mining: {x: -12.38, y: -595.86, z: 54.42, h: 251}, robberyPoints: [ // 🈶 "Custom №16"
             {x: -32.92, y: -583.45, z: 49.02},
             {x: -34.54, y: -587.86, z: 49.02},
             {x: -19.22, y: -606.54, z: 49.02},
             {x: -25.65, y: -576.31, z: 53.42},
         ], cryptoWithdrawalTax: 0.15 },
-        { id: 40, name: langStringDefault("inrerriors.fcb6d980587fd78cda87ca4eb63f0ec8"), enter: { x: -36.03, y: -575.10, z: 49.02,h: 183 }, type: "house", stock: { x: -33.21, y: -600.17, z: 53.42 }, mining: {x: -12.38, y: -595.86, z: 54.42, h: 251}, robberyPoints: [
+        { id: 40, name: langStringDefault("inrerriors.fcb6d980587fd78cda87ca4eb63f0ec8"), enter: { x: -36.03, y: -575.10, z: 49.02,h: 183 }, type: "house", stock: { x: -33.21, y: -600.17, z: 53.42 }, mining: {x: -12.38, y: -595.86, z: 54.42, h: 251}, robberyPoints: [ // 🈶 "Custom №17"
             {x: -32.92, y: -583.45, z: 49.02},
             {x: -34.54, y: -587.86, z: 49.02},
             {x: -19.22, y: -606.54, z: 49.02},
             {x: -25.65, y: -576.31, z: 53.42},
         ], cryptoWithdrawalTax: 0.15 },
-        { id: 41, name: langStringDefault("inrerriors.e1f4ebde7e2838b367f4c4019d485485"), enter: { x: -36.03, y: -575.10, z: 49.02,h: 183 }, type: "house", stock: { x: -33.21, y: -600.17, z: 53.42 }, mining: {x: -12.38, y: -595.86, z: 54.42, h: 251}, robberyPoints: [
+        { id: 41, name: langStringDefault("inrerriors.e1f4ebde7e2838b367f4c4019d485485"), enter: { x: -36.03, y: -575.10, z: 49.02,h: 183 }, type: "house", stock: { x: -33.21, y: -600.17, z: 53.42 }, mining: {x: -12.38, y: -595.86, z: 54.42, h: 251}, robberyPoints: [ // 🈶 "Custom №18"
             {x: -32.92, y: -583.45, z: 49.02},
             {x: -34.54, y: -587.86, z: 49.02},
             {x: -19.22, y: -606.54, z: 49.02},
             {x: -25.65, y: -576.31, z: 53.42},
         ], cryptoWithdrawalTax: 0.15 },
-        { id: 42, name: langStringDefault("inrerriors.5c022f4cdd7aa308c80656ed27a23e1c"), enter: { x: -691.10, y: 326.01, z: 127.81, h: 265 }, type: "house", stock: { x: -696.56, y: 319.50, z: 131.39 }, mining: {x: -691.35, y: 314.14, z: 132.39, h: 174}, robberyPoints: [
+        { id: 42, name: langStringDefault("inrerriors.5c022f4cdd7aa308c80656ed27a23e1c"), enter: { x: -691.10, y: 326.01, z: 127.81, h: 265 }, type: "house", stock: { x: -696.56, y: 319.50, z: 131.39 }, mining: {x: -691.35, y: 314.14, z: 132.39, h: 174}, robberyPoints: [ // 🈶 "Custom №19"
             {x: -695.46, y: 315.66, z: 131.39},
             {x: -687.78, y: 324.43, z: 131.39},
             {x: -680.80, y: 329.33, z: 127.63},
             {x: -676.95, y: 322.92, z: 127.63},
         ], cryptoWithdrawalTax: 0.15 },
-        { id: 43, name: langStringDefault("inrerriors.47e8d9f1800b0d6267a5a87387cbc2c6"), enter: { x: -691.10, y: 326.01, z: 127.81, h: 265 }, type: "house", stock: { x: -696.56, y: 319.50, z: 131.39 }, mining: {x: -691.35, y: 314.14, z: 132.39, h: 174}, robberyPoints: [
+        { id: 43, name: langStringDefault("inrerriors.47e8d9f1800b0d6267a5a87387cbc2c6"), enter: { x: -691.10, y: 326.01, z: 127.81, h: 265 }, type: "house", stock: { x: -696.56, y: 319.50, z: 131.39 }, mining: {x: -691.35, y: 314.14, z: 132.39, h: 174}, robberyPoints: [ // 🈶 "Custom №20"
             {x: -695.46, y: 315.66, z: 131.39},
             {x: -687.78, y: 324.43, z: 131.39},
             {x: -680.80, y: 329.33, z: 127.63},
             {x: -676.95, y: 322.92, z: 127.63},
         ], cryptoWithdrawalTax: 0.15 },
-        { id: 44, name: langStringDefault("inrerriors.962b8a259d852ca687decfd3a9b50327"), enter: { x: -691.10, y: 326.01, z: 127.81, h: 265 }, type: "house", stock: { x: -696.56, y: 319.50, z: 131.39 }, mining: {x: -691.35, y: 314.14, z: 132.39, h: 174}, robberyPoints: [
+        { id: 44, name: langStringDefault("inrerriors.962b8a259d852ca687decfd3a9b50327"), enter: { x: -691.10, y: 326.01, z: 127.81, h: 265 }, type: "house", stock: { x: -696.56, y: 319.50, z: 131.39 }, mining: {x: -691.35, y: 314.14, z: 132.39, h: 174}, robberyPoints: [ // 🈶 "Custom №21"
             {x: -695.46, y: 315.66, z: 131.39},
             {x: -687.78, y: 324.43, z: 131.39},
             {x: -680.80, y: 329.33, z: 127.63},

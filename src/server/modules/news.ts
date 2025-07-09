@@ -67,22 +67,22 @@ export const getOrderListArray = (player: PlayerMp) => {
     return data
 }
 
-CustomEvent.registerCef('news:new', (player, cat: string, text: string, number: number) => {
+CustomEvent.registerCef('news:new', (player, cat: string, text: string, number: number) => { // 🈶 "To place an ad, you must select the correct category"
     const user = player.user;
     if(!user) return;
-    if (!NEWS_CATEGORY.find(q => q[0] === cat)) return user.LangString("news.e68f4f55b1fe3a1f7fa581d9d6cbd3da");
+    if (!NEWS_CATEGORY.find(q => q[0] === cat)) return user.LangString("news.e68f4f55b1fe3a1f7fa581d9d6cbd3da"); // 🈶 "To place an ad, you must select the correct category"
     const free = cat === "news"
-    if (cat === "news" && (!user.fraction || !user.fractionData.gos)) return user.LangString("news.4350b46620c0f634c139034e71d6f275")
-    if (!text || text.length < 5) return user.LangString("news.fb280e529237f4da54a7285238333968");
-    if (text.length > 100) return user.LangString("news.b09ca75ac126f8268058a5d1c4788a4c");
-    if (!user.bank_have) return user.LangString("news.6e62d12495775e437c9dd893a6364671");
+    if (cat === "news" && (!user.fraction || !user.fractionData.gos)) return user.LangString("news.4350b46620c0f634c139034e71d6f275") // 🈶 "You do not have access to this category of ads"
+    if (!text || text.length < 5) return user.LangString("news.fb280e529237f4da54a7285238333968"); // 🈶 "The minimum length of the message when sending is 5 characters"
+    if (text.length > 100) return user.LangString("news.b09ca75ac126f8268058a5d1c4788a4c"); // 🈶 "The maximum length of the ad text is 100 characters"
+    if (!user.bank_have) return user.LangString("news.6e62d12495775e437c9dd893a6364671"); // 🈶 "You must have a bank account to place an ad"
     if (!free){
-        if (!inventory.getInventory(OWNER_TYPES.PLAYER, player.user.id).find(item => item.item_id === 850 && item.advancedNumber === number)) return user.LangString("news.39de62738702eb601f09812a9abdbd7d");
+        if (!inventory.getInventory(OWNER_TYPES.PLAYER, player.user.id).find(item => item.item_id === 850 && item.advancedNumber === number)) return user.LangString("news.39de62738702eb601f09812a9abdbd7d"); // 🈶 "You do not have a phone with the specified number"
         if (user.bank_money < NEWS_POST_COST){
-            user.bankLog("reject", NEWS_POST_COST, user.LangString("news.2105a129956fc7c4e7464ef30d3973f6"), 'LifeInvader')
-            return user.LangString("news.b41d4c66dafdb3a95fd61a82856a832d")
+            user.bankLog("reject", NEWS_POST_COST, user.LangString("news.2105a129956fc7c4e7464ef30d3973f6"), 'LifeInvader') // 🈶 "Place an ad"
+            return user.LangString("news.b41d4c66dafdb3a95fd61a82856a832d") // 🈶 "There was a refusal from the bank"
         }
-        user.removeBankMoney(NEWS_POST_COST, false, user.LangString("news.74a9fe8d7830a15aa3df4940bd4343fc"), 'LifeInvader');
+        user.removeBankMoney(NEWS_POST_COST, false, user.LangString("news.74a9fe8d7830a15aa3df4940bd4343fc"), 'LifeInvader'); // 🈶 "Place an ad"
     }
     orderListId++;
     if ([...orderList].length > 20){
@@ -94,26 +94,26 @@ CustomEvent.registerCef('news:new', (player, cat: string, text: string, number: 
     orderList.set(orderListId, { ids: orderListId, id: user.id, name: user.name, cat, text: system.filterInput(text), number, time: system.timestamp});
     if (free) pushNews(orderList.get(orderListId));
     else {
-        mp.players.toArray().filter(q => q && q.user && q.user.fraction === 5 && q.user.exists).map(target => target.outputChatBox(target.user.LangString("news.7bfc2743201230d332d4877c2d99b387")))
+        mp.players.toArray().filter(q => q && q.user && q.user.fraction === 5 && q.user.exists).map(target => target.outputChatBox(target.user.LangString("news.7bfc2743201230d332d4877c2d99b387"))) // 🈶 "New ad in the news for moderation"
     }
     return ""
 })
 
-CustomEvent.registerCef('news:setOrder', (player, id: number, status: boolean, reason?: string) => {
+CustomEvent.registerCef('news:setOrder', (player, id: number, status: boolean, reason?: string) => { // 🈶 "You cannot edit your own ad"
     const user = player.user;
     if (!user) return;
     if (user.fraction !== 5) return;
     let item = orderList.get(id);
     if(!item) return;
     if(!item.res){
-        if(item.id === user.id && !user.isAdminNow()) return player.notify(player.user.LangString("news.36099a112937696fee30f8bedb30d332"), "error");
+        if(item.id === user.id && !user.isAdminNow()) return player.notify(player.user.LangString("news.36099a112937696fee30f8bedb30d332"), "error"); // 🈶 "You cannot edit your own ad"
         if(status){
             pushNews(item, user);
         } else {
             item.res = langStringDefault("news.c068dfeb102001ad46c73b721b67f155", user.name, user.id, system.filterInput(reason))
             let target = User.get(item.id);
             if(target){
-                target.user.addBankMoney(NEWS_POST_COST * 0.9, true, target.user.LangString("news.d6d94f41158f29bf322f0d8e62d12616"), 'LifeInvader')
+                target.user.addBankMoney(NEWS_POST_COST * 0.9, true, target.user.LangString("news.d6d94f41158f29bf322f0d8e62d12616"), 'LifeInvader') // 🈶 "Refund for placing an ad"
             }
         }
         system.saveLog('news', langStringDefault("news.292b463163afa018b8df45d8ccc789b5", id, item.name, item.id, getCategoryName(item.cat), item.text, item.res), user.entity)
@@ -122,22 +122,22 @@ CustomEvent.registerCef('news:setOrder', (player, id: number, status: boolean, r
         })
 
         const forPlayer = NEWS_POST_COST * 0.8
-        user.addMoney(forPlayer, true, user.LangString("news.f78ac5380e9564b0c89009bcb8f2e45b"))
+        user.addMoney(forPlayer, true, user.LangString("news.f78ac5380e9564b0c89009bcb8f2e45b")) // 🈶 "Editing ads"
         const chest = MoneyChestClass.getByPlayer(player);
         if(chest) chest.addMoney(player, NEWS_POST_COST - forPlayer, false)
     }
 })
 
-CustomEvent.registerCef('news:editOrder', (player, id: number, status: boolean, newText?: string) => {
+CustomEvent.registerCef('news:editOrder', (player, id: number, status: boolean, newText?: string) => { // 🈶 "The minimum length of the message when sending is 5 characters"
     const user = player.user;
     if (!user) return;
     if (user.fraction !== 5) return;
     let item = orderList.get(id);
     if(!item) return;
-    if (!newText || newText.length < 5) return player.user.LangString("news.78d2c4f23449602cfda7609865c5f794");
-    if (newText.length > 100) return player.user.LangString("news.1f5593281f82e5ce17ced728877e3163");
+    if (!newText || newText.length < 5) return player.user.LangString("news.78d2c4f23449602cfda7609865c5f794"); // 🈶 "The minimum length of the message when sending is 5 characters"
+    if (newText.length > 100) return player.user.LangString("news.1f5593281f82e5ce17ced728877e3163"); // 🈶 "The maximum length of the ad text is 100 characters"
     if(!item.res){
-        if(item.id === user.id && !user.isAdminNow()) return player.notify(player.user.LangString("news.f2c8907b81c6988ad76c6ddba0f5d252"), "error");
+        if(item.id === user.id && !user.isAdminNow()) return player.notify(player.user.LangString("news.f2c8907b81c6988ad76c6ddba0f5d252"), "error"); // 🈶 "You cannot edit your own ad"
 
         item.res = langStringDefault("news.b0afcff7540ac3196fc2c88178ee4a18", user.name, user.id, system.filterInput(item.text))
 
@@ -149,7 +149,7 @@ CustomEvent.registerCef('news:editOrder', (player, id: number, status: boolean, 
         })
 
         const forPlayer = NEWS_POST_COST * 0.8
-        user.addMoney(forPlayer, true, user.LangString("news.7f97fff354833d25c8ef07297347740d"))
+        user.addMoney(forPlayer, true, user.LangString("news.7f97fff354833d25c8ef07297347740d")) // 🈶 "Editing ads"
         const chest = MoneyChestClass.getByPlayer(player);
         if(chest) chest.addMoney(player, NEWS_POST_COST - forPlayer, false)
     }
@@ -174,7 +174,7 @@ export const pushNews = (item: {
             text += langStringDefault("news.b773d9a47eb29f77ec4cbdd05378bcc9", item.name, item.id)
             item.res = langStringDefault("news.ee4001a2d1bfaaab98a63ff594541561", user.name, user.id)
         } else {
-            item.res = langStringDefault("news.80ad2944aa54f1e4e772ea35f4a0e353")
+            item.res = langStringDefault("news.80ad2944aa54f1e4e772ea35f4a0e353") // 🈶 "Approved by the system"
         }
     }
     news.push({
@@ -194,7 +194,7 @@ export const pushNews = (item: {
         text: item.text,
         number: item.number,
     }])
-    User.notifyWithPictureToAll(item.cat === 'news' ? langStringDefault("news.0d1a4dadc3b7a91785c654117a63f4c7") : langStringDefault("news.70511ef694c9642fc1726c870b09c077"), title, text, item.cat === 'news' ? 'WEAZEL' : 'WEAZEL');
+    User.notifyWithPictureToAll(item.cat === 'news' ? langStringDefault("news.0d1a4dadc3b7a91785c654117a63f4c7") : langStringDefault("news.70511ef694c9642fc1726c870b09c077"), title, text, item.cat === 'news' ? 'WEAZEL' : 'WEAZEL'); // 🈶 "Announcement"
 }
 
 mp.events.add('_userLoggedIn', (user: User) => {

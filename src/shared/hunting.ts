@@ -8,16 +8,16 @@ export const HUNTING_ANIMALS_MODELS: {
     /** Имя животного */
     name: string,
 }[] = [
-    {hash: "a_c_boar", item: 830, name: langStringDefault("hunting.48b37338c55c480883a3647a6ac6f500")},
-    {hash: "a_c_coyote", item: 831, name: langStringDefault("hunting.ffc64c0d78eacf3fae7036e9f43c56f5")},
-    {hash: "a_c_deer", item: 832, name: langStringDefault("hunting.1386b6089d39169affe5e8dd04149d36")},
-    {hash: "a_c_hen", item: 833, name: langStringDefault("hunting.e150cce5fe4ada1cacdaf938b8889f7c")},
-    {hash: "a_c_rabbit_01", item: 834, name: langStringDefault("hunting.6b312b4ab7f318f6b8db07cb779ffe82")},
-    {hash: "a_c_pig", item: 835, name: langStringDefault("hunting.e4535e798ad253b285f541a5a78e6f81")},
-    {hash: "a_c_mtlion", item: 836, name: langStringDefault("hunting.6b1a4368d1e45887cd902a0fd7939fbd")},
-    {hash: "a_c_boar", item: 830, name: langStringDefault("hunting.f1089e00be65edd23c619da26ed1474b")},
-    {hash: "a_c_boar", item: 830, name: langStringDefault("hunting.5172fec6eba4e971d74bae6b07cbedad")},
-    {hash: "a_c_boar", item: 830, name: langStringDefault("hunting.3b700bd56957e909b22f05a0540ba61e")},
+    {hash: "a_c_boar", item: 830, name: langStringDefault("hunting.48b37338c55c480883a3647a6ac6f500")}, // 🈶 "Boar"
+    {hash: "a_c_coyote", item: 831, name: langStringDefault("hunting.ffc64c0d78eacf3fae7036e9f43c56f5")}, // 🈶 "Coyote"
+    {hash: "a_c_deer", item: 832, name: langStringDefault("hunting.1386b6089d39169affe5e8dd04149d36")}, // 🈶 "Deer"
+    {hash: "a_c_hen", item: 833, name: langStringDefault("hunting.e150cce5fe4ada1cacdaf938b8889f7c")}, // 🈶 "Chicken"
+    {hash: "a_c_rabbit_01", item: 834, name: langStringDefault("hunting.6b312b4ab7f318f6b8db07cb779ffe82")}, // 🈶 "Rabbit"
+    {hash: "a_c_pig", item: 835, name: langStringDefault("hunting.e4535e798ad253b285f541a5a78e6f81")}, // 🈶 "Pig"
+    {hash: "a_c_mtlion", item: 836, name: langStringDefault("hunting.6b1a4368d1e45887cd902a0fd7939fbd")}, // 🈶 "Puma"
+    {hash: "a_c_boar", item: 830, name: langStringDefault("hunting.f1089e00be65edd23c619da26ed1474b")}, // 🈶 "Boar"
+    {hash: "a_c_boar", item: 830, name: langStringDefault("hunting.5172fec6eba4e971d74bae6b07cbedad")}, // 🈶 "Boar"
+    {hash: "a_c_boar", item: 830, name: langStringDefault("hunting.3b700bd56957e909b22f05a0540ba61e")}, // 🈶 "Boar"
     
 ];
 /** Дистанция, на которой животное атакует или убегает, в зависимости от агресивности */

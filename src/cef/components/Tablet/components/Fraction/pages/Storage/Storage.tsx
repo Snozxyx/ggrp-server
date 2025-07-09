@@ -47,14 +47,14 @@ export class Storage extends React.Component<{
     render() {
         return <div className="tablet-fraction-body">
             <div className="tablet-fraction-body__title">
-                {LangString("components.Tablet.components.Fraction.pages.Storage.Storage.27d7c385f71f1d11f5c49f4245a5557d")}
+                {LangString("components.Tablet.components.Fraction.pages.Storage.Storage.27d7c385f71f1d11f5c49f4245a5557d")} // 🈶 "Faction warehouse"
             </div>
 
             <div className="tablet-fraction-storage">
 
                 <div className="tablet-fraction-storage__description">
-                    <span>{LangString("components.Tablet.components.Fraction.pages.Storage.Storage.49d0c121f7f0e1ccacb30590efb2408b")}</span>
-                    <span>{LangString("components.Tablet.components.Fraction.pages.Storage.Storage.4fb50ca86585d0052b8036d179b3402c")}</span>
+                    <span>{LangString("components.Tablet.components.Fraction.pages.Storage.Storage.49d0c121f7f0e1ccacb30590efb2408b")}</span> // 🈶 "Subject title"
+                    <span>{LangString("components.Tablet.components.Fraction.pages.Storage.Storage.4fb50ca86585d0052b8036d179b3402c")}</span> // 🈶 "Rank"
                 </div>
 
                 <div className="tablet-fraction-storage-list">

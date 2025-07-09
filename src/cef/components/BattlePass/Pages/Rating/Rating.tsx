@@ -25,9 +25,9 @@ export class Rating extends Component<{
 
 
                 <div className="rating-title">
-                    {LangString("components.BattlePass.Pages.Rating.Rating.2b2777835b03bac74caa959cae9290db")}
+                    {LangString("components.BattlePass.Pages.Rating.Rating.2b2777835b03bac74caa959cae9290db")} // 🈶 "Rating"
                     <span>
-                    {LangString("components.BattlePass.Pages.Rating.Rating.fe4588638b47c417cf0f2a1880aab637")}
+                    {LangString("components.BattlePass.Pages.Rating.Rating.fe4588638b47c417cf0f2a1880aab637")} // 🈶 "Top 3 Players"
                 </span>
                 </div>
 
@@ -37,8 +37,8 @@ export class Rating extends Component<{
 
                         <div className="rating-body-left-categories">
                             <div className="rating-body-left-categories__number">№</div>
-                            <div className="rating-body-left-categories__name">{LangString("components.BattlePass.Pages.Rating.Rating.4dcd3544f6f0b455489a7bd72ba8c7cb")}</div>
-                            <div className="rating-body-left-categories__level">{LangString("components.BattlePass.Pages.Rating.Rating.5a6b5ccfc740a21bc66055a7689624a5")}</div>
+                            <div className="rating-body-left-categories__name">{LangString("components.BattlePass.Pages.Rating.Rating.4dcd3544f6f0b455489a7bd72ba8c7cb")}</div> // 🈶 "Name"
+                            <div className="rating-body-left-categories__level">{LangString("components.BattlePass.Pages.Rating.Rating.5a6b5ccfc740a21bc66055a7689624a5")}</div> // 🈶 "Level"
                         </div>
 
                         <div className="rating-body-left-scroll">

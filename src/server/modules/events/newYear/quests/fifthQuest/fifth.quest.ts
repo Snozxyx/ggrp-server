@@ -66,7 +66,7 @@ registerQuestFactory(
     )
 )
 
-registerQuestFactory(
+registerQuestFactory( // 🈶 "Send an announcement with New Year greetings"
     NEW_YEAR_FIFTH_QUEST_SECOND_LINE_ID,
     new MultiStepQuestFactory(
         NEW_YEAR_FIFTH_QUEST_SECOND_LINE_ID,
@@ -80,7 +80,7 @@ registerQuestFactory(
                 new BuyItemQuestStepFactory(NEW_YEAR_FIFTH_QUEST_SIDR_ITEM_ID, NEW_YEAR_FIFTH_QUEST_SIDR_GOAL)
             ], 3),
             new TalkWithNpcQuestFactory(NEW_YEAR_MEGATRON_NPC_ID, "new-year-quest-5-line-2-dialog-1"),
-            new SendAdQuestStepFactory(langStringDefault("fifth.quest.448ca21f72c1525d75d90f08f34f750e")),
+            new SendAdQuestStepFactory(langStringDefault("fifth.quest.448ca21f72c1525d75d90f08f34f750e")), // 🈶 "Send an announcement with New Year greetings"
             new TalkWithNpcQuestFactory(NEW_YEAR_SANTA_NPC_ID, "new-year-quest-5-line-2-dialog-2"),
             new MultiStepWrapperFactory([
                 new LandFarmItemQuestStepFactory(NEW_YEAR_FIFTH_QUEST_POTATO_ITEM_ID, NEW_YEAR_FIFTH_QUEST_POTATO_GOAL),

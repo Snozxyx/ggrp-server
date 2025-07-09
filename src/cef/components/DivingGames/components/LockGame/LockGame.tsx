@@ -137,20 +137,20 @@ export class LockGame extends Component<{}, {
         return <>
 
             <div className="divingGame__title">
-                {LangString("components.DivingGames.components.LockGame.LockGame.54688a0a54280bae8dfd7b2174136098")}
+                {LangString("components.DivingGames.components.LockGame.LockGame.54688a0a54280bae8dfd7b2174136098")} // 🈶 "Pick the Lock"
             </div>
 
             <div className="divingGame__text">
-                {LangString("components.DivingGames.components.LockGame.LockGame.68ab249a0f080be63b5e641ef5cfcbb5")}
+                {LangString("components.DivingGames.components.LockGame.LockGame.68ab249a0f080be63b5e641ef5cfcbb5")} // 🈶 "Spin the Gears Until They Turn Green. Then Lock It"
             </div>
 
             <div className="divingGame__instruction">
 
                 <div><img src={svg["arrow"]} alt=""/></div>
-                <span>{LangString("components.DivingGames.components.LockGame.LockGame.c0e6f58d8775b9b2007a813e64bd998b")} <br/> {LangString("components.DivingGames.components.LockGame.LockGame.27d56c6801e545210000131d1567823c")}</span>
+                <span>{LangString("components.DivingGames.components.LockGame.LockGame.c0e6f58d8775b9b2007a813e64bd998b")} <br/> {LangString("components.DivingGames.components.LockGame.LockGame.27d56c6801e545210000131d1567823c")}</span> // 🈶 "Spin"
 
-                <div><span>{LangString("components.DivingGames.components.LockGame.LockGame.8dbe9217b1e15aa9e8b639f597d23640")}</span></div>
-                <span>{LangString("components.DivingGames.components.LockGame.LockGame.f5a89081519d9f4ac9901dae77687abb")} <br/> {LangString("components.DivingGames.components.LockGame.LockGame.069f84ee7de5d39fb5ced995e8a6f77d")}</span>
+                <div><span>{LangString("components.DivingGames.components.LockGame.LockGame.8dbe9217b1e15aa9e8b639f597d23640")}</span></div> // 🈶 "Space"
+                <span>{LangString("components.DivingGames.components.LockGame.LockGame.f5a89081519d9f4ac9901dae77687abb")} <br/> {LangString("components.DivingGames.components.LockGame.LockGame.069f84ee7de5d39fb5ced995e8a6f77d")}</span> // 🈶 "Fix"
 
             </div>
 

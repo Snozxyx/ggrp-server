@@ -94,17 +94,17 @@ export class DrivingSchool extends Component<any, DrivingSchoolState> {
         {this.state.page == 0 ? 
           <div className="autoschool_main">
               <div className="autoschool_types">
-                  <h1>{LangString("components.DrivingSchool.index.d678793d5ebe4cd51e2b2873261b9500")}</h1>
-                  <p style={{width: "20vh", marginTop: "3.5vh"}}> {LangString("components.DrivingSchool.index.4962b95f2369c3309ad8777d005db531")}</p>
-                  <p style={{width: "25vh", marginTop: "2vh"}}>{LangString("components.DrivingSchool.index.8506360dcb63861d2a0f1f41472b6f5c")}</p>
+                  <h1>{LangString("components.DrivingSchool.index.d678793d5ebe4cd51e2b2873261b9500")}</h1> // 🈶 "Driving School"
+                  <p style={{width: "20vh", marginTop: "3.5vh"}}> {LangString("components.DrivingSchool.index.4962b95f2369c3309ad8777d005db531")}</p> // 🈶 "Welcome to Driving School!"
+                  <p style={{width: "25vh", marginTop: "2vh"}}>{LangString("components.DrivingSchool.index.8506360dcb63861d2a0f1f41472b6f5c")}</p> // 🈶 "To get a driving license, you need to choose a class and pass an exam."
                   <div className="autoschool_types_items">
-                    {LicensesData.filter((item) => ["car", "moto", "boat", "air", "truck"].includes( item.id )).map( (item)=>{
+                    {LicensesData.filter((item) => ["car", "moto", "boat", "air", "truck"].includes( item.id )).map( (item)=>{ // 🈶 "The category allows you to use"
                          return <div key={item.id} className="autoschool_types_item">
                                   <h2 style={{marginBottom:"1vh"}}>{item.ex}</h2>
-                                  <p>{LangString("components.DrivingSchool.index.8b0fb7de75b5b9768b9e3e3dfeac3352")} {item.name}</p>
+                                  <p>{LangString("components.DrivingSchool.index.8b0fb7de75b5b9768b9e3e3dfeac3352")} {item.name}</p> // 🈶 "The category allows you to use"
                                   <div onClick={()=>this.selectLecenseType(item.id)}>
                                     <img src={teory}></img>
-                                    <h4>{ ["car", "moto", "truck"].includes( item.id ) ? LangString("components.DrivingSchool.index.9961446fcbab46d6ca03a724294149c3") : LangString("components.DrivingSchool.index.f79b9196baf702b7dbf35379e82364f1")}</h4>
+                                    <h4>{ ["car", "moto", "truck"].includes( item.id ) ? LangString("components.DrivingSchool.index.9961446fcbab46d6ca03a724294149c3") : LangString("components.DrivingSchool.index.f79b9196baf702b7dbf35379e82364f1")}</h4> // 🈶 "Theory"
                                   </div>
                                 </div>
                     })}

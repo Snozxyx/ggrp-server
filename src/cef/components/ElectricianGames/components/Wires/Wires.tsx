@@ -117,14 +117,14 @@ export class Wires extends Component<{}, {
 
             <div className="exit" onClick={() => this.close()}>
                 <div className="exit__icon"><img src={svg["closeIcon"]} alt="#"/></div>
-                <div className="exit__title">{LangString("components.ElectricianGames.components.Wires.Wires.71be905b3837e17a246de984cd53da8c")}</div>
+                <div className="exit__title">{LangString("components.ElectricianGames.components.Wires.Wires.71be905b3837e17a246de984cd53da8c")}</div> // 🈶 "Close"
             </div>
 
             <img src={png["background"]} alt="" className="wires__background"/>
 
-            <div className="wires__title">{LangString("components.ElectricianGames.components.Wires.Wires.35966a598fa92964dbbd68db55bffbb7")}</div>
+            <div className="wires__title">{LangString("components.ElectricianGames.components.Wires.Wires.35966a598fa92964dbbd68db55bffbb7")}</div> // 🈶 "to solder the specified points"
 
-            <div className="wires__text">{LangString("components.ElectricianGames.components.Wires.Wires.9466e4874605894771e95d24d17a8962")}</div>
+            <div className="wires__text">{LangString("components.ElectricianGames.components.Wires.Wires.9466e4874605894771e95d24d17a8962")}</div> // 🈶 "WIRES"
 
 
             {/* <img src={svg["wiresDescription"]} alt="" className="wires__description"/> */}

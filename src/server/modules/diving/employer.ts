@@ -6,7 +6,7 @@ import {DIVING_COSTUME_ITEM_ID} from "../../../shared/diving/work.config";
 
 function interaction(player: PlayerMp) {
     if (!player.user.haveItem(DIVING_COSTUME_ITEM_ID))
-        return player.notify(player.user.LangString("employer.35fbc3e5363ff062025c21a1f39e049f"), "error");
+        return player.notify(player.user.LangString("employer.35fbc3e5363ff062025c21a1f39e049f"), "error"); // 🈶 "You don`t have a wetsuit for this job"
 
     CustomEvent.triggerClient(player, "diving:openEmployer");
 }

@@ -24,28 +24,28 @@ const countObjects = () => {
 }
 let CheckpointBar: TextTimerBar;
 let checkPointCnt = 0;
-CustomEvent.registerServer("shooting:start", async (id: number) => {
+CustomEvent.registerServer("shooting:start", async (id: number) => { // 🈶 "Target"
     const config = SHOOTING_RANGES[id];
     if(!config) return
     inShooting = true;
     clearObjects();
-    config.items.map(item => {
+    config.items.map(item => { // 🈶 "Target"
         const pos = new mp.Vector3(item.position.x, item.position.y, item.position.z)
-        setTimeout(() => {
+        setTimeout(() => { // 🈶 "Target"
             const obj = mp.objects.new(mp.game.joaat(item.model), pos, {
                 dimension: player.dimension,
                 rotation: new mp.Vector3(item.rotation.x * -1, item.rotation.y * -1, item.rotation.z * -1)
             });
-            setTimeout(() => {
-                objectsShoot.push([obj, system.createBlip(119, 1, pos, LangString("shooting.0efa3a2639a48904a40f45d2afdb8f1e"), player.dimension, false), obj.handle]);
+            setTimeout(() => { // 🈶 "Target"
+                objectsShoot.push([obj, system.createBlip(119, 1, pos, LangString("shooting.0efa3a2639a48904a40f45d2afdb8f1e"), player.dimension, false), obj.handle]); // 🈶 "Target"
                 obj.setCanBeDamaged(true)
             }, 100)
         }, 10)
     })
     const startMS = system.timestampMS
     const start = system.timestamp
-    const mapTimeBar = new TextTimerBar(LangString("shooting.e79061a7c75965289e78b2afcde193df"), system.secondsToString(0));
-    CheckpointBar = new TextTimerBar(LangString("shooting.32ecc9bf7573e5df44bf194cf2eb7e94"), LangString("shooting.55eea6f1ec7fe43274f3f02b12707420", config.items.length));
+    const mapTimeBar = new TextTimerBar(LangString("shooting.e79061a7c75965289e78b2afcde193df"), system.secondsToString(0)); // 🈶 "Stopwatch"
+    CheckpointBar = new TextTimerBar(LangString("shooting.32ecc9bf7573e5df44bf194cf2eb7e94"), LangString("shooting.55eea6f1ec7fe43274f3f02b12707420", config.items.length)); // 🈶 "Targets"
     checkPointCnt = 0;
 
     setTimeout(() => {
@@ -71,9 +71,9 @@ CustomEvent.registerServer("shooting:start", async (id: number) => {
         }, 100)
     }, 1000)
 
-    let colshape = colshapes.new(new mp.Vector3(config.exit.x, config.exit.y, config.exit.z), LangString("shooting.6385ed0588370867cd08febfceca4f75"), () => {
+    let colshape = colshapes.new(new mp.Vector3(config.exit.x, config.exit.y, config.exit.z), LangString("shooting.6385ed0588370867cd08febfceca4f75"), () => { // 🈶 "Early exit"
         inShooting = false;
-        if(countObjects() > 0) user.notify(LangString("shooting.76335583162bd711fdf8b348ef220988"), "error")
+        if(countObjects() > 0) user.notify(LangString("shooting.76335583162bd711fdf8b348ef220988"), "error") // 🈶 "You came out early"
         CustomEvent.triggerServer("shooting:finish", id, countObjects() > 0, system.timestampMS - startMS);
         colshape.destroy()
         colshape = null

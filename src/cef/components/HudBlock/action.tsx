@@ -54,16 +54,16 @@ export class HudActions extends Component<{}, {
                     <div>
                         <div className="action-title mb24">
                             {this.state.actions[ cur ].type === 0 ? 
-                                <p>{LangString("components.HudBlock.action.d16c18413e0cf5238d29bef69cdc41a4")}<br />{this.state.actions[ cur ].time} {LangString("components.HudBlock.action.637d66c862b69f19c41b711257df00d6")}<br /><i className="icon-in-text"><img src={coin} alt=""/></i>{this.state.actions[ cur ].amount} {LangString("components.HudBlock.action.945e1ec09a4354a145e27ac99d155e3c")}</p> : null }
+                                <p>{LangString("components.HudBlock.action.d16c18413e0cf5238d29bef69cdc41a4")}<br />{this.state.actions[ cur ].time} {LangString("components.HudBlock.action.637d66c862b69f19c41b711257df00d6")}<br /><i className="icon-in-text"><img src={coin} alt=""/></i>{this.state.actions[ cur ].amount} {LangString("components.HudBlock.action.945e1ec09a4354a145e27ac99d155e3c")}</p> : null } // 🈶 "Play again"
                             {this.state.actions[ cur ].type === 1 ? 
-                                <p>{LangString("components.HudBlock.action.ad3ce1aee78ed52d5435749f580a86f9")} {this.state.actions[ cur ].time} {LangString("components.HudBlock.action.ab7ff89fb33a2fab3c1bd2792102b2bb")}</p> : null }
+                                <p>{LangString("components.HudBlock.action.ad3ce1aee78ed52d5435749f580a86f9")} {this.state.actions[ cur ].time} {LangString("components.HudBlock.action.ab7ff89fb33a2fab3c1bd2792102b2bb")}</p> : null } // 🈶 "Win a car by betting"
                         </div>
                             {this.state.actions[ cur ].type === 0 ? 
                                 <p className="font18 fontw400 ln-1-4 mb32">{this.state.actions[ cur ].desc}<br />
-                                    {LangString("components.HudBlock.action.96e5b5ab8e73aa33ea371b261e079d0e")} <strong>M</strong>
+                                    {LangString("components.HudBlock.action.96e5b5ab8e73aa33ea371b261e079d0e")} <strong>M</strong> // 🈶 "You can track time in the main menu:"
                                 </p>: null}
                             {this.state.actions[ cur ].type === 1 ? 
-                                <p className="font18 fontw400 ln-1-4 mb32">{LangString("components.HudBlock.action.d293a4f23b7b9bdd1ffd987c5ac746ed")} <strong>{this.state.actions[ cur ].desc}</strong>{LangString("components.HudBlock.action.73d01afd354a1f591e02d10b37acfbed")}<br />{LangString("components.HudBlock.action.bd4c8c64eb57219fcaed632f7cf61686")} <strong>M</strong></p> : null }
+                                <p className="font18 fontw400 ln-1-4 mb32">{LangString("components.HudBlock.action.d293a4f23b7b9bdd1ffd987c5ac746ed")} <strong>{this.state.actions[ cur ].desc}</strong>{LangString("components.HudBlock.action.73d01afd354a1f591e02d10b37acfbed")}<br />{LangString("components.HudBlock.action.bd4c8c64eb57219fcaed632f7cf61686")} <strong>M</strong></p> : null } // 🈶 "You can get a coupon for a free car"
                         <div className="hud-flex-line">
                             <button className="easy-button orange" onClick={()=>{
                                 if(this.state.notShow) CustomEvent.triggerServer("wintaskevent:setnotshow", this.state.actions[ cur ].type)
@@ -75,7 +75,7 @@ export class HudActions extends Component<{}, {
                                     this.setState({current: cur + 1, notShow: false});
                                 }
                             }}>
-                                <p>{LangString("components.HudBlock.action.d7fd989fb6cfb27d5348ed903a4d8ecd")}</p>
+                                <p>{LangString("components.HudBlock.action.d7fd989fb6cfb27d5348ed903a4d8ecd")}</p> // 🈶 "Close"
                             </button>
                             <div className="hud-switch-item">
                                 <div className="switch-wrap">
@@ -85,7 +85,7 @@ export class HudActions extends Component<{}, {
                                     }}/>
                                     <label htmlFor="switch2"></label>
                                 </div>
-                                <label htmlFor="switch2" className="label-p"><p>{LangString("components.HudBlock.action.2097edc30f16fe0b6d41b09474b0b2b1")}</p></label>
+                                <label htmlFor="switch2" className="label-p"><p>{LangString("components.HudBlock.action.2097edc30f16fe0b6d41b09474b0b2b1")}</p></label> // 🈶 "Don`t show again"
                             </div>
                         </div>
                     </div>

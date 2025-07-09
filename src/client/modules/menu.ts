@@ -46,7 +46,7 @@ export function DialogInput(title: string, value: string | number = "", limit = 
     return new Promise((resolve, reject) => {
         gui.setGui("dialog");
         const id = parseInt(`${dialogHandlesIds++}`);
-        CustomEvent.triggerCef("cef:dialog:init", id, title, "", type, langStringDefault("main.5beb6b77ba16814da07923703044676e"), langStringDefault("components.NewYearsGift.components.SendGift.SendGift.47b112ea3d866170e644970eb9ec9f23"), value, limit)
+        CustomEvent.triggerCef("cef:dialog:init", id, title, "", type, langStringDefault("main.5beb6b77ba16814da07923703044676e"), langStringDefault("components.NewYearsGift.components.SendGift.SendGift.47b112ea3d866170e644970eb9ec9f23"), value, limit) // 🈶 "Cancel"
         const res = (res:string) => {
             let rets = ["int", "float"].includes(type) ? parseInt(res) : res;
             resolve(rets);
@@ -367,8 +367,8 @@ function openMenu(id: number, title: string, subtitle: string, items: MenuItem[]
         })
     })
     if (items.length === 0){
-        m.newItem({
-            name: LangString("menu.43aeae293dcb3ca904e6fdeb9adce200")
+        m.newItem({ // 🈶 "Empty"
+            name: LangString("menu.43aeae293dcb3ca904e6fdeb9adce200") // 🈶 "Empty"
         })
     }
     m.onclose = () => {

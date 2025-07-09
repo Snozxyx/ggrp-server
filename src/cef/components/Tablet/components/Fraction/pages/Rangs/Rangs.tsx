@@ -131,14 +131,14 @@ export class Rangs extends React.Component<{
 
                 <div className="tablet-fraction-rang-editor-name">
                     <div className="tablet-fraction-rang-editor-name__text">
-                        {LangString("components.Tablet.components.Fraction.pages.Rangs.Rangs.e336158ee751d4d799570684bd0bc44c")}
+                        {LangString("components.Tablet.components.Fraction.pages.Rangs.Rangs.e336158ee751d4d799570684bd0bc44c")} // 🈶 "Title"
                     </div>
                     <input type="text" ref={this.nameRef}/>
                 </div>
 
                 <div className="tablet-fraction-rang-editor-name">
                     <div className="tablet-fraction-rang-editor-name__text">
-                        {LangString("components.Tablet.components.Fraction.pages.Rangs.Rangs.49fae863b242036fcf4313e66b8956b5")}
+                        {LangString("components.Tablet.components.Fraction.pages.Rangs.Rangs.49fae863b242036fcf4313e66b8956b5")} // 🈶 "Bonus amount"
                     </div>
                     <input type="number" ref={this.awardRef}/>
                 </div>
@@ -165,7 +165,7 @@ export class Rangs extends React.Component<{
                 </div>
 
                 <div className="tablet-fraction-rang-editor__save" onClick={() => this.saveRank()}>
-                    {LangString("components.Tablet.components.Fraction.pages.Rangs.Rangs.5fc6c192b34ad6e9235b1199fc874b7b")}
+                    {LangString("components.Tablet.components.Fraction.pages.Rangs.Rangs.5fc6c192b34ad6e9235b1199fc874b7b")} // 🈶 "Save"
                 </div>
             </div>}
 
@@ -173,25 +173,25 @@ export class Rangs extends React.Component<{
 
 
                 <div className="tablet-fraction-body__title">
-                    {LangString("components.Tablet.components.Fraction.pages.Rangs.Rangs.fc584a749e313a49d42b21a5855114aa")}
+                    {LangString("components.Tablet.components.Fraction.pages.Rangs.Rangs.fc584a749e313a49d42b21a5855114aa")} // 🈶 "Create and manage ranks"
                 </div>
 
                 <div className="tablet-fraction-rang">
                     <div className="tablet-fraction-rang-description">
                         <div className="tablet-fraction-rang-description__text">
-                            {LangString("components.Tablet.components.Fraction.pages.Rangs.Rangs.4a2faa0a93d0e9c0ecd3395a1f1a898d")}
+                            {LangString("components.Tablet.components.Fraction.pages.Rangs.Rangs.4a2faa0a93d0e9c0ecd3395a1f1a898d")} // 🈶 "List of ranks"
                         </div>
                         {/* <div className="tablet-fraction-rang-description-button">
                             + Добавить ранг
                         </div> */}
                     </div>
                     <div className="tablet-fraction-rang-list">
-                        {this.state.ranks.map((rank, key) => {
+                        {this.state.ranks.map((rank, key) => { // 🈶 "Change"
                             return <div className="tablet-fraction-rang-list-block" key={key}>
                                 <div className="tablet-fraction-rang-list-block__id">{key + 1}</div>
                                 <div className="tablet-fraction-rang-list-block__name">{rank.name}</div>
                                 <div className="tablet-fraction-rang-list-block__button"
-                                     onClick={() => this.changeRank(key)}>{LangString("components.Tablet.components.Fraction.pages.Rangs.Rangs.200ff736f3a3d1dd86b19387754bc2ec")}
+                                     onClick={() => this.changeRank(key)}>{LangString("components.Tablet.components.Fraction.pages.Rangs.Rangs.200ff736f3a3d1dd86b19387754bc2ec")} // 🈶 "Change"
                                 </div>
 
                                 <div className="tablet-fraction-rang-list-block-more">
@@ -212,9 +212,9 @@ export class Rangs extends React.Component<{
                     </div>
                     {<div className="tablet-fraction-rang-save" onClick={() => this.saveChanges()}>
                         <div className="tablet-fraction-rang-save__text">
-                            {LangString("components.Tablet.components.Fraction.pages.Rangs.Rangs.f8ec33f8b5ef42579120e8687d39ed09")} <br/> {LangString("components.Tablet.components.Fraction.pages.Rangs.Rangs.592f6f080d94d7175572d2553cde00ed")}
+                            {LangString("components.Tablet.components.Fraction.pages.Rangs.Rangs.f8ec33f8b5ef42579120e8687d39ed09")} <br/> {LangString("components.Tablet.components.Fraction.pages.Rangs.Rangs.592f6f080d94d7175572d2553cde00ed")} // 🈶 "Apply the changes, otherwise your"
                         </div>
-                        <div className="tablet-fraction-rang-save__button">{LangString("components.Tablet.components.Fraction.pages.Rangs.Rangs.46a20ab1b39cba88383df9d05207e258")}</div>
+                        <div className="tablet-fraction-rang-save__button">{LangString("components.Tablet.components.Fraction.pages.Rangs.Rangs.46a20ab1b39cba88383df9d05207e258")}</div> // 🈶 "Apply the changes"
                     </div>}
                 </div>
 

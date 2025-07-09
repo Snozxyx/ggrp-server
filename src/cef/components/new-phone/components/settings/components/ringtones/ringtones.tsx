@@ -54,9 +54,9 @@ export class Ringtones extends Component<
               strokeLinejoin="round"
             />
           </svg>
-          {LangString("components.new-phone.components.settings.components.ringtones.ringtones.347497b25e4cd9b02f310c6278ae2db4")}
+          {LangString("components.new-phone.components.settings.components.ringtones.ringtones.347497b25e4cd9b02f310c6278ae2db4")} // 🈶 "Back"
         </div>
-        <div className="np-settings-sub-title">{LangString("components.new-phone.components.settings.components.ringtones.ringtones.300e8c82d84c1012a9b9af9062faad1c")}</div>
+        <div className="np-settings-sub-title">{LangString("components.new-phone.components.settings.components.ringtones.ringtones.300e8c82d84c1012a9b9af9062faad1c")}</div> // 🈶 "Ringtones"
         <div className="np-settings-list">
           {this.state.ringtoneList.map((r) => {
             return (

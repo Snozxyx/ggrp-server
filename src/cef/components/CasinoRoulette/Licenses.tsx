@@ -103,19 +103,19 @@ export class LicensesItem extends React.Component<GetData, {}> {
                         </div>
                         <div className="licdata">
                             <div className="licname">
-                                <div>{LangString("components.CasinoRoulette.Licenses.7df513663f0640d8694c64a0bf5a900c")}</div>
+                                <div>{LangString("components.CasinoRoulette.Licenses.7df513663f0640d8694c64a0bf5a900c")}</div> // 🈶 "License By"
                                 <h1>{this.getLicCfg().name}</h1>
-                                <p>{LangString("components.CasinoRoulette.Licenses.2ea0ca5f3949e289fbaeaff65e20eefc")} {systemUtil.timeStampString(this.props.time)}</p>
+                                <p>{LangString("components.CasinoRoulette.Licenses.2ea0ca5f3949e289fbaeaff65e20eefc")} {systemUtil.timeStampString(this.props.time)}</p> // 🈶 "Valid Until"
                             </div>
                             <div className="licinfo">
                                 <div>{this.props.code}</div>
                             </div>
                             <div className="licown">
-                                <p>{LangString("components.CasinoRoulette.Licenses.38cbef73eaf7fef62970cf8d9030ef63")}</p>
+                                <p>{LangString("components.CasinoRoulette.Licenses.38cbef73eaf7fef62970cf8d9030ef63")}</p> // 🈶 "Belongs To"
                                 <h2>{this.props.player}</h2>
                             </div>
                             <div className="licnumber">
-                                <p>{LangString("components.CasinoRoulette.Licenses.27a6960b4e48ffbb3e430aa8b7db6431")}</p>
+                                <p>{LangString("components.CasinoRoulette.Licenses.27a6960b4e48ffbb3e430aa8b7db6431")}</p> // 🈶 "Social Security Number"
                                 <h2>№ {this.props.serial}</h2>
                             </div>
                         </div>

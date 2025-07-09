@@ -21,7 +21,7 @@ export class RouletteManager {
         player.user.log("DonateMoney", langStringDefault("rouletteManager.62add376e95adbdc6b892d8cddb50973", dropData.dropId));
         const drop = createDropByData(dropData);
         if (!drop.activate(player)) {
-            player.notify(player.user.LangString("rouletteManager.29a4a58c681a990bc96be0e231b78260"))
+            player.notify(player.user.LangString("rouletteManager.29a4a58c681a990bc96be0e231b78260")) // 🈶 "The prize cannot be activated"
             return;
         }
         

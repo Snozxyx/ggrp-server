@@ -64,7 +64,7 @@ mp.events.add("playerQuit", (player) => {
     veh.destroy();
 })
 
-mp.events.add("vehicleDeath", (vehicle) => {
+mp.events.add("vehicleDeath", (vehicle) => { // 🈶 "Your transport has been destroyed - the working day is over!"
     const id = vehicle.getVariable("electrician");
     if (!id) return;
     let player = User.get(id);
@@ -73,7 +73,7 @@ mp.events.add("vehicleDeath", (vehicle) => {
     if (!player) return;
     player.user.setJobDress(null);
     CustomEvent.triggerClient(player, "electrician:finish");
-    player.notify(player.user.LangString("job.84f57ef7ceae2b871919166e82708ac3"));
+    player.notify(player.user.LangString("job.84f57ef7ceae2b871919166e82708ac3")); // 🈶 "Your transport has been destroyed - the working day is over!"
 })
 
 function getSalaryCode(type: WORK_TYPE): string {
@@ -88,10 +88,10 @@ function getSalaryCode(type: WORK_TYPE): string {
     }
 }
 
-CustomEvent.registerCef("electrician:check", (player: PlayerMp, type: WORK_TYPE) => {
+CustomEvent.registerCef("electrician:check", (player: PlayerMp, type: WORK_TYPE) => { // 🈶 "You don`t have a valid driver`s license"
     let veh: null | VehicleMp;
     if (type === WORK_TYPE.houses || type === WORK_TYPE.large){
-        if (!player.user.haveActiveLicense("car")) return player.notify(player.user.LangString("job.c29b3f6b61a82572acad197bc61bae49"));
+        if (!player.user.haveActiveLicense("car")) return player.notify(player.user.LangString("job.c29b3f6b61a82572acad197bc61bae49")); // 🈶 "You don`t have a valid driver`s license"
         veh = Job.CreateWorkVehicle(player);
     }
 
@@ -119,7 +119,7 @@ CustomEvent.registerClient("electrician:damage", (player) => {
    player.user.health -= 10;
 });
 
-CustomEvent.registerClient("electrician:payment", (player, index: string) => {
+CustomEvent.registerClient("electrician:payment", (player, index: string) => { // 🈶 "Earned some money for electricians and fixed the switchboard."
     if (coolDown.get(player.user.id) && coolDown.get(player.user.id) >= system.timestamp) return;
     coolDown.set(player.user.id, system.timestamp + 12);
 
@@ -139,5 +139,5 @@ CustomEvent.registerClient("electrician:payment", (player, index: string) => {
     if (amount === 0)
         writeSpecialLog(langStringDefault("job.32ea2d177f6c3aacfc1f4a3689e51e6d", index), player);
 
-    player.user.addMoney(amount, false, player.user.LangString("job.c2e7d5009b3a177a3a17ef3cc43eb7bf"));
+    player.user.addMoney(amount, false, player.user.LangString("job.c2e7d5009b3a177a3a17ef3cc43eb7bf")); // 🈶 "Earned some money for electricians and fixed the switchboard."
 });

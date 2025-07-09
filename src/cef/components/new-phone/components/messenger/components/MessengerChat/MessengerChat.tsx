@@ -147,7 +147,7 @@ export class MessengerChat extends Component<{
                         <img src={photo["empty"]} className="np-messenger-chatpage-title__photo" alt=""/>
                         <span>{this.props.targetName ?? this.props.targetNumber}</span>
                         <img src={svg["gps"]}
-                             data-tip={LangString("components.new-phone.components.messenger.components.MessengerChat.MessengerChat.87f2fe9371abb7c062e0f2cd599c0ab7")}
+                             data-tip={LangString("components.new-phone.components.messenger.components.MessengerChat.MessengerChat.87f2fe9371abb7c062e0f2cd599c0ab7")} // 🈶 "Share location"
                              alt=""
                              onClick={this.onSendGpsPressed}
                              className="np-messenger-chatpage-title__gps"
@@ -160,10 +160,10 @@ export class MessengerChat extends Component<{
                         <div className="np-messenger-chatpage-body__margin"/>
 
                         <div className="np-messenger-chatpage-body__date">
-                            {LangString("components.new-phone.components.messenger.components.MessengerChat.MessengerChat.efa9bd36e8ec88aa1ed6f9d3ad9dea86")}
+                            {LangString("components.new-phone.components.messenger.components.MessengerChat.MessengerChat.efa9bd36e8ec88aa1ed6f9d3ad9dea86")} // 🈶 "Today, 13.07.2022"
                         </div>
 
-                        {this.state.messages.map((el, key) => {
+                        {this.state.messages.map((el, key) => { // 🈶 "You shared"
                             return <>
                                 {el.type === "gps" ?
                                     <div key={key}
@@ -174,9 +174,9 @@ export class MessengerChat extends Component<{
                                              onClick={() => this.onAcceptGpsPressed(el)}>
                                             <img src={png["map"]} alt=""/>
                                             {el.senderNumber === this.props.myNumber
-                                                ? <div>{LangString("components.new-phone.components.messenger.components.MessengerChat.MessengerChat.08edd27ee9a578a8f429bf4ac2c29d3f")} <p>{LangString("components.new-phone.components.messenger.components.MessengerChat.MessengerChat.2cccd15dfded2d729f4091c524a059ab")}</p></div>
+                                                ? <div>{LangString("components.new-phone.components.messenger.components.MessengerChat.MessengerChat.08edd27ee9a578a8f429bf4ac2c29d3f")} <p>{LangString("components.new-phone.components.messenger.components.MessengerChat.MessengerChat.2cccd15dfded2d729f4091c524a059ab")}</p></div> // 🈶 "You shared"
                                                 :
-                                                <div>{this.props.targetName ?? this.props.targetNumber} {LangString("components.new-phone.components.messenger.components.MessengerChat.MessengerChat.792515dccbf9519a32b699a2bbbedd40")} <p>{LangString("components.new-phone.components.messenger.components.MessengerChat.MessengerChat.9d6b0dfc6e39d493107e73d6bb6b9c3b")}</p>
+                                                <div>{this.props.targetName ?? this.props.targetNumber} {LangString("components.new-phone.components.messenger.components.MessengerChat.MessengerChat.792515dccbf9519a32b699a2bbbedd40")} <p>{LangString("components.new-phone.components.messenger.components.MessengerChat.MessengerChat.9d6b0dfc6e39d493107e73d6bb6b9c3b")}</p> // 🈶 "shared"
                                                 </div>}
                                         </div>
                                         <span>{el.time}</span>
@@ -197,7 +197,7 @@ export class MessengerChat extends Component<{
                     </div>
                 </div>
                 <div className="np-messenger-chatpage-input">
-                    <input type="text" placeholder={LangString("components.new-phone.components.messenger.components.MessengerChat.MessengerChat.db16aaa412ec93f85ba6934bf9f3336f")} value={this.state.inputValue}
+                    <input type="text" placeholder={LangString("components.new-phone.components.messenger.components.MessengerChat.MessengerChat.db16aaa412ec93f85ba6934bf9f3336f")} value={this.state.inputValue} // 🈶 "Message"
                            onChange={this.onInputChange}/>
                     <img src={svg["clip"]} alt=""/>
                 </div>

@@ -146,13 +146,13 @@ export class HammerGame extends Component<{
                 <div className="provoda_info">
                     <div>
 
-                        <h1>{LangString("components.MiniGame.Hammer.index.322f36ff2913e996d77f93cbb980160d")}</h1>
-                        <h2>{LangString("components.MiniGame.Hammer.index.0598f5e3902783875aa107b963aa2812")}</h2>
-                        <h3>{LangString("components.MiniGame.Hammer.index.ed7c4c422b05e58904c6bc56a8a8e3d8")}</h3>
+                        <h1>{LangString("components.MiniGame.Hammer.index.322f36ff2913e996d77f93cbb980160d")}</h1> // 🈶 "Hammer the"
+                        <h2>{LangString("components.MiniGame.Hammer.index.0598f5e3902783875aa107b963aa2812")}</h2> // 🈶 "Nails"
+                        <h3>{LangString("components.MiniGame.Hammer.index.ed7c4c422b05e58904c6bc56a8a8e3d8")}</h3> // 🈶 "Deep dive!"
                     </div>
                     <div className="provoda_bottom">
                         <img src={Mouse}/>
-                        <h4>{LangString("components.MiniGame.Hammer.index.48baacfffef0565f7542b9d3c2fb2ad9")}</h4>
+                        <h4>{LangString("components.MiniGame.Hammer.index.48baacfffef0565f7542b9d3c2fb2ad9")}</h4> // 🈶 "Move the mouse to control the hammer"
                     </div>
                 </div>
                 <img src={Wood} style={{zIndex:9999, mixBlendMode: "normal",isolation: "isolate", position: "absolute", right: 0, width: "30vh", height: "100vh"}}/>

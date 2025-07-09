@@ -18,7 +18,7 @@ export class DestinationIsSetComponent extends Component<
     
     
     this.state = {
-      location: LangString("components.new-phone.components.gps-page.components.destination-is-set-component.destination-is-set-component.40e4b75c6ba46b2b24d2d60de0c02c4f"),
+      location: LangString("components.new-phone.components.gps-page.components.destination-is-set-component.destination-is-set-component.40e4b75c6ba46b2b24d2d60de0c02c4f"), // 🈶 "Address"
     };
   }
 
@@ -51,24 +51,24 @@ export class DestinationIsSetComponent extends Component<
             </svg>
           </div>
           <div className="np-gps-page-location-info">
-            <div className="np-gps-page-location-title">{LangString("components.new-phone.components.gps-page.components.destination-is-set-component.destination-is-set-component.b58627b4b2f6064bb3a5bb2a5181a392")}</div>
+            <div className="np-gps-page-location-title">{LangString("components.new-phone.components.gps-page.components.destination-is-set-component.destination-is-set-component.b58627b4b2f6064bb3a5bb2a5181a392")}</div> // 🈶 "Location"
             <div className="np-gps-page-location">{this.state.location}</div>
           </div>
         </div>
         <div>
           <div className="np-gps-destination-is-set-text">
             <div className="np-gps-page-title">
-              {LangString("components.new-phone.components.gps-page.components.destination-is-set-component.destination-is-set-component.b676cac40146b65fff6f69542667f2d0")}
+              {LangString("components.new-phone.components.gps-page.components.destination-is-set-component.destination-is-set-component.b676cac40146b65fff6f69542667f2d0")} // 🈶 "Destination set!"
             </div>
             <div className="np-gps-page-info-text">
-              {LangString("components.new-phone.components.gps-page.components.destination-is-set-component.destination-is-set-component.d953014b2d51d9c570c037f1288a96a6")}
+              {LangString("components.new-phone.components.gps-page.components.destination-is-set-component.destination-is-set-component.d953014b2d51d9c570c037f1288a96a6")} // 🈶 "The destination is marked on the minimap. We have plotted the shortest route. Enjoy your journey!"
             </div>
           </div>
           <button
             className="np-gps-page-btn black"
             onClick={() => this.props.onPageChange(GPSPages.MAIN)}
           >
-            {LangString("components.new-phone.components.gps-page.components.destination-is-set-component.destination-is-set-component.f5ccfe3391401154dc59e1a1f500eb13")}
+            {LangString("components.new-phone.components.gps-page.components.destination-is-set-component.destination-is-set-component.f5ccfe3391401154dc59e1a1f500eb13")} // 🈶 "GO"
             <svg
               width="16"
               height="15"

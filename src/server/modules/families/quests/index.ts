@@ -49,14 +49,14 @@ const findAndDeleteQuestBox = (player: PlayerMp, nobox = false) => {
     }
 }
 
-mp.events.add("playerEnterVehicle", (player: PlayerMp, vehicle: VehicleMp, seat: number) => {
+mp.events.add("playerEnterVehicle", (player: PlayerMp, vehicle: VehicleMp, seat: number) => { // 🈶 "There is a family load in the car that does not belong to your family"
     if(!mp.players.exists(player)) return;
     if(seat) return;
     if(!vehicle.familyQuest || !player.user || !player.user.family) return;
     if(!Vehicle.getInventory(vehicle).find(i => i.item_id == 864)) return;
-    if(vehicle.familyQuestFamilyID && vehicle.familyQuestFamilyID != player.user.family.id) return player.notify(player.user.LangString("family.notYourShipment"));
+    if(vehicle.familyQuestFamilyID && vehicle.familyQuestFamilyID != player.user.family.id) return player.notify(player.user.LangString("family.notYourShipment")); // 🈶 "There is a family load in the car that does not belong to your family"
     CustomEvent.triggerClient(player, 'family:quest:setBlip', vehicle.familyQuest.importCoords[0])
-    player.notify(player.user.LangString("family.carLoaded"))
+    player.notify(player.user.LangString("family.carLoaded")) // 🈶 "The car is loaded with a family. The unloading point is marked on the map."
 })
 
 
@@ -81,7 +81,7 @@ const OnQuestObjectSetOwner = (id:number, newOwnerType:OWNER_TYPES, newOwnerID:n
             if(!veh || !veh.familyQuest) return player.notify('error - contact deni');
             player.user.familyCargoType = FamilyTasks.findIndex(ft => ft.name == veh.familyQuest.name && ft.type == veh.familyQuest.type && ft.desc == veh.familyQuest.desc)
             takingAnim = true
-            player.user.playAnimationWithResult(["anim@heists@box_carry@", "idle"], 1, player.user.LangString("family.getBox"), player.heading).then(status => {
+            player.user.playAnimationWithResult(["anim@heists@box_carry@", "idle"], 1, player.user.LangString("family.getBox"), player.heading).then(status => { // 🈶 "Get the box"
                 takingAnim = false
                 if(!status) return;
                 if(!mp.players.exists(player)) return;
@@ -101,11 +101,11 @@ CustomEvent.registerClient('family:quest:veryOut', (player) => {
     player.user.family.cargo += inventoryShared.get(864) ? inventoryShared.get(864).base_weight / 1000 : 10
 })
 
-CustomEvent.registerCef('family:tasks', (player, task, isActive) => {
+CustomEvent.registerCef('family:tasks', (player, task, isActive) => { // 🈶 "You are now taking part in a family assignment"
     if(!mp.players.exists(player) || !player.user) return;
     if(isActive) {
         player.user.active_family_quest = task+1
-        player.notify(player.user.LangString("family.takePart"), 'info')
+        player.notify(player.user.LangString("family.takePart"), 'info') // 🈶 "You are now taking part in a family assignment"
     }
     else player.user.active_family_quest = 0
 });
@@ -114,33 +114,33 @@ CustomEvent.registerCef('family:tasks', (player, task, isActive) => {
 export const registerFamilyCargoVehicle = (player:PlayerMp) => {
     const user = player.user
     if(!user) return;
-    if(!user.family) return player.notify(player.user.LangString("family.beFam"))
+    if(!user.family) return player.notify(player.user.LangString("family.beFam")) // 🈶 "You must be part of the family"
     const quest = user.getActiveFamilyQuest(0);
-    if(!quest) return player.notify(player.user.LangString("family.wTablet"), 'error')
+    if(!quest) return player.notify(player.user.LangString("family.wTablet"), 'error') // 🈶 "You have not activated the family assignment on the tablet"
     const vehicle = player.vehicle;
-    if(!vehicle || player.seat != 0) return player.notify(player.user.LangString("family.driveCar"), 'error')
-    if(isABike(vehicle.modelname) || isAMotorcycle(vehicle.modelname) || isAPlane(vehicle.modelname) || isAHeli(vehicle.modelname)) return player.notify(player.user.LangString("family.cantRegCar"))
-    if(vehicle.familyQuestFamilyID && vehicle.familyQuestFamilyID != user.family.id) return player.notify(player.user.LangString("family.zugelassen"), 'error')
-    if(Vehicle.getInventory(vehicle).find(i => i.item_id == 864)) return player.notify(player.user.LangString("family.alreadyBox"), 'error')
+    if(!vehicle || player.seat != 0) return player.notify(player.user.LangString("family.driveCar"), 'error') // 🈶 "You must drive the vehicle"
+    if(isABike(vehicle.modelname) || isAMotorcycle(vehicle.modelname) || isAPlane(vehicle.modelname) || isAHeli(vehicle.modelname)) return player.notify(player.user.LangString("family.cantRegCar")) // 🈶 "You cannot register this vehicle"
+    if(vehicle.familyQuestFamilyID && vehicle.familyQuestFamilyID != user.family.id) return player.notify(player.user.LangString("family.zugelassen"), 'error') // 🈶 "The car is registered to deliver the load to another family"
+    if(Vehicle.getInventory(vehicle).find(i => i.item_id == 864)) return player.notify(player.user.LangString("family.alreadyBox"), 'error') // 🈶 "There is already a load in the vehicle. You must take it with you"
     vehicle.familyQuestFamilyID = user.family.id;
     vehicle.familyQuest = quest
-    player.notify(player.user.LangString("family.assignMach"), 'success');
+    player.notify(player.user.LangString("family.assignMach"), 'success'); // 🈶 "The family's loader for the job is assigned"
 }
 
 
-setTimeout(() => {
-    FamilyTasksLoading.map(questSettings => {
+setTimeout(() => { // 🈶 "You do not have the authority to order a family shipment"
+    FamilyTasksLoading.map(questSettings => { // 🈶 "You do not have the authority to order a family shipment"
         if (questSettings.type == 0) {
-            questSettings.requestCargoNpc.map(coords => {
+            questSettings.requestCargoNpc.map(coords => { // 🈶 "You do not have the authority to order a family shipment"
                 new NpcSpawn(new mp.Vector3(coords.x, coords.y, coords.z), coords.h, coords.model, 'Buying cargo', player => {
                     const user = player.user;
                     if(!user || !user.family) return;
                     const family = user.family;
-                    if(!family.isCan(user.familyRank, 'request_cargo')) return player.notify(player.user.LangString("family.youCannot"))
-                    const m = menu.new(player, player.user.LangString("family.orderGoods"), '');
+                    if(!family.isCan(user.familyRank, 'request_cargo')) return player.notify(player.user.LangString("family.youCannot")) // 🈶 "You do not have the authority to order a family shipment"
+                    const m = menu.new(player, player.user.LangString("family.orderGoods"), ''); // 🈶 "Order freight for the family"
                     const lastRequestTime = family.lastCargoRequest ? system.timestamp - family.lastCargoRequest - FAMILY_TIMEOUT_AFTER_CARGO_REQUEST : 0
-                    m.newItem({
-                        name: player.user.LangString("family.buyGoods"),
+                    m.newItem({ // 🈶 "Buy a load for the family"
+                        name: player.user.LangString("family.buyGoods"), // 🈶 "Buy a load for the family"
                         more: lastRequestTime<0 ? 'Nicht verfügbar' : '',
                         desc: lastRequestTime<0 ?
                             `in: ${system.secondsToString(lastRequestTime*-1)}` :
@@ -148,9 +148,9 @@ setTimeout(() => {
                         onpress: item => {
                             if(family.lastCargoRequest && system.timestamp - family.lastCargoRequest < FAMILY_TIMEOUT_AFTER_CARGO_REQUEST) return;
                             m.close()
-                            if(family.money < FAMILY_REQUEST_CARGO_PRICE) return player.notify(player.user.LangString("family.noMoney"))
-                            if(family.cargo + FAMILY_REQUEST_CARGO_AMOUNT > family.maximumCargoCount) return player.notify(player.user.LangString("family.storageFull"))
-                            family.removeMoney(FAMILY_REQUEST_CARGO_PRICE, player, player.user.LangString("family.buyGoodsHafen"))
+                            if(family.money < FAMILY_REQUEST_CARGO_PRICE) return player.notify(player.user.LangString("family.noMoney")) // 🈶 "There are not enough funds in the family account"
+                            if(family.cargo + FAMILY_REQUEST_CARGO_AMOUNT > family.maximumCargoCount) return player.notify(player.user.LangString("family.storageFull")) // 🈶 "The family's warehouse is full and the load no longer fits."
+                            family.removeMoney(FAMILY_REQUEST_CARGO_PRICE, player, player.user.LangString("family.buyGoodsHafen")) // 🈶 "Purchase of cargo in the port"
                             family.cargo += FAMILY_REQUEST_CARGO_AMOUNT
                             family.lastCargoRequest = system.timestamp
                             player.notify(`Du hast gekauft ${FAMILY_REQUEST_CARGO_AMOUNT} kg Ladung pro $${system.numberFormat(FAMILY_REQUEST_CARGO_PRICE)}`)
@@ -172,9 +172,9 @@ setTimeout(() => {
                 )
             })
 
-            questSettings.loadingCoords.map(loadingCoords => {
-                colshapes.new(new mp.Vector3(loadingCoords.x, loadingCoords.y, loadingCoords.z), "Familys - download", player => {
-                    if(player.vehicle) return player.notify(player.user.LangString("family.sitCar"), 'error')
+            questSettings.loadingCoords.map(loadingCoords => { // 🈶 "You cannot receive the program while you are in the car"
+                colshapes.new(new mp.Vector3(loadingCoords.x, loadingCoords.y, loadingCoords.z), "Familys - download", player => { // 🈶 "You cannot receive the program while you are in the car"
+                    if(player.vehicle) return player.notify(player.user.LangString("family.sitCar"), 'error') // 🈶 "You cannot receive the program while you are in the car"
                     const user = player.user;
                     if (!user || !user.family) return;
 
@@ -189,23 +189,23 @@ setTimeout(() => {
                             }
                         }
                     })
-                    if(!vehHere) return player.notify(player.user.LangString("family.needVehNear"))
-                    if(vehVeryClose) return player.notify(player.user.LangString("family.vehVeryClose"))
+                    if(!vehHere) return player.notify(player.user.LangString("family.needVehNear")) // 🈶 "There must be a vehicle nearby that is licensed to deliver your family's goods"
+                    if(vehVeryClose) return player.notify(player.user.LangString("family.vehVeryClose")) // 🈶 "Storage policy prohibits your family's vehicle from being near the loading area."
 
                     const item = user.haveItem(864)
                     const weight = inventoryShared.get(864) ? inventoryShared.get(864).base_weight / 1000 : 10
-                    if(user.family.cargo < weight) return player.notify(player.user.LangString("family.notEWeight"))
+                    if(user.family.cargo < weight) return player.notify(player.user.LangString("family.notEWeight")) // 🈶 "There is not enough cargo in the family camp"
                     if (!item) {
-                        user.playAnimationWithResult(["anim@heists@box_carry@", "idle"], 3, player.user.LangString("family.recBox"), player.heading).then(status => {
+                        user.playAnimationWithResult(["anim@heists@box_carry@", "idle"], 3, player.user.LangString("family.recBox"), player.heading).then(status => { // 🈶 "Get the box"
                             if (!status) return;
                             if(!mp.players.exists(player)) return;
-                            if(user.family.cargo < weight) return player.notify(player.user.LangString("family.notEWeight"))
+                            if(user.family.cargo < weight) return player.notify(player.user.LangString("family.notEWeight")) // 🈶 "There is not enough cargo in the family camp"
                             user.family.cargo -= weight
                             giveFamilyQuestCargo(player)
                         })
                     }
                     else {
-                        player.notify(player.user.LangString("family.returnedBox"), 'success')
+                        player.notify(player.user.LangString("family.returnedBox"), 'success') // 🈶 "You brought the box back to the warehouse"
                         user.family.cargo += weight
                         findAndDeleteQuestBox(player)
                     }
@@ -223,13 +223,13 @@ setTimeout(() => {
 export const giveFamilyQuestCargo = (player:PlayerMp) => {
     const user = player.user;
     if (!user) return;
-    if(player.vehicle) return player.notify(player.user.LangString("family.leaveVeh"), 'error')
+    if(player.vehicle) return player.notify(player.user.LangString("family.leaveVeh"), 'error') // 🈶 "You cannot receive the program while you are in the car"
     CustomEvent.triggerClient(player, 'family:getBox')
     player.user.walkingWithObject = true
     player.user.playAnimation([["anim@heists@box_carry@", "idle"]], true, true)
     if(!user.haveItem(864)) {
-        user.giveItem(864, true, true).then(r => {
-            player.notify(player.user.LangString("family.bringKiste"), 'info')
+        user.giveItem(864, true, true).then(r => { // 🈶 "Take the crate to the vehicle intended for the family"
+            player.notify(player.user.LangString("family.bringKiste"), 'info') // 🈶 "Take the crate to the vehicle intended for the family"
         })
     }
 }
@@ -248,17 +248,17 @@ export const exportFamilyQuestCargo = (player:PlayerMp, quest:FamilyTasksInterfa
     findAndDeleteQuestBox(player)
 }
 
-quests.map((quest,id) => {
+quests.map((quest,id) => { // 🈶 "You can't bring this box here because it's for another job."
     if (quest.type == 0) {
 
         
-        quest.importCoords.map(importPos => {
-            colshapes.new(new mp.Vector3(importPos.x, importPos.y, importPos.z), "Unload", player => {
+        quest.importCoords.map(importPos => { // 🈶 "You can't bring this box here because it's for another job."
+            colshapes.new(new mp.Vector3(importPos.x, importPos.y, importPos.z), "Unload", player => { // 🈶 "You can't bring this box here because it's for another job."
                 const user = player.user;
                 if (!user) return;
                 if(!user.haveItem(864) || user.familyCargoType == -1) return;
-                if(user.familyCargoType != id) return player.notify(player.user.LangString("family.wrongBox"), 'error')
-                user.playAnimationWithResult(["anim@heists@box_carry@", "idle"], 2, player.user.LangString("family.beladungBox"), player.heading).then(status => {
+                if(user.familyCargoType != id) return player.notify(player.user.LangString("family.wrongBox"), 'error') // 🈶 "You can't bring this box here because it's for another job."
+                user.playAnimationWithResult(["anim@heists@box_carry@", "idle"], 2, player.user.LangString("family.beladungBox"), player.heading).then(status => { // 🈶 "Loading the box"
                     if(!status) return;
                     if(!mp.players.exists(player)) return;
                     exportFamilyQuestCargo(player, quest)

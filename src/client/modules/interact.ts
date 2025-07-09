@@ -91,7 +91,7 @@ export const gameObjectClick = async (handle: number) => {
             return user.stopAnim();
         }
     
-        CustomEvent.callServer("cash:mashine:grab:status", Math.floor(pos.x), Math.floor(pos.y), Math.floor(pos.z)).then((status) => {
+        CustomEvent.callServer("cash:mashine:grab:status", Math.floor(pos.x), Math.floor(pos.y), Math.floor(pos.z)).then((status) => { // 🈶 "We are starting to open the cash register"
             if (status && status.err) {
                 isRobbing = false;
                 user.stopAnim();
@@ -99,8 +99,8 @@ export const gameObjectClick = async (handle: number) => {
                 return;
             }
     
-            user.notify(LangString("interact.bcda065e7b6853915b837c350f097f3a"), "success");
-            playAnimationWithResult(["anim@heists@money_grab@duffel", "loop"], CASH_MACHINE_GRAB_SECOND, LangString("interact.9f4a47633c0a7dd37b3afdab5b2c82f9"), system.headingToCoord(player.position, pos) + 90).then(status => {
+            user.notify(LangString("interact.bcda065e7b6853915b837c350f097f3a"), "success"); // 🈶 "We are starting to open the cash register"
+            playAnimationWithResult(["anim@heists@money_grab@duffel", "loop"], CASH_MACHINE_GRAB_SECOND, LangString("interact.9f4a47633c0a7dd37b3afdab5b2c82f9"), system.headingToCoord(player.position, pos) + 90).then(status => { // 🈶 "Opening the cash register"
                 if (status) {
                     CustomEvent.triggerServer("cash:mashine:grab:success", Math.floor(pos.x), Math.floor(pos.y), Math.floor(pos.z));
                     isRobbing = false; 
@@ -157,13 +157,13 @@ const pickAllObjects = () => {
     entitysData = [];
     if (!user.login) return;
     const { x, y, z } = player.position
-    CASH_MACHINES_LIST.forEach(model => {
+    CASH_MACHINES_LIST.forEach(model => { // 🈶 "Robbery"
         const handle = mp.game.object.getClosestObjectOfType(x, y, z + 1, 3, model, true, true, true);
         if (handle){
             const pos = mp.game.invokeVector3("0x3FEF770D40960D5A", handle, true)
             const mz = Math.abs(pos.z - z);
             if (mz > 4) return;
-            entitysData.push({text: LangString("interact.dd10e56888b61205d77e7ccc119b75fc"), handle, x: pos.x, y: pos.y, z: pos.z});
+            entitysData.push({text: LangString("interact.dd10e56888b61205d77e7ccc119b75fc"), handle, x: pos.x, y: pos.y, z: pos.z}); // 🈶 "Robbery"
         }
     })
     VENDOR_MACHINES.forEach(vendor => {
@@ -174,25 +174,25 @@ const pickAllObjects = () => {
         let posres = mp.game.object.getObjectOffsetFromCoords(pos.x, pos.y, pos.z, heading.x, 0, 0, vendor.offset.z);
         entitysData.push({ text: LangString("interact.5085b5bb592d1fef792183a0bf581a69", getBaseItemNameById(vendor.item_id), system.numberFormat(vendor.cost)), handle, x: posres.x, y: posres.y, z: posres.z });
     })
-    ATM_PROPS.forEach(item => {
+    ATM_PROPS.forEach(item => { // 🈶 "ATM"
         const handle = mp.game.object.getClosestObjectOfType(x, y, z + 1, 3, item.model, true, true, true);
         if (!handle) return;
         const pos = mp.game.invokeVector3("0x3FEF770D40960D5A", handle, true)
         const mz = Math.abs(pos.z - z);
         if(mz > 4) return;
-        entitysData.push({ text: LangString("interact.38cb66b0ab98b4824b93c77cf7337ab4"), handle, x: pos.x, y: pos.y, z: pos.z + 1 });
+        entitysData.push({ text: LangString("interact.38cb66b0ab98b4824b93c77cf7337ab4"), handle, x: pos.x, y: pos.y, z: pos.z + 1 }); // 🈶 "ATM"
     })
     
     let handleC = mp.game.object.getClosestObjectOfType(x, y, z, 3, 1005957871, true, true, true);
     if (handleC) {
         const pos = mp.game.invokeVector3("0x3FEF770D40960D5A", handleC, true)
-        entitysData.push({ text: LangString("interact.486650c67b57cf809c43e104e8cd0d9b"), handle: handleC, x: pos.x, y: pos.y, z: pos.z + 1 });
+        entitysData.push({ text: LangString("interact.486650c67b57cf809c43e104e8cd0d9b"), handle: handleC, x: pos.x, y: pos.y, z: pos.z + 1 }); // 🈶 "Lift weights"
     }
     let handleP = mp.game.object.getClosestObjectOfType(x, y, z, 3, 1920863736, true, true, true);
     if (!handleP) handleP = mp.game.object.getClosestObjectOfType(x, y, z, 3, 233175726, true, true, true);
     if (handleP){
         const pos = mp.game.invokeVector3("0x3FEF770D40960D5A", handleP, true)
-        entitysData.push({ text: LangString("interact.ca9de08cfb4a6c2acf3c0b2aed39fa9d"), handle: handleP, x: pos.x, y: pos.y, z: pos.z + 1 });
+        entitysData.push({ text: LangString("interact.ca9de08cfb4a6c2acf3c0b2aed39fa9d"), handle: handleP, x: pos.x, y: pos.y, z: pos.z + 1 }); // 🈶 "Pull-ups"
     }
 }
 
@@ -267,7 +267,7 @@ export const ENTITY_TYPES = {
     PLAYER: "player"
 }
 
-setInterval(() => {
+setInterval(() => { // 🈶 "Interaction with"
     if (!user.login) {
         return;
     }
@@ -295,9 +295,9 @@ setInterval(() => {
         if (raycastEntity.type === ENTITY_TYPES.PLAYER) {
             if (raycastEntity.alpha === 0) return;
             const dating = user.getDating(raycastEntity.getVariable("id"), raycastEntity as PlayerMp);
-            return user.showHelp(`${langStringDefault("interact.with")} #${raycastEntity.getVariable("id")} [${getKeyName(mp.storage.data.hotkeys.gpress)}]`);
+            return user.showHelp(`${langStringDefault("interact.with")} #${raycastEntity.getVariable("id")} [${getKeyName(mp.storage.data.hotkeys.gpress)}]`); // 🈶 "Interaction with"
         } else if (raycastEntity.type === ENTITY_TYPES.VEHICLE) {
-            return user.showHelp(`${langStringDefault("interact.with")} ${raycastEntity.getVariable("name") || raycastEntity.getVariable("modelname") || "Car"} [${getKeyName(mp.storage.data.hotkeys.gpress)}]`);
+            return user.showHelp(`${langStringDefault("interact.with")} ${raycastEntity.getVariable("name") || raycastEntity.getVariable("modelname") || "Car"} [${getKeyName(mp.storage.data.hotkeys.gpress)}]`); // 🈶 "Interaction with"
         }
     }
 
@@ -313,9 +313,9 @@ setInterval(() => {
     }
     if(!anyscenario){
         //if (inFishPosStatus()) return user.showHelp(FISH_HELP_TEXT);
-        if (!inDiceGame() && nearestDiceTable() > -1) return user.showHelp(LangString("interact.70d007ef25cd6cdc6d552228dfa34859"));
-        if (!inCasinoRoulette() && getNearestRouletteTable() > -1) return user.showHelp(LangString("interact.715faa200321d1c6c96d37c958d2da99"));
-        if (!inSlotGame() && getNearestSlotsMachine()) return user.showHelp(LangString("interact.1aa172ab27a3048940e577f01a607437"));
+        if (!inDiceGame() && nearestDiceTable() > -1) return user.showHelp(LangString("interact.70d007ef25cd6cdc6d552228dfa34859")); // 🈶 "Dice [E]"
+        if (!inCasinoRoulette() && getNearestRouletteTable() > -1) return user.showHelp(LangString("interact.715faa200321d1c6c96d37c958d2da99")); // 🈶 "Roulette [E]"
+        if (!inSlotGame() && getNearestSlotsMachine()) return user.showHelp(LangString("interact.1aa172ab27a3048940e577f01a607437")); // 🈶 "Slot machine [E]"
     }
     user.showHelp(null);
 }, 500);

@@ -6,7 +6,7 @@ import {dress} from "../../customization";
 import {CLOTH_VARIATION_ID_MULTIPLER} from "../../../../shared/cloth";
 import {inventory} from "../../inventory";
 
-CustomEvent.registerCef("market::clothPreview", (player: PlayerMp, tentId: number, itemId: number) => {
+CustomEvent.registerCef("market::clothPreview", (player: PlayerMp, tentId: number, itemId: number) => { // 🈶 "Unexpected error"
     const tent = getTentById(tentId);
     if (!tent) {
         return player.user.setGui(null);
@@ -15,7 +15,7 @@ CustomEvent.registerCef("market::clothPreview", (player: PlayerMp, tentId: numbe
     const item = inventory.get(itemId);
 
     if (!item) {
-        player.notify(player.user.LangString("clothesPreview.59339c53f53de1ea141cfb2356ec2e46"), "error");
+        player.notify(player.user.LangString("clothesPreview.59339c53f53de1ea141cfb2356ec2e46"), "error"); // 🈶 "Unexpected error"
         return player.user.setGui(null);
     }
 
@@ -29,7 +29,7 @@ CustomEvent.registerCef("market::clothPreview", (player: PlayerMp, tentId: numbe
     const dressConfig = dress.get(dressId);
 
     if (dressConfig.male !== player.user.is_male) {
-        return player.notify(player.user.LangString("clothesPreview.931b59b1ae231fba08cb79ee6cb8e2c5", dressConfig.male ? player.user.LangString("clothesPreview.0c43ac6fcb4191083d6e77ed44fd2903") : player.user.LangString("clothesPreview.b7b27d29057c0ed51e79504997f4ba82")), "error");
+        return player.notify(player.user.LangString("clothesPreview.931b59b1ae231fba08cb79ee6cb8e2c5", dressConfig.male ? player.user.LangString("clothesPreview.0c43ac6fcb4191083d6e77ed44fd2903") : player.user.LangString("clothesPreview.b7b27d29057c0ed51e79504997f4ba82")), "error"); // 🈶 "male"
     }
 
     (dressConfig as any).data[variation].forEach((data: any) => {

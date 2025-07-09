@@ -133,7 +133,7 @@ export class UserWeapon extends UserAddonClass {
         if(!this.exists) return;
         let currentWeapon = this.currentWeapon;
         if (!currentWeapon) {
-            if(!auto) this.player.notify(this.player.user.LangString("weapon.52db9ab3e311f013a6ac56df6dac05d5"), "error");
+            if(!auto) this.player.notify(this.player.user.LangString("weapon.52db9ab3e311f013a6ac56df6dac05d5"), "error"); // 🈶 "Your weapon is not equipped"
             return
         }
         let conf = inventoryShared.getWeaponConfigByItemId(currentWeapon.item_id);
@@ -153,12 +153,12 @@ export class UserWeapon extends UserAddonClass {
             if (item.count < inv.count) item = inv;
         })
         if (!item) {
-            if(!auto) this.player.notify(this.player.user.LangString("weapon.65085ed03ddc88ad7a945f594d0882bd"), "error")
+            if(!auto) this.player.notify(this.player.user.LangString("weapon.65085ed03ddc88ad7a945f594d0882bd"), "error") // 🈶 "You don`t have the right ammunition"
             return
         }
         const useCount = Math.min(max, item.count);
         if(useCount <= 0) {
-            if(!auto) this.player.notify(this.player.user.LangString("weapon.72c16357bd793c88307a8231eefe3506"), "error");
+            if(!auto) this.player.notify(this.player.user.LangString("weapon.72c16357bd793c88307a8231eefe3506"), "error"); // 🈶 "You don`t have the right ammunition"
             return
         }
         item.useCount(useCount, this.player);

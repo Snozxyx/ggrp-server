@@ -98,7 +98,7 @@ export class Main extends Component<{
                 )]} alt="" className="main-prize__light"/>
 
                 <div className="main-prize__text">
-                    {LangString("components.BattlePass.Pages.Main.Main.b3f1051b4685d55972c5e5ddfa612f2e")} <br/> {LangString("components.BattlePass.Pages.Main.Main.6b977ae4c91e6d0ed6c151c8e45369a9")}
+                    {LangString("components.BattlePass.Pages.Main.Main.b3f1051b4685d55972c5e5ddfa612f2e")} <br/> {LangString("components.BattlePass.Pages.Main.Main.6b977ae4c91e6d0ed6c151c8e45369a9")} // 🈶 "Main"
                 </div>
 
                 <img
@@ -136,7 +136,10 @@ export class Main extends Component<{
                     </div>
 
                     <div className="main-information__text">
-                        {LangString("components.BattlePass.Pages.Main.Main.b523e72297aec997990d8bc9f63c714b")}
+                        {LangString("components.BattlePass.Pages.Main.Main.b523e72297aec997990d8bc9f63c714b")} // 🈶 "BATTLE PASS is a unique reward system. Buy a pass and get access to exclusive
+                        items: custom-designed cars, branded costumes, masks, unique bonuses, and much more. With each
+                        you get closer to the super prize. Complete the entire chain before everyone else and top the
+                        leaderboard!"
                     </div>
 
                     <div className="main-information-progress">
@@ -165,8 +168,8 @@ export class Main extends Component<{
                             </div>
 
                             <div className="main-information-progress-bar__text">
-                                <span>{BATTLE_PASS_SEASON.levelExp - this.getLevelFromExp(this.props.exp)[1]} {LangString("components.BattlePass.Pages.Main.Main.e943218be9b2f2febf86b6ef062c7b64")}</span>
-                                <span>{this.getLevelFromExp(this.props.exp)[0] + 1} {LangString("components.BattlePass.Pages.Main.Main.a8075e8d5ff50d7f7c41724a100f07f5")}</span>
+                                <span>{BATTLE_PASS_SEASON.levelExp - this.getLevelFromExp(this.props.exp)[1]} {LangString("components.BattlePass.Pages.Main.Main.e943218be9b2f2febf86b6ef062c7b64")}</span> // 🈶 "experience to the next level"
+                                <span>{this.getLevelFromExp(this.props.exp)[0] + 1} {LangString("components.BattlePass.Pages.Main.Main.a8075e8d5ff50d7f7c41724a100f07f5")}</span> // 🈶 "Level"
                             </div>
 
                         </div>

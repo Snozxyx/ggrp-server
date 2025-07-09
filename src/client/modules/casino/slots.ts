@@ -172,7 +172,7 @@ export let currentSlotData = {
     },
     betPlay: () => {
         currentSlotData.waitSpinResponse = false;
-        if(user.chips < currentSlotData.currentChipSum) return user.notify(LangString("slots.4e59db84635a94ccbac42c76e860a73e"), "error");
+        if(user.chips < currentSlotData.currentChipSum) return user.notify(LangString("slots.4e59db84635a94ccbac42c76e860a73e"), "error"); // 🈶 "You don`t have enough chips for this bet"
         currentSlotData.waitSpinResponse = true;
         const animSpin = currentSlotData.playerSpinAnim
         user.playAnim([[animSpin[0], animSpin[1]]], true);
@@ -231,9 +231,9 @@ export const enterSlots = () => {
     const q = getNearestSlotsMachine();
     if(!q) return false;
     const id = q.model + Math.floor(q.x) + Math.floor(q.y) + Math.floor(q.z);
-    CustomEvent.callServer("casino:slots:enter", id).then(status => {
+    CustomEvent.callServer("casino:slots:enter", id).then(status => { // 🈶 "Seat occupied"
         if(typeof status === "string") return user.notify(status, "error");
-        if(!status) return user.notify(LangString("slots.86e238f10561b6379e2001a92e4f0111"), "error");
+        if(!status) return user.notify(LangString("slots.86e238f10561b6379e2001a92e4f0111"), "error"); // 🈶 "Seat occupied"
         currentSlotData.id = id;
         currentSlotData.goToCoord = true;
         currentSlotData.handle = q.handle;

@@ -125,7 +125,7 @@ export class LoadScreenJoin extends Component<
             </div>
           </div>
           <p style={styles.disclaimer}>
-          {LangString(
+          {LangString( // 🈶 "Astro is not affiliated with or endorsed by Take-Two, Rockstar North Interactive, or any other rights holder. All trademarks used belong to their respective owners and are not affiliated with or endorsed by Take-Two, Rockstar North Interactive."
               "components.LoadScreen.index.f420b0a002087b44d448a310826527da"
             )}
           </p>
@@ -151,13 +151,13 @@ export class LoadScreenJoin extends Component<
               <div data-v-70f22da6="" className="container column-block align-center" >
         <img data-v-70f22da6="" className="container__picture" src={Logo} alt="" />
         <div data-v-70f22da6="" className="container__text row-block" >
-        {LangString("components.LoadScreen.index.510edaaf8e7ddcbba063077d66e6428d")}
+        {LangString("components.LoadScreen.index.510edaaf8e7ddcbba063077d66e6428d")} // 🈶 "Press"
         <svg xmlns="http://www.w3.org/2000/svg" width="34" height="34" viewBox="0 0 34 34">
   <path d="M5 5h24v8h-2V7H7v20h20v-6h2v8H5V5z" fill="#000"/>
   <path d="M18 12l-6 6 6 6v-4h10v-4H18v-4z" fill="#000"/>
 </svg>
 
-        {LangString("components.LoadScreen.index.aece48faa69c5ace26d0dbfe8768762e")}
+        {LangString("components.LoadScreen.index.aece48faa69c5ace26d0dbfe8768762e")} // 🈶 "to continue!"
         </div>
     </div>
     <div data-v-70f22da6="" className="shadow full-height" ></div>

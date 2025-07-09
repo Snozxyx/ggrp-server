@@ -53,7 +53,7 @@ function endRobberyTask(player: PlayerMp, isSuccessfully: boolean = true) {
     CustomEvent.triggerClient(player, "jobs:houseCracking:end");
 
     if (isSuccessfully) {
-        player.notify(player.user.LangString("areaLeaving.74707ea221d0bc5b126cd2cf6a728264"));
+        player.notify(player.user.LangString("areaLeaving.74707ea221d0bc5b126cd2cf6a728264")); // 🈶 "The mission was successfully completed: You left the area. All the loot is in your inventory, you can sell it on the black market."
         const robbedItems = player.housesCrackerData.robbedItems;
         for (const item of robbedItems) {
             inventory.createItem({
@@ -66,6 +66,6 @@ function endRobberyTask(player: PlayerMp, isSuccessfully: boolean = true) {
         
         delete player.housesCrackerData;
     } else {
-        player.notify(player.user.LangString("areaLeaving.0b2e14f33bfaa9fbea835161cf5cd2ac"), "warning");
+        player.notify(player.user.LangString("areaLeaving.0b2e14f33bfaa9fbea835161cf5cd2ac"), "warning"); // 🈶 "Heist mission failed."
     }
 }

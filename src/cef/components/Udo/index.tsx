@@ -79,12 +79,12 @@ export class UdoItem extends React.Component<UdoType, { isDrag: boolean }> {
                     <div className={`udo-new-wrapper ${this.getUdoCfg().class}`}>
                         <button className="udo-new-close" onClick={this.props.close}>
                             <div><img src={close} alt="" /></div>
-                            <p>{LangString("components.Udo.index.38e87dca00b81bad010ba68f25ba6e46")}</p>
+                            <p>{LangString("components.Udo.index.38e87dca00b81bad010ba68f25ba6e46")}</p> // 🈶 "Close"
                         </button>
                         <div className="udo-new-text">
                             <p className="udo-fraction">{fractionCfg.getFractionName(this.props.fraction)}</p>
                             <p className="udo-new-name">{this.props.player}</p>
-                            <p className="udo-rank">{fractionCfg.getRankName(this.props.fraction, this.props.rank)}{this.props.tag ? <><br />{LangString("components.Udo.index.ffdb1b45b1c492ec2f27823f809346c5")} <strong>{this.props.tag}</strong></> : <></>}</p>
+                            <p className="udo-rank">{fractionCfg.getRankName(this.props.fraction, this.props.rank)}{this.props.tag ? <><br />{LangString("components.Udo.index.ffdb1b45b1c492ec2f27823f809346c5")} <strong>{this.props.tag}</strong></> : <></>}</p> // 🈶 "Department"
                             <div className="udo-signature"><img src={this.image} alt="" /></div>
                         </div>
                     </div>

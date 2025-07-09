@@ -46,7 +46,7 @@ CustomEvent.registerServer("deathmath:stop", (full = true) => {
     }
     blip = null;
 });
-CustomEvent.registerServer("deathmath:start", (data: [DeathMathPlayerBase[], DeathMathPlayerBase[], string, string, string, [number, number, number, number], number, number, string, string], spect = false, startnow = true, waitSeconds?:number, zoneId?: number) => {
+CustomEvent.registerServer("deathmath:start", (data: [DeathMathPlayerBase[], DeathMathPlayerBase[], string, string, string, [number, number, number, number], number, number, string, string], spect = false, startnow = true, waitSeconds?:number, zoneId?: number) => { // 🈶 "Start of battle"
     team1 = data[0];
     team2 = data[1];
     team1_name = data[2]
@@ -80,7 +80,7 @@ CustomEvent.registerServer("deathmath:start", (data: [DeathMathPlayerBase[], Dea
     disableShoot = true;
     if(!startnow) {
         if(waitSeconds){
-            hudBar.timer(LangString("deathmatch.9cf89839c45ec21ee54a1f5b2d3521bb"), waitSeconds)
+            hudBar.timer(LangString("deathmatch.9cf89839c45ec21ee54a1f5b2d3521bb"), waitSeconds) // 🈶 "Start of battle"
         }
         return;
     }
@@ -106,7 +106,7 @@ CustomEvent.registerServer("deathmath:start", (data: [DeathMathPlayerBase[], Dea
 
 let notifyNearest = false;
 
-setInterval(() => {
+setInterval(() => { // 🈶 "Warning, you are near the boundary of the play area. It is forbidden to leave it!"
     if(!enable) return;
     if (isCapture) return;
     if(spectator) return;
@@ -116,14 +116,14 @@ setInterval(() => {
     if(nearest && !outside){
         if(notifyNearest){
             notifyNearest = true;
-            user.notify(LangString("deathmatch.e47d91c462bba75f3ffd95648f6c1bd9"), "error");
+            user.notify(LangString("deathmatch.e47d91c462bba75f3ffd95648f6c1bd9"), "error"); // 🈶 "Warning, you are near the boundary of the play area. It is forbidden to leave it!"
         }
     } else {
         notifyNearest = false;
     }
     if(dist < radius) return;
     if(player.getHealth() <= 0) return;
-    user.notify(LangString("deathmatch.6e36b11e1339709b0d58132641362021"), "error")
+    user.notify(LangString("deathmatch.6e36b11e1339709b0d58132641362021"), "error") // 🈶 "You have left the play area"
     player.setHealth(0);
 }, 400)
 

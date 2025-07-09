@@ -463,7 +463,7 @@ class Chat extends Component<ChatProps, ChatState> {
             <div className="chat-hidden">
               <div className="chat-hud-wrap posrev">
                 <div className="chat-entered">
-                  [{this.state.value[0] == "/" ? LangString("components.Chat.index.36b318ab3575c9b0fa17560ae722836a") : LangString("components.Chat.index.cc0b4516901f687db093fa8b41853f6b")}{LangString("components.Chat.index.dcd08142a109673861458ac9c94a1cb0")}
+                  [{this.state.value[0] == "/" ? LangString("components.Chat.index.36b318ab3575c9b0fa17560ae722836a") : LangString("components.Chat.index.cc0b4516901f687db093fa8b41853f6b")}{LangString("components.Chat.index.dcd08142a109673861458ac9c94a1cb0")} // 🈶 "Team"
                 </div>
                 <input
                   type="text"
@@ -476,7 +476,7 @@ class Chat extends Component<ChatProps, ChatState> {
                   }}
                   value={this.state.value}
                   onChange={(e) => this.valueInput(e.target.value)}
-                  placeholder={LangString("components.Chat.index.62f8706311c9216da54d82606440a33e")}
+                  placeholder={LangString("components.Chat.index.62f8706311c9216da54d82606440a33e")} // 🈶 "Message"
                 />
               </div>
             </div>

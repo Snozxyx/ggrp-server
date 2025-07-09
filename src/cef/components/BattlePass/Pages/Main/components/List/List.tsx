@@ -41,7 +41,7 @@ export class List extends Component<{
                 isOpened: false,
                 rarity: RewardRarity.RARE,
                 canTake: false,
-                name: LangString("components.BattlePass.Pages.Main.components.List.List.02bbb5fefc6a088635572f795dfa46e3"),
+                name: LangString("components.BattlePass.Pages.Main.components.List.List.02bbb5fefc6a088635572f795dfa46e3"), // 🈶 "Tester"
                 level: 228
             },
             isMale: true
@@ -158,7 +158,7 @@ export class List extends Component<{
                 </div>
 
                 {
-                    BATTLE_PASS_SEASON.rewards.map((el, i) => {
+                    BATTLE_PASS_SEASON.rewards.map((el, i) => { // 🈶 "You Won the Prize"
 
                         if (i < this.state.currentPage * 6 || i > this.state.currentPage * 6 + 5) return null;
 
@@ -183,7 +183,7 @@ export class List extends Component<{
                                 {this.props.receivedRewards.find(el => el === i) !== undefined &&
                                 <div className="main-list-block-item__checkmark">
                                     <div><img src={svg["checkmark"]} alt=""/></div>
-                                    <span>{LangString("components.BattlePass.Pages.Main.components.List.List.35b6b40b23d02060dec26fc89e8b1173")}</span>
+                                    <span>{LangString("components.BattlePass.Pages.Main.components.List.List.35b6b40b23d02060dec26fc89e8b1173")}</span> // 🈶 "You Won the Prize"
                                 </div>}
                                 {
                                     this.getImage(el)

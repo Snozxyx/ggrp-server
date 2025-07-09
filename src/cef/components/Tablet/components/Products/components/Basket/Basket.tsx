@@ -44,7 +44,7 @@ export class Basket extends Component<{
         return <div className="tp-basket">
             <div className="tp-basket-top">
                 <img src={svg["cross"]} className="tp-basket-top__close" alt="" onClick={() => this.props.show(false)} />
-                <div className="tp-basket-top__title">{LangString("components.Tablet.components.Products.components.Basket.Basket.a1a185efed301bbe63816103660512c4")}</div>
+                <div className="tp-basket-top__title">{LangString("components.Tablet.components.Products.components.Basket.Basket.a1a185efed301bbe63816103660512c4")}</div> // 🈶 "Basket"
                 <div className="tp-basket-top-list">
                     {
                         this.props.catalog.map((el, key) => {
@@ -61,16 +61,16 @@ export class Basket extends Component<{
                 </div>
                 <div className="tp-basket-top__line"/>
                 <div className="tp-basket-top__order">
-                    <span>{LangString("components.Tablet.components.Products.components.Basket.Basket.0e3ffff5cb6419ab678cbaef73c50a34")}</span>
+                    <span>{LangString("components.Tablet.components.Products.components.Basket.Basket.0e3ffff5cb6419ab678cbaef73c50a34")}</span> // 🈶 "Delivery price"
                     <h1>{this.getDeliveryAmount()} $</h1>
                 </div>
             </div>
             <div className="tp-basket-bottom">
                 <img src={svg["basketBottom"]} className="tp-basket-bottom__background" alt=""/>
-                <h1>{LangString("components.Tablet.components.Products.components.Basket.Basket.c4e493315ff0e7be1574698922afebae")}</h1>
-                {this.props.upgrade > 0 && <h2>{LangString("components.Tablet.components.Products.components.Basket.Basket.133ab0604fa6316b099371353f72ceb9")} {this.props.upgrade} {LangString("components.Tablet.components.Products.components.Basket.Basket.c39a7873fbf3a9a7051591b0d1292f0c")}</h2>}
+                <h1>{LangString("components.Tablet.components.Products.components.Basket.Basket.c4e493315ff0e7be1574698922afebae")}</h1> // 🈶 "Bottom line"
+                {this.props.upgrade > 0 && <h2>{LangString("components.Tablet.components.Products.components.Basket.Basket.133ab0604fa6316b099371353f72ceb9")} {this.props.upgrade} {LangString("components.Tablet.components.Products.components.Basket.Basket.c39a7873fbf3a9a7051591b0d1292f0c")}</h2>} // 🈶 "Discounted"
                 <span>{system.numberFormat(this.getTotalAmount() + this.getDeliveryAmount())} $</span>
-                <div className="tp-basket-bottom__button" onClick={() => this.props.order()}>{LangString("components.Tablet.components.Products.components.Basket.Basket.812131f1253fc0d201bed06ae7d5b286")}</div>
+                <div className="tp-basket-bottom__button" onClick={() => this.props.order()}>{LangString("components.Tablet.components.Products.components.Basket.Basket.812131f1253fc0d201bed06ae7d5b286")}</div> // 🈶 "Arrangement"
             </div>
         </div>;
     }

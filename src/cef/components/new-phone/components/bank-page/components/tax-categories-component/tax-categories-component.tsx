@@ -39,9 +39,9 @@ export class TaxCategories extends Component<{
                             />
                         </svg>
                     </div>
-                    {LangString("components.new-phone.components.bank-page.components.tax-categories-component.tax-categories-component.33451a22616feb7df078ba3407ac059f")}
+                    {LangString("components.new-phone.components.bank-page.components.tax-categories-component.tax-categories-component.33451a22616feb7df078ba3407ac059f")} // 🈶 "Back"
                 </button>
-                <div className="np-new-transaction-title">{LangString("components.new-phone.components.bank-page.components.tax-categories-component.tax-categories-component.a217fb28110c554e98028369025e41d2")}</div>
+                <div className="np-new-transaction-title">{LangString("components.new-phone.components.bank-page.components.tax-categories-component.tax-categories-component.a217fb28110c554e98028369025e41d2")}</div> // 🈶 "Service payment"
                 <div className="np-tax-categories-list">
                     {this.props.availableTaxes.map(([taxName, amount]) => {
                         return (

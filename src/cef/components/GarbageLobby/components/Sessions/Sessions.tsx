@@ -40,11 +40,11 @@ const Sessions: React.FC = () => {
     return <>
 
         <div className="garbageLobby__title">
-            <span> {LangString("components.GarbageLobby.components.Sessions.Sessions.e6fa152a1955493eb9381c5863b9d4d2")} </span>{LangString("components.GarbageLobby.components.Sessions.Sessions.99037dcda5e3e63d1feba5d09dc0a7d1")}
+            <span> {LangString("components.GarbageLobby.components.Sessions.Sessions.e6fa152a1955493eb9381c5863b9d4d2")} </span>{LangString("components.GarbageLobby.components.Sessions.Sessions.99037dcda5e3e63d1feba5d09dc0a7d1")} // 🈶 "Select"
         </div>
 
         {
-            lobbies.map((el, key) => {
+            lobbies.map((el, key) => { // 🈶 "Password"
 
                 return <React.Fragment key={key}>
                     <div className="garbageLobby-session" onClick={() => setSelected(el.id)}>
@@ -52,7 +52,7 @@ const Sessions: React.FC = () => {
                     </div>
 
                     {(!el.isPublic && selected === el.id) && <div className="garbageLobby-sessionInput">
-                        <span>{LangString("components.GarbageLobby.components.Sessions.Sessions.f6acc8cc816c0b8b89684ec317c3dd5b")}</span>
+                        <span>{LangString("components.GarbageLobby.components.Sessions.Sessions.f6acc8cc816c0b8b89684ec317c3dd5b")}</span> // 🈶 "Password"
                         <input type="password" ref={inputRef}/>
                     </div>}
                 </React.Fragment>
@@ -61,7 +61,7 @@ const Sessions: React.FC = () => {
 
         <div className="garbageLobby-redButton garbageLobby-mt">
             <div className="garbageLobby-redButton__button" onClick={() => connect()}>
-                {LangString("components.GarbageLobby.components.Sessions.Sessions.d8d4d2c7f3281efcbe63b5bb66add898")}
+                {LangString("components.GarbageLobby.components.Sessions.Sessions.d8d4d2c7f3281efcbe63b5bb66add898")} // 🈶 "Join"
             </div>
         </div>
 

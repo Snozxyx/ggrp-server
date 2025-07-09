@@ -290,49 +290,49 @@ export class fractionChest {
         const user = player.user;
         if (!user) return;
         if (!this.haveAccessToChest(player)){
-            if(notify) player.notify(player.user.LangString("chest.5cc2c9e3a234a00770e1db0816bc4231"), "error");
+            if(notify) player.notify(player.user.LangString("chest.5cc2c9e3a234a00770e1db0816bc4231"), "error"); // 🈶 "  You do not have access to this warehouse"
             return false
         }
         if (!this.haveItem(item_id)) {
-            if (notify) player.notify(player.user.LangString("chest.84d21243e57d8a4cc53b122025780a48"), "error");
+            if (notify) player.notify(player.user.LangString("chest.84d21243e57d8a4cc53b122025780a48"), "error"); // 🈶 "  The item is no longer in stock"
             return false
         }
         if (!user.canTakeItem(item_id)) {
-            if (notify) player.notify(player.user.LangString("chest.9e5da9a1c77a79b853b12ef13ca60fb5"), "error");
+            if (notify) player.notify(player.user.LangString("chest.9e5da9a1c77a79b853b12ef13ca60fb5"), "error"); // 🈶 "  You have no space in your inventory"
             return false
         }
         if (!user.hasPermission("admin:chest:access")) {
             const itemcfg = this.items.find(q => q[0] === item_id);
             if (!itemcfg){
-                if (notify) player.notify(player.user.LangString("chest.e14d7aff2750e0633446345b2efcb94a"), "error");
+                if (notify) player.notify(player.user.LangString("chest.e14d7aff2750e0633446345b2efcb94a"), "error"); // 🈶 "  This item is not in stock"
                 return false
             }
             if(itemcfg[2] > this.getPlayerRankId(player)){
-                if (notify) player.notify(player.user.LangString("chest.3ea10b9217a3d0b46aa03515bc49c163"), "error");
+                if (notify) player.notify(player.user.LangString("chest.3ea10b9217a3d0b46aa03515bc49c163"), "error"); // 🈶 "  You do not have access to this item"
                 return false
             }
             const limit = this.limits.find(q => q[0] === this.getPlayerRankId(player));
             if (!limit) {
-                if (notify) player.notify(player.user.LangString("chest.b48df330938d035ce9d8a3496dd25944"), "error");
+                if (notify) player.notify(player.user.LangString("chest.b48df330938d035ce9d8a3496dd25944"), "error"); // 🈶 "  Your rank is not specified in the warehouse settings"
                 return false
             }
             const [rank, item, total] = limit;
             if (!this.takedByItems.has(`${user.id}_${item_id}`)) this.takedByItems.set(`${user.id}_${item_id}`, 0)
             if (!this.takedTotal.has(user.id)) this.takedTotal.set(user.id, 0);
             if (!item) {
-                if (notify) player.notify(player.user.LangString("chest.2b0581b53ca5a9487fb3eb21252b2fcb"), "error");
+                if (notify) player.notify(player.user.LangString("chest.2b0581b53ca5a9487fb3eb21252b2fcb"), "error"); // 🈶 "  Your rank does not have the ability to take this item"
                 return false
             }
             if (!total) {
-                if (notify) player.notify(player.user.LangString("chest.4b8cddef3ffc495857f57a8dcd3dfe40"), "error");
+                if (notify) player.notify(player.user.LangString("chest.4b8cddef3ffc495857f57a8dcd3dfe40"), "error"); // 🈶 "  Your rank does not have the ability to take items from the warehouse"
                 return false
             }
             if (item <= this.takedByItems.get(`${user.id}_${item_id}`)) {
-                if (notify)  player.notify(player.user.LangString("chest.568011f403942755eda064c4097b357a"), "error");
+                if (notify)  player.notify(player.user.LangString("chest.568011f403942755eda064c4097b357a"), "error"); // 🈶 "  You have already taken too much of this item"
                 return false
             }
             if (total <= this.takedTotal.get(user.id)) {
-                if (notify) player.notify(player.user.LangString("chest.1aa103590bbc0fd4a90c9adbfd7fce27"), "error");
+                if (notify) player.notify(player.user.LangString("chest.1aa103590bbc0fd4a90c9adbfd7fce27"), "error"); // 🈶 "  You have already taken too many items from the warehouse"
                 return false
             }
 
@@ -380,18 +380,18 @@ export class fractionChest {
         inventory.createItem(itemParams);
         this.takedTotal.set(user.id, this.takedTotal.get(user.id) + 1)
         this.takedByItems.set(`${user.id}_${item_id}`, this.takedByItems.get(`${user.id}_${item_id}`) + 1)
-        player.notify(player.user.LangString("chest.19b74b4135d3311305f52ebf2c37ca76"), "success");
+        player.notify(player.user.LangString("chest.19b74b4135d3311305f52ebf2c37ca76"), "success"); // 🈶 "  Item received"
         user.log('fractionChest', langStringDefault("chest.0e3d840e1f3030c228215943f3db9a3f", this.id, this.name, getBaseItemNameById(item_id)))
         Logs.newMany(`chest_${this.id}`, `${user.name} ${user.id}`, langStringDefault("chest.44c18e2a54af51c7374bca7976522c8e", getBaseItemNameById(item_id)))
         this.open(player);
     }
     itemsEdit(player: PlayerMp){
-        if (!this.haveAccessToChestEdit(player)) return player.notify(player.user.LangString("chest.b0962b9957a5162b297c6d7611fae1f7"), "error");
-        const m = menu.new(player, "", player.user.LangString("chest.d675aa13d7a6dac9dfd3c9d77844e086"))
+        if (!this.haveAccessToChestEdit(player)) return player.notify(player.user.LangString("chest.b0962b9957a5162b297c6d7611fae1f7"), "error"); // 🈶 "  You do not have access to edit items"
+        const m = menu.new(player, "", player.user.LangString("chest.d675aa13d7a6dac9dfd3c9d77844e086")) // 🈶 "  Catalog of items"
         m.sprite = "shopui_title_gr_gunmod";
         
-        this.items.map(item => {
-            m.newItem({
+        this.items.map(item => { // 🈶 "  Rank"
+            m.newItem({ // 🈶 "  Rank"
                 name: getBaseItemNameById(item[0]),
                 icon: `Item_${item[0]}`,
                 more: `x${item[1]}`,
@@ -401,8 +401,8 @@ export class fractionChest {
                     submenu.onclose = () => {
                         this.itemsEdit(player)
                     }
-                    submenu.newItem({
-                        name: player.user.LangString("chest.5a05169be42494539759b5236f5a3fe1"),
+                    submenu.newItem({ // 🈶 "  Rank"
+                        name: player.user.LangString("chest.5a05169be42494539759b5236f5a3fe1"), // 🈶 "  Rank"
                         type: 'list',
                         list: this.fraction ? fractionCfg.getFractionRanks(this.fraction) : Family.getByID(this.family).ranks.map(rank => rank.name),
                         listSelected: item[2] - 1,
@@ -414,13 +414,13 @@ export class fractionChest {
                     })
 
                     if (player.user.hasPermission('admin:chest:accessEdit')){
-                        submenu.newItem({
-                            name: player.user.LangString("chest.7a1f01bb5941f8515b0875d38bd2cea2"),
+                        submenu.newItem({ // 🈶 "  Quantity"
+                            name: player.user.LangString("chest.7a1f01bb5941f8515b0875d38bd2cea2"), // 🈶 "  Quantity"
                             type: 'range',
                             rangeselect: [0, 1500],
                             listSelected: item[1],
                             onpress: () => {
-                              menu.input(player, player.user.LangString("chest.279c2e94d4d06ec3bc9dfa8234069787"), item[1], 5, 'int').then(val => {
+                              menu.input(player, player.user.LangString("chest.279c2e94d4d06ec3bc9dfa8234069787"), item[1], 5, 'int').then(val => { // 🈶 "  Enter the quantity"
                                   if(typeof val !== "number") return;
                                   if(val < 0) return;
                                   const items = [...this.items];
@@ -435,8 +435,8 @@ export class fractionChest {
                                 this.items = items;
                             }
                         })
-                        submenu.newItem({
-                            name: player.user.LangString("chest.dcc73d6b4d8a535a78bae3025c76e7b9"),
+                        submenu.newItem({ // 🈶 "  Remove the item"
+                            name: player.user.LangString("chest.dcc73d6b4d8a535a78bae3025c76e7b9"), // 🈶 "  Remove the item"
                             onpress: () => {
                                 menu.accept(player).then(status => {
                                     if (!status) return this.itemsEdit(player);
@@ -456,13 +456,13 @@ export class fractionChest {
         })
 
         if (player.user.hasPermission('admin:chest:accessEdit')) {
-            m.newItem({
-                name: player.user.LangString("chest.9190ac04d1e7f7aeff718f322bd3191f"),
+            m.newItem({ // 🈶 "  New item"
+                name: player.user.LangString("chest.9190ac04d1e7f7aeff718f322bd3191f"), // 🈶 "  New item"
                 onpress: () => {
-                    menu.selectItem(player).then(itemid => {
+                    menu.selectItem(player).then(itemid => { // 🈶 "  Item successfully added"
                         if (!itemid) return this.itemsEdit(player);
                         this.addItem(itemid, 10);
-                        player.notify(player.user.LangString("chest.e78214280542657fa55f5543b1aadcfb"), "success");
+                        player.notify(player.user.LangString("chest.e78214280542657fa55f5543b1aadcfb"), "success"); // 🈶 "  Item successfully added"
                         this.itemsEdit(player);
                     })
                 }
@@ -472,22 +472,22 @@ export class fractionChest {
         m.open();
     }
     ranksEdit(player: PlayerMp){
-        if (!this.haveAccessToChestEdit(player)) return player.notify(player.user.LangString("chest.d29458344339e51eaba694a8a6d62bb0"), "error");
-        const submenu = menu.new(player, "", player.user.LangString("chest.56de78a7831430e11dedc29a239043c8"))
+        if (!this.haveAccessToChestEdit(player)) return player.notify(player.user.LangString("chest.d29458344339e51eaba694a8a6d62bb0"), "error"); // 🈶 "  You do not have access to edit ranks"
+        const submenu = menu.new(player, "", player.user.LangString("chest.56de78a7831430e11dedc29a239043c8")) // 🈶 "  Rank limits"
         submenu.sprite = "shopui_title_gr_gunmod";
-        submenu.newItem({
-            name: player.user.LangString("chest.d1cf0a1cb21b3a7c13333223164eda42"),
-            desc: player.user.LangString("chest.fc48ddec99745867cd7c8afb2ecfb6c7")
+        submenu.newItem({ // 🈶 "  Rank / Limit on 1 item / Limit on all items"
+            name: player.user.LangString("chest.d1cf0a1cb21b3a7c13333223164eda42"), // 🈶 "  Rank / Limit on 1 item / Limit on all items"
+            desc: player.user.LangString("chest.fc48ddec99745867cd7c8afb2ecfb6c7") // 🈶 "  The data is updated every 10 minutes, i.e. if a person took, for example, 2 first aid kits, in 10 minutes it is assumed that he took 1 first aid kit. Limit for 1 item - this limit is counted separately for each catalog item. Limit for all items ~w~ - this is the total limit that does not allow taking more than the specified amount when considering all items taken from the warehouse"
         })
-        this.limits.map(([rankid, item, total], index) => {
-            submenu.newItem({
-                name: this.fraction ? fractionCfg.getRankName(this.fraction, rankid) : Family.getByID(this.family).ranks[rankid]?.name ?? player.user.LangString("chest.927ce601cf9393b2218fd3cdc9bda28a"),
+        this.limits.map(([rankid, item, total], index) => { // 🈶 "  Error"
+            submenu.newItem({ // 🈶 "  Error"
+                name: this.fraction ? fractionCfg.getRankName(this.fraction, rankid) : Family.getByID(this.family).ranks[rankid]?.name ?? player.user.LangString("chest.927ce601cf9393b2218fd3cdc9bda28a"), // 🈶 "  Error"
                 more: `${item} / ${total}`,
                 onpress: () => {
-                    const submenu2 = menu.new(player, "", player.user.LangString("chest.d23642aa2c32547b95637b6a70ef0662"))
+                    const submenu2 = menu.new(player, "", player.user.LangString("chest.d23642aa2c32547b95637b6a70ef0662")) // 🈶 "  Rank limits"
                     submenu2.sprite = "shopui_title_gr_gunmod";
-                    submenu2.newItem({
-                        name: player.user.LangString("chest.bb20e8410130cedb8933d7a750dcf10c"),
+                    submenu2.newItem({ // 🈶 "  Limit of 1 item"
+                        name: player.user.LangString("chest.bb20e8410130cedb8933d7a750dcf10c"), // 🈶 "  Limit of 1 item"
                         type: "range",
                         rangeselect: [0, 1000],
                         listSelected: item,
@@ -495,8 +495,8 @@ export class fractionChest {
                             item = val;
                         }
                     })
-                    submenu2.newItem({
-                        name: player.user.LangString("chest.68bbfcbb6be4d6eaa107fb9fd7afdde8"),
+                    submenu2.newItem({ // 🈶 "  Limit for all items"
+                        name: player.user.LangString("chest.68bbfcbb6be4d6eaa107fb9fd7afdde8"), // 🈶 "  Limit for all items"
                         type: "range",
                         rangeselect: [0, 1000],
                         listSelected: total,
@@ -504,14 +504,14 @@ export class fractionChest {
                             total = val;
                         }
                     })
-                    submenu2.newItem({
-                        name: player.user.LangString("chest.b4920e036d7bd8df4f7082e16254cab1"),
+                    submenu2.newItem({ // 🈶 "  Save"
+                        name: player.user.LangString("chest.b4920e036d7bd8df4f7082e16254cab1"), // 🈶 "  Save"
                         onpress: (val) => {
                             const limits = [...this.limits];
                             limits[index][1] = item;
                             limits[index][2] = total;
                             this.limits = limits;
-                            player.notify(player.user.LangString("chest.663c83ea7698f4509fa27406a4cbb1d0"), "success");
+                            player.notify(player.user.LangString("chest.663c83ea7698f4509fa27406a4cbb1d0"), "success"); // 🈶 "  Settings successfully saved"
                             this.menu(player);
                         }
                     })
@@ -523,7 +523,7 @@ export class fractionChest {
         submenu.open();
     }
     menu(player: PlayerMp){
-        if (!this.haveAccessToChest(player)) return player.notify(player.user.LangString("chest.f6a29abd8b2ad03f1832cab04cbd19bb"), "error");
+        if (!this.haveAccessToChest(player)) return player.notify(player.user.LangString("chest.f6a29abd8b2ad03f1832cab04cbd19bb"), "error"); // 🈶 "  You do not have access to this warehouse"
         
         let veh: VehicleMp = null;
         if (this.family) {
@@ -532,7 +532,7 @@ export class fractionChest {
 
             if (veh && veh.fraction) {
                 veh = null;
-                player.notify(player.user.LangString("chest.07e89b4d4518335c995db720478797f7"), 'warning');
+                player.notify(player.user.LangString("chest.07e89b4d4518335c995db720478797f7"), 'warning'); // 🈶 "  A part car near the garage prevents you from identifying a possible delivery car"
             }
         }
         else if (this.fraction) veh = User.getNearestVehicle(player, 40);
@@ -542,27 +542,27 @@ export class fractionChest {
 
         // if (!veh && !this.haveAccessToChestEdit(player)) return this.open(player);
         const user = player.user;
-        const m = menu.new(player, "", player.user.LangString("chest.34133a04917f8021405a3ec9d07dd736"));
+        const m = menu.new(player, "", player.user.LangString("chest.34133a04917f8021405a3ec9d07dd736")); // 🈶 "  Warehouse management"
         m.sprite = "shopui_title_gr_gunmod";
 
-        m.newItem({
-            name: player.user.LangString("chest.e8b39c6da4cd98e673f7bdbc4f22da1a"),
+        m.newItem({ // 🈶 "  Open warehouse"
+            name: player.user.LangString("chest.e8b39c6da4cd98e673f7bdbc4f22da1a"), // 🈶 "  Open warehouse"
             onpress: () => {
                 this.open(player);
             }
         })
 
         if(user.grab_item && user.grab_item.length > 0){
-            m.newItem({
-                name: player.user.LangString("chest.905f6c1fad1f2915eb8faf50565d49e8"),
+            m.newItem({ // 🈶 "  Unload a bag with belongings into the warehouse"
+                name: player.user.LangString("chest.905f6c1fad1f2915eb8faf50565d49e8"), // 🈶 "  Unload a bag with belongings into the warehouse"
                 onpress: () => {
                     if(!user.grab_item || user.grab_item.length == 0) return;
                     if(user.is_gos){
-                        player.notify(player.user.LangString("chest.0be55865d57056c9c9e408d1efcfc494"), 'success')
+                        player.notify(player.user.LangString("chest.0be55865d57056c9c9e408d1efcfc494"), 'success') // 🈶 "  Discarded items"
                     } else {
                         user.grab_item.map(q => this.addItem(q.id, q.amount))
-                        player.notify(player.user.LangString("chest.eb318ebdb3f6a3614607df91690cfb72"), 'success');
-                        Logs.newMany(`chest_${this.id}`, `${user.name} ${user.id}`, langStringDefault("chest.0bfbb714b5a6bf6a63dc3ac216439613"))
+                        player.notify(player.user.LangString("chest.eb318ebdb3f6a3614607df91690cfb72"), 'success'); // 🈶 "  Unloaded items"
+                        Logs.newMany(`chest_${this.id}`, `${user.name} ${user.id}`, langStringDefault("chest.0bfbb714b5a6bf6a63dc3ac216439613")) // 🈶 "  Unloaded a bag with items"
                     }
                     user.grab_item = [];
                     this.menu(player);
@@ -571,25 +571,25 @@ export class fractionChest {
         }
 
         if(user.is_gos && CHEST_RECYCLING_LIST.length > 0){
-            m.newItem({
-                name: player.user.LangString("chest.1168afad81c19505d326d767a58b2a96"),
+            m.newItem({ // 🈶 "  Disposal of items"
+                name: player.user.LangString("chest.1168afad81c19505d326d767a58b2a96"), // 🈶 "  Disposal of items"
                 onpress: () => {
                     const myItems = user.inventory.filter(q => CHEST_RECYCLING_LIST.find(z => z.item_id === q.item_id))
-                    if(myItems.length === 0) return player.notify(player.user.LangString("chest.2b8914a7e035376a9845e97ffcf1a9d3"), "error");
-                    const submenu = menu.new(player, player.user.LangString("chest.d204843409ca5ca84ee06e94809740ba"), player.user.LangString("chest.7205ed1bd17c5db0082ff5fa37cc90e3"));
+                    if(myItems.length === 0) return player.notify(player.user.LangString("chest.2b8914a7e035376a9845e97ffcf1a9d3"), "error"); // 🈶 "  You have no items to discard"
+                    const submenu = menu.new(player, player.user.LangString("chest.d204843409ca5ca84ee06e94809740ba"), player.user.LangString("chest.7205ed1bd17c5db0082ff5fa37cc90e3")); // 🈶 "  Disposal of items"
                     submenu.sprite = "shopui_title_gr_gunmod";
                     submenu.onclose = () => {
                         this.menu(player);
                     }
-                    myItems.map(item => {
+                    myItems.map(item => { // 🈶 "  You no longer have this item in your inventory"
                         const name = getItemName(item)
-                        submenu.newItem({
+                        submenu.newItem({ // 🈶 "  You no longer have this item in your inventory"
                             name,
                             onpress: () => {
-                                if(!user.inventory.find(q => q.id === item.id)) return player.notify(player.user.LangString("chest.1e036c3f0543a9272483ac05617bbb51"), 'error');
+                                if(!user.inventory.find(q => q.id === item.id)) return player.notify(player.user.LangString("chest.1e036c3f0543a9272483ac05617bbb51"), 'error'); // 🈶 "  You no longer have this item in your inventory"
                                 const cfg = inventoryShared.get(item.item_id);
                                 if(!cfg) return;
-                                if(cfg.default_count && cfg.default_count > 1 && item.count < cfg.default_count) return player.notify(player.user.LangString("chest.d058801c1f1676062d2ba9dd3c731044"), 'error');
+                                if(cfg.default_count && cfg.default_count > 1 && item.count < cfg.default_count) return player.notify(player.user.LangString("chest.d058801c1f1676062d2ba9dd3c731044"), 'error'); // 🈶 "  You cannot dispose of this item as it is not complete"
                                 let count = Math.floor(item.count / cfg.default_count)
                                 const sum = CHEST_RECYCLING_LIST.find(z => z.item_id === cfg.item_id).price * count
                                 user.addMoney(sum, false, user.LangString("chest.10750b7fca73dbd4c9f100d979b7b861", name, count))
@@ -605,22 +605,22 @@ export class fractionChest {
             })
         }
 
-        m.newItem({
-            name: player.user.LangString("chest.67ee5c723dd4c2a683d544a3c72c42f2"),
+        m.newItem({ // 🈶 "  Bring items to warehouse"
+            name: player.user.LangString("chest.67ee5c723dd4c2a683d544a3c72c42f2"), // 🈶 "  Bring items to warehouse"
             onpress: () => {
                 const myItems = user.inventory.filter(q => this.items.map(s => s[0]).includes(q.item_id))
-                if(myItems.length === 0) return player.notify(player.user.LangString("chest.2b3e9a6d2f7336d862532f3da11372e6"), "error");
-                const submenu = menu.new(player, player.user.LangString("chest.c6ceb1a10aed123c1464c265dc128309"), player.user.LangString("chest.13b6321037e38c194d6c97f819a5b72c"));
+                if(myItems.length === 0) return player.notify(player.user.LangString("chest.2b3e9a6d2f7336d862532f3da11372e6"), "error"); // 🈶 "  You have no items to store"
+                const submenu = menu.new(player, player.user.LangString("chest.c6ceb1a10aed123c1464c265dc128309"), player.user.LangString("chest.13b6321037e38c194d6c97f819a5b72c")); // 🈶 "  List of available items"
                 submenu.sprite = "shopui_title_gr_gunmod";
                 submenu.onclose = () => {
                     this.menu(player);
                 }
-                myItems.map(item => {
+                myItems.map(item => { // 🈶 "  You no longer have this item in your inventory"
                     const name = getItemName(item)
-                    submenu.newItem({
+                    submenu.newItem({ // 🈶 "  You no longer have this item in your inventory"
                         name,
                         onpress: () => {
-                            if(!user.inventory.find(q => q.id === item.id)) return player.notify(player.user.LangString("chest.23a7305bb6acbaf4b8c1380d88e3667f"), 'error');
+                            if(!user.inventory.find(q => q.id === item.id)) return player.notify(player.user.LangString("chest.23a7305bb6acbaf4b8c1380d88e3667f"), 'error'); // 🈶 "  You no longer have this item in your inventory"
                             const cfg = inventoryShared.get(item.item_id);
                             if(!cfg) return;
 
@@ -638,13 +638,13 @@ export class fractionChest {
                                     ? 100 : 50;
 
                                 if (item.count < unbrokenArmorCount) {
-                                    return player.notify(player.user.LangString("chest.ffebede796fd2f0bd1e73ad954a9963c"));
+                                    return player.notify(player.user.LangString("chest.ffebede796fd2f0bd1e73ad954a9963c")); // 🈶 "  You cannot store a broken bulletproof vest"
                                 }
 
                                 count = 1;
                             }
                             else {
-                                if (cfg.default_count && cfg.default_count > 1 && item.count < cfg.default_count) return player.notify(player.user.LangString("chest.dd8c397f7eaa5c18fc2256d9591d049b"), 'error');
+                                if (cfg.default_count && cfg.default_count > 1 && item.count < cfg.default_count) return player.notify(player.user.LangString("chest.dd8c397f7eaa5c18fc2256d9591d049b"), 'error'); // 🈶 "  You cannot bring this item to the warehouse as it is not complete"
 
                                 count = Math.floor(item.count / cfg.default_count)
                             }
@@ -662,17 +662,17 @@ export class fractionChest {
         })
 
         if (veh) {
-            m.newItem({
-                name: player.user.LangString("chest.326b534195fbf5c1bc20cd74d22c9cea"),
+            m.newItem({ // 🈶 "  Unload the order from the vehicle to the warehouse"
+                name: player.user.LangString("chest.326b534195fbf5c1bc20cd74d22c9cea"), // 🈶 "  Unload the order from the vehicle to the warehouse"
                 onpress: () => {
-                    if (!mp.vehicles.exists(veh)) return player.notify(player.user.LangString("chest.de562476a6d8ba149b40bba5932f9bb9"), "error");
-                    if (!veh.fractionOrder) return player.notify(player.user.LangString("chest.83a69f64b574e42c7bbd5005ea32134f"), "error");
-                    if (!veh.fractionOrder.length) return player.notify(player.user.LangString("chest.14088baecfaa2afd9e88d5ae71985381"), "error");
+                    if (!mp.vehicles.exists(veh)) return player.notify(player.user.LangString("chest.de562476a6d8ba149b40bba5932f9bb9"), "error"); // 🈶 "  The transport is gone."
+                    if (!veh.fractionOrder) return player.notify(player.user.LangString("chest.83a69f64b574e42c7bbd5005ea32134f"), "error"); // 🈶 "  There is nothing left to unload"
+                    if (!veh.fractionOrder.length) return player.notify(player.user.LangString("chest.14088baecfaa2afd9e88d5ae71985381"), "error"); // 🈶 "  There is nothing left to unload"
                     //if (system.distanceToPos(player.position, veh.position) > 30) return player.notify("Транспорт слишком далеко", "error");
                     const driver = veh.getOccupant(0);
-                    if(!driver || !mp.players.exists(driver)) return player.notify(player.user.LangString("chest.38c8dd5a9862c5ddf37f7a8817682fc5"), "error")
-                    if (this.fraction && driver.user.fraction !== this.fraction) return player.notify(player.user.LangString("chest.eda2dc2466c007365a92de2fdb1e0f49"), "error")
-                    if (this.family && driver.user.familyId !== this.family) return player.notify(player.user.LangString("chest.01b6ba1c47873a5c602992de8907a59b"), "error")
+                    if(!driver || !mp.players.exists(driver)) return player.notify(player.user.LangString("chest.38c8dd5a9862c5ddf37f7a8817682fc5"), "error") // 🈶 "  It must be a driver from your faction."
+                    if (this.fraction && driver.user.fraction !== this.fraction) return player.notify(player.user.LangString("chest.eda2dc2466c007365a92de2fdb1e0f49"), "error") // 🈶 "  It must be a driver from your faction."
+                    if (this.family && driver.user.familyId !== this.family) return player.notify(player.user.LangString("chest.01b6ba1c47873a5c602992de8907a59b"), "error") // 🈶 "  You must have a driver from your family behind the wheel"
                     const items = [...veh.fractionOrder];
                     veh.fractionOrder = null;
                     let names: [string, number][] = []
@@ -687,107 +687,107 @@ export class fractionChest {
                     Logs.new(`chest_unload_${this.id}`, `${user.name} [${user.id}]`, `${names.map(z => `${z[0]} x${z[1]}`).join(', ')}`)
 
                     this.save();
-                    player.notify(player.user.LangString("chest.d65b92d5aab243b724efe1caf0ed653f"), "success");
+                    player.notify(player.user.LangString("chest.d65b92d5aab243b724efe1caf0ed653f"), "success"); // 🈶 "  Unloading successfully completed"
                 }
             })
         }
 
         if ((this.fraction && user.rank >= 9) || (this.family && user.familyRank >= 3)) {
-            m.newItem({
-                name: player.user.LangString("chest.dc0c390298cfd38b3c4b166c6f0311e4"),
+            m.newItem({ // 🈶 "  Last warehouse entries"
+                name: player.user.LangString("chest.dc0c390298cfd38b3c4b166c6f0311e4"), // 🈶 "  Last warehouse entries"
                 onpress: () => {
-                    Logs.open(player, `chest_${this.id}`, player.user.LangString("chest.e7083d637708a2205acae0fa40350e5a"))
+                    Logs.open(player, `chest_${this.id}`, player.user.LangString("chest.e7083d637708a2205acae0fa40350e5a")) // 🈶 "  Warehouse"
                 }
             })
         }
 
         if (!this.haveAccessToChestEdit(player)) return m.open();
 
-        m.newItem({
-            name: player.user.LangString("chest.5e6be22f69cd4a1b466db68586aa6f82"),
-            desc: player.user.LangString("chest.fb1df147ba628757cabbd6ab4e93b846"),
+        m.newItem({ // 🈶 "  Set limits"
+            name: player.user.LangString("chest.5e6be22f69cd4a1b466db68586aa6f82"), // 🈶 "  Set limits"
+            desc: player.user.LangString("chest.fb1df147ba628757cabbd6ab4e93b846"), // 🈶 "  The settings in this section are responsible for how many items a person can take from the warehouse"
             onpress: () => {
                 this.ranksEdit(player);
             }
         })
-        m.newItem({
-            name: player.user.LangString("chest.2ad2044cf037a6fc46e55bbac4755e21"),
+        m.newItem({ // 🈶 "  Setting positions"
+            name: player.user.LangString("chest.2ad2044cf037a6fc46e55bbac4755e21"), // 🈶 "  Setting positions"
             desc: 'In diesem Abschnitt kannst du den Mindestzugriffsrang auf Artikel aus dem Lager konfigurieren' + (user.hasPermission('admin:chest:accessEdit') ? '\n~r~Du hast Zugriff auf die vollständige Bearbeitung von Lagerartikeln' : ''),
             onpress: () => {
                 this.itemsEdit(player);
             }
         })
-        m.newItem({
-            name: player.user.LangString("chest.9a95c0a4bfacf868b088ab4632bdc231"),
-            desc: player.user.LangString("chest.12f65120161229df84f1fd132bef112f"),
-            more: `${this.closed ? player.user.LangString("chest.a87de39be02c95463b49e6c7ddf4731d") : player.user.LangString("chest.e3f3f285373073a48cd97ae81d7dc2fa")}`,
+        m.newItem({ // 🈶 "  Open/close a warehouse"
+            name: player.user.LangString("chest.9a95c0a4bfacf868b088ab4632bdc231"), // 🈶 "  Open/close a warehouse"
+            desc: player.user.LangString("chest.12f65120161229df84f1fd132bef112f"), // 🈶 "  You can temporarily lock access to a warehouse so that only those who manage it can take items from it"
+            more: `${this.closed ? player.user.LangString("chest.a87de39be02c95463b49e6c7ddf4731d") : player.user.LangString("chest.e3f3f285373073a48cd97ae81d7dc2fa")}`, // 🈶 "  ~r~Closed"
             onpress: () => {
                 this.closed = !this.closed;
-                player.notify(player.user.LangString("chest.d5160d2e51ad04c52f45803dcf474262", this.closed ? player.user.LangString("chest.e382c7dcfac32644b642d28b65bf9035") : player.user.LangString("chest.ae6ec20b1b6ade43a4c0549d4b1f7a6a")), "error");
+                player.notify(player.user.LangString("chest.d5160d2e51ad04c52f45803dcf474262", this.closed ? player.user.LangString("chest.e382c7dcfac32644b642d28b65bf9035") : player.user.LangString("chest.ae6ec20b1b6ade43a4c0549d4b1f7a6a")), "error"); // 🈶 "  Closed"
                 this.menu(player);
             }
         })
-        m.newItem({
-            name: (this.currentSize < this.size ? '~g~' : '~r~')+player.user.LangString("chest.e3245cbb646e2cdea0b9b8adda02f19a"),
+        m.newItem({ // 🈶 "  Capacity"
+            name: (this.currentSize < this.size ? '~g~' : '~r~')+player.user.LangString("chest.e3245cbb646e2cdea0b9b8adda02f19a"), // 🈶 "  Capacity"
             more: player.user.LangString("chest.e875f52c05ecf17ff82e2ad3f853185e", system.numberFormat(this.currentSize / 1000), system.numberFormat(this.size / 1000)),
             onpress: () => {
                 if (!user.hasPermission('admin:chest:accessEdit')) return;
-                menu.input(player, player.user.LangString("chest.bc34fdba49d2f6bc68eb3ca95f2f6d8c"), this.size / 1000, 9, 'int').then(size => {
+                menu.input(player, player.user.LangString("chest.bc34fdba49d2f6bc68eb3ca95f2f6d8c"), this.size / 1000, 9, 'int').then(size => { // 🈶 "  Enter a value"
                     if (!size) return;
                     this.size = size * 1000
-                    player.notify(player.user.LangString("chest.c97311c8a0672685fe4652b124ee5ad9"), "success");
+                    player.notify(player.user.LangString("chest.c97311c8a0672685fe4652b124ee5ad9"), "success"); // 🈶 "  Value updated"
                     this.menu(player);
                 })
             }
         })
 
         if (user.hasPermission('admin:chest:accessEdit')){
-            m.newItem({
-                name: player.user.LangString("chest.e903144722bcc27d7c186a60ab27f8b0"),
-                desc: player.user.LangString("chest.b072bca76407c575fb85d03d9d5397c2"),
+            m.newItem({ // 🈶 "  ~r~Warehouse management area"
+                name: player.user.LangString("chest.e903144722bcc27d7c186a60ab27f8b0"), // 🈶 "  ~r~Warehouse management area"
+                desc: player.user.LangString("chest.b072bca76407c575fb85d03d9d5397c2"), // 🈶 "  This is not a clickable item"
                 onpress: () => {
-                    player.notify(player.user.LangString("chest.912bfb805723708d082321a00cb34ecd"), "error", null, 60000);
+                    player.notify(player.user.LangString("chest.912bfb805723708d082321a00cb34ecd"), "error", null, 60000); // 🈶 "  Is this a joke? It is written in black and white, not clickable and as a punishment, the message stays for a minute."
                 }
             })
-            m.newItem({
-                name: player.user.LangString("chest.d88bcb46b790f0ac75155481f957c3c0"),
+            m.newItem({ // 🈶 "  Title"
+                name: player.user.LangString("chest.d88bcb46b790f0ac75155481f957c3c0"), // 🈶 "  Title"
                 more: this.name,
                 onpress: () => {
-                    menu.input(player, player.user.LangString("chest.32179f49390b8544dd99a2df63abcbf6"), this.name).then(name => {
+                    menu.input(player, player.user.LangString("chest.32179f49390b8544dd99a2df63abcbf6"), this.name).then(name => { // 🈶 "  Enter a name"
                         if(!name) return;
                         this.name = name
-                        player.notify(player.user.LangString("chest.4d78ad4b79acd8d190e15ae694b8362b"), "success");
+                        player.notify(player.user.LangString("chest.4d78ad4b79acd8d190e15ae694b8362b"), "success"); // 🈶 "  Title updated"
                         this.menu(player);
                     })
                 }
             })
             
-            m.newItem({
-                name: player.user.LangString("chest.7690d31adf49bf789266554d8b13d381"),
+            m.newItem({ // 🈶 "  Prefix"
+                name: player.user.LangString("chest.7690d31adf49bf789266554d8b13d381"), // 🈶 "  Prefix"
                 more: this.prefix,
-                desc: player.user.LangString("chest.e21382673113256e50e5d5ce91a115a6"),
+                desc: player.user.LangString("chest.e21382673113256e50e5d5ce91a115a6"), // 🈶 "  This prefix will be added to the serial numbers of weapons and everything else that has a serial number. The prefix will not be updated for weapons already taken. ~r~!!! Only Latin"
                 onpress: () => {
-                    menu.input(player, player.user.LangString("chest.fe3ae8a6668acda73b72f9808901af59"), this.prefix, 6).then(prefix => {
+                    menu.input(player, player.user.LangString("chest.fe3ae8a6668acda73b72f9808901af59"), this.prefix, 6).then(prefix => { // 🈶 "  Enter the prefix"
                         if (!prefix) return;
                         this.prefix = prefix
-                        player.notify(player.user.LangString("chest.5dc63c32437642dd7ad65c86c10c1cfc"), "success");
+                        player.notify(player.user.LangString("chest.5dc63c32437642dd7ad65c86c10c1cfc"), "success"); // 🈶 "  The prefix has been updated"
                         this.menu(player);
                     })
                 }
             })
             if (user.hasPermission('admin:chest:accessRemote') && system.distanceToPos(player.position, this.pos) > 1 || this.dimension != player.dimension){
-                m.newItem({
-                    name: player.user.LangString("chest.a219e5fdcf821f44da28783b167f01c3"),
+                m.newItem({ // 🈶 "  Move to my location"
+                    name: player.user.LangString("chest.a219e5fdcf821f44da28783b167f01c3"), // 🈶 "  Move to my location"
                     onpress: () => {
-                        menu.accept(player, player.user.LangString("chest.ef54acf158f96f9f2cb6931b550b250b")).then(status => {
+                        menu.accept(player, player.user.LangString("chest.ef54acf158f96f9f2cb6931b550b250b")).then(status => { // 🈶 "  Are you sure?"
                             if(!status) return;
                             const d = player.dimension;
                             this.pos = new mp.Vector3(player.position.x, player.position.y, player.position.z - 0.98);
-                            setTimeout(() => {
+                            setTimeout(() => { // 🈶 "  The location has been successfully updated"
                                 if (this.dimension != d) this.dimension = d;
-                                setTimeout(() => {
+                                setTimeout(() => { // 🈶 "  The location has been successfully updated"
                                     if (!mp.players.exists(player)) return;
-                                    player.notify(player.user.LangString("chest.341373f2bca0d844b35fb3d8016331e9"), "success")
+                                    player.notify(player.user.LangString("chest.341373f2bca0d844b35fb3d8016331e9"), "success") // 🈶 "  The location has been successfully updated"
                                     this.menu(player);
                                 }, 500)
                             }, 100)
@@ -795,14 +795,14 @@ export class fractionChest {
                     }
                 })
             }
-            m.newItem({
-                name: player.user.LangString("chest.7afd0840a85648ec30bce526fec02d70"),
-                more: player.user.LangString("chest.d031ec8900028301047b792a40808309"),
+            m.newItem({ // 🈶 "  ~r~delete"
+                name: player.user.LangString("chest.7afd0840a85648ec30bce526fec02d70"), // 🈶 "  ~r~delete"
+                more: player.user.LangString("chest.d031ec8900028301047b792a40808309"), // 🈶 "  ~r~You cannot undo an action"
                 onpress: () => {
-                    menu.accept(player, player.user.LangString("chest.a8c7d5e78dabd83a8de82e99d6dc72fd")).then(status => {
+                    menu.accept(player, player.user.LangString("chest.a8c7d5e78dabd83a8de82e99d6dc72fd")).then(status => { // 🈶 "  Are you sure?"
                         if (!status) return;
                         this.delete();
-                        player.notify(player.user.LangString("chest.c889d042b614112e9905cd3cd1225c1d"), "success");
+                        player.notify(player.user.LangString("chest.c889d042b614112e9905cd3cd1225c1d"), "success"); // 🈶 "  The warehouse has been successfully deleted"
                     })
                 }
             })
@@ -810,8 +810,8 @@ export class fractionChest {
         m.open()
     }
     open(player: PlayerMp){
-        if (!this.haveAccessToChest(player)) return player.notify(player.user.LangString("chest.f2b4d29653940d77be1baa8e09dfa6c7"), "error");
-        if (!this.haveAccessToChestEdit(player) && this.closed) return player.notify(player.user.LangString("chest.b7ec08d49e8e264ee813f1856664158c"), "error");
+        if (!this.haveAccessToChest(player)) return player.notify(player.user.LangString("chest.f2b4d29653940d77be1baa8e09dfa6c7"), "error"); // 🈶 "  You do not have access to this warehouse"
+        if (!this.haveAccessToChestEdit(player) && this.closed) return player.notify(player.user.LangString("chest.b7ec08d49e8e264ee813f1856664158c"), "error"); // 🈶 "  The warehouse is temporarily closed"
 
         CustomEvent.triggerClient(player, "chest:open", this.id, this.name, this.items.map(item => {
             return {
@@ -842,43 +842,43 @@ export class fractionChest {
 
 
 const createChest = (player: PlayerMp, data?: FractionChestEntity) => {
-    menu.input(player, player.user.LangString("chest.fcf34013933d40728d182c5663d2d202"), data ? data.name : "").then(name => {
+    menu.input(player, player.user.LangString("chest.fcf34013933d40728d182c5663d2d202"), data ? data.name : "").then(name => { // 🈶 "  Enter a name"
         if (!name) return openChestAdmin(player);
-        menu.input(player, player.user.LangString("chest.2b4f1be274cc8ef594cd3a9111da7bbd"), data ? data.prefix : "", 6).then(prefix => {
+        menu.input(player, player.user.LangString("chest.2b4f1be274cc8ef594cd3a9111da7bbd"), data ? data.prefix : "", 6).then(prefix => { // 🈶 "  Enter the prefix"
             if (!prefix) return openChestAdmin(player);
-            const m = menu.new(player, player.user.LangString("chest.c559bc41d5f82fbd092af70749b149d2"));
+            const m = menu.new(player, player.user.LangString("chest.c559bc41d5f82fbd092af70749b149d2")); // 🈶 "  Creating a warehouse"
             
-            m.newItem({
-                name: player.user.LangString("chest.381a1176a5e4cdf7a10a454a68b936b9"),
+            m.newItem({ // 🈶 "  For the faction"
+                name: player.user.LangString("chest.381a1176a5e4cdf7a10a454a68b936b9"), // 🈶 "  For the faction"
                 onpress: () => {
-                    menu.selectFraction(player, 'all', data ? data.fraction : 0).then(fraction => {
+                    menu.selectFraction(player, 'all', data ? data.fraction : 0).then(fraction => { // 🈶 "  Warehouse successfully set up"
                         if (!fraction) return openChestAdmin(player);
                         fractionChest.create(name, prefix, fraction, new mp.Vector3(player.position.x, player.position.y, player.position.z - 0.98), player.dimension);
-                        player.notify(player.user.LangString("chest.b03f1e3a485b529f2d7899c416a4a4d0"), "success");
+                        player.notify(player.user.LangString("chest.b03f1e3a485b529f2d7899c416a4a4d0"), "success"); // 🈶 "  Warehouse successfully set up"
                         setTimeout(() => {
                             if (mp.players.exists(player)) openChestAdmin(player)
                         }, 500)
                     }).catch(err => {
-                        system.debug.error(langStringDefault("chest.ac4ec41fcfa127f2bbeb714047f2f335"), err);
+                        system.debug.error(langStringDefault("chest.ac4ec41fcfa127f2bbeb714047f2f335"), err); // 🈶 "  Creating a faction warehouse"
                         if (!mp.players.exists(player)) return;
-                        player.notify(player.user.LangString("chest.72f6afb2120c29bc9d39f5d1e9680849"))
+                        player.notify(player.user.LangString("chest.72f6afb2120c29bc9d39f5d1e9680849")) // 🈶 "  An error has occurred"
                     })
                 }
             })
-            m.newItem({
-                name: player.user.LangString("chest.f897689947fb307dddb6e9ae4b752c34"),
+            m.newItem({ // 🈶 "  For the family"
+                name: player.user.LangString("chest.f897689947fb307dddb6e9ae4b752c34"), // 🈶 "  For the family"
                 onpress: () => {
-                    menu.selectFamily(player).then(familyId => {
+                    menu.selectFamily(player).then(familyId => { // 🈶 "  Warehouse successfully set up"
                         if (!familyId) return openChestAdmin(player);
                         fractionChest.createForFamily(name, prefix, familyId, new mp.Vector3(player.position.x, player.position.y, player.position.z - 0.98), player.dimension);
-                        player.notify(player.user.LangString("chest.947c63d68d1404d3e9e5ec1531abc9ef"), "success");
+                        player.notify(player.user.LangString("chest.947c63d68d1404d3e9e5ec1531abc9ef"), "success"); // 🈶 "  Warehouse successfully set up"
                         setTimeout(() => {
                             if (mp.players.exists(player)) openChestAdmin(player)
                         }, 500)
                     }).catch(err => {
-                        system.debug.error(langStringDefault("chest.3a06a5abe6491da21b90733d8474b5b9"), err);
+                        system.debug.error(langStringDefault("chest.3a06a5abe6491da21b90733d8474b5b9"), err); // 🈶 "  Creating a family warehouse"
                         if (!mp.players.exists(player)) return;
-                        player.notify(player.user.LangString("chest.8f962c1ae45a1033960ac2b91dd1d1e1"))
+                        player.notify(player.user.LangString("chest.8f962c1ae45a1033960ac2b91dd1d1e1")) // 🈶 "  An error has occurred"
                     })
                 }
             })
@@ -890,25 +890,25 @@ const createChest = (player: PlayerMp, data?: FractionChestEntity) => {
 const openChestAdmin = (player: PlayerMp) => {
     const user = player.user;
     if (!user) return;
-    if (!user.hasPermission('admin:chest:accessRemote')) return player.notify(player.user.LangString("chest.194e205a7b222244690dc1de080aba73"));
-    const m = menu.new(player, player.user.LangString("chest.ac9c108698cbe69f2325c90b3b6565c3"), player.user.LangString("chest.1896ed548ef5ade72675d8d7c7370aba"));
+    if (!user.hasPermission('admin:chest:accessRemote')) return player.notify(player.user.LangString("chest.194e205a7b222244690dc1de080aba73")); // 🈶 "  ~r~You do not have access"
+    const m = menu.new(player, player.user.LangString("chest.ac9c108698cbe69f2325c90b3b6565c3"), player.user.LangString("chest.1896ed548ef5ade72675d8d7c7370aba")); // 🈶 "  Fractional Warehouses"
 
-    fractionChest.list.forEach(item => {
-        m.newItem({
+    fractionChest.list.forEach(item => { // 🈶 "  Fractional/Family Warehouses"
+        m.newItem({ // 🈶 "  Fractional/Family Warehouses"
             name: item.name,
             more: item.fraction ? fractionCfg.getFractionName(item.fraction) : Family.getByID(item.family).name,
             onpress: () => {
 
-                const submenu = menu.new(player, player.user.LangString("chest.158b3e072809bbef799384b614b5c492"), item.name);
+                const submenu = menu.new(player, player.user.LangString("chest.158b3e072809bbef799384b614b5c492"), item.name); // 🈶 "  Fractional/Family Warehouses"
                 submenu.onclose = () => { openChestAdmin(player) }
-                submenu.newItem({
-                    name: player.user.LangString("chest.b0bbd6e7aa474fcc0dec7398d094359e"),
+                submenu.newItem({ // 🈶 "  Reveal"
+                    name: player.user.LangString("chest.b0bbd6e7aa474fcc0dec7398d094359e"), // 🈶 "  Reveal"
                     onpress: () => {
                         item.menu(player);
                     }
                 })
-                submenu.newItem({
-                    name: player.user.LangString("chest.4fe1ab090feb039c9cb4405cfa16b2cb"),
+                submenu.newItem({ // 🈶 "  Clone"
+                    name: player.user.LangString("chest.4fe1ab090feb039c9cb4405cfa16b2cb"), // 🈶 "  Clone"
                     onpress: () => {
                         createChest(player, item.data);
                     }
@@ -920,9 +920,9 @@ const openChestAdmin = (player: PlayerMp) => {
         })
     })
 
-    m.newItem({
-        name: player.user.LangString("chest.eb9aafc542ca2874a8c6620018c869ee"),
-        desc: player.user.LangString("chest.7c4cffbe3f8dcb1e47a9b7d29aa3b944"),
+    m.newItem({ // 🈶 "  ~g~Create a new one"
+        name: player.user.LangString("chest.eb9aafc542ca2874a8c6620018c869ee"), // 🈶 "  ~g~Create a new one"
+        desc: player.user.LangString("chest.7c4cffbe3f8dcb1e47a9b7d29aa3b944"), // 🈶 "  A new warehouse will be created at your coordinates in your current dimension"
         onpress: () => {
             createChest(player)
         }

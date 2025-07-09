@@ -35,7 +35,7 @@ export const SHOOTING_RANGES: {
     }[]
 }[] = [
     {
-        name: langStringDefault("shooting.569f7478f38ac873d5e16d4f0eb5fda5"),
+        name: langStringDefault("shooting.569f7478f38ac873d5e16d4f0eb5fda5"), // 🈶 "Army Shooting Range"
         pos: new mp.Vector3(-1754.20, 2929.59, 31.91),
         enter: {x: -1742.70, y: 2940.53, z: 31.91, h: 238},
         exit: {x: -1749.41, y: 2941.05, z: 31.91, h: 150},

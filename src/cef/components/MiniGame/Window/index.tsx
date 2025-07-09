@@ -74,13 +74,13 @@ export class WindowGame extends Component<{
             <div className="provoda_browser" style={ { zIndex:10000,background: "radial-gradient(50% 50% at 50% 50%, rgba(42, 59, 118, 0.58) 0%, #1C1E31 100%)"}}>
                 <div className="provoda_info">
                     <div>
-                        <h1>{LangString("components.MiniGame.Window.index.2c08884735be0106a3d21dc0f0ddbb55")}</h1>
-                        <h2>{LangString("components.MiniGame.Window.index.a0f52a933c23e2f80221bdb2ed0316e6")}</h2>
-                        <h3>{LangString("components.MiniGame.Window.index.61f4374d44b2e442aaca72dd6f444da5")}</h3>
+                        <h1>{LangString("components.MiniGame.Window.index.2c08884735be0106a3d21dc0f0ddbb55")}</h1> // 🈶 "Rinse it out"
+                        <h2>{LangString("components.MiniGame.Window.index.a0f52a933c23e2f80221bdb2ed0316e6")}</h2> // 🈶 "Glass"
+                        <h3>{LangString("components.MiniGame.Window.index.61f4374d44b2e442aaca72dd6f444da5")}</h3> // 🈶 "Make it shiny!"
                     </div>
                     <div className="provoda_bottom">
                         <img src={Mouse}/>
-                        <h4>{LangString("components.MiniGame.Window.index.4558d0837a06247a8ededda952cbdf09")}</h4>
+                        <h4>{LangString("components.MiniGame.Window.index.4558d0837a06247a8ededda952cbdf09")}</h4> // 🈶 "Move the mouse to move the mop"
                     </div>
                 </div>
                 <div style={{zIndex:( this.state.shvabra.progress[0] >= this.state.shvabra.progress[1] ? 99999 : -1), display:"flex", position: "absolute", justifyContent:"center", width:"20vh", height:"20vh"}}>

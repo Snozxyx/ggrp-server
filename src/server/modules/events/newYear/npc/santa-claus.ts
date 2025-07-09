@@ -23,17 +23,17 @@ export function SpawnSantaNPC() {
         }
     )
 
-    registerDialog({
+    registerDialog({ // 🈶 "Why are you here again? Leave me alone, I have other people to work with besides you."
         id: DEFAULT_SANTA_DIALOG_ID,
         characterName: NEW_YEAR_SANTA_NPC_NAME,
         nodes: [
             {
                 id: 0,
                 npcReplies: [
-                    { text: langStringDefault("santa-claus.c9c5a6a660a25feced51ccca106ea01d") }
+                    { text: langStringDefault("santa-claus.c9c5a6a660a25feced51ccca106ea01d") } // 🈶 "Why are you here again? Leave me alone, I have other people to work with besides you."
                 ],
                 answers: [
-                    { text: langStringDefault("santa-claus.ac7797a26b2b5a96713399c1aa29beed"), isExit: true }
+                    { text: langStringDefault("santa-claus.ac7797a26b2b5a96713399c1aa29beed"), isExit: true } // 🈶 "Good enough"
                 ]
             }
         ]

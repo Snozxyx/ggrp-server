@@ -111,19 +111,19 @@ const DonateStorage = () => {
             </div>
             <div className="donateStorage-menu__button" onClick={() => transfer()}>
                 <img src={svg["arrow"]} alt=""/>
-                {LangString("components.UserMenu.components.DonateStorage.DonateStorage.41e2a64cff09a7060582b52a3d475528")} {menu.toStorage ? LangString("components.UserMenu.components.DonateStorage.DonateStorage.47511304523df4c29182839e6d99612d") : LangString("components.UserMenu.components.DonateStorage.DonateStorage.0c2e7002f6b6531b1d1bdd9647682e1e")}
+                {LangString("components.UserMenu.components.DonateStorage.DonateStorage.41e2a64cff09a7060582b52a3d475528")} {menu.toStorage ? LangString("components.UserMenu.components.DonateStorage.DonateStorage.47511304523df4c29182839e6d99612d") : LangString("components.UserMenu.components.DonateStorage.DonateStorage.0c2e7002f6b6531b1d1bdd9647682e1e")} // 🈶 "Put it in"
             </div>
         </div>}
 
-        <div className="donateStorage__title">{LangString("components.UserMenu.components.DonateStorage.DonateStorage.0929e2929bcd273210ded05197b4fb24")}</div>
+        <div className="donateStorage__title">{LangString("components.UserMenu.components.DonateStorage.DonateStorage.0929e2929bcd273210ded05197b4fb24")}</div> // 🈶 "Repository"
         <div className="donateStorage-body">
             <div className="donateStorage-body-block donateStorage-body-block-left">
                 <div className="donateStorage-body-block__title">
-                    {LangString("components.UserMenu.components.DonateStorage.DonateStorage.f7f5d6f9f59d7dd17c7d2f8587d7b248")}
+                    {LangString("components.UserMenu.components.DonateStorage.DonateStorage.f7f5d6f9f59d7dd17c7d2f8587d7b248")} // 🈶 "Your inventory"
                 </div>
                 <div className="donateStorage-body-block__roominess">
                     <img src={svg["infinity"]} alt=""/>
-                    {LangString("components.UserMenu.components.DonateStorage.DonateStorage.343fbb44b89793931b490863d86b9d6e")}
+                    {LangString("components.UserMenu.components.DonateStorage.DonateStorage.343fbb44b89793931b490863d86b9d6e")} // 🈶 "kg"
                 </div>
                 <div className="donateStorage-body-block-list">
                     {inventory.map((el, key) => {
@@ -136,10 +136,10 @@ const DonateStorage = () => {
             </div>
             <div className="donateStorage-body-block">
                 <div className="donateStorage-body-block__title">
-                    {LangString("components.UserMenu.components.DonateStorage.DonateStorage.279c924cb0bf8ef6ccfccaff144c711e")}
+                    {LangString("components.UserMenu.components.DonateStorage.DonateStorage.279c924cb0bf8ef6ccfccaff144c711e")} // 🈶 "Repository"
                 </div>
                 <div className="donateStorage-body-block__description">
-                    {LangString("components.UserMenu.components.DonateStorage.DonateStorage.61659119edb9bcd870bb1eb9e721dabe")}
+                    {LangString("components.UserMenu.components.DonateStorage.DonateStorage.61659119edb9bcd870bb1eb9e721dabe")} // 🈶 "Only your donated items are stored here."
                 </div>
                 <div className="donateStorage-body-block__roominess">
                     <img src={svg["infinity"]} alt=""/>

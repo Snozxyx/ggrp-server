@@ -143,7 +143,7 @@ setInterval(() => {
     }
 }, 3000);
 
-CustomEvent.register("seatbelt", () => {
+CustomEvent.register("seatbelt", () => { // 🈶 "You are wearing your seatbelt"
     if(!player.vehicle) return;
     const veh = player.vehicle;
     if(mp.game.vehicle.isThisModelABicycle(veh.getModel())) return;
@@ -155,8 +155,8 @@ CustomEvent.register("seatbelt", () => {
     if(mp.game.vehicle.isThisModelATrain(veh.getModel())) return;
     mp.players.local.setConfigFlag(32, seatBelt);
     seatBelt = !seatBelt;
-    if(seatBelt) user.notify(LangString("vehicles.b4604ea1487a372acc32e2a114727ebf"), "success");
-    else user.notify(LangString("vehicles.1a620230aaf991479c8a5715cc47eebf"), "error");
+    if(seatBelt) user.notify(LangString("vehicles.b4604ea1487a372acc32e2a114727ebf"), "success"); // 🈶 "You are wearing your seatbelt"
+    else user.notify(LangString("vehicles.1a620230aaf991479c8a5715cc47eebf"), "error"); // 🈶 "You have unfastened your seatbelt"
 })
 
 
@@ -215,7 +215,7 @@ mp.events.add("entityStreamIn", async (target: VehicleMp) => {
     target.setEngineTorqueMultiplier(target.getVariable("multiple") / 100)
 });
 
-mp.events.addDataHandler("inVehicleTruck", async (target: PlayerMp, val: number) => {
+mp.events.addDataHandler("inVehicleTruck", async (target: PlayerMp, val: number) => { // 🈶 "vehicle in truck cfg error"
     if (target.type != "player") return;
     if (typeof val !== "number") {
         target.clearTasks();
@@ -230,7 +230,7 @@ mp.events.addDataHandler("inVehicleTruck", async (target: PlayerMp, val: number)
     if(!veh) return;
     if(!veh.handle) return;
     const cfg = PLAYER_IN_VEHICLE_CONFIG.find(q => q.model === veh.getVariable("modelname"));
-    if(!cfg) return user.notify(LangString("vehicles.69ceea6ce5c3ae34f87562793083b233"));
+    if(!cfg) return user.notify(LangString("vehicles.69ceea6ce5c3ae34f87562793083b233")); // 🈶 "vehicle in truck cfg error"
     
     user.playAnim([["amb@world_human_bum_slumped@male@laying_on_right_side@idle_a", "idle_a"]], false, true, target.remoteId);
     target.attachTo(veh.handle, veh.getBoneIndexByName("engine"), cfg.x, cfg.y, cfg.z, cfg.rot_x, cfg.rot_y, cfg.rot_z, true, true, false, true, 1, true)
@@ -383,11 +383,11 @@ setInterval(() => {
 
 
 let send = false;
-CustomEvent.register("lockveh", () => {
+CustomEvent.register("lockveh", () => { // 🈶 "Vehicle not found nearby."
     if(send) return;
     let veh = vehicles.findNearest();
-    if(!veh) return user.notify(LangString("vehicles.6907f3775d29b4459758c77a8e34d596"), "error")
-    if (typeof veh.remoteId !== "number") return user.notify(LangString("vehicles.f20099df30a4b16701a9d40db5994a2e"), "error")
+    if(!veh) return user.notify(LangString("vehicles.6907f3775d29b4459758c77a8e34d596"), "error") // 🈶 "Vehicle not found nearby."
+    if (typeof veh.remoteId !== "number") return user.notify(LangString("vehicles.f20099df30a4b16701a9d40db5994a2e"), "error") // 🈶 "You cannot drive this vehicle"
     if (mp.game.vehicle.isThisModelABicycle(veh.getModel())) return;
     send = true;
     setTimeout(() => {
@@ -395,14 +395,14 @@ CustomEvent.register("lockveh", () => {
     }, 2000)
     CustomEvent.triggerServer("lockveh", veh.remoteId)
 })
-CustomEvent.register("engineveh", () => {
+CustomEvent.register("engineveh", () => { // 🈶 "You must be in the driver`s seat to operate the engine"
     let veh = player.vehicle;
     if(!veh) return;
     if(veh.autosalon) return;
     const driver = veh.getPedInSeat(-1);
-    if (!driver || driver != player.handle) return user.notify(LangString("vehicles.08a126c72ba95536eef8a3e69d29abe9"), "error");
-    if (typeof veh.remoteId !== "number") return user.notify(LangString("vehicles.b1d55276b937be9c7cd9f15d8d021e27"), "error")
+    if (!driver || driver != player.handle) return user.notify(LangString("vehicles.08a126c72ba95536eef8a3e69d29abe9"), "error"); // 🈶 "You must be in the driver`s seat to operate the engine"
+    if (typeof veh.remoteId !== "number") return user.notify(LangString("vehicles.b1d55276b937be9c7cd9f15d8d021e27"), "error") // 🈶 "You cannot drive this vehicle"
     if (mp.game.vehicle.isThisModelABicycle(veh.getModel())) return;
-    if(veh.getVariable("fraction") && user.fraction !== veh.getVariable("fraction") && !user.isAdminNow()) return user.notify(LangString("vehicles.12335051819585869c50d2c1599f5455"), "error")
+    if(veh.getVariable("fraction") && user.fraction !== veh.getVariable("fraction") && !user.isAdminNow()) return user.notify(LangString("vehicles.12335051819585869c50d2c1599f5455"), "error") // 🈶 "You cannot drive this vehicle"
     CustomEvent.triggerServer("engineveh", veh.remoteId);
 })

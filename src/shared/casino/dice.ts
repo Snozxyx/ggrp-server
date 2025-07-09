@@ -70,7 +70,7 @@ export const DICE_TABLES_LIST:DiceCasinoItem[] = [
 
 export const DICE_TABLE_SETTINGS = {
     /** Название маркера а так же метки на карте */
-    name: langStringDefault("casino.dice.ce0d54ecb3de961a1831590659e965fd"),
+    name: langStringDefault("casino.dice.ce0d54ecb3de961a1831590659e965fd"), // 🈶 "A Table Full of Bones"
     /** Цвет стола */
     TABLE_COLOR: {
       DEFAULT: 0,

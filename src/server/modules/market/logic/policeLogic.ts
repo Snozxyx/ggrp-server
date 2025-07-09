@@ -12,7 +12,7 @@ CustomEvent.registerCef("market::callSeller", (player, tentId: number) => {
     tent.callSeller(player);
 });
 
-mp.events.add("playerCuffed", (targetPlayer: PlayerMp, isCuffed: boolean) => {
+mp.events.add("playerCuffed", (targetPlayer: PlayerMp, isCuffed: boolean) => { // 🈶 "The tent rental will automatically end because you were arrested"
     if (!isCuffed || !targetPlayer.user.policeCuffed) {
         return;
     }
@@ -22,7 +22,7 @@ mp.events.add("playerCuffed", (targetPlayer: PlayerMp, isCuffed: boolean) => {
         return;
     }
 
-    setTimeout(() => {
+    setTimeout(() => { // 🈶 "The tent rental will automatically end because you were arrested"
         if (!mp.players.exists(targetPlayer) || !targetPlayer.user || !playerTent.exists) {
             return;
         }
@@ -32,6 +32,6 @@ mp.events.add("playerCuffed", (targetPlayer: PlayerMp, isCuffed: boolean) => {
         }
 
         playerTent.destroy(true);
-        targetPlayer.notify(targetPlayer.user.LangString("policeLogic.a67493a878db2035b9760bed7829ced4"), "warning");
+        targetPlayer.notify(targetPlayer.user.LangString("policeLogic.a67493a878db2035b9760bed7829ced4"), "warning"); // 🈶 "The tent rental will automatically end because you were arrested"
     }, TENT_DESTROY_AFTER_CUFFS_SECONDS * 1000);
 });

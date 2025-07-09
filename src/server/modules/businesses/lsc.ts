@@ -90,19 +90,19 @@ export const loadConfig = async () => {
     })
 }
 
-CustomEvent.registerClient("admin:gamedata:lsc", player => {
+CustomEvent.registerClient("admin:gamedata:lsc", player => { // 🈶 "You don`t have access"
     if (!player.user) return;
-    if (!player.user.hasPermission("admin:gamedata:lsc")) return player.notify(player.user.LangString("lsc.4df05260a425161085a71e2f40b7f664"), "success");
+    if (!player.user.hasPermission("admin:gamedata:lsc")) return player.notify(player.user.LangString("lsc.4df05260a425161085a71e2f40b7f664"), "success"); // 🈶 "You don`t have access"
     openEditMenu(player)
 })
 const openEditMenu = (player: PlayerMp) => {
-    let m = menu.new(player, "", player.user.LangString("lsc.e384566baafcf327cd274ae61d97fa55"))
-    lscConfig.forEach(modItem => {
-        m.newItem({
+    let m = menu.new(player, "", player.user.LangString("lsc.e384566baafcf327cd274ae61d97fa55")) // 🈶 "LSC profile"
+    lscConfig.forEach(modItem => { // 🈶 "Enter a price"
+        m.newItem({ // 🈶 "Enter a price"
             name: modItem.name,
             desc: langStringDefault("lsc.46f5ce4782eb4facfc012adbd0a09757", modItem.cost),
             onpress: () => {
-                menu.input(player, player.user.LangString("lsc.82e7057f9b655fda5582596108978860"), modItem.cost, 7, "int").then(val => {
+                menu.input(player, player.user.LangString("lsc.82e7057f9b655fda5582596108978860"), modItem.cost, 7, "int").then(val => { // 🈶 "Enter a price"
                     if (typeof val !== "number") return;
                     if (isNaN(val)) return;
                     if (val < 0) return;
@@ -124,15 +124,15 @@ CustomEvent.registerClient("lsc:restoreExit", (player, carId: number) => {
     restore(carId);
 })
 
-CustomEvent.registerCef("vehicle:lsc:repair", (player, shopId: number) => {
+CustomEvent.registerCef("vehicle:lsc:repair", (player, shopId: number) => { // 🈶 "You should drive"
     const user = player.user;
     if(!user) return false;
     const veh = player.vehicle;
-    if(!veh) return player.notify(player.user.LangString("lsc.67c605b52a7756005396e6e05219c613"), "error"), false;
+    if(!veh) return player.notify(player.user.LangString("lsc.67c605b52a7756005396e6e05219c613"), "error"), false; // 🈶 "You should drive"
     let shop = business.get(shopId);
-    if (!shop) return player.notify(player.user.LangString("lsc.959aaff01e12b3dbeb449d1c0c27fd81"), "error"), false;
-    if (user.money < VEHICLE_REPAIR_COST) return player.notify(player.user.LangString("lsc.9f0e03032176eb9b6766bc8164c9ad1b") , "error"), false;
-    user.removeMoney(VEHICLE_REPAIR_COST, true, user.LangString("lsc.629499b5d222714f25b97541fc9acc38"))
+    if (!shop) return player.notify(player.user.LangString("lsc.959aaff01e12b3dbeb449d1c0c27fd81"), "error"), false; // 🈶 "❌ MISSING"
+    if (user.money < VEHICLE_REPAIR_COST) return player.notify(player.user.LangString("lsc.9f0e03032176eb9b6766bc8164c9ad1b") , "error"), false; // 🈶 "You don`t have enough money to pay"
+    user.removeMoney(VEHICLE_REPAIR_COST, true, user.LangString("lsc.629499b5d222714f25b97541fc9acc38")) // 🈶 "Repair and maintenance of vehicles"
     player.vehicle.repair();
 
     setTimeout(() => {
@@ -142,10 +142,10 @@ CustomEvent.registerCef("vehicle:lsc:repair", (player, shopId: number) => {
 
         setVehicleParamsByConfig(player.vehicle);
     }, 500)
-    business.addMoney(shop, VEHICLE_REPAIR_COST / 10, langStringDefault("lsc.cbc4a0e7d1d6388ab751159a7b51d20a"));
+    business.addMoney(shop, VEHICLE_REPAIR_COST / 10, langStringDefault("lsc.cbc4a0e7d1d6388ab751159a7b51d20a")); // 🈶 "Vehicle repair"
     player.user.achiev.setAchievTickBiz(shop.type, shop.sub_type, VEHICLE_REPAIR_COST)
-    player.notify(player.user.LangString("lsc.73221da7d2a9f9cec1bddc443fbf583b"), "success");
-    writeClientRatingLog(player, shopId, VEHICLE_REPAIR_COST, langStringDefault("lsc.f428d8f42a1576752ff47c0f141e5e34"), 1);
+    player.notify(player.user.LangString("lsc.73221da7d2a9f9cec1bddc443fbf583b"), "success"); // 🈶 "Vehicle repaired"
+    writeClientRatingLog(player, shopId, VEHICLE_REPAIR_COST, langStringDefault("lsc.f428d8f42a1576752ff47c0f141e5e34"), 1); // 🈶 "Vehicle repair"
     return true
 })
 
@@ -157,7 +157,7 @@ const restore = (carId: number) => {
     veh.entity.applyCustomization();
 }
 
-CustomEvent.registerCef("lsc:buyTuning", (player, shopId:number, carId: number, payType:PayType, pin:string, buyElementsJSON:string, buyWheelsType:number, buyWheelsID:number) => {
+CustomEvent.registerCef("lsc:buyTuning", (player, shopId:number, carId: number, payType:PayType, pin:string, buyElementsJSON:string, buyWheelsType:number, buyWheelsID:number) => { // 🈶 "Tuning error #LSCBT1 occurred, please contact the server administration"
     if(!mp.players.exists(player) || !player.user) return true;
     const user = player.user;
     const vehicle = player.vehicle;
@@ -169,11 +169,11 @@ CustomEvent.registerCef("lsc:buyTuning", (player, shopId:number, carId: number, 
 
     const check = () => {
         if(!mp.vehicles.at(carId)) return false;
-        if(!vehicle || player.vehicle != mp.vehicles.at(carId)) return player.notify(player.user.LangString("lsc.34d83067a9ce8551cd0d58b185706860")), false;
-        if(!player.vehicle.entity) return player.notify(player.user.LangString("lsc.335620f965548ce010ddd1c0d15bbcdd")), false;
+        if(!vehicle || player.vehicle != mp.vehicles.at(carId)) return player.notify(player.user.LangString("lsc.34d83067a9ce8551cd0d58b185706860")), false; // 🈶 "Tuning error #LSCBT1 occurred, please contact the server administration"
+        if(!player.vehicle.entity) return player.notify(player.user.LangString("lsc.335620f965548ce010ddd1c0d15bbcdd")), false; // 🈶 "This vehicle is not subject to tuning"
         if (!player.user) return false;
-        if(!shop) return player.notify(player.user.LangString("lsc.d5dcb2446a11c038784671a28681ba1c")), false;
-        if (shop.type !== BUSINESS_TYPE.TUNING) return player.notify(player.user.LangString("lsc.23941699c6501d7aab16af78324e4e50"), "error"), false;
+        if(!shop) return player.notify(player.user.LangString("lsc.d5dcb2446a11c038784671a28681ba1c")), false; // 🈶 "A tuning error #LSCBT2 occurred, please contact the server administration"
+        if (shop.type !== BUSINESS_TYPE.TUNING) return player.notify(player.user.LangString("lsc.23941699c6501d7aab16af78324e4e50"), "error"), false; // 🈶 "Tuning error #LSCBT3 occurred, please contact the server administration"
         return true;
     }
     if (!check()) {
@@ -259,18 +259,18 @@ CustomEvent.registerCef("lsc:buyTuning", (player, shopId:number, carId: number, 
 
     if (payType == PayType.CASH) {
         if (user.money < tuningCost) {
-            return player.notify(player.user.LangString("lsc.d942304ed469b46dbcb40d63ba253d74"), "error"), true
+            return player.notify(player.user.LangString("lsc.d942304ed469b46dbcb40d63ba253d74"), "error"), true // 🈶 "You don`t have enough money"
         }
-        user.removeMoney(tuningCost, true, user.LangString("lsc.3f5ef5b224d4a1a0803752183497b6de"))
+        user.removeMoney(tuningCost, true, user.LangString("lsc.3f5ef5b224d4a1a0803752183497b6de")) // 🈶 "Repair and maintenance of vehicles"
     }
     else if (payType == PayType.CARD) {
         if (!user.verifyBankCardPay(pin)) {
-            return player.notify(player.user.LangString("lsc.66e410625045416df6fdd31bece41c83"), "error"), true
+            return player.notify(player.user.LangString("lsc.66e410625045416df6fdd31bece41c83"), "error"), true // 🈶 "Either you entered the wrong PIN code or you don`t have your bank card with you"
         }
-        if (!user.tryRemoveBankMoney(tuningCost, true, user.LangString("lsc.8605402516358e2046faafb9b12c39be"), `#${shop.id} ${shop.name}`)) return false;
+        if (!user.tryRemoveBankMoney(tuningCost, true, user.LangString("lsc.8605402516358e2046faafb9b12c39be"), `#${shop.id} ${shop.name}`)) return false; // 🈶 "Repair and maintenance of vehicles"
     }
     else {
-        system.debug.error(langStringDefault("lsc.0da9779146b1ec7fa68eb352adf9d5ee"))
+        system.debug.error(langStringDefault("lsc.0da9779146b1ec7fa68eb352adf9d5ee")) // 🈶 "[LSC] Attempt to use a non-existent payment method"
         return true
     }
 
@@ -342,8 +342,8 @@ export const exitLsc = (player: PlayerMp, shopId: number, carId: number, healthe
     const shop = business.get(shopId);
     busyLscPoints.delete(shop.id)
 
-    if(!shop) return player.notify(player.user.LangString("lsc.7b6340f1ff5b3417bb2ff6c3be946b7a"));
-    if (shop.type !== BUSINESS_TYPE.TUNING) return player.notify(player.user.LangString("lsc.1d8a99fb3187f3aa67ff05f2269a39ad"), "error");
+    if(!shop) return player.notify(player.user.LangString("lsc.7b6340f1ff5b3417bb2ff6c3be946b7a")); // 🈶 "Tuning error #LSCE2 occurred, please contact the server administration"
+    if (shop.type !== BUSINESS_TYPE.TUNING) return player.notify(player.user.LangString("lsc.1d8a99fb3187f3aa67ff05f2269a39ad"), "error"); // 🈶 "Tuning error #LSCE3 occurred, please contact the server administration"
 
     if(!mp.vehicles.at(carId) || !vehicle || player.vehicle != mp.vehicles.at(carId)) {
         player.user.teleport(shop.positions[1].x, shop.positions[1].y, shop.positions[1].z, shop.positions[1].h, 0)
@@ -359,23 +359,23 @@ export function checkVehicleTuningAvailable(player: PlayerMp, vehicle: VehicleMp
     const user = player.user
 
     if(!vehicle || vehicle.id != carId) {
-        player.notify(player.user.LangString("lsc.37df6fff5c1492c91d5f7f03d6ac0ebc"), "error");
+        player.notify(player.user.LangString("lsc.37df6fff5c1492c91d5f7f03d6ac0ebc"), "error"); // 🈶 "You must be in the vehicle"
         return false;
     }
     if (!user.isDriver) {
-        player.notify(player.user.LangString("lsc.303729cab843c75a6b9c594280c9eb43"), "error")
+        player.notify(player.user.LangString("lsc.303729cab843c75a6b9c594280c9eb43"), "error") // 🈶 "You should drive"
         return false
     }
     if(vehicle.getOccupants().length > 1) {
-        player.notify(player.user.LangString("lsc.4e42a6cce7f7024ee11690eeae18b242"), "error")
+        player.notify(player.user.LangString("lsc.4e42a6cce7f7024ee11690eeae18b242"), "error") // 🈶 "There should be no passengers in the transport"
         return false
     }
     if((!vehicle.entity || !vehicle.entity.data) && !user.isAdminNow()) {
-        player.notify(player.user.LangString("lsc.e20fc287e4d96e1932c13138b79c6afa"), "error");
+        player.notify(player.user.LangString("lsc.e20fc287e4d96e1932c13138b79c6afa"), "error"); // 🈶 "This vehicle is not available for tuning"
         return false
     }
     if (!user.isAdminNow() && ((vehicle.entity.owner && vehicle.entity.owner !== user.id) || (vehicle.entity.familyOwner && vehicle.entity.familyOwner !== user.familyId))){
-        user.notify(user.LangString("lsc.577798849ec315047bfd1a4dff03e788"), "error", user.LangString("lsc.18d420cb5684fa5a2c3e0f050bcbbf08"));
+        user.notify(user.LangString("lsc.577798849ec315047bfd1a4dff03e788"), "error", user.LangString("lsc.18d420cb5684fa5a2c3e0f050bcbbf08")); // 🈶 "The vehicle you are tuning must belong to you."
         return false
     }
     return true
@@ -385,7 +385,7 @@ export function checkVehicleTuningAvailable(player: PlayerMp, vehicle: VehicleMp
 export const openLscBuyMenu = (player: PlayerMp, item: BusinessEntity) => {
     const user = player.user
     const vehicle = player.vehicle
-    if (!vehicle) return player.notify(player.user.LangString("lsc.11b6c9b15b5eab8f333d926cb4342405"))
+    if (!vehicle) return player.notify(player.user.LangString("lsc.11b6c9b15b5eab8f333d926cb4342405")) // 🈶 "You must be in the vehicle"
     const carId = vehicle.id
 
     if (!checkVehicleTuningAvailable(player, vehicle)) return;
@@ -407,7 +407,7 @@ export const lscMenu = (player: PlayerMp, item: BusinessEntity) => {
     if (!player.user) return;
     const user = player.user;
     if (!user.isAdminNow(6) && item.userId !== user.id && !needUnload(player, item) && !canUserStartBizWar(user))
-        return player.notify(player.user.LangString("lsc.3c6e5638faff57e07f53ee1a563a5f14"), "error")
+        return player.notify(player.user.LangString("lsc.3c6e5638faff57e07f53ee1a563a5f14"), "error") // 🈶 "You don`t have access to business management"
     let m = menu.new(player, "", user.isAdminNow(6) ? player.user.LangString("lsc.b6ab865bffef99f1215a3bc403d9fe8d", item.id) : "");
     let sprite = "";
     switch (item.sub_type) {
@@ -433,8 +433,8 @@ export const lscMenu = (player: PlayerMp, item: BusinessEntity) => {
     m.sprite = sprite as any;
 
     if (needUnload(player, item)) {
-        m.newItem({
-            name: langStringDefault("lsc.77ade9f342b1241d4ea29d6459297084"),
+        m.newItem({ // 🈶 "~g~Order unload"
+            name: langStringDefault("lsc.77ade9f342b1241d4ea29d6459297084"), // 🈶 "~g~Order unload"
             onpress: () => {
                 m.close();
                 deliverSet(player)
@@ -445,16 +445,16 @@ export const lscMenu = (player: PlayerMp, item: BusinessEntity) => {
     createBizMenuBizWarItem(user, m, item);
     
     if (user.isAdminNow(6) || item.userId === user.id) {
-        m.newItem({
-            name: langStringDefault("lsc.bb8c07035d431e7ec0ab9eb163860253"),
+        m.newItem({ // 🈶 "~b~Business Management"
+            name: langStringDefault("lsc.bb8c07035d431e7ec0ab9eb163860253"), // 🈶 "~b~Business Management"
             onpress: () => {
                 businessCatalogMenu(player, item, () => {
                     lscMenu(player, item)
                 }, true)
             }
         })
-        m.newItem({
-            name: langStringDefault("lsc.94b986c101c1b60b6c53f56bf755405f"),
+        m.newItem({ // 🈶 "~g~Product order"
+            name: langStringDefault("lsc.94b986c101c1b60b6c53f56bf755405f"), // 🈶 "~g~Product order"
             onpress: () => {
                 orderDeliverMenu(player, item)
             }

@@ -76,12 +76,12 @@ export class ATM extends Component<{}, {
             history: [
                 {
                     isPlus: true,
-                    description: LangString("components.ATM.ATM.bd1f9ea53c84385dd837dcfbeec1b69b"),
+                    description: LangString("components.ATM.ATM.bd1f9ea53c84385dd837dcfbeec1b69b"), // 🈶 "Cash Replenishment"
                     sum: 50000
                 },
                 {
                     isPlus: false,
-                    description: LangString("components.ATM.ATM.b0382e42df44ea5e74043444cdfc13d4"),
+                    description: LangString("components.ATM.ATM.b0382e42df44ea5e74043444cdfc13d4"), // 🈶 "Cash Withdrawal"
                     sum: 12000
                 }
             ],
@@ -230,14 +230,14 @@ export class ATM extends Component<{}, {
 
             <div className="exit" onClick={() => this.close()}>
                 <div className="exit__icon"><img src={closeIcon} alt="#"/></div>
-                <div className="exit__title">{LangString("components.ATM.ATM.2ade4fa2c09d04a9f8c7f1b34bb9706b")}</div>
+                <div className="exit__title">{LangString("components.ATM.ATM.2ade4fa2c09d04a9f8c7f1b34bb9706b")}</div> // 🈶 "Close"
             </div>
 
             {this.state.component === "NFC" && <div className="atm-startWindow">
 
                 <div className="atm-startWindow__title">
-                    {LangString("components.ATM.ATM.3d622191a26abfc79e952b2aa7e8589f")}
-                    <br/>{LangString("components.ATM.ATM.755aacf7ec343017aa0c8d5e443e5279")}
+                    {LangString("components.ATM.ATM.3d622191a26abfc79e952b2aa7e8589f")} // 🈶 "Hold the card to the"
+                    <br/>{LangString("components.ATM.ATM.755aacf7ec343017aa0c8d5e443e5279")} // 🈶 "Reader"
                 </div>
 
                 <img src={wallet} className="atm-startWindow__wallet" alt=""/>
@@ -275,15 +275,15 @@ export class ATM extends Component<{}, {
 
 
                 <div className="atm-content__title">
-                    {LangString("components.ATM.ATM.beecf5af22631e24dee3ba4ab0bdc62f")}
+                    {LangString("components.ATM.ATM.beecf5af22631e24dee3ba4ab0bdc62f")} // 🈶 "ATM"
                 </div>
 
                 <div className="atm-content-head">
                     {this.state.cardType === "black" && <img src={cardBlackIcon} alt=""/>}
                     {this.state.cardType === "gold" && <img src={cardGoldIcon} alt=""/>}
                     {this.state.cardType === "platinum" && <img src={cardPlatinumIcon} alt=""/>}
-                    <span>{LangString("components.ATM.ATM.01a46d8259431bdb72fd589cc6050a3a")}</span>
-                    <p>{LangString("components.ATM.ATM.60aa8d3b08813950e20d5d787eda5ec7")} {this.state.cardNumber}</p>
+                    <span>{LangString("components.ATM.ATM.01a46d8259431bdb72fd589cc6050a3a")}</span> // 🈶 "FLEECA BANK"
+                    <p>{LangString("components.ATM.ATM.60aa8d3b08813950e20d5d787eda5ec7")} {this.state.cardNumber}</p> // 🈶 "****"
                     <div>$ {this.moneySpace(CEF.user.bank)}</div>
                 </div>
 
@@ -297,7 +297,7 @@ export class ATM extends Component<{}, {
                             onClick={() => this.setComponent("cashAction")}>
                             <img src={walletIcon} alt=""/>
                             <img src={walletIconActive} alt=""/>
-                            <span>{LangString("components.ATM.ATM.c19f14939f12bf5f48c148106332d30b")}</span>
+                            <span>{LangString("components.ATM.ATM.c19f14939f12bf5f48c148106332d30b")}</span> // 🈶 "Cash Withdrawal"
                         </div>
 
                         <div
@@ -305,7 +305,7 @@ export class ATM extends Component<{}, {
                             onClick={() => this.setComponent("transaction")}>
                             <img src={cardIcon} alt=""/>
                             <img src={cardIconActive} alt=""/>
-                            <span>{LangString("components.ATM.ATM.b05aeb28de7719ae929c1004beba97b2")} <br/> {LangString("components.ATM.ATM.5f5d9fa053a537f04ef70a5767208e2a")}</span>
+                            <span>{LangString("components.ATM.ATM.b05aeb28de7719ae929c1004beba97b2")} <br/> {LangString("components.ATM.ATM.5f5d9fa053a537f04ef70a5767208e2a")}</span> // 🈶 "Transfer"
                         </div>
 
                         <div
@@ -313,7 +313,7 @@ export class ATM extends Component<{}, {
                             onClick={() => this.setComponent("history")}>
                             <img src={listIcon} alt=""/>
                             <img src={listIconActive} alt=""/>
-                            <span>{LangString("components.ATM.ATM.deabdb46024f4bbf0c587fd42e9ec51b")}</span>
+                            <span>{LangString("components.ATM.ATM.deabdb46024f4bbf0c587fd42e9ec51b")}</span> // 🈶 "Transaction History"
                         </div>
 
                         <div
@@ -321,7 +321,7 @@ export class ATM extends Component<{}, {
                             onClick={() => this.setComponent("settings")}>
                             <img src={pinIcon} alt=""/>
                             <img src={pinIconActive} alt=""/>
-                            <span>{LangString("components.ATM.ATM.b6f7a6ffde025c63d36fb48132e1ceee")}</span>
+                            <span>{LangString("components.ATM.ATM.b6f7a6ffde025c63d36fb48132e1ceee")}</span> // 🈶 "PIN Change"
                         </div>
 
                     </div>
@@ -330,7 +330,7 @@ export class ATM extends Component<{}, {
 
                         {this.state.component === "PIN" && <div className={"atm-content-body-right-screen"}>
                             <div className="atm-content-body-right-screen-pin ">
-                                <span>{LangString("components.ATM.ATM.d02a0bcb3a1cfbd31870a80861322e9a")}</span>
+                                <span>{LangString("components.ATM.ATM.d02a0bcb3a1cfbd31870a80861322e9a")}</span> // 🈶 "Enter PIN"
                                 <input type="password" onChange={() => this.onChangePinEnter()} placeholder="* * * *"
                                        ref={this.state.refPinCode}/>
                             </div>
@@ -339,26 +339,26 @@ export class ATM extends Component<{}, {
                         {this.state.component === "cashAction" && <div className={"atm-content-body-right-screen"}>
 
                             <div className="atm-content-body-right-screen__title">
-                                {LangString("components.ATM.ATM.777df49ab3940c475ae37431a12c799f")}
-                                <span>{LangString("components.ATM.ATM.04ce0e5e70b552810ee9783957c5a457")}</span>
+                                {LangString("components.ATM.ATM.777df49ab3940c475ae37431a12c799f")} // 🈶 "Cash Transactions"
+                                <span>{LangString("components.ATM.ATM.04ce0e5e70b552810ee9783957c5a457")}</span> // 🈶 "Cash Withdrawal"
                             </div>
 
                             <div className="atm-content-body-right-screen__input">
                                 <input ref={this.state.refInputCashAction} type="number" min="0"/>
-                                <span>{LangString("components.ATM.ATM.321d46414045ea65c40ef342b38468c1")}</span>
+                                <span>{LangString("components.ATM.ATM.321d46414045ea65c40ef342b38468c1")}</span> // 🈶 "Enter Withdrawal Amount"
                                 <p>$</p>
                             </div>
 
                             <div className="atm-content-body-right-screen__blanks">
-                                <div onClick={() => this.setCashActionValue(25000)}>{LangString("components.ATM.ATM.1f1bc60344f11ed608026a56af4cc417")}</div>
-                                <div onClick={() => this.setCashActionValue(50000)}>{LangString("components.ATM.ATM.bfa2bb215bbdb1acc7f5c5d357bfd4de")}</div>
-                                <div onClick={() => this.setCashActionValue(100000)}>{LangString("components.ATM.ATM.54623ed4a9cc89c14ab88dafd91f0afb")}</div>
-                                <div onClick={() => this.setCashActionValue(500000)}>{LangString("components.ATM.ATM.c2220fc7b63e742d8d953bf6d0980c6d")}</div>
+                                <div onClick={() => this.setCashActionValue(25000)}>{LangString("components.ATM.ATM.1f1bc60344f11ed608026a56af4cc417")}</div> // 🈶 "$25,000"
+                                <div onClick={() => this.setCashActionValue(50000)}>{LangString("components.ATM.ATM.bfa2bb215bbdb1acc7f5c5d357bfd4de")}</div> // 🈶 "$50,000"
+                                <div onClick={() => this.setCashActionValue(100000)}>{LangString("components.ATM.ATM.54623ed4a9cc89c14ab88dafd91f0afb")}</div> // 🈶 "$100,000"
+                                <div onClick={() => this.setCashActionValue(500000)}>{LangString("components.ATM.ATM.c2220fc7b63e742d8d953bf6d0980c6d")}</div> // 🈶 "$500,000"
                             </div>
 
                             <div className="atm-content-body-right-screen__button"
                                  onClick={() => this.onClickCashAction()}>
-                                {LangString("components.ATM.ATM.6c811c17642b8fa2c2c1f74437f3b868")}
+                                {LangString("components.ATM.ATM.6c811c17642b8fa2c2c1f74437f3b868")} // 🈶 "Cash Withdrawal"
                             </div>
 
                         </div>}
@@ -366,30 +366,30 @@ export class ATM extends Component<{}, {
                         {this.state.component === "transaction" && <div className={"atm-content-body-right-screen"}>
 
                             <div className="atm-content-body-right-screen__title">
-                                {LangString("components.ATM.ATM.f12ab5d6af146a37f813fa01743eaa9e")}
-                                <span>{LangString("components.ATM.ATM.bf2c02d5a78083155abbacc5b72a5acb")}</span>
+                                {LangString("components.ATM.ATM.f12ab5d6af146a37f813fa01743eaa9e")} // 🈶 "Cash Transactions"
+                                <span>{LangString("components.ATM.ATM.bf2c02d5a78083155abbacc5b72a5acb")}</span> // 🈶 "Transfer to Another Account"
                             </div>
 
                             <div className="atm-content-body-right-screen__input  atm-input-padding">
                                 <input ref={this.state.refInputTransactionAccount} type="text"/>
-                                <span>{LangString("components.ATM.ATM.a62a2975756b30be1d8732ffb93d2d60")}</span>
+                                <span>{LangString("components.ATM.ATM.a62a2975756b30be1d8732ffb93d2d60")}</span> // 🈶 "Recipient`s Account Number"
                             </div>
 
                             <div className="atm-content-body-right-screen__input">
                                 <input ref={this.state.refInputTransactionAmount} type="number"/>
-                                <span>{LangString("components.ATM.ATM.6b3acc6801d6e7986da30c5d3bea159e")}</span>
+                                <span>{LangString("components.ATM.ATM.6b3acc6801d6e7986da30c5d3bea159e")}</span> // 🈶 "Enter Transfer Amount"
                                 <p>$</p>
                             </div>
 
                             <div className="atm-content-body-right-screen__blanks">
-                                <div onClick={() => this.setTransactionValue(25000)}>{LangString("components.ATM.ATM.3c0052bb4f7f4fbfaa40c814ced32f05")}</div>
-                                <div onClick={() => this.setTransactionValue(50000)}>{LangString("components.ATM.ATM.f4ed29374dcb5ec0734db80623768061")}</div>
-                                <div onClick={() => this.setTransactionValue(100000)}>{LangString("components.ATM.ATM.d564ce9d652bd31c59360f63963826a7")}</div>
-                                <div onClick={() => this.setTransactionValue(500000)}>{LangString("components.ATM.ATM.a164edec1b8987a1b986b8400adfedba")}</div>
+                                <div onClick={() => this.setTransactionValue(25000)}>{LangString("components.ATM.ATM.3c0052bb4f7f4fbfaa40c814ced32f05")}</div> // 🈶 "$25,000"
+                                <div onClick={() => this.setTransactionValue(50000)}>{LangString("components.ATM.ATM.f4ed29374dcb5ec0734db80623768061")}</div> // 🈶 "$50,000"
+                                <div onClick={() => this.setTransactionValue(100000)}>{LangString("components.ATM.ATM.d564ce9d652bd31c59360f63963826a7")}</div> // 🈶 "$100,000"
+                                <div onClick={() => this.setTransactionValue(500000)}>{LangString("components.ATM.ATM.a164edec1b8987a1b986b8400adfedba")}</div> // 🈶 "$500,000"
                             </div>
 
                             <div className="atm-content-body-right-screen__button" onClick={() => this.sendMoney()}>
-                                {LangString("components.ATM.ATM.51cd093006025511a97915070a8a463e")}
+                                {LangString("components.ATM.ATM.51cd093006025511a97915070a8a463e")} // 🈶 "TRANSFER"
                             </div>
 
                         </div>}
@@ -397,8 +397,8 @@ export class ATM extends Component<{}, {
                         {this.state.component === "history" && <div className={"atm-content-body-right-screen"}>
 
                             <div className="atm-content-body-right-screen__title atm-list-title">
-                                {LangString("components.ATM.ATM.99f45b75c5491826aa28809b64ec0335")}
-                                <span>{LangString("components.ATM.ATM.cac00ef189fdb323b6b9eb65a912a5a9")}</span>
+                                {LangString("components.ATM.ATM.99f45b75c5491826aa28809b64ec0335")} // 🈶 "Statistics"
+                                <span>{LangString("components.ATM.ATM.cac00ef189fdb323b6b9eb65a912a5a9")}</span> // 🈶 "Transaction History"
                             </div>
 
                             <div className="atm-content-body-right-screen-list">
@@ -425,31 +425,31 @@ export class ATM extends Component<{}, {
                         <div className={"atm-content-body-right-screen atm-settings"}>
 
                             <div className="atm-content-body-right-screen__title">
-                                {LangString("components.ATM.ATM.d4c371cbf4a00bc479cd44b0c5f8d3d0")}
-                                <span>{LangString("components.ATM.ATM.a045ebe5b4553e3f991f8b893e53b914")}</span>
+                                {LangString("components.ATM.ATM.d4c371cbf4a00bc479cd44b0c5f8d3d0")} // 🈶 "Settings"
+                                <span>{LangString("components.ATM.ATM.a045ebe5b4553e3f991f8b893e53b914")}</span> // 🈶 "PIN Change"
                             </div>
 
                             <div className="atm-content-body-right-screen__input">
                                 <input type="password" ref={this.state.refOldPin}
                                        onChange={() => this.onChangePinInput(0)}/>
-                                <span>{LangString("components.ATM.ATM.717fae812179070adef73f42596a3b91")}</span>
+                                <span>{LangString("components.ATM.ATM.717fae812179070adef73f42596a3b91")}</span> // 🈶 "Enter Old PIN Code"
                             </div>
 
                             <div className="atm-content-body-right-screen__input">
                                 <input type="password" ref={this.state.refNewPin}
                                        onChange={() => this.onChangePinInput(1)}/>
-                                <span>{LangString("components.ATM.ATM.eb45036bd9040db8a085e3dbe15fdf83")}</span>
+                                <span>{LangString("components.ATM.ATM.eb45036bd9040db8a085e3dbe15fdf83")}</span> // 🈶 "Enter New PIN Code"
                             </div>
 
                             <div className="atm-content-body-right-screen__input">
                                 <input type="password" ref={this.state.refNewRepeatPin}
                                        onChange={() => this.onChangePinInput(2)}/>
-                                <span>{LangString("components.ATM.ATM.5ddb4b513256eeb25038f004d861297d")}</span>
+                                <span>{LangString("components.ATM.ATM.5ddb4b513256eeb25038f004d861297d")}</span> // 🈶 "Repeat New PIN Code"
                             </div>
 
 
                             <div className="atm-content-body-right-screen__button" onClick={() => this.savePin()}>
-                                {LangString("components.ATM.ATM.57be53f70223f7fa4c828e113d403e58")}
+                                {LangString("components.ATM.ATM.57be53f70223f7fa4c828e113d403e58")} // 🈶 "Save"
                             </div>
 
                         </div>}

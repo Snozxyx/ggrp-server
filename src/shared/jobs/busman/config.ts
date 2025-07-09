@@ -84,7 +84,7 @@ export const PED_MODELS: string[] = [
 export const HALT: Halt = {
     blipSprite: 1,
     blipColor: 73,
-    blipName: langStringDefault("jobs.busman.config.c1878c4a3b43efc613dd3b0f9f343fba"),
+    blipName: langStringDefault("jobs.busman.config.c1878c4a3b43efc613dd3b0f9f343fba"), // 🈶 "Stop"
     colshapeRange: 5,
     markerScale: 5,
     markerColor: [241,203,88,255]
@@ -96,7 +96,7 @@ export const EMPLOYER_NPC: EmployerNPC = {
     Position: new mp.Vector3(436.30, -627.69, 28.71),
     Heading: 85,
     Model: "s_m_y_airworker",
-    Name: langStringDefault("jobs.busman.config.232136f3c1f3a4b51f3d4ea593dd561a"),
+    Name: langStringDefault("jobs.busman.config.232136f3c1f3a4b51f3d4ea593dd561a"), // 🈶 "Stationmaster"
     Range: 10,
     Dimension: 0
 }
@@ -107,7 +107,7 @@ export const EMPLOYER_BLIP: EmployerBlip = {
     Sprite: 513,
     Color: 46,
     Position: EMPLOYER_NPC.Position,
-    Name: langStringDefault("jobs.busman.config.636c1d8bbe4ac7d1d8ae69f82821224a")
+    Name: langStringDefault("jobs.busman.config.636c1d8bbe4ac7d1d8ae69f82821224a") // 🈶 "Bus station"
 }
 /* Через сколько остановка +1 EXP */
 
@@ -119,7 +119,7 @@ export const BUS_LEVELS: JobLevel[] = [
     {
         index: 0,
         fromEXP: 0,
-        description: langStringDefault("jobs.busman.config.f2fa3b3efb5c74767588d64bcc91913f"),
+        description: langStringDefault("jobs.busman.config.f2fa3b3efb5c74767588d64bcc91913f"), // 🈶 "Drive and pick up passengers"
         salary: 0,
         vehicleModel: "bus",
         payment: 195
@@ -127,7 +127,7 @@ export const BUS_LEVELS: JobLevel[] = [
     {
         index: 1,
         fromEXP: 1000,
-        description: langStringDefault("jobs.busman.config.8bfac7f0d9fe99b5ece8b32192acdd0d"),
+        description: langStringDefault("jobs.busman.config.8bfac7f0d9fe99b5ece8b32192acdd0d"), // 🈶 "Drive and pick up passengers"
         salary: 1,
         vehicleModel: "bus",
         payment: 220
@@ -135,7 +135,7 @@ export const BUS_LEVELS: JobLevel[] = [
     {
         index: 2,
         fromEXP: 2000,
-        description: langStringDefault("jobs.busman.config.b29d9f164cd84816fcd7cac6bb63b947"),
+        description: langStringDefault("jobs.busman.config.b29d9f164cd84816fcd7cac6bb63b947"), // 🈶 "Drive and pick up passengers"
         salary: 2,
         vehicleModel: "coach",
         payment: 270
@@ -143,7 +143,7 @@ export const BUS_LEVELS: JobLevel[] = [
     {
         index: 3,
         fromEXP: 5000,
-        description: langStringDefault("jobs.busman.config.2202cd15dfdfe29b3513dc49aa1177cb"),
+        description: langStringDefault("jobs.busman.config.2202cd15dfdfe29b3513dc49aa1177cb"), // 🈶 "Drive and pick up passengers"
         salary: 3,
         vehicleModel: "bus",
         payment: 350
@@ -151,7 +151,7 @@ export const BUS_LEVELS: JobLevel[] = [
     {
         index: 4,
         fromEXP: 10000,
-        description: langStringDefault("jobs.busman.config.b5d84dd486a2cec14ed6a88290662b01"),
+        description: langStringDefault("jobs.busman.config.b5d84dd486a2cec14ed6a88290662b01"), // 🈶 "Drive and pick up passengers"
         salary: 4,
         vehicleModel: "airbus",
         payment: 500

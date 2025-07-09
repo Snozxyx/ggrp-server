@@ -26,7 +26,7 @@ const table = new ScaleformTextMp(DUELS_TABLE_DATA[0], "", {
 });
 
 
-colshapes.new(DUELS_REGISTER_POS, player => player?.user?.LangString("duels.81bf84ce79d6b74cf63c85f0cd9d042c") ?? langStringDefault("duels.81bf84ce79d6b74cf63c85f0cd9d042c"), player => {
+colshapes.new(DUELS_REGISTER_POS, player => player?.user?.LangString("duels.81bf84ce79d6b74cf63c85f0cd9d042c") ?? langStringDefault("duels.81bf84ce79d6b74cf63c85f0cd9d042c"), player => { // 🈶 "Register for the duel"
     duels.menu(player);
 }, {
     radius: 2
@@ -73,23 +73,23 @@ export const duels = {
     menu: (player: PlayerMp) => {
         const user = player.user;
         if(!user) return;
-        const m = menu.new(player, "", player.user.LangString("duels.3ea4737217b88fe97b63d126d53843d6"));
+        const m = menu.new(player, "", player.user.LangString("duels.3ea4737217b88fe97b63d126d53843d6")); // 🈶 "Duels"
         m.sprite = "duels";
         const lobby = duels.getLobbyByUser(player);
         if (lobby) {
-            m.newItem({
-                name: player.user.LangString("duels.a10a865f6d055cd2e8226b2f06eb147c"),
+            m.newItem({ // 🈶 "Leave the lobby"
+                name: player.user.LangString("duels.a10a865f6d055cd2e8226b2f06eb147c"), // 🈶 "Leave the lobby"
                 more: `ID: ${lobby.id}`,
                 onpress: () => {
                     m.close();
-                    menu.accept(player, player.user.LangString("duels.a0557a4bd21969d921d65d8ae69f2e7f")).then(status => {
+                    menu.accept(player, player.user.LangString("duels.a0557a4bd21969d921d65d8ae69f2e7f")).then(status => { // 🈶 "Are you sure?"
                         if (!status) return;
                         if (!lobby) return;
                         if (lobby.started) return;
                         let index = duels.getLobbyArrayIndex(lobby);
                         if (index > -1) {
                             if (lobby.money) {
-                                user.addMoney(lobby.money, true, user.LangString("duels.1d76022535ef760beac610556e999436"));
+                                user.addMoney(lobby.money, true, user.LangString("duels.1d76022535ef760beac610556e999436")); // 🈶 "Refunds for duel bets"
                             }
                             duels.lobbys.splice(index, 1);
                             duels.menu(player);
@@ -98,24 +98,24 @@ export const duels = {
                 }
             })
         } else {
-            m.newItem({
-                name: player.user.LangString("duels.b0451f3571890321d59656c12e46eacb"),
+            m.newItem({ // 🈶 "Create a lobby"
+                name: player.user.LangString("duels.b0451f3571890321d59656c12e46eacb"), // 🈶 "Create a lobby"
                 onpress: () => {
-                    if(user.attachedToPlace) return player.notify(player.user.LangString("duels.4decd3afebe029bfa732e6377e8a53f3"), 'error');
+                    if(user.attachedToPlace) return player.notify(player.user.LangString("duels.4decd3afebe029bfa732e6377e8a53f3"), 'error'); // 🈶 "You can`t create a lobby"
                     let sum = 0;
                     let pass: string;
                     let weapon = system.randomArrayElement(DUELS_WEAPON)
                     const createLobby = () => {
-                        const submenu = menu.new(player, "", player.user.LangString("duels.8e6f4450e5aee6f1691347cbbf0be540"));
+                        const submenu = menu.new(player, "", player.user.LangString("duels.8e6f4450e5aee6f1691347cbbf0be540")); // 🈶 "Create a lobby"
                         submenu.sprite = "duels";
                         submenu.onclose = () => { duels.menu(player) }
 
-                        submenu.newItem({
-                            name: player.user.LangString("duels.fc0fb0f9632ace1d54ef09d7f7def1fd"),
-                            more: pass ? player.user.LangString("duels.dac98bf51c0ffb8eb83874eca86ee4c5") : player.user.LangString("duels.1d14b02731a747d99d2ac097d11e41ef"),
-                            desc: player.user.LangString("duels.0705609d2f19ea7943ca204db805f566"),
+                        submenu.newItem({ // 🈶 "Password"
+                            name: player.user.LangString("duels.fc0fb0f9632ace1d54ef09d7f7def1fd"), // 🈶 "Password"
+                            more: pass ? player.user.LangString("duels.dac98bf51c0ffb8eb83874eca86ee4c5") : player.user.LangString("duels.1d14b02731a747d99d2ac097d11e41ef"), // 🈶 "Specified"
+                            desc: player.user.LangString("duels.0705609d2f19ea7943ca204db805f566"), // 🈶 "The password lobby does not affect statistics"
                             onpress: () => {
-                                menu.input(player, player.user.LangString("duels.b4b00f64e1518d3cce0765a89162eddf"), "", 6, 'password').then(passwd => {
+                                menu.input(player, player.user.LangString("duels.b4b00f64e1518d3cce0765a89162eddf"), "", 6, 'password').then(passwd => { // 🈶 "Enter your password"
                                     if (typeof passwd !== "string") return;
                                     pass = passwd;
                                     createLobby();
@@ -123,24 +123,24 @@ export const duels = {
                             }
                         })
 
-                        submenu.newItem({
-                            name: player.user.LangString("duels.24cff84508a99f7785d60c7dc9409ba1"),
-                            more: sum ? `$${system.numberFormat(sum)}` : player.user.LangString("duels.16fdd6cd9e758e0c1fbb0572461de017"),
+                        submenu.newItem({ // 🈶 "Bets"
+                            name: player.user.LangString("duels.24cff84508a99f7785d60c7dc9409ba1"), // 🈶 "Bets"
+                            more: sum ? `$${system.numberFormat(sum)}` : player.user.LangString("duels.16fdd6cd9e758e0c1fbb0572461de017"), // 🈶 "No bet"
                             onpress: () => {
-                                menu.input(player, player.user.LangString("duels.87204c70ef42374a45ed69625c4d08f3"), sum, 6, 'int').then(cost => {
+                                menu.input(player, player.user.LangString("duels.87204c70ef42374a45ed69625c4d08f3"), sum, 6, 'int').then(cost => { // 🈶 "Set the bet amount"
                                     if (typeof cost !== "number") return;
-                                    if(cost < 0 || cost > DEATHMATH_LIMIT_BET_MAX) return player.notify(player.user.LangString("duels.899cc23c750c4af42b805ef7c6053470"), 'error');
+                                    if(cost < 0 || cost > DEATHMATH_LIMIT_BET_MAX) return player.notify(player.user.LangString("duels.899cc23c750c4af42b805ef7c6053470"), 'error'); // 🈶 "The amount is incorrect"
                                     sum = cost;
                                     createLobby();
                                 })
                             }
                         })
 
-                        submenu.newItem({
-                            name: player.user.LangString("duels.5192aff9398b9a7525042cff65a9fdc6"),
+                        submenu.newItem({ // 🈶 "Weapons"
+                            name: player.user.LangString("duels.5192aff9398b9a7525042cff65a9fdc6"), // 🈶 "Weapons"
                             more: inventoryShared.getWeaponNameByHash(weapon),
                             onpress: () => {
-                                menu.selector(player, player.user.LangString("duels.b688efd2c0b56a313b6fb40f2f80ddf1"), weaponNames, true, null, false, weaponNames.findIndex(q => q === (inventoryShared.getWeaponNameByHash(weapon) || weapon))).then(select => {
+                                menu.selector(player, player.user.LangString("duels.b688efd2c0b56a313b6fb40f2f80ddf1"), weaponNames, true, null, false, weaponNames.findIndex(q => q === (inventoryShared.getWeaponNameByHash(weapon) || weapon))).then(select => { // 🈶 "Choose a weapon"
                                     if(typeof select !== "number" || select < 0 || select > 9999) return createLobby();
                                     weapon = DUELS_WEAPON[select];
                                     createLobby();
@@ -149,17 +149,17 @@ export const duels = {
                         })
 
 
-                        submenu.newItem({
-                            name: player.user.LangString("duels.4a679d8e861f049d1ea4193803d63a51"),
+                        submenu.newItem({ // 🈶 "~g~Create a lobby"
+                            name: player.user.LangString("duels.4a679d8e861f049d1ea4193803d63a51"), // 🈶 "~g~Create a lobby"
                             onpress: () => {
-                                if (user.attachedToPlace) return submenu.close(), player.notify(player.user.LangString("duels.6a29c3cc0111948b474ceebdb0759f61"), "error");
+                                if (user.attachedToPlace) return submenu.close(), player.notify(player.user.LangString("duels.6a29c3cc0111948b474ceebdb0759f61"), "error"); // 🈶 "You can`t create lobbies"
                                 lobbyId++;
                                 if (sum) {
-                                    if (user.money < sum) return player.notify(player.user.LangString("duels.3206e65c4e0429dfcd93ec154c19dbfb"), "error");
-                                    user.removeMoney(sum, true, user.LangString("duels.4937ef7108fdfb10922ec87701242814"));
+                                    if (user.money < sum) return player.notify(player.user.LangString("duels.3206e65c4e0429dfcd93ec154c19dbfb"), "error"); // 🈶 "You don`t have enough money to pay"
+                                    user.removeMoney(sum, true, user.LangString("duels.4937ef7108fdfb10922ec87701242814")); // 🈶 "Duel bet payout"
                                 }
                                 duels.lobbys.push({ id: parseInt(`${lobbyId}`), owner: player.dbid, money: sum, started: false, ended: false, password: pass, weapon })
-                                player.notify(player.user.LangString("duels.31d60d88d0f392ba064a27c7ff43d9e7"), "success");
+                                player.notify(player.user.LangString("duels.31d60d88d0f392ba064a27c7ff43d9e7"), "success"); // 🈶 "The lobby was successfully established"
                                 duels.menu(player);
                             }
                         })
@@ -170,38 +170,38 @@ export const duels = {
                 }
             })
 
-            duels.lobbys.map(item => {
+            duels.lobbys.map(item => { // 🈶 "No bet"
                 if(item.started) return;
                 if(item.ended) return;
-                m.newItem({
+                m.newItem({ // 🈶 "No bet"
                     name: `Lobby #${item.id}`,
-                    more: item.money ? `$${system.numberFormat(item.money)}` : player.user.LangString("duels.0284f8023f71ae0c4fe25e61b09fea9a"),
-                    desc: player.user.LangString("duels.43ba34da0563139209dd28dfa66070b1", item.password ? player.user.LangString("duels.d1eec286f5739d0d5efe7d8f2f5c85b7") : player.user.LangString("duels.67ea518a98b7e26674c1e1043025a056"), inventoryShared.getWeaponNameByHash(item.weapon) || item.weapon),
+                    more: item.money ? `$${system.numberFormat(item.money)}` : player.user.LangString("duels.0284f8023f71ae0c4fe25e61b09fea9a"), // 🈶 "No bet"
+                    desc: player.user.LangString("duels.43ba34da0563139209dd28dfa66070b1", item.password ? player.user.LangString("duels.d1eec286f5739d0d5efe7d8f2f5c85b7") : player.user.LangString("duels.67ea518a98b7e26674c1e1043025a056"), inventoryShared.getWeaponNameByHash(item.weapon) || item.weapon), // 🈶 "Yes"
                     onpress: async () => {
                         m.close();
-                        if (user.attachedToPlace) return player.notify(player.user.LangString("duels.543d05a27497f1e7cafe7e208b2ec6e0"), "error");
-                        let access = item.password ? (await menu.input(player, player.user.LangString("duels.1d664f2d5fda0242234710d455ae9f98"), "", 6, 'password')) == item.password : true;
-                        if (!access) return player.notify(player.user.LangString("duels.73c9c4202e6ece10034d0dbd9d383a6d"), "error")
+                        if (user.attachedToPlace) return player.notify(player.user.LangString("duels.543d05a27497f1e7cafe7e208b2ec6e0"), "error"); // 🈶 "You can`t participate in the event"
+                        let access = item.password ? (await menu.input(player, player.user.LangString("duels.1d664f2d5fda0242234710d455ae9f98"), "", 6, 'password')) == item.password : true; // 🈶 "Enter your password"
+                        if (!access) return player.notify(player.user.LangString("duels.73c9c4202e6ece10034d0dbd9d383a6d"), "error") // 🈶 "The password is incorrect"
                         let lobby = duels.getLobbyById(item.id);
-                        if(!lobby) return player.notify(player.user.LangString("duels.85b3a1e073c2d9d629ea923b7e08539a"), 'error'), duels.menu(player);
-                        if(lobby.started) return player.notify(player.user.LangString("duels.7b166405f3a8a46286551d556131804e"), 'error'), duels.menu(player);
+                        if(!lobby) return player.notify(player.user.LangString("duels.85b3a1e073c2d9d629ea923b7e08539a"), 'error'), duels.menu(player); // 🈶 "There is no such thing as a lobby"
+                        if(lobby.started) return player.notify(player.user.LangString("duels.7b166405f3a8a46286551d556131804e"), 'error'), duels.menu(player); // 🈶 "The lobby is already running"
                         const owner = User.get(lobby.owner);
                         if(!owner){
-                            player.notify(player.user.LangString("duels.500e442f918b290528e48fbe277add09"), "error");
+                            player.notify(player.user.LangString("duels.500e442f918b290528e48fbe277add09"), "error"); // 🈶 "The lobby owner left the server"
                             duels.removeLobbyById(item.id);
                             duels.menu(player);
                             return;
                         }
                         if(system.distanceToPos(DUELS_REGISTER_POS, owner.position) > 10 || owner.dimension){
-                            player.notify(player.user.LangString("duels.357d42c486fcfbec7c09e3ac54a4795e"), "error");
-                            owner.notify(owner.user.LangString("duels.87f5de1c3a3e2e19604a87413f562bfb"), "error");
+                            player.notify(player.user.LangString("duels.357d42c486fcfbec7c09e3ac54a4795e"), "error"); // 🈶 "The lobby owner left the check-in area"
+                            owner.notify(owner.user.LangString("duels.87f5de1c3a3e2e19604a87413f562bfb"), "error"); // 🈶 "Your lobby was deleted, you left the check-in area"
                             duels.removeLobbyById(item.id);
                             duels.menu(player);
                             return;
                         }
                         if(lobby.money){
-                            if(user.money < lobby.money) return player.notify(player.user.LangString("duels.d97402bbd0423d11650f6950f749be0a"), "error");
-                            user.removeMoney(lobby.money, true, user.LangString("duels.cffc96c60066279e79da9643e44b36d4"));
+                            if(user.money < lobby.money) return player.notify(player.user.LangString("duels.d97402bbd0423d11650f6950f749be0a"), "error"); // 🈶 "You don`t have enough money to pay"
+                            user.removeMoney(lobby.money, true, user.LangString("duels.cffc96c60066279e79da9643e44b36d4")); // 🈶 "Duel bet payout"
                         }
                         lobby.target = player.dbid;
                         lobby.started = true;
@@ -215,7 +215,7 @@ export const duels = {
                         dm.team1_start = {x: pos.pos1.x, y: pos.pos1.y, z: pos.pos1.z + 1, h: pos.heading1, r: 1}
                         dm.team2_start = {x: pos.pos2.x, y: pos.pos2.y, z: pos.pos2.z + 1, h: pos.heading2, r: 1}
 
-                        dm.name = langStringDefault("duels.f1cda681becdd664029289764dc86681")
+                        dm.name = langStringDefault("duels.f1cda681becdd664029289764dc86681") // 🈶 "Duel"
 
                         dm.team1_name = owner.user.name
                         dm.team2_name = player.user.name
@@ -258,9 +258,9 @@ export const duels = {
         }
         let myRating = duels.getUserRating(user.id);
         let ratingPos = myRating ? duels.rating.findIndex(q => q.id === myRating.id) : -1
-        m.newItem({
-            name: langStringDefault("duels.cfa550bbb630399c2540ef6c5beece20"),
-            more: myRating ? langStringDefault("duels.2a29c8caa0fbebed25c6dacdc5765274", ratingPos + 1) : langStringDefault("duels.ff5e424545bb876e354ea41e1408e336"),
+        m.newItem({ // 🈶 "My rating"
+            name: langStringDefault("duels.cfa550bbb630399c2540ef6c5beece20"), // 🈶 "My rating"
+            more: myRating ? langStringDefault("duels.2a29c8caa0fbebed25c6dacdc5765274", ratingPos + 1) : langStringDefault("duels.ff5e424545bb876e354ea41e1408e336"), // 🈶 "No data"
             desc: myRating ? langStringDefault("duels.6d2069401c9a63f0b0eda88ca3ef175a", myRating.wins, myRating.defeates) : ``
         })
         m.open();
@@ -311,13 +311,13 @@ let updateTableStatus = false;
 const updateTable = () => {
     if (updateTableStatus) return;
     updateTableStatus = true;
-    setTimeout(() => {
+    setTimeout(() => { // 🈶 "The ranking is empty"
         duels.rating.sort((a, b) => {
             return b.wins - a.wins
         });
         let data = [...duels.rating].slice(0, 3);
 
-        let ratingText = data.length > 0 ? data.map((q, i) => `${(i+1)}) ${q.name}: ${q.wins}`).join('\n') : langStringDefault("duels.317e76a6c2c7838a6fc3fa505992bf1a");
+        let ratingText = data.length > 0 ? data.map((q, i) => `${(i+1)}) ${q.name}: ${q.wins}`).join('\n') : langStringDefault("duels.317e76a6c2c7838a6fc3fa505992bf1a"); // 🈶 "The ranking is empty"
         let text = langStringDefault("duels.05941a6ac64603dc61e90cee077b6790", ratingText);
         if (text != table.text) table.text = text, system.debug.debug(langStringDefault("duels.8cb7521bbc4626a70bd0657b3cd118e7", text));
         updateTableStatus = false;

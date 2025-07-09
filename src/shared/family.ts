@@ -26,30 +26,30 @@ interface IFamilyMemberAction {
 /** Доступные действия влияющие на очки семьи */
 export const familyMemberActions: IFamilyMemberAction[] = [
     // Крайм действия
-    { id: 0, name: langStringDefault("family.ec5b33a8f26513b0ff34e7ad73344f8b"), scores: 2, cooldown: 5 },
-    { id: 1, name: langStringDefault("family.b923086a5fcf7e21b63d37f006cd0d78"), scores: 3, cooldown: 10 },
-    { id: 2, name: langStringDefault("family.056c8881cee00512af36b6b3598bc491"), scores: 2, cooldown: 10 },
-    { id: 3, name: langStringDefault("family.d44d9a245540e75b685f4cb22a9f685a"), scores: 5 },
-    { id: 4, name: langStringDefault("family.2cad726d2c0d1bd7b97425f9406e1d46"), scores: 5 },
-    { id: 5, name: langStringDefault("family.f2a0cb5b92e8d4e5bad637a6613e30db"), scores: 3, cooldown: 10 },
+    { id: 0, name: langStringDefault("family.ec5b33a8f26513b0ff34e7ad73344f8b"), scores: 2, cooldown: 5 }, // 🈶 "Rob a Man"
+    { id: 1, name: langStringDefault("family.b923086a5fcf7e21b63d37f006cd0d78"), scores: 3, cooldown: 10 }, // 🈶 "Car Theft"
+    { id: 2, name: langStringDefault("family.056c8881cee00512af36b6b3598bc491"), scores: 2, cooldown: 10 }, // 🈶 "Rob a Safe Deposit Box"
+    { id: 3, name: langStringDefault("family.d44d9a245540e75b685f4cb22a9f685a"), scores: 5 }, // 🈶 "Blow Up the Door"
+    { id: 4, name: langStringDefault("family.2cad726d2c0d1bd7b97425f9406e1d46"), scores: 5 }, // 🈶 "Win a Turf War"
+    { id: 5, name: langStringDefault("family.f2a0cb5b92e8d4e5bad637a6613e30db"), scores: 3, cooldown: 10 }, // 🈶 "Rob a Cash Register"
     // Гос действия
-    { id: 6, name: langStringDefault("family.339e3147f270008fcdf2e1ced335f6fa"), scores: 2, cooldown: 10 },
-    { id: 7, name: langStringDefault("family.64ae6463bed60ba9ff9fdaaf327e9763"), scores: 3, cooldown: 10 },
-    { id: 8, name: langStringDefault("family.d45cea18b3964222e2e7ae2493c02f6b"), scores: 2, cooldown: 10 },
-    { id: 9, name: langStringDefault("family.71bbff1d9b65110a21034f658872e609"), scores: 3, cooldown: 10 },
-    { id: 10, name: langStringDefault("family.36c2f9bbb298c0fc54b9e208819cb98c"), scores: 5, cooldown: 10 },
+    { id: 6, name: langStringDefault("family.339e3147f270008fcdf2e1ced335f6fa"), scores: 2, cooldown: 10 }, // 🈶 "Impose a Fine"
+    { id: 7, name: langStringDefault("family.64ae6463bed60ba9ff9fdaaf327e9763"), scores: 3, cooldown: 10 }, // 🈶 "Player Revival"
+    { id: 8, name: langStringDefault("family.d45cea18b3964222e2e7ae2493c02f6b"), scores: 2, cooldown: 10 }, // 🈶 "Vehicle Evacuation"
+    { id: 9, name: langStringDefault("family.71bbff1d9b65110a21034f658872e609"), scores: 3, cooldown: 10 }, // 🈶 "Send the Vehicle to the Impound Lot"
+    { id: 10, name: langStringDefault("family.36c2f9bbb298c0fc54b9e208819cb98c"), scores: 5, cooldown: 10 }, // 🈶 "Arrest for Car Theft"
 ]
 
 export const newRankRules = [
-    { id: 1, name: langStringDefault("family.46e8231cb33ed01b9b72558d6c8eabcb")},
-    { id: 2, name: langStringDefault("family.4026e52f9ba37a63f5f26aeb5fafdb99")},
-    { id: 3, name: langStringDefault("family.4f56d4163d3aab57539b96ceb3be344a")},
-    { id: 4, name: langStringDefault("family.b9b6afc6971ba9a7f6379d6495f49265")},
-    { id: 5, name: langStringDefault("family.8e45cb38c76be8980501c75c48c1e93d")},
-    { id: 6, name: langStringDefault("family.5f88d3c6e02eaa3f07870795f5944193")},
-    { id: 7, name: langStringDefault("family.6f0f9a2fe43ed91e14531f1921b8a0d7")},
-    { id: 8, name: langStringDefault("family.65a8b10e3df3c6cc4462de4c660366b3")},
-    { id: 9, name: langStringDefault("family.ca243cbf99e95132e7a8a2d04795e249")},
+    { id: 1, name: langStringDefault("family.46e8231cb33ed01b9b72558d6c8eabcb")}, // 🈶 "Buying Transport"
+    { id: 2, name: langStringDefault("family.4026e52f9ba37a63f5f26aeb5fafdb99")}, // 🈶 "Sell Transport to the State"
+    { id: 3, name: langStringDefault("family.4f56d4163d3aab57539b96ceb3be344a")}, // 🈶 "Deliver the Vehicles to the Workshop"
+    { id: 4, name: langStringDefault("family.b9b6afc6971ba9a7f6379d6495f49265")}, // 🈶 "Cargo Order"
+    { id: 5, name: langStringDefault("family.8e45cb38c76be8980501c75c48c1e93d")}, // 🈶 "Make a Duplicate Key"
+    { id: 6, name: langStringDefault("family.5f88d3c6e02eaa3f07870795f5944193")}, // 🈶 "Adoption"
+    { id: 7, name: langStringDefault("family.6f0f9a2fe43ed91e14531f1921b8a0d7")}, // 🈶 "Exclude from Family, Change Rank"
+    { id: 8, name: langStringDefault("family.65a8b10e3df3c6cc4462de4c660366b3")}, // 🈶 "Start a Business War"
+    { id: 9, name: langStringDefault("family.ca243cbf99e95132e7a8a2d04795e249")}, // 🈶 "Fight a Business War"
 ]
 
 export const getRankRuleName = (id: number) => {
@@ -57,7 +57,7 @@ export const getRankRuleName = (id: number) => {
 }
 
 export const Timetable = [
-    { start: "14:00", stop:"22:00", name: langStringDefault("family.b90719653a5ef0005d0473a629de20c9"), desc: langStringDefault("family.1153c6971cf6155c5b0a842a3350011d")}
+    { start: "14:00", stop:"22:00", name: langStringDefault("family.b90719653a5ef0005d0473a629de20c9"), desc: langStringDefault("family.1153c6971cf6155c5b0a842a3350011d")} // 🈶 "Fight for Cargo"
 ]
 
 export enum FamilyContractWinTypes {
@@ -226,37 +226,37 @@ export const FAMILY_CONTRACT_UPD_TIME = 60*60*2 // секунды
 export const CONTRACT_NUM_FOR_FAMILY = 5
 
 export const FamilyContracts: {id:number, type:number, name:string, desc: string, needScore: number, win: { type: FamilyContractWinTypes, amount?: number, desc?: string}[] }[] = [
-    { id: 1, type: FamilyContractList.delivers, name: langStringDefault("family.4e4fce6c4b9d77dd474c5dac3bc4e864"), desc: langStringDefault("family.ce3116b93c4c2b06b1b050d91c11d612", systemUtil.numberFormat(100)), needScore: 100, win: [ { type: FamilyContractWinTypes.FAMILY_POINTS, amount: 1000 } ] },
-    { id: 2, type: FamilyContractList.taxists, name: langStringDefault("family.95e92a0dbb7d21522559c244f00aaba1"), desc: langStringDefault("family.c838e4b23caddb9cb7978d903f3e6c38", systemUtil.numberFormat(100)), needScore: 100, win: [ { type: FamilyContractWinTypes.FAMILY_POINTS, amount: 1000 } ] },
-    { id: 3, type: FamilyContractList.builders, name: langStringDefault("family.f04ef6322823a6ed918c3588091e2da3"), desc: langStringDefault("family.3575658b555bd513c14e9b5fd3042ae2"), needScore: 2, win: [ { type: FamilyContractWinTypes.FAMILY_POINTS, amount: 1000 } ] },
-    { id: 4, type: FamilyContractList.garders, name: langStringDefault("family.5ed5b5de391a869ae1c3e4f35f778d8b"), desc: langStringDefault("family.e8647b714e399dfd8fcd8b169742f73b", systemUtil.numberFormat(50000)), needScore: 50000, win: [ { type: FamilyContractWinTypes.FAMILY_POINTS, amount: 1000 } ] },
-    { id: 5, type: FamilyContractList.helpers, name: langStringDefault("family.1aae0b134d5b644ad033e88364b67058"), desc: langStringDefault("family.6de17758efda0f85fa36322fae0dc328", systemUtil.numberFormat(50000)), needScore: 50000, win: [ { type: FamilyContractWinTypes.FAMILY_POINTS, amount: 1000 }] },
-    { id: 6, type: FamilyContractList.cleaners, name: langStringDefault("family.813c3e0e8beb0b9e020a5fc8d2493053"), desc: langStringDefault("family.0397e879d55349098eba745653049640", systemUtil.numberFormat(50000)), needScore: 50000, win: [ { type: FamilyContractWinTypes.FAMILY_POINTS, amount: 1000 } ] },
-    { id: 7, type: FamilyContractList.moneytransfers, name: langStringDefault("family.c1bbfc9971572fd60d3d219a988e1bf0"), desc: langStringDefault("family.1d66fd7dac853fbf1c9bfc4e8d16f4c8", systemUtil.numberFormat(100000)), needScore: 100000, win: [ { type: FamilyContractWinTypes.FAMILY_POINTS, amount: 1000 }] },
-    { id: 8, type: FamilyContractList.onliners, name: langStringDefault("family.0182bb2253899c3cf805f470b0508eff"), desc: langStringDefault("family.03e456a27d7acec1e50579cb6d7ff39c", systemUtil.numberFormat(80)), needScore: 80, win: [ { type: FamilyContractWinTypes.FAMILY_POINTS, amount: 1000 } ] },
-    { id: 9, type: FamilyContractList.fishers, name: langStringDefault("family.f98a14113d7396aaf70662f0db946836"), desc: langStringDefault("family.af9401fba2883ceffe1f6627d88e47a9", systemUtil.numberFormat(3000)), needScore: 3000, win: [ { type: FamilyContractWinTypes.FAMILY_POINTS, amount: 1000 }] },
-    { id: 10, type: FamilyContractList.drifters, name: langStringDefault("family.59d1dc98c873f68a903bfbf7dde5c36b"), desc: langStringDefault("family.a76cc2b86debddbda687062e952bcafb", systemUtil.numberFormat(2000000)), needScore: 2000000, win: [{ type: FamilyContractWinTypes.FAMILY_POINTS, amount: 1000 }, { type: FamilyContractWinTypes.MONEY, amount: 50000 } ] },
-    { id: 11, type: FamilyContractList.farmers, name: langStringDefault("family.be88dfa61d62f1fd19969d42c18314c9"), desc: langStringDefault("family.e1fd844e531fd83dda98b47329fe3061", systemUtil.numberFormat(50)), needScore: 50, win: [{ type: FamilyContractWinTypes.FAMILY_POINTS, amount: 1000 }] },
-    { id: 12, type: FamilyContractList.farmers, name: langStringDefault("family.138b030cf5470caa55353daba9291251"), desc: langStringDefault("family.6ba1f22bcf9011540b56dffb2c1828ee", systemUtil.numberFormat(25)), needScore: 25, win: [{ type: FamilyContractWinTypes.FAMILY_POINTS, amount: 500 } ] },
-    { id: 13, type: FamilyContractList.delivers, name: langStringDefault("family.88aca7feea68d75e14f70b7cf3578838"), desc: langStringDefault("family.931508210faa8bd31052ce8419849fd2", systemUtil.numberFormat(50)), needScore: 50, win: [ { type: FamilyContractWinTypes.FAMILY_POINTS, amount: 500 } ] },
-    { id: 14, type: FamilyContractList.taxists, name: langStringDefault("family.61f8ecd58504064cebece60aece3e855"), desc: langStringDefault("family.edb7a9ab306989831e330729263d4213", systemUtil.numberFormat(50)), needScore: 50, win: [ { type: FamilyContractWinTypes.FAMILY_POINTS, amount: 500 } ] },
-    { id: 15, type: FamilyContractList.builders, name: langStringDefault("family.9c8e85ddb3b247fe8f53985bec305a77"), desc: langStringDefault("family.44a8a718dd62456134b137b807492729"), needScore: 1, win: [ { type: FamilyContractWinTypes.FAMILY_POINTS, amount: 500 } ] },
-    { id: 16, type: FamilyContractList.garders, name: langStringDefault("family.dc9aa82e53df8e403fdeeca2f823f2eb"), desc: langStringDefault("family.b95f3e9ddc6b102fd062b110695f767a", systemUtil.numberFormat(25000)), needScore: 25000, win: [ { type: FamilyContractWinTypes.FAMILY_POINTS, amount: 500 } ] },
-    { id: 17, type: FamilyContractList.helpers, name: langStringDefault("family.83744f4bceed1c8c8771005d73785763"), desc: langStringDefault("family.3b41c62f64750a0d7ba8af22b74f6765", systemUtil.numberFormat(25000)), needScore: 25000, win: [ { type: FamilyContractWinTypes.FAMILY_POINTS, amount: 500 }] },
-    { id: 18, type: FamilyContractList.cleaners, name: langStringDefault("family.943f126df7c7185566f2cac202a2ce4b"), desc: langStringDefault("family.3d7a572063c1e1f085f8fd7b33e1c95a", systemUtil.numberFormat(25000)), needScore: 25000, win: [ { type: FamilyContractWinTypes.FAMILY_POINTS, amount: 500 } ] },
-    { id: 19, type: FamilyContractList.moneytransfers, name: langStringDefault("family.7d1bfc4069a498717aef17b9e9779617"), desc: langStringDefault("family.837041707ba77f3e276c1976c938aa32", systemUtil.numberFormat(50000)), needScore: 50000, win: [ { type: FamilyContractWinTypes.FAMILY_POINTS, amount: 500 }] },
-    { id: 20, type: FamilyContractList.onliners, name: langStringDefault("family.b6c8d6063d02165b24377596fdd1c329"), desc: langStringDefault("family.14f7cddcbd9a31f7b3a8c882de3604a6", systemUtil.numberFormat(40)), needScore: 40, win: [ { type: FamilyContractWinTypes.FAMILY_POINTS, amount: 500 } ] },
-    { id: 21, type: FamilyContractList.fishers, name: langStringDefault("family.5d202758ec817e34a729e9c619552d06"), desc: langStringDefault("family.64458fd14bc4bb3efa9bea0e7a8d24cd", systemUtil.numberFormat(1500)), needScore: 1500, win: [ { type: FamilyContractWinTypes.FAMILY_POINTS, amount: 500 }] },
-    { id: 22, type: FamilyContractList.drifters, name: langStringDefault("family.feb88131ff539142387772e6916e7247"), desc: langStringDefault("family.6dc2bb6f1dc6a6e9bbd6d92893efe6b5", systemUtil.numberFormat(1000000)), needScore: 1000000, win: [{ type: FamilyContractWinTypes.FAMILY_POINTS, amount: 500 }, { type: FamilyContractWinTypes.MONEY, amount: 25000 } ] },
-    { id: 23, type: FamilyContractList.robbers, name: langStringDefault("family.9dd7425292118be971fdc620dcdb91f3"), desc: langStringDefault("family.7cef4ed86a29aadfd5f651b7caed6320", systemUtil.numberFormat(75000)), needScore: 75000, win: [{ type: FamilyContractWinTypes.FAMILY_POINTS, amount: 500 }, { type: FamilyContractWinTypes.MONEY, amount: 25000 } ] },
+    { id: 1, type: FamilyContractList.delivers, name: langStringDefault("family.4e4fce6c4b9d77dd474c5dac3bc4e864"), desc: langStringDefault("family.ce3116b93c4c2b06b1b050d91c11d612", systemUtil.numberFormat(100)), needScore: 100, win: [ { type: FamilyContractWinTypes.FAMILY_POINTS, amount: 1000 } ] }, // 🈶 "Courier"
+    { id: 2, type: FamilyContractList.taxists, name: langStringDefault("family.95e92a0dbb7d21522559c244f00aaba1"), desc: langStringDefault("family.c838e4b23caddb9cb7978d903f3e6c38", systemUtil.numberFormat(100)), needScore: 100, win: [ { type: FamilyContractWinTypes.FAMILY_POINTS, amount: 1000 } ] }, // 🈶 "Taxi Park"
+    { id: 3, type: FamilyContractList.builders, name: langStringDefault("family.f04ef6322823a6ed918c3588091e2da3"), desc: langStringDefault("family.3575658b555bd513c14e9b5fd3042ae2"), needScore: 2, win: [ { type: FamilyContractWinTypes.FAMILY_POINTS, amount: 1000 } ] }, // 🈶 "Foreman"
+    { id: 4, type: FamilyContractList.garders, name: langStringDefault("family.5ed5b5de391a869ae1c3e4f35f778d8b"), desc: langStringDefault("family.e8647b714e399dfd8fcd8b169742f73b", systemUtil.numberFormat(50000)), needScore: 50000, win: [ { type: FamilyContractWinTypes.FAMILY_POINTS, amount: 1000 } ] }, // 🈶 "Gardener"
+    { id: 5, type: FamilyContractList.helpers, name: langStringDefault("family.1aae0b134d5b644ad033e88364b67058"), desc: langStringDefault("family.6de17758efda0f85fa36322fae0dc328", systemUtil.numberFormat(50000)), needScore: 50000, win: [ { type: FamilyContractWinTypes.FAMILY_POINTS, amount: 1000 }] }, // 🈶 "Assistants"
+    { id: 6, type: FamilyContractList.cleaners, name: langStringDefault("family.813c3e0e8beb0b9e020a5fc8d2493053"), desc: langStringDefault("family.0397e879d55349098eba745653049640", systemUtil.numberFormat(50000)), needScore: 50000, win: [ { type: FamilyContractWinTypes.FAMILY_POINTS, amount: 1000 } ] }, // 🈶 "Cleaner"
+    { id: 7, type: FamilyContractList.moneytransfers, name: langStringDefault("family.c1bbfc9971572fd60d3d219a988e1bf0"), desc: langStringDefault("family.1d66fd7dac853fbf1c9bfc4e8d16f4c8", systemUtil.numberFormat(100000)), needScore: 100000, win: [ { type: FamilyContractWinTypes.FAMILY_POINTS, amount: 1000 }] }, // 🈶 "Money Changer"
+    { id: 8, type: FamilyContractList.onliners, name: langStringDefault("family.0182bb2253899c3cf805f470b0508eff"), desc: langStringDefault("family.03e456a27d7acec1e50579cb6d7ff39c", systemUtil.numberFormat(80)), needScore: 80, win: [ { type: FamilyContractWinTypes.FAMILY_POINTS, amount: 1000 } ] }, // 🈶 "The Cumbersome Ones"
+    { id: 9, type: FamilyContractList.fishers, name: langStringDefault("family.f98a14113d7396aaf70662f0db946836"), desc: langStringDefault("family.af9401fba2883ceffe1f6627d88e47a9", systemUtil.numberFormat(3000)), needScore: 3000, win: [ { type: FamilyContractWinTypes.FAMILY_POINTS, amount: 1000 }] }, // 🈶 "Fishing"
+    { id: 10, type: FamilyContractList.drifters, name: langStringDefault("family.59d1dc98c873f68a903bfbf7dde5c36b"), desc: langStringDefault("family.a76cc2b86debddbda687062e952bcafb", systemUtil.numberFormat(2000000)), needScore: 2000000, win: [{ type: FamilyContractWinTypes.FAMILY_POINTS, amount: 1000 }, { type: FamilyContractWinTypes.MONEY, amount: 50000 } ] }, // 🈶 "A Family of Drifters"
+    { id: 11, type: FamilyContractList.farmers, name: langStringDefault("family.be88dfa61d62f1fd19969d42c18314c9"), desc: langStringDefault("family.e1fd844e531fd83dda98b47329fe3061", systemUtil.numberFormat(50)), needScore: 50, win: [{ type: FamilyContractWinTypes.FAMILY_POINTS, amount: 1000 }] }, // 🈶 "Chief Miner"
+    { id: 12, type: FamilyContractList.farmers, name: langStringDefault("family.138b030cf5470caa55353daba9291251"), desc: langStringDefault("family.6ba1f22bcf9011540b56dffb2c1828ee", systemUtil.numberFormat(25)), needScore: 25, win: [{ type: FamilyContractWinTypes.FAMILY_POINTS, amount: 500 } ] }, // 🈶 "Junior Miner"
+    { id: 13, type: FamilyContractList.delivers, name: langStringDefault("family.88aca7feea68d75e14f70b7cf3578838"), desc: langStringDefault("family.931508210faa8bd31052ce8419849fd2", systemUtil.numberFormat(50)), needScore: 50, win: [ { type: FamilyContractWinTypes.FAMILY_POINTS, amount: 500 } ] }, // 🈶 "Courier"
+    { id: 14, type: FamilyContractList.taxists, name: langStringDefault("family.61f8ecd58504064cebece60aece3e855"), desc: langStringDefault("family.edb7a9ab306989831e330729263d4213", systemUtil.numberFormat(50)), needScore: 50, win: [ { type: FamilyContractWinTypes.FAMILY_POINTS, amount: 500 } ] }, // 🈶 "Taxi Park"
+    { id: 15, type: FamilyContractList.builders, name: langStringDefault("family.9c8e85ddb3b247fe8f53985bec305a77"), desc: langStringDefault("family.44a8a718dd62456134b137b807492729"), needScore: 1, win: [ { type: FamilyContractWinTypes.FAMILY_POINTS, amount: 500 } ] }, // 🈶 "Foreman"
+    { id: 16, type: FamilyContractList.garders, name: langStringDefault("family.dc9aa82e53df8e403fdeeca2f823f2eb"), desc: langStringDefault("family.b95f3e9ddc6b102fd062b110695f767a", systemUtil.numberFormat(25000)), needScore: 25000, win: [ { type: FamilyContractWinTypes.FAMILY_POINTS, amount: 500 } ] }, // 🈶 "Gardener"
+    { id: 17, type: FamilyContractList.helpers, name: langStringDefault("family.83744f4bceed1c8c8771005d73785763"), desc: langStringDefault("family.3b41c62f64750a0d7ba8af22b74f6765", systemUtil.numberFormat(25000)), needScore: 25000, win: [ { type: FamilyContractWinTypes.FAMILY_POINTS, amount: 500 }] }, // 🈶 "Assistants"
+    { id: 18, type: FamilyContractList.cleaners, name: langStringDefault("family.943f126df7c7185566f2cac202a2ce4b"), desc: langStringDefault("family.3d7a572063c1e1f085f8fd7b33e1c95a", systemUtil.numberFormat(25000)), needScore: 25000, win: [ { type: FamilyContractWinTypes.FAMILY_POINTS, amount: 500 } ] }, // 🈶 "Cleaner"
+    { id: 19, type: FamilyContractList.moneytransfers, name: langStringDefault("family.7d1bfc4069a498717aef17b9e9779617"), desc: langStringDefault("family.837041707ba77f3e276c1976c938aa32", systemUtil.numberFormat(50000)), needScore: 50000, win: [ { type: FamilyContractWinTypes.FAMILY_POINTS, amount: 500 }] }, // 🈶 "Money Changer"
+    { id: 20, type: FamilyContractList.onliners, name: langStringDefault("family.b6c8d6063d02165b24377596fdd1c329"), desc: langStringDefault("family.14f7cddcbd9a31f7b3a8c882de3604a6", systemUtil.numberFormat(40)), needScore: 40, win: [ { type: FamilyContractWinTypes.FAMILY_POINTS, amount: 500 } ] }, // 🈶 "The Clumsy Ones"
+    { id: 21, type: FamilyContractList.fishers, name: langStringDefault("family.5d202758ec817e34a729e9c619552d06"), desc: langStringDefault("family.64458fd14bc4bb3efa9bea0e7a8d24cd", systemUtil.numberFormat(1500)), needScore: 1500, win: [ { type: FamilyContractWinTypes.FAMILY_POINTS, amount: 500 }] }, // 🈶 "Fishing"
+    { id: 22, type: FamilyContractList.drifters, name: langStringDefault("family.feb88131ff539142387772e6916e7247"), desc: langStringDefault("family.6dc2bb6f1dc6a6e9bbd6d92893efe6b5", systemUtil.numberFormat(1000000)), needScore: 1000000, win: [{ type: FamilyContractWinTypes.FAMILY_POINTS, amount: 500 }, { type: FamilyContractWinTypes.MONEY, amount: 25000 } ] }, // 🈶 "A Family of Drifters"
+    { id: 23, type: FamilyContractList.robbers, name: langStringDefault("family.9dd7425292118be971fdc620dcdb91f3"), desc: langStringDefault("family.7cef4ed86a29aadfd5f651b7caed6320", systemUtil.numberFormat(75000)), needScore: 75000, win: [{ type: FamilyContractWinTypes.FAMILY_POINTS, amount: 500 }, { type: FamilyContractWinTypes.MONEY, amount: 25000 } ] }, // 🈶 "Robbers"
 ]
 
 export const FamilyTasks:FamilyTasksInterface[] = [
     {
         type: 0,
-        name: langStringDefault("family.c7d2ac17de74a633a0fe78e790e52dbe"),
-        info: langStringDefault("family.fcfea1077ec04dd44d8565a2bc3aafb7"),
-        desc: langStringDefault("family.3030a094a47cea7929c4e5f0448419da"),
+        name: langStringDefault("family.c7d2ac17de74a633a0fe78e790e52dbe"), // 🈶 "Transport of Nails and Box"
+        info: langStringDefault("family.fcfea1077ec04dd44d8565a2bc3aafb7"), // 🈶 "Bring the Delivery from the Warehouse to the Construction Site."
+        desc: langStringDefault("family.3030a094a47cea7929c4e5f0448419da"), // 🈶 "per Box"
         scores: 10,
         money: 700,
         color: "",
@@ -269,9 +269,9 @@ export const FamilyTasks:FamilyTasksInterface[] = [
     },
     {
         type: 0,
-        name: langStringDefault("family.9471bba9ae8e92f1322f53707eb09704"),
-        info:langStringDefault("family.efaf6da5e4e9288067770fdb363f7ba3"),
-        desc: langStringDefault("family.376cfd3e40844b1e79fd7f79ee0e1b5b"),
+        name: langStringDefault("family.9471bba9ae8e92f1322f53707eb09704"), // 🈶 "Tool Delivery"
+        info:langStringDefault("family.efaf6da5e4e9288067770fdb363f7ba3"), // 🈶 "Take the Tools to Your Workshop."
+        desc: langStringDefault("family.376cfd3e40844b1e79fd7f79ee0e1b5b"), // 🈶 "per Box"
         color: "green",
         scores: 10,
         money: 700,
@@ -283,9 +283,9 @@ export const FamilyTasks:FamilyTasksInterface[] = [
     },
     {
         type: 0,
-        name: langStringDefault("family.108907141cef9dc10d8a80d07c584269"),
-        info:langStringDefault("family.448446fe69ec162d03e7bca9908def5f"),
-        desc: langStringDefault("family.8b3844bc7875951954eee97036324bc1"),
+        name: langStringDefault("family.108907141cef9dc10d8a80d07c584269"), // 🈶 "Orange Tree Seed Delivery"
+        info:langStringDefault("family.448446fe69ec162d03e7bca9908def5f"), // 🈶 "Bring the Orange Seeds to the Farm."
+        desc: langStringDefault("family.8b3844bc7875951954eee97036324bc1"), // 🈶 "per Box"
         color: "orange",
         scores: 10,
         money: 700,
@@ -311,10 +311,10 @@ type LevelInfoType = {
     canBuyAirHouse: boolean;
 }[];
 export const LevelInfo:LevelInfoType = [
-    {desc: langStringDefault("family.593d0cb060f735f512f77d1c162a484b"), members: 0, scores: 0, wins: 0, coin: 0, canBuyMultiHouse: true, canBuyCustomHouse: true, canBuyAirHouse: false },
-    {desc: langStringDefault("family.e5db7317ded27b6f82f4ae749490608e"),    members: 15, scores: 24000, wins: 10, coin: 15999, canBuyMultiHouse: true, canBuyCustomHouse: true, canBuyAirHouse: false },
-    {desc: langStringDefault("family.c7ad8ae8f62c962144b0ca15386108ea"), members: 20, scores: 80000, wins: 12, coin: 21999, canBuyMultiHouse: true, canBuyCustomHouse: true, canBuyAirHouse: true },
-    {desc: langStringDefault("family.47edf8a03fe606681cbdc93f59f62339"), members: 30, scores: 120000, wins: 20, coin: 24999, canBuyMultiHouse: true, canBuyCustomHouse: true, canBuyAirHouse: true }
+    {desc: langStringDefault("family.593d0cb060f735f512f77d1c162a484b"), members: 0, scores: 0, wins: 0, coin: 0, canBuyMultiHouse: true, canBuyCustomHouse: true, canBuyAirHouse: false }, // 🈶 "You Can Own Houses and Family Cars."
+    {desc: langStringDefault("family.e5db7317ded27b6f82f4ae749490608e"),    members: 15, scores: 24000, wins: 10, coin: 15999, canBuyMultiHouse: true, canBuyCustomHouse: true, canBuyAirHouse: false }, // 🈶 "The Ability to Own Family Houses with More Space for Family Traffic. The Ability to Rob Stores."
+    {desc: langStringDefault("family.c7ad8ae8f62c962144b0ca15386108ea"), members: 20, scores: 80000, wins: 12, coin: 21999, canBuyMultiHouse: true, canBuyCustomHouse: true, canBuyAirHouse: true }, // 🈶 "Opportunity to Buy a Helipad and Receive Orders from Lamar."
+    {desc: langStringDefault("family.47edf8a03fe606681cbdc93f59f62339"), members: 30, scores: 120000, wins: 20, coin: 24999, canBuyMultiHouse: true, canBuyCustomHouse: true, canBuyAirHouse: true } // 🈶 "You Will Be a Full-Fledged Faction with the Abilities of Your Chosen Family Development Branch"
 ];
 
 
@@ -350,11 +350,11 @@ type FamilyUpgrades  = {
  * После формирования семей айди не менять, иначе поменяются местами текущие улучшения
  */
 export const FamilyUpgrade:FamilyUpgrades[] = [
-    {id: 1, name: langStringDefault("family.0662c186ec9bede4772e1975b231e41d"), desc:langStringDefault("family.48fcc4ba17f774598bb374dc0fde6ce6"), price: {money:300000, coin: 500}, amount: 10, max: 1000-family_max_users, default: family_max_users, multiple: 1.2},
-    {id: 2, name: langStringDefault("family.0f276fc0d21afe807c220027b0431305"), desc:langStringDefault("family.f725e69002864255feb8385836389c35"), price: {money:100000, coin: 250}, amount: 2, max: 100-family_max_cars, default: family_max_cars, multiple: 1.2},
-    {id: 3, name: langStringDefault("family.3d23dd0ea94825d14c0d65153af8ccef"), desc:langStringDefault("family.b19bb1859ba2257ce1b4ce6a62cd704e"), price: {money:200000, coin: 300}, amount: 1000, max: 20000-family_max_cargo, default: family_max_cargo, multiple: 1.2},
+    {id: 1, name: langStringDefault("family.0662c186ec9bede4772e1975b231e41d"), desc:langStringDefault("family.48fcc4ba17f774598bb374dc0fde6ce6"), price: {money:300000, coin: 500}, amount: 10, max: 1000-family_max_users, default: family_max_users, multiple: 1.2}, // 🈶 "Increase the Family Limit. At the Moment, the Maximum"
+    {id: 2, name: langStringDefault("family.0f276fc0d21afe807c220027b0431305"), desc:langStringDefault("family.f725e69002864255feb8385836389c35"), price: {money:100000, coin: 250}, amount: 2, max: 100-family_max_cars, default: family_max_cars, multiple: 1.2}, // 🈶 "Increase the Number of Family Transports. At the Moment, the Seats"
+    {id: 3, name: langStringDefault("family.3d23dd0ea94825d14c0d65153af8ccef"), desc:langStringDefault("family.b19bb1859ba2257ce1b4ce6a62cd704e"), price: {money:200000, coin: 300}, amount: 1000, max: 20000-family_max_cargo, default: family_max_cargo, multiple: 1.2}, // 🈶 "Increase the Limit for the Stored Cargo of the Family. Currently, the Limit is"
     // {id: 3, name: 'Подземная парковка. Увеличивает максимальный лимит авто семьи', desc:'мест для авто', price: {money:1000, coin: 100}, amount: 10, max: 10, default: 0},
-    {id: 4, name: "", desc:langStringDefault("family.dcb6805f3139586c25fe894b78a94dba"), price: {money:0, coin: 1000}, amount: 1, max: 1, default: 0, multiple: 1}
+    {id: 4, name: "", desc:langStringDefault("family.dcb6805f3139586c25fe894b78a94dba"), price: {money:0, coin: 1000}, amount: 1, max: 1, default: 0, multiple: 1} // 🈶 "Rename the Family"
 ]
 
 export const getFamilyUpgradeLevelPrice = (id: number, level: number, priceType:keyof price) => {

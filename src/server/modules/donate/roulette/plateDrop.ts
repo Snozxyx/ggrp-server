@@ -9,9 +9,9 @@ export class PlateDrop extends DropBase {
     }
 
     protected onDropActivated(player: PlayerMp): boolean {
-        let m = menu.new(player, player.user.LangString("plateDrop.553ccfb23d09129fde790eb0ba69987b"), player.user.LangString("plateDrop.58e7d46ced03bccbaaa3c9c73104df30"));
+        let m = menu.new(player, player.user.LangString("plateDrop.553ccfb23d09129fde790eb0ba69987b"), player.user.LangString("plateDrop.58e7d46ced03bccbaaa3c9c73104df30")); // 🈶 "Select a car"
         if (player.user.myVehicles.length === 0) {
-            player.notify(player.user.LangString("plateDrop.fca0554950903415755adcc943315fa4"));
+            player.notify(player.user.LangString("plateDrop.fca0554950903415755adcc943315fa4")); // 🈶 "You have no vehicle to put a number on"
             return false;
         }
         

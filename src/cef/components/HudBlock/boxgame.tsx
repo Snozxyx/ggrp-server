@@ -72,8 +72,8 @@ export class HudMoneyGame extends Component<
         return (
           <>
             <span>
-            {LangString("components.HudBlock.boxgame.29fa636b20986971c33d58721d39bfc2")}
-            {LangString("components.HudBlock.boxgame.788a7ed8b5b487f4afd2083bec09eebb")}
+            {LangString("components.HudBlock.boxgame.29fa636b20986971c33d58721d39bfc2")} // 🈶 "Deliver the bag"
+            {LangString("components.HudBlock.boxgame.788a7ed8b5b487f4afd2083bec09eebb")} // 🈶 "Mark on the map"
             </span>
           </>
         );
@@ -82,7 +82,7 @@ export class HudMoneyGame extends Component<
         return (
           <>
             <span>
-            {LangString("components.HudBlock.boxgame.899d6aaf071afb917ec97e0d9bd6d9b4")}{" "}
+            {LangString("components.HudBlock.boxgame.899d6aaf071afb917ec97e0d9bd6d9b4")}{" "} // 🈶 "Bag adjusted"
               <span style={{ fontWeight: "900" }}>{this.state.player}</span>
             </span>
           </>
@@ -92,7 +92,7 @@ export class HudMoneyGame extends Component<
         return (
           <>
             <span>
-            {LangString("components.HudBlock.boxgame.22154fab7e94858791fadc3127d5ade6")}
+            {LangString("components.HudBlock.boxgame.22154fab7e94858791fadc3127d5ade6")} // 🈶 "Delivered the package"
             </span>
           </>
         );

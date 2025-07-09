@@ -12,17 +12,17 @@ export function SpawnArielNPC() {
 
     new ServerNpc(NEW_YEAR_ARIEL_NPC_ID, NEW_YEAR_ARIEL_NPC_PARAMETERS, DEFAULT_ARIEL_DIALOG_ID);
 
-    registerDialog({
+    registerDialog({ // 🈶 "*looks with a cute look*"
         id: DEFAULT_ARIEL_DIALOG_ID,
         characterName: NEW_YEAR_ARIEL_NPC_NAME,
         nodes: [
             {
                 id: 0,
                 npcReplies: [
-                    {text: langStringDefault("ariel.d075a12ccbfed44afb74e632e7542399")}
+                    {text: langStringDefault("ariel.d075a12ccbfed44afb74e632e7542399")} // 🈶 "*looks with a cute look*"
                 ],
                 answers: [
-                    {text: langStringDefault("ariel.84bdd957b4592a21771ab5169a848454"), isExit: true}
+                    {text: langStringDefault("ariel.84bdd957b4592a21771ab5169a848454"), isExit: true} // 🈶 "well, you`re here too, don`t start"
                 ]
             }
         ]

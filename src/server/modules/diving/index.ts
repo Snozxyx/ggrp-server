@@ -49,9 +49,9 @@ async function giveMap(player: PlayerMp) {
     player.user.giveItem(randMap.itemId, true);
 }
 
-CustomEvent.registerClient("diving:dive", (player) => {
+CustomEvent.registerClient("diving:dive", (player) => { // 🈶 "You`re not wearing a wetsuit"
     if (!player.user.haveItem(DIVING_COSTUME_ITEM_ID))
-        return player.notify(player.user.LangString("index.78a12505c8d94ba69cc121c66c6b7ac6"));
+        return player.notify(player.user.LangString("index.78a12505c8d94ba69cc121c66c6b7ac6")); // 🈶 "You`re not wearing a wetsuit"
 
     player.user.setJobDress(player.user.male ? DRESS_CONFIG_MALE : DRESS_CONFIG_FEMALE);
     divers.set(player.user.id, true);
@@ -88,8 +88,8 @@ CustomEvent.registerClient("diving:reward", (player, isMapMission: boolean) => {
     giveMap(player);
 });
 
-CustomEvent.registerClient("diving:deleteMapItem", (player, item_id: number) => {
+CustomEvent.registerClient("diving:deleteMapItem", (player, item_id: number) => { // 🈶 "Map activated"
     inventory.deleteItemsById(player, item_id, 1);
-    player.notify(player.user.LangString("index.46f3f000fcccd18780b62a472521ca79"), "success");
+    player.notify(player.user.LangString("index.46f3f000fcccd18780b62a472521ca79"), "success"); // 🈶 "Map activated"
 });
 

@@ -23,7 +23,7 @@ CustomEvent.registerClient('illdata:data', (player, targetID: number) => {
     if(target.dimension !== player.dimension || player.dist(target.position) > 7) return false;
     return target.user.illData
 })
-CustomEvent.registerClient('illdata:heal', (player, targetID: number, ill: IllId, cost: number) => {
+CustomEvent.registerClient('illdata:heal', (player, targetID: number, ill: IllId, cost: number) => { // 🈶 "The patient is healed"
     const user = player.user;
     if(!user) return;
     if(user.fraction != 16) return;
@@ -48,10 +48,10 @@ CustomEvent.registerClient('illdata:heal', (player, targetID: number, ill: IllId
     }
     if(!checkPrice()) return;
 
-    target.user.tryPayment(cost, 'all', () => checkPrice() && checkPlayers(), langStringDefault("survival.e493dcce29b0ef0a2308432f08729fdd", cfg.name), 'EMS').then(status => {
+    target.user.tryPayment(cost, 'all', () => checkPrice() && checkPlayers(), langStringDefault("survival.e493dcce29b0ef0a2308432f08729fdd", cfg.name), 'EMS').then(status => { // 🈶 "The patient is healed"
         if(!status) return;
         target.user.setIll(ill, 0);
-        player.notify(langStringDefault("survival.b8f8fcca3c1fd6abb495afb55025cb17"), 'success');
+        player.notify(langStringDefault("survival.b8f8fcca3c1fd6abb495afb55025cb17"), 'success'); // 🈶 "The patient is healed"
         target.notify(langStringDefault("survival.10a3f5488f06a0d29fe36b1302c4023f", cfg.name), 'success');
         
         CustomEvent.triggerClient(player, 'markDeath:destroy')// Entferne den Marker eines toten Spielers, wenn es einen gibt
@@ -120,12 +120,12 @@ CustomEvent.registerClient('survival:death', (player, x: number, y: number, z: n
         // }
     }, 100)
 })
-CustomEvent.registerClient('heal:payauto', (player) => {
+CustomEvent.registerClient('heal:payauto', (player) => { // 🈶 "Payment for hospital treatment"
     const user = player.user;
     if (!user) return false;
     const sum = user.haveActiveLicense('med') ? QUICK_HEAL_COST.AUTO_LICENSE : QUICK_HEAL_COST.AUTO;
     if (user.money < sum) return false;
-    user.removeMoney(sum, true, langStringDefault("survival.211172dcabfae38e2ea64eccf4d73239"));
+    user.removeMoney(sum, true, langStringDefault("survival.211172dcabfae38e2ea64eccf4d73239")); // 🈶 "Payment for hospital treatment"
     const chest = MoneyChestClass.getByFraction(16);
     if(chest) chest.addMoney(null, sum * 0.2, false);
     return true;
@@ -157,10 +157,10 @@ CustomEvent.registerClient('heal:end', (player) => {
 })
 
 
-colshapes.new(SURGEON_POS, langStringDefault("survival.8ec81c1ce1f3ce672d3a511cc6c5e891"), (player) => {
+colshapes.new(SURGEON_POS, langStringDefault("survival.8ec81c1ce1f3ce672d3a511cc6c5e891"), (player) => { // 🈶 "Surgery"
     const user = player.user;
     if(!user) return;
-    user.tryPayment(SURGEON_COST, 'all', () => true, langStringDefault("survival.04a17cce6a72c4406f2751c6a3d4b5c7"), 'EMS').then(status => {
+    user.tryPayment(SURGEON_COST, 'all', () => true, langStringDefault("survival.04a17cce6a72c4406f2751c6a3d4b5c7"), 'EMS').then(status => { // 🈶 "Payment for the surgeon"
         if(!status) return;
         user.startCustomization()
 

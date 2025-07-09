@@ -362,5 +362,5 @@ export const npcGrabCarSetting = {
     npcHeading: 129,
     /** Место для маркера сдачи ТС (радиус будет 4м) */
     vehiclePos: {x: 293.73, y: -1188.57, z: 28.26},
-    incorrectCarText: ["Das ist mir klar, aber ich brauche dieses Verkehrsmittel nicht.", "Nein, ich brauche es nicht.", "Ich habe dieses Modell eigentlich nicht gewollt.", "Bringen Sie mir nichts, nur das, was ich verlange", langStringDefault("vehicles.dccb67fe1c1a20ac8d120c0cd3fa2252")]
+    incorrectCarText: ["Das ist mir klar, aber ich brauche dieses Verkehrsmittel nicht.", "Nein, ich brauche es nicht.", "Ich habe dieses Modell eigentlich nicht gewollt.", "Bringen Sie mir nichts, nur das, was ich verlange", langStringDefault("vehicles.dccb67fe1c1a20ac8d120c0cd3fa2252")] // 🈶 "I don`t accept it, what should I do with it?"
 }

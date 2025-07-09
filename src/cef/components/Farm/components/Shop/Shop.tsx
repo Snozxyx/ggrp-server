@@ -188,7 +188,7 @@ export class Shop extends Component<{}, {
                     <div className="shop_paybox_box">
                         <PayBox ref={this._child} />
                         <div className="shop_buy" onClick={() => this.buy()} >
-                            <img src={check}/>{LangString("components.Farm.components.Shop.Shop.2d04017469248ea871b064be06219652")}
+                            <img src={check}/>{LangString("components.Farm.components.Shop.Shop.2d04017469248ea871b064be06219652")} // 🈶 "Pay"
                         </div>
                     </div>
                 </div>
@@ -197,12 +197,12 @@ export class Shop extends Component<{}, {
 
                 <div className={`farm-shop-left__button ${this.state.cat === "seeds" ? "farm-active" : null}`} onClick={() => this.setCat("seeds")}>
                     <img src={svg["seeds"]} alt=""/>
-                    {LangString("components.Farm.components.Shop.Shop.ba5e9268210b2ca22c7f768fe9ffc2b8")}
+                    {LangString("components.Farm.components.Shop.Shop.ba5e9268210b2ca22c7f768fe9ffc2b8")} // 🈶 "SEEDS"
                 </div>
 
                 <div className={`farm-shop-left__button ${this.state.cat === "feed" ? "farm-active" : null}`} onClick={() => this.setCat("feed")}>
                     <img src={svg["box"]} alt=""/>
-                    {LangString("components.Farm.components.Shop.Shop.484ccbd7a5c2526355feb36048aa952d")}
+                    {LangString("components.Farm.components.Shop.Shop.484ccbd7a5c2526355feb36048aa952d")} // 🈶 "FODDER"
                 </div>
             </div>
 
@@ -210,17 +210,17 @@ export class Shop extends Component<{}, {
 
                 {this.state.cat === "seeds" && <div className="farm-shop-middle__nav">
                     <div className={`${this.state.subCat === "greenhouse" ? "farm-active" : null}`} onClick={() => this.setSubCat("greenhouse")}>
-                        <span>{LangString("components.Farm.components.Shop.Shop.5f351b0c7ab9886271b8a14d541a5768")}</span>
+                        <span>{LangString("components.Farm.components.Shop.Shop.5f351b0c7ab9886271b8a14d541a5768")}</span> // 🈶 "Greenhouse"
                     </div>
                     <div className={`${this.state.subCat === "field" ? "farm-active" : null}`} onClick={() => this.setSubCat("field")}>
-                        <span>{LangString("components.Farm.components.Shop.Shop.5b53f1d69aec8e1640099cbb3eaff9ad")}</span>
+                        <span>{LangString("components.Farm.components.Shop.Shop.5b53f1d69aec8e1640099cbb3eaff9ad")}</span> // 🈶 "Field"
                     </div>
                 </div>}
 
                 <div className="farm-shop-middle-scroll">
 
                     {
-                        this.getCurrentShop().map((el, key) => {
+                        this.getCurrentShop().map((el, key) => { // 🈶 "In the basket"
                             return <div className="farm-shop-middle-scroll-block" key={key}>
                                 <img src={productImages[`Item_${el.item_id}`]} className="farm-shop-middle-scroll-block__image" alt=""/>
                                 <div className="farm-shop-middle-scroll-block-inform">
@@ -228,7 +228,7 @@ export class Shop extends Component<{}, {
                                     <div className="farm-shop-middle-scroll-block-inform__price">$ { el.price.toString().replace(/\B(?<!\.\d*)(?=(\d{3})+(?!\d))/g, " ") }</div>
                                     <div className="farm-shop-middle-scroll-block-inform__button" onClick={() => this.addToBasket(key)}>
                                         <img src={svg["cart"]} alt=""/>
-                                        <span>{LangString("components.Farm.components.Shop.Shop.c493ec65e6dea24bd3c71881dc533d98")}</span>
+                                        <span>{LangString("components.Farm.components.Shop.Shop.c493ec65e6dea24bd3c71881dc533d98")}</span> // 🈶 "In the basket"
                                     </div>
                                 </div>
                             </div>
@@ -244,13 +244,13 @@ export class Shop extends Component<{}, {
                 <div className="farm-shop-right-top">
 
                     <div className="farm-shop-right-top__balance">
-                        <div>{LangString("components.Farm.components.Shop.Shop.5e60345f5c5de4807d3e7267b1ea0964")}</div>
+                        <div>{LangString("components.Farm.components.Shop.Shop.5e60345f5c5de4807d3e7267b1ea0964")}</div> // 🈶 "BALANCE:"
                         <span>$ {CEF.user.money.toString().replace(/\B(?<!\.\d*)(?=(\d{3})+(?!\d))/g, " ")}</span>
                         <p>$ {CEF.user.bank.toString().replace(/\B(?<!\.\d*)(?=(\d{3})+(?!\d))/g, " ")}</p>
                     </div>
 
                     <div className="farm-shop-right-top__result">
-                        <div>{LangString("components.Farm.components.Shop.Shop.54d8a6f639be7580f6573879cfd5bdb8")}</div>
+                        <div>{LangString("components.Farm.components.Shop.Shop.54d8a6f639be7580f6573879cfd5bdb8")}</div> // 🈶 "TOTAL:"
                         <span>$ {this.getTotalAmount().toString().replace(/\B(?<!\.\d*)(?=(\d{3})+(?!\d))/g, " ")}</span>
                     </div>
 
@@ -261,14 +261,14 @@ export class Shop extends Component<{}, {
                         })
                     }}>
                         <img src={svg["mark"]} alt=""/>
-                        <span>{LangString("components.Farm.components.Shop.Shop.db8d04bc3ddff856612984d2e6cbad0c")}</span>
+                        <span>{LangString("components.Farm.components.Shop.Shop.db8d04bc3ddff856612984d2e6cbad0c")}</span> // 🈶 "BUY"
                     </div>
 
                 </div>
 
                 <div className="farm-shop-right__title">
                     <img src={svg["cart"]} alt=""/>
-                    {LangString("components.Farm.components.Shop.Shop.0a5f14c4d96357e7b7332888e75da2fb")} <span>SHOP</span>
+                    {LangString("components.Farm.components.Shop.Shop.0a5f14c4d96357e7b7332888e75da2fb")} <span>SHOP</span> // 🈶 "YOUR"
                 </div>
 
                 <div className="farm-shop-right-scroll">

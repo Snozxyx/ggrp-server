@@ -10,8 +10,8 @@ export class AnimalFarmActivity extends FarmActivityBase {
     constructor(public readonly data: IAnimalWorkData) {
         super(data.id, data.points)
 
-        data.animals.forEach(a => {
-            this._animals.push([a, colshapes.new(new mp.Vector3(data.points[a.id].pos.x, data.points[a.id].pos.y, data.points[a.id].pos.z), LangString("animal.d265fadbadce56da9e11dc5afc79541e"), 
+        data.animals.forEach(a => { // 🈶 "Cow"
+            this._animals.push([a, colshapes.new(new mp.Vector3(data.points[a.id].pos.x, data.points[a.id].pos.y, data.points[a.id].pos.z), LangString("animal.d265fadbadce56da9e11dc5afc79541e"),  // 🈶 "Cow"
             _ => {
                     CustomEvent.triggerServer("farm:workPoint:enter", a.id)
                 }, { type: -1, radius: 2 })])

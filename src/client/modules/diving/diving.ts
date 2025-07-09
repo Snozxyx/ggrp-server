@@ -8,14 +8,14 @@ import {colshapes} from "../checkpoints";
 import {CHEST_PROP} from "../../../shared/diving/work.config";
 import {system} from "../system";
 
-CustomEvent.registerServer("diving:debug:chests", () => {
-    DEFAULT_CHESTS.map(el => {
-        colshapes.new(
+CustomEvent.registerServer("diving:debug:chests", () => { // 🈶 "Crack the chest"
+    DEFAULT_CHESTS.map(el => { // 🈶 "Crack the chest"
+        colshapes.new( // 🈶 "Crack the chest"
             new mp.Vector3(
                 el.chestData.position.x,
                 el.chestData.position.y,
                 el.chestData.position.z - 1),
-            LangString("diving.90c42d98596e19cf0ade7e1064ba1306"),
+            LangString("diving.90c42d98596e19cf0ade7e1064ba1306"), // 🈶 "Crack the chest"
             () => {},
             {
                 color: [255, 0, 0, 255],
@@ -27,11 +27,11 @@ CustomEvent.registerServer("diving:debug:chests", () => {
             rotation: el.chestData.rotation
         })
 
-        system.createBlip(
+        system.createBlip( // 🈶 "debug chest"
             351,
             6,
             el.chestData.position,
-            LangString("diving.fdbb1ae066cc7a343145637c239d9a42"),
+            LangString("diving.fdbb1ae066cc7a343145637c239d9a42"), // 🈶 "debug chest"
             0,
             true
         )
@@ -53,9 +53,9 @@ export class Diving {
 
         CustomEvent.registerServer("diving:createMission", () => this.createMissionHandle());
 
-        CustomEvent.registerServer("diving:useMap", (item_id: number) => {
-            if (!this.isWorking) return user.notify(LangString("diving.63a05a572cdf6f16826f5cb0255c0255"), "error");
-            if (this.diveManager) return user.notify(LangString("diving.668577f3a9655abb5d3ad2055362f385"), "error");
+        CustomEvent.registerServer("diving:useMap", (item_id: number) => { // 🈶 "I need a job as a diver"
+            if (!this.isWorking) return user.notify(LangString("diving.63a05a572cdf6f16826f5cb0255c0255"), "error"); // 🈶 "I need a job as a diver"
+            if (this.diveManager) return user.notify(LangString("diving.668577f3a9655abb5d3ad2055362f385"), "error"); // 🈶 "You have already done the job, finish it and do it again"
 
             this.diveManager = new DiveManager(MAP_CHESTS[Math.floor(Math.random() * MAP_CHESTS.length)]);
             CustomEvent.triggerServer("diving:deleteMapItem", item_id);
@@ -85,7 +85,7 @@ export class Diving {
     }
 
     private onStart() {
-        user.notify(LangString("diving.de902d609e47565ade5154e4f20c191a"), "info");
+        user.notify(LangString("diving.de902d609e47565ade5154e4f20c191a"), "info"); // 🈶 "You have a job as a diver"
         this.isWorking = true;
         CustomEvent.triggerServer("diving:canCreateChest");
         this.interval = setInterval(() => {
@@ -94,7 +94,7 @@ export class Diving {
     }
 
     private onFinish() {
-        user.notify(LangString("diving.39d42ed64c1450e0d47e247bd08f67d9"), "info");
+        user.notify(LangString("diving.39d42ed64c1450e0d47e247bd08f67d9"), "info"); // 🈶 "You have quit your job as a diver"
         clearInterval(this.interval);
         try {
             if (this.diveManager) this.diveManager.destroy();

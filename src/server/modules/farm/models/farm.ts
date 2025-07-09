@@ -49,9 +49,9 @@ export default class Farm {
     }
 
     private static createBestFarmerTable(spot: IBestFarmerSpot): void {
-        colshapes.new(
+        colshapes.new( // 🈶 "Best farmers"
             system.getVector3Mp(spot.pos),
-            player => player?.user?.LangString("farm.6e89a51f81717486cae389e387913c6a") ?? langStringDefault("farm.6e89a51f81717486cae389e387913c6a"), 
+            player => player?.user?.LangString("farm.6e89a51f81717486cae389e387913c6a") ?? langStringDefault("farm.6e89a51f81717486cae389e387913c6a"),  // 🈶 "Best farmers"
                 player => {
                     player.user.setGui("farm")
                     CustomEvent.triggerCef(player, "farm:setComponent", "best")

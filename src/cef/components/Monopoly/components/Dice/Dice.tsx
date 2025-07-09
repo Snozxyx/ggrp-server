@@ -44,8 +44,8 @@ const Dice = (props: {hide: () => void}) => {
         <div className="monopoly-dice-gradient monopoly-dice-gradient__bottom"/>
 
         <div className="monopoly-dice-time">
-            <div className="monopoly-dice-time__text">{LangString("components.Monopoly.components.Dice.Dice.4af3ef6c7c4ca29458a435a7a72ee4d2")}</div>
-            <div className="monopoly-dice-time__timer">{LangString("components.Monopoly.components.Dice.Dice.0f6b1793b7edb5d2a0aa8669b1eb262a")}{secondsLeft}</div>
+            <div className="monopoly-dice-time__text">{LangString("components.Monopoly.components.Dice.Dice.4af3ef6c7c4ca29458a435a7a72ee4d2")}</div> // 🈶 "time to throw"
+            <div className="monopoly-dice-time__timer">{LangString("components.Monopoly.components.Dice.Dice.0f6b1793b7edb5d2a0aa8669b1eb262a")}{secondsLeft}</div> // 🈶 "00:0"
         </div>
 
         <img src={dice[`${diceResults[0]}`]} alt="" className="monopoly-dice__image-left"/>
@@ -54,8 +54,8 @@ const Dice = (props: {hide: () => void}) => {
         <div className="monopoly-dice-description">
             <img src={svg["mouse"]} alt=""/>
             <div className="monopoly-dice-description-text">
-                <div>{LangString("components.Monopoly.components.Dice.Dice.486b8249c61f3c9fe9828122025b92b9")}</div>
-                <span>{LangString("components.Monopoly.components.Dice.Dice.fe9d42e48e9c6287b1426323e8f32578")}</span>
+                <div>{LangString("components.Monopoly.components.Dice.Dice.486b8249c61f3c9fe9828122025b92b9")}</div> // 🈶 "left mouse button"
+                <span>{LangString("components.Monopoly.components.Dice.Dice.fe9d42e48e9c6287b1426323e8f32578")}</span> // 🈶 "Roll the dice"
             </div>
         </div>
 

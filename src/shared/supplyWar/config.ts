@@ -44,7 +44,7 @@ export const SUPPLY_WAR_ALLOW_FRACTIONS: ISupplyWarFraction[] = [
 /** Время подготовки в секундах **/
 export const SUPPLY_WAR_PREPARATION_TIME: number = 300;
 
-export const SUPPLY_WAR_INTERACTION_MESSAGE: string = langStringDefault("supplyWar.config.99311a467248c9feac92a99ed26365a6");
+export const SUPPLY_WAR_INTERACTION_MESSAGE: string = langStringDefault("supplyWar.config.99311a467248c9feac92a99ed26365a6"); // 🈶 "Store"
 export const SUPPLY_WAR_INTERACTION_OPTIONS: colshapeHandleOptions = {
     dimension: 0,
     radius: 5,
@@ -55,7 +55,7 @@ export const SUPPLY_WAR_INTERACTION_OPTIONS: colshapeHandleOptions = {
 export const SUPPLY_WAR_BLIP_SPRITE: number = 615;
 export const SUPPLY_WAR_BLIP_COLOR: number = 59;
 export const SUPPLY_WAR_BLIP_SCALE: number = 0.8;
-export const SUPPLY_WAR_BLIP_NAME: string = langStringDefault("supplyWar.config.8cea0948337c4c871960deeaa5af4aaf");
+export const SUPPLY_WAR_BLIP_NAME: string = langStringDefault("supplyWar.config.8cea0948337c4c871960deeaa5af4aaf"); // 🈶 "The supply war"
 
 export enum SUPPLY_WAR_STEP {
     PREPARATION,

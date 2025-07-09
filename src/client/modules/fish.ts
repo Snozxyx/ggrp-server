@@ -23,23 +23,23 @@ const stopFishing = () => {
     lastThrowLength = 0
 }
 
-CustomEvent.registerServer("rod:use", (level: FISHER_LEVEL, exp: number, stats: {[p: number]: number}) => {
+CustomEvent.registerServer("rod:use", (level: FISHER_LEVEL, exp: number, stats: {[p: number]: number}) => { // 🈶 "You must be where the fish are caught"
     if (!inFishPosStatus()) {
         stopFishing()
-        user.notify(LangString("fish.176e26e6aa11afb1e24cd9574c5bd0e3"), "error")
+        user.notify(LangString("fish.176e26e6aa11afb1e24cd9574c5bd0e3"), "error") // 🈶 "You must be where the fish are caught"
         return
     }
     AttachSystem.removeLocal("fishingrod")
     AttachSystem.addLocal("fishingrod");
 
-    CustomEvent.callServer("fish:haveAccess", FISH_POS_TARGET).then((cfg: { rod: boolean, license: boolean }) => {
+    CustomEvent.callServer("fish:haveAccess", FISH_POS_TARGET).then((cfg: { rod: boolean, license: boolean }) => { // 🈶 "You have no fishing rod in your hand"
         if (!cfg || !cfg.rod) {
-            user.notify(LangString("fish.fc012a4f489c4c829ec42575804472dd"), "error")
+            user.notify(LangString("fish.fc012a4f489c4c829ec42575804472dd"), "error") // 🈶 "You have no fishing rod in your hand"
             stopFishing()
             return
         }
         if (!cfg || !cfg.license) {
-            user.notify(LangString("fish.433216fcfe3e560559bbc5252ff59661"), "error")
+            user.notify(LangString("fish.433216fcfe3e560559bbc5252ff59661"), "error") // 🈶 "A license is required to fish in this location"
             stopFishing()
             return
         }
@@ -49,9 +49,9 @@ CustomEvent.registerServer("rod:use", (level: FISHER_LEVEL, exp: number, stats: 
     })
 })
 
-mp.events.add("fishing:catching:done", async (result: number) => {
+mp.events.add("fishing:catching:done", async (result: number) => { // 🈶 "You didn`t have time to reel in the line as the fish bit."
     if (result >= 100) {
-        user.notify(LangString("fish.3f39fa65b56000bed0a742fb74975077"), "warning")
+        user.notify(LangString("fish.3f39fa65b56000bed0a742fb74975077"), "warning") // 🈶 "You didn`t have time to reel in the line as the fish bit."
         stopFishing()
     } else {
         const fish = await CustomEvent.callServer("fish:catch:start", FISH_POS_TARGET, lastThrowLength) as IFish
@@ -74,9 +74,9 @@ mp.events.add("fishing:pulling:done", (completed: boolean, fishId: number) => {
     }
 })
 
-mp.events.add("fishing:throwing:done", (throwLength: number) => {
+mp.events.add("fishing:throwing:done", (throwLength: number) => { // 🈶 "Waiting for a nibble"
     // throwingLength - то как далеко забросил удочку мини-игрой от 0 до 100
-    playAnimationWithResult(["amb@world_human_stand_fishing@base", "base"], system.getRandomInt(5, 15), LangString("fish.b570a411f2590bc4206143b6aea3cdb3")).then(async status => {
+    playAnimationWithResult(["amb@world_human_stand_fishing@base", "base"], system.getRandomInt(5, 15), LangString("fish.b570a411f2590bc4206143b6aea3cdb3")).then(async status => { // 🈶 "Waiting for a nibble"
         if (status) {
             playAnimsEntity(player, [["amb@world_human_stand_fishing@idle_a", "idle_c", 1]], false, true)
             CustomEvent.triggerCef("fish:catching:start")

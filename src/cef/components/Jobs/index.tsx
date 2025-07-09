@@ -9,9 +9,9 @@ export class HammerJob extends Component<{onend:(status: boolean)=>void}, {contr
     constructor(pros: any) {
         super(pros);
         this.state = {
-                control_with: LangString("components.Jobs.index.de68b36a2268dc2ea905725cb8e5c9c1"),
-            title: LangString("components.Jobs.index.f027871756929bd603d6acb4dc2a5c76"),
-            descr: LangString("components.Jobs.index.647393b7af59ad49c01e3bdb0138663c")
+                control_with: LangString("components.Jobs.index.de68b36a2268dc2ea905725cb8e5c9c1"), // 🈶 "Hammer"
+            title: LangString("components.Jobs.index.f027871756929bd603d6acb4dc2a5c76"), // 🈶 "Driving nails"
+            descr: LangString("components.Jobs.index.647393b7af59ad49c01e3bdb0138663c") // 🈶 "You shall drive nails into your opponent`s coffin. Do it carefully so that he doesn`t get out."
         }
     }
 

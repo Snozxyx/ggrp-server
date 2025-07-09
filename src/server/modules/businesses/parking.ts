@@ -24,16 +24,16 @@ export const parkingMenu = async (player: PlayerMp, item?: BusinessEntity) => {
     const user = player.user;
     if (!user) return;
     if (!item) item = parking.getParkingFromDimension(player.dimension);
-    if (!item) return player.notify(player.user.LangString("parking.f066bd041586991951b93c51354847fe"), "error");
+    if (!item) return player.notify(player.user.LangString("parking.f066bd041586991951b93c51354847fe"), "error"); // 🈶 "You need the help of the administration because you are stuck"
     let slots = parking.getParkingZones(item);
     if (player.vehicle) {
         const veh = player.vehicle
-        if (!veh.entity) return player.notify(player.user.LangString("parking.11e04aa7372dadae9e51b66c443756a9"), "error");
-        if (!user.isDriver) return player.notify(player.user.LangString("parking.b98a492848e37cffb9c74a67cbc0a44e"), "error");
+        if (!veh.entity) return player.notify(player.user.LangString("parking.11e04aa7372dadae9e51b66c443756a9"), "error"); // 🈶 "The parking space is only for vehicles that belong to the resident"
+        if (!user.isDriver) return player.notify(player.user.LangString("parking.b98a492848e37cffb9c74a67cbc0a44e"), "error"); // 🈶 "Available only for the driver"
         let slot = slots.find(q => q.veh === player.vehicle);
         if (!slot) {
-            if (veh.entity.owner != player.dbid) return player.notify(player.user.LangString("parking.c428db0eb9a2d5833bbfc42d158b17b9"), "error");
-            if (slots.filter(q => !q.veh).length === 0) return player.notify(player.user.LangString("parking.8c63dfb8900a2f20e3d1dd3dffc0c4ca"), "error")
+            if (veh.entity.owner != player.dbid) return player.notify(player.user.LangString("parking.c428db0eb9a2d5833bbfc42d158b17b9"), "error"); // 🈶 "This car is not authorized for this parking space and can only be parked here by the owner."
+            if (slots.filter(q => !q.veh).length === 0) return player.notify(player.user.LangString("parking.8c63dfb8900a2f20e3d1dd3dffc0c4ca"), "error") // 🈶 "There is no space in the parking garage"
             if((item.sub_type === 1) !== veh.entity.avia) return player.notify(player.user.LangString("parking.fc9d6059848508ad63cdb3d3f516d9b1", veh.entity.name), "error");
             const allVehs = parking.allVehsInAllParking()
             const myCarsOnParks = allVehs.filter(veh => veh.entity.owner === user.id && veh.entity.id !== player.vehicle.entity.id).length
@@ -41,11 +41,11 @@ export const parkingMenu = async (player: PlayerMp, item?: BusinessEntity) => {
                 return player.notify(player.user.LangString("parking.fb62dae4302d6d7436f9409a8025164f", myCarsOnParks), "error");
             }
             if (!(await menu.accept(player, player.user.LangString("parking.9b979f8564438670b2a9c19c531137b4", system.numberFormat(PARKING_START_COST), system.numberFormat(PARKING_DAY_COST))))) return;
-            if (!parking.getFreeSlot(item)) return player.notify(player.user.LangString("parking.098bed66cb46c618f957264d7fbb5267"), "error");
-            if (!(await user.tryPayment(PARKING_START_COST, "all", () => {
+            if (!parking.getFreeSlot(item)) return player.notify(player.user.LangString("parking.098bed66cb46c618f957264d7fbb5267"), "error"); // 🈶 "There are no more free parking spaces"
+            if (!(await user.tryPayment(PARKING_START_COST, "all", () => { // 🈶 "Parking payment"
                 slot = parking.getFreeSlot(item);
                 return !!slot
-            }, user.LangString("parking.6b9966028f08d4cf322c1f24424e26c6"), user.LangString("parking.678c39ccc826abfb6aedea429d07cd75", item.id)))) return;
+            }, user.LangString("parking.6b9966028f08d4cf322c1f24424e26c6"), user.LangString("parking.678c39ccc826abfb6aedea429d07cd75", item.id)))) return; // 🈶 "Parking payment"
             if (!mp.vehicles.exists(veh)) return;
             veh.entity.position = {
                 x: slot.x,
@@ -54,8 +54,8 @@ export const parkingMenu = async (player: PlayerMp, item?: BusinessEntity) => {
                 h: slot.h,
                 d: slot.d,
             }
-            player.notify(player.user.LangString("parking.6332be130f55737cf393e0f6a50d7a4c"), "success");
-            writeClientRatingLog(player, item.id, PARKING_START_COST, langStringDefault("parking.4e06380dc45dce9ce3d8c7df6ec357f5"), 1);
+            player.notify(player.user.LangString("parking.6332be130f55737cf393e0f6a50d7a4c"), "success"); // 🈶 "You have successfully parked the vehicle"
+            writeClientRatingLog(player, item.id, PARKING_START_COST, langStringDefault("parking.4e06380dc45dce9ce3d8c7df6ec357f5"), 1); // 🈶 "Park at home"
         }
         if (slot) {
             user.teleportVeh(slot.x, slot.y, slot.z, slot.h, slot.d);
@@ -186,13 +186,13 @@ CustomEvent.registerCef("parking:exit", (player: PlayerMp, pos: Vector3Mp, headi
     player.user.teleport(pos.x, pos.y, pos.z, heading, dimension);
 });
 
-CustomEvent.registerCef("parking:toFloor", (player: PlayerMp, dimension: number, sub_type: number) => {
-    if (dimension === player.dimension) return player.notify(player.user.LangString("parking.cc81b17186b1d4ad1901750c9f620e63"), "error");
+CustomEvent.registerCef("parking:toFloor", (player: PlayerMp, dimension: number, sub_type: number) => { // 🈶 "You are already on this floor"
+    if (dimension === player.dimension) return player.notify(player.user.LangString("parking.cc81b17186b1d4ad1901750c9f620e63"), "error"); // 🈶 "You are already on this floor"
     const pos = sub_type == 0 ? PARKING_EXIT : PARKING_AVIA_EXIT;
     player.user.teleport(pos.x, pos.y, pos.z, player.heading, dimension);
 });
 
-CustomEvent.register("newDay", () => {
+CustomEvent.register("newDay", () => { // 🈶 "Daily parking fee"
     const data = parking.allVehsInAllParking();
     let targets = new Map<number, number>();
     let parkingsReward = new Map<number, number>();
@@ -211,11 +211,11 @@ CustomEvent.register("newDay", () => {
             }
         }
     })
-    targets.forEach((sum, owner) => {
-        User.getData(owner).then(data => {
+    targets.forEach((sum, owner) => { // 🈶 "Daily parking fee"
+        User.getData(owner).then(data => { // 🈶 "Daily parking fee"
             if(!data) return;
             if (data.bank_number) {
-                User.writeBankNotify(owner, data.bank_money >= sum ? "remove" : "reject", sum, langStringDefault("parking.bdd92b4b9b8afa48f6c4e59fe0c4c5f6"), langStringDefault("parking.7d8f5562d067b72ff57dd93c60f5aac6"))
+                User.writeBankNotify(owner, data.bank_money >= sum ? "remove" : "reject", sum, langStringDefault("parking.bdd92b4b9b8afa48f6c4e59fe0c4c5f6"), langStringDefault("parking.7d8f5562d067b72ff57dd93c60f5aac6")) // 🈶 "Daily parking fee"
                 if (data.bank_money >= sum) {
                     data.bank_money -= sum;
                     data.save()
@@ -223,8 +223,8 @@ CustomEvent.register("newDay", () => {
             }
         })
     })
-    parkingsReward.forEach((sum, biz) => {
-        business.addMoney(biz, (sum / 100 * BUSINESS_REWARD_PERCENT), langStringDefault("parking.e557013862980efc02be88fb2f6aec57"))
+    parkingsReward.forEach((sum, biz) => { // 🈶 "Income from daily parking"
+        business.addMoney(biz, (sum / 100 * BUSINESS_REWARD_PERCENT), langStringDefault("parking.e557013862980efc02be88fb2f6aec57")) // 🈶 "Income from daily parking"
     })
 })
 
@@ -284,6 +284,6 @@ export const parking = {
 }
 
 
-colshapes.new([PARKING_EXIT, PARKING_AVIA_EXIT], player => player?.user?.LangString("parking.b885cfa520e6aa58f751e896ee008ca3") ?? langStringDefault("parking.b885cfa520e6aa58f751e896ee008ca3"), player => {
+colshapes.new([PARKING_EXIT, PARKING_AVIA_EXIT], player => player?.user?.LangString("parking.b885cfa520e6aa58f751e896ee008ca3") ?? langStringDefault("parking.b885cfa520e6aa58f751e896ee008ca3"), player => { // 🈶 "Parking"
     parkingMenu(player)
 }, { dimension: -1, type: 27, color: [0, 0, 120, 200] })

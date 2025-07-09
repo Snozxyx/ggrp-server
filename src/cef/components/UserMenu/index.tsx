@@ -86,57 +86,57 @@ const ColorPickerWrapped = CustomPicker(ColorPicker);
 const pages = [
   [
     "profile",
-    LangString("components.UserMenu.index.37d03029e96029690a15a6e43fe5b471"),
+    LangString("components.UserMenu.index.37d03029e96029690a15a6e43fe5b471"), // 🈶 "Profile"
     "smile",
   ],
   [
     "achiev",
-    LangString("components.UserMenu.index.ff9ec8211065ec96636e8c8a8e5ca492"),
+    LangString("components.UserMenu.index.ff9ec8211065ec96636e8c8a8e5ca492"), // 🈶 "Achievements"
     "achieve-tab",
   ],
   [
     "players",
-    LangString("components.UserMenu.index.a0e264eb4ffbee294be11e83739e76b0"),
+    LangString("components.UserMenu.index.a0e264eb4ffbee294be11e83739e76b0"), // 🈶 "Player"
     "menu-dots",
   ],
   [
     "vip",
-    LangString("components.UserMenu.index.a61e5e708a116a08cbde05e873a1bb0e"),
+    LangString("components.UserMenu.index.a61e5e708a116a08cbde05e873a1bb0e"), // 🈶 "Shop"
     "cart",
   ],
   [
     "binder",
-    LangString("components.UserMenu.index.a2a7ebc44a3ef98a5271d7b32f7481df"),
+    LangString("components.UserMenu.index.a2a7ebc44a3ef98a5271d7b32f7481df"), // 🈶 "Keybinds"
     "terminal",
   ],
   [
     "help",
-    LangString("components.UserMenu.index.c79f671eea84a21bea89bb9a71236010"),
+    LangString("components.UserMenu.index.c79f671eea84a21bea89bb9a71236010"), // 🈶 "Help"
     "toy-horse",
   ],
   [
     "rules",
-    LangString("components.UserMenu.index.ae755744ef4e08f7149336ff194b74f7"),
+    LangString("components.UserMenu.index.ae755744ef4e08f7149336ff194b74f7"), // 🈶 "Rules"
     "book",
   ],
   [
     "settings",
-    LangString("components.UserMenu.index.6f09d38f2b5642eb0bac103f8affb1a3"),
+    LangString("components.UserMenu.index.6f09d38f2b5642eb0bac103f8affb1a3"), // 🈶 "Settings"
     "user",
   ],
   [
     "statistic",
-    LangString("components.UserMenu.index.bd9ac849b694f8b33f94b5658a6c5e19"),
+    LangString("components.UserMenu.index.bd9ac849b694f8b33f94b5658a6c5e19"), // 🈶 "Statistics"
     "stats",
   ],
   [
     "donateStorage",
-    LangString("components.UserMenu.index.689dd1231a16d660224ce822e86f0f20"),
+    LangString("components.UserMenu.index.689dd1231a16d660224ce822e86f0f20"), // 🈶 "Warehouse"
     "storage",
   ],
   [
     "ticket",
-    LangString("components.UserMenu.index.6708a3a890c169184e39a45c328b9758"),
+    LangString("components.UserMenu.index.6708a3a890c169184e39a45c328b9758"), // 🈶 "Tickets"
     "bell",
   ],
 ];
@@ -217,6 +217,8 @@ export class UserMenuBlock extends Component<
       /** Фильтры */
       filter: Array<boolean>;
       input: string;
+      /** Список сообщений/тикетов */
+      items: Array<{ id: any; [key: string]: any }>;
     };
     donateShops: {
       x: number;
@@ -309,53 +311,53 @@ export class UserMenuBlock extends Component<
       vipEnd: 11111111111,
       ads: [
         {
-          title: LangString(
+          title: LangString( // 🈶 "Buy limited edition cars"
             "components.UserMenu.index.fade2305c212d2fe3d31f4dd0caa18ee"
           ),
-          text: LangString(
+          text: LangString( // 🈶 "Manage a unique specimen every day"
             "components.UserMenu.index.6f3065fcca2f2b1ed7281d7e8474d9fa"
           ),
           pic: "car-slider",
-          button: LangString(
+          button: LangString( // 🈶 "Mark the car dealership"
             "components.UserMenu.index.6eac7445f014745c3708ff1651b447a3"
           ),
           pos: { x: 1, y: 1, z: 1 },
         },
         {
-          title: LangString(
+          title: LangString( // 🈶 "Buy limited edition cars"
             "components.UserMenu.index.fdc4fb08a3732c5219ff346f77a7f39b"
           ),
-          text: LangString(
+          text: LangString( // 🈶 "Manage a unique specimen every day"
             "components.UserMenu.index.867479dc1ae28bd89c648ded6c7ffa19"
           ),
           pic: "car-slider-2",
-          button: LangString(
+          button: LangString( // 🈶 "mark the dealership"
             "components.UserMenu.index.4d2fe50728d38e393cea3a7101c64899"
           ),
           pos: { x: 1, y: 1, z: 1 },
         },
         {
-          title: LangString(
+          title: LangString( // 🈶 "Buy limited edition cars"
             "components.UserMenu.index.f2899ae8e7f978d651cd8437375da329"
           ),
-          text: LangString(
+          text: LangString( // 🈶 "Manage a unique specimen every day"
             "components.UserMenu.index.977eac0de41a73436188b37903eacc6f"
           ),
           pic: "car-slider-3",
-          button: LangString(
+          button: LangString( // 🈶 "mark the dealership"
             "components.UserMenu.index.7f10e29b2dcf9b5b3ccc49fb1acb813a"
           ),
           pos: { x: 1, y: 1, z: 1 },
         },
         {
-          title: LangString(
+          title: LangString( // 🈶 "Buy limited edition cars"
             "components.UserMenu.index.5d43750d4134f0114080337a393b2697"
           ),
-          text: LangString(
+          text: LangString( // 🈶 "Manage a unique specimen every day"
             "components.UserMenu.index.467082f8157ae2bc7b57212fa14cae36"
           ),
           pic: "car-slider-4",
-          button: LangString(
+          button: LangString( // 🈶 "mark the dealership"
             "components.UserMenu.index.f09314fd314f98df525ac6440d839178"
           ),
           pos: { x: 1, y: 1, z: 1 },
@@ -613,34 +615,34 @@ export class UserMenuBlock extends Component<
       .replace(/\s\s*$/, "");
 
     if (password.length < 6 || old_password.length < 6)
-      return CEF.alert.setAlert(
+      return CEF.alert.setAlert( // 🈶 "The password must be at least 6 characters long"
         "error",
-        LangString("components.UserMenu.index.2f986a74f0868c2d9a87de4777ca742b")
+        LangString("components.UserMenu.index.2f986a74f0868c2d9a87de4777ca742b") // 🈶 "The password must be at least 6 characters long"
       );
     if (password != password2) {
-      return CEF.alert.setAlert(
+      return CEF.alert.setAlert( // 🈶 "Passwords do not match"
         "error",
-        LangString("components.UserMenu.index.095ce6aaa9ac339ef5bedebc1c8ad66d")
+        LangString("components.UserMenu.index.095ce6aaa9ac339ef5bedebc1c8ad66d") // 🈶 "Passwords do not match"
       );
     }
 
-    CustomEvent.callServer(
+    CustomEvent.callServer( // 🈶 "Password successfully changed"
       "mainmenu:changePassword",
       old_password,
       password
     ).then((status: boolean) => {
       if (status) {
         this.setState({ ...this.state, passData: ["", "", ""] });
-        CEF.alert.setAlert(
+        CEF.alert.setAlert( // 🈶 "Password successfully changed"
           "success",
-          LangString(
+          LangString( // 🈶 "Password successfully changed"
             "components.UserMenu.index.552159ac1f8b905f2b7bc6929ce1c58a"
           )
         );
       } else {
-        CEF.alert.setAlert(
+        CEF.alert.setAlert( // 🈶 "The old password is incorrect"
           "error",
-          LangString(
+          LangString( // 🈶 "The old password is incorrect"
             "components.UserMenu.index.a0283b9bc40a6082c92cefa81a9dee65"
           )
         );
@@ -651,10 +653,10 @@ export class UserMenuBlock extends Component<
   renderHotkeys(): JSX.Element[] {
     if (!this.state.hotkeys) return [];
     let draw: JSX.Element[] = [];
-    draw.push(
+    draw.push( // 🈶 "Reset to default settings"
       <div className="binder-grid-item binder-grid-item-primary">
         <p className="name">
-          {LangString(
+          {LangString( // 🈶 "Reset to default settings"
             "components.UserMenu.index.06be6a556649d9ab2ee22a72f8a0da38"
           )}
         </p>
@@ -675,16 +677,16 @@ export class UserMenuBlock extends Component<
                 }
               }
               this.setState({ hotkeyEdit: null, hotkeys: defaultHotkeys });
-              CEF.alert.setAlert(
+              CEF.alert.setAlert( // 🈶 "The keys are set to default"
                 "success",
-                LangString(
+                LangString( // 🈶 "The keys are set to default"
                   "components.UserMenu.index.ec2a2aa0f1b688a9ac6f3bacc8139ca9"
                 )
               );
             }}
           >
             <p>
-              {LangString(
+              {LangString( // 🈶 "Reset"
                 "components.UserMenu.index.9eb9107264af78f2617c1e5774b1badf"
               )}
             </p>
@@ -719,7 +721,7 @@ export class UserMenuBlock extends Component<
           {getHotkeysName(task)}
           {getHotkeysNeedHold(task) ? (
             <span style={{ color: "#388bd6", marginLeft: 10 }}>
-              {LangString(
+              {LangString( // 🈶 "(Retention)"
                 "components.UserMenu.index.da554759003a0ab133c65b77b90ee71f"
               )}
             </span>
@@ -744,7 +746,7 @@ export class UserMenuBlock extends Component<
               }
             >
               <p>
-                {LangString(
+                {LangString( // 🈶 "Key"
                   "components.UserMenu.index.182143d10caf8795043cd3a9471915d2"
                 )}{" "}
                 {buttonsArray1}
@@ -754,7 +756,7 @@ export class UserMenuBlock extends Component<
               </span>
             </div>
             <ul className="list-dropdown-wrap">
-              {generateHotkeysButtonsArray().map((hotkey) => {
+              {generateHotkeysButtonsArray().map((hotkey) => { // 🈶 "Key"
                 return (
                   <li
                     key={hotkey[0]}
@@ -771,7 +773,7 @@ export class UserMenuBlock extends Component<
                     }`}
                   >
                     <p>
-                      {LangString(
+                      {LangString( // 🈶 "Key"
                         "components.UserMenu.index.493a9d012c30bf4bb95043af1c80716c"
                       )}{" "}
                       {hotkey[1].toString()}
@@ -799,16 +801,16 @@ export class UserMenuBlock extends Component<
                 className="btn-binder-small accept"
                 onClick={(e) => {
                   if (!this.state.selectedKey)
-                    return CEF.alert.setAlert(
+                    return CEF.alert.setAlert( // 🈶 "Select a new key"
                       "error",
-                      LangString(
+                      LangString( // 🈶 "Select a new key"
                         "components.UserMenu.index.31b6fdbf816d5359f4623d910f7ab77f"
                       )
                     );
                   if (this.state.selectedKey == this.state.hotkeys[task])
-                    return CEF.alert.setAlert(
+                    return CEF.alert.setAlert( // 🈶 "You are trying to assign a key that has already been assigned"
                       "error",
-                      LangString(
+                      LangString( // 🈶 "You are trying to assign a key that has already been assigned"
                         "components.UserMenu.index.de42347099dfce2dd3472d63a6a489f9"
                       )
                     );
@@ -836,44 +838,44 @@ export class UserMenuBlock extends Component<
     let d = "";
     switch (rule[2]) {
       case "ban":
-        n = LangString(
+        n = LangString( // 🈶 "Ban"
           "components.UserMenu.index.e321fbcf57f3f968ebe8eb43f96bc91e"
         );
         break;
       case "jail":
-        n = LangString(
+        n = LangString( // 🈶 "Prison"
           "components.UserMenu.index.27ed4e3dde14fa1356eae5948b55173c"
         );
         break;
       case "kick":
-        n = LangString(
+        n = LangString( // 🈶 "Kick"
           "components.UserMenu.index.04b3aa109afb922e5024b2bf2f1553f8"
         );
         break;
       case "mute":
-        n = LangString(
+        n = LangString( // 🈶 "Chat blocking"
           "components.UserMenu.index.f4b29b5ad34d58138a8868f0071a072a"
         );
         break;
       case "warn":
-        n = LangString(
+        n = LangString( // 🈶 "Warning"
           "components.UserMenu.index.b735383159678378b76c61af76fb9769"
         );
         break;
     }
     switch (rule[3]) {
       case "d":
-        d = LangString(
+        d = LangString( // 🈶 "Days"
           "components.UserMenu.index.e2f8fa616967f255b589dea1ff6c6348"
         );
         break;
       case "m":
-        d = LangString(
+        d = LangString( // 🈶 "Months"
           "components.UserMenu.index.b58017a527470af064f308aa8623796b"
         );
         break;
       case "h":
-        d = LangString(
+        d = LangString( // 🈶 "Hours"
           "components.UserMenu.index.80f0d61eee7688e45c89011e5ad56871"
         );
         break;
@@ -883,7 +885,7 @@ export class UserMenuBlock extends Component<
         {rule[0]}. {rule[1]}{" "}
         <strong>
           | {n}{" "}
-          {LangString(
+          {LangString( // 🈶 "to"
             "components.UserMenu.index.18a72e5f972affbf8891b0ba5cd3a87d"
           )}{" "}
           {rule[4]} {d}
@@ -901,11 +903,11 @@ export class UserMenuBlock extends Component<
   pay = () => {
     /** Пополнить счет */
     if (!this.state.shopPay) return;
-    CustomEvent.callServer("donate:add", this.state.shopPay).then((link) => {
+    CustomEvent.callServer("donate:add", this.state.shopPay).then((link) => { // 🈶 "Donations are temporarily disabled"
       if (!link)
-        return CEF.alert.setAlert(
+        return CEF.alert.setAlert( // 🈶 "Donations are temporarily disabled"
           "error",
-          LangString(
+          LangString( // 🈶 "Donations are temporarily disabled"
             "components.UserMenu.index.288f52f868d428f00be9da1571c8ee13"
           )
         );
@@ -982,25 +984,25 @@ export class UserMenuBlock extends Component<
                   <div className="form-wrap">
                     {this.state.buyModal === 4 ? (
                       <p className="mini-title">
-                        {LangString(
+                        {LangString( // 🈶 "Coin exchange"
                           "components.UserMenu.index.f41b4b1187b68f419511b2bcd3e2e57f"
                         )}{" "}
                         <br />
-                        {LangString(
+                        {LangString( // 🈶 "for virtual currency"
                           "components.UserMenu.index.fe20552445716fee2e508a4c216d24c4"
                         )}
                       </p>
                     ) : null}
                     {this.state.buyModal === 1 ? (
                       <p className="mini-title">
-                        {LangString(
+                        {LangString( // 🈶 "Change name"
                           "components.UserMenu.index.de1c077725de5dda7ad81c934035201b"
                         )}
                       </p>
                     ) : null}
                     {this.state.buyModal === 5 ? (
                       <p className="mini-title">
-                        {LangString(
+                        {LangString( // 🈶 "Change of age"
                           "components.UserMenu.index.40943355bb4aaf5f6878bcff89780770"
                         )}
                       </p>
@@ -1011,14 +1013,14 @@ export class UserMenuBlock extends Component<
                           type={this.state.buyModal !== 1 ? "number" : "text"}
                           placeholder={
                             this.state.buyModal === 4
-                              ? LangString(
+                              ? LangString( // 🈶 "Coin amount"
                                   "components.UserMenu.index.b0fd1093700b693f42c7078c2655062d"
                                 )
                               : this.state.buyModal === 1
-                              ? LangString(
+                              ? LangString( // 🈶 "New name"
                                   "components.UserMenu.index.8029c71575de7a93b87b16f0dfd311db"
                                 )
-                              : LangString(
+                              : LangString( // 🈶 "A new age"
                                   "components.UserMenu.index.5a210892754b7b663f33376b9c482767"
                                 )
                           }
@@ -1095,10 +1097,10 @@ export class UserMenuBlock extends Component<
                         <img src={svg["wallet"]} width="24" height="24" />
                         <p>
                           {this.state.buyModal === 4
-                            ? LangString(
+                            ? LangString( // 🈶 "Exchange"
                                 "components.UserMenu.index.8732a57aba601bb91b12599b9358a717"
                               )
-                            : LangString(
+                            : LangString( // 🈶 "change"
                                 "components.UserMenu.index.407a54a3382fad71e56100fb0f0d70e7"
                               )}
                         </p>
@@ -1139,7 +1141,7 @@ export class UserMenuBlock extends Component<
                     </div>
                     <div className="form-wrap">
                       <p className="mini-title">
-                        {LangString(
+                        {LangString( // 🈶 "Choose a deadline"
                           "components.UserMenu.index.031607cffce3629b22cd798f222780fb"
                         )}
                         <br />
@@ -1168,7 +1170,7 @@ export class UserMenuBlock extends Component<
                             />
                             <label htmlFor="term1">
                               <p className="small">
-                                {LangString(
+                                {LangString( // 🈶 "1 month"
                                   "components.UserMenu.index.a80e61c290dca553a632d50fa6e0cb29"
                                 )}
                               </p>
@@ -1198,7 +1200,7 @@ export class UserMenuBlock extends Component<
                             />
                             <label htmlFor="term2">
                               <p className="small">
-                                {LangString(
+                                {LangString( // 🈶 "2 months"
                                   "components.UserMenu.index.530e79d20cace9fa5c01005d61e190c9"
                                 )}
                               </p>
@@ -1226,7 +1228,7 @@ export class UserMenuBlock extends Component<
                             />
                             <label htmlFor="term3">
                               <p className="small">
-                                {LangString(
+                                {LangString( // 🈶 "3 months"
                                   "components.UserMenu.index.64e3ff9d9562bf76fcc352cc0c3cbff9"
                                 )}
                               </p>
@@ -1251,7 +1253,7 @@ export class UserMenuBlock extends Component<
                         >
                           <img src={svg["check"]} width="24" height="24" />
                           <p>
-                            {LangString(
+                            {LangString( // 🈶 "Buy"
                               "components.UserMenu.index.9772e5bb038b462e471ae6a102f8051a"
                             )}
                           </p>
@@ -1321,12 +1323,12 @@ export class UserMenuBlock extends Component<
                             <img src={achievesvg["win"]} alt="" />
                             <div>
                               <p className="ach-your">
-                                {LangString(
+                                {LangString( // 🈶 "Your"
                                   "components.UserMenu.index.786bfc6ca394d6c5f550b6e8f7043228"
                                 )}
                               </p>
                               <p className="ach-title">
-                                {LangString(
+                                {LangString( // 🈶 "Achievements"
                                   "components.UserMenu.index.06229ae41d83cb634af63a317d03d59f"
                                 )}
                               </p>
@@ -1351,7 +1353,7 @@ export class UserMenuBlock extends Component<
                           <div className="achieve-right-oveflow">
                             <div className="achieve-right">
                               <div className="achieve-grid">
-                                {Object.keys(this.state.achieveDaily).map(
+                                {Object.keys(this.state.achieveDaily).map( // 🈶 "Daily"
                                   (key: UserAchievmentKey, i) => {
                                     const cfg = getTempAchievConfig(key);
                                     if (!cfg) return <></>;
@@ -1386,7 +1388,7 @@ export class UserMenuBlock extends Component<
                                               src={achievesvg["clipboard"]}
                                               alt=""
                                             />{" "}
-                                            {LangString(
+                                            {LangString( // 🈶 "Daily"
                                               "components.UserMenu.index.2dfaca448c1120edee5b6b528a2028d2"
                                             )}
                                           </div>
@@ -1431,7 +1433,7 @@ export class UserMenuBlock extends Component<
                                               )}
                                               {cfg.reward.money ? (
                                                 <div>
-                                                  {LangString(
+                                                  {LangString( // 🈶 "+$"
                                                     "components.UserMenu.index.4b2d22b1a2fbe3c4a2943201e6d38846"
                                                   )}
                                                   {system.numberFormat(
@@ -1479,7 +1481,7 @@ export class UserMenuBlock extends Component<
                                   }
                                 )}
 
-                                {Object.keys(this.state.achieve).map(
+                                {Object.keys(this.state.achieve).map( // 🈶 "+$"
                                   (key: UserAchievmentKey, i) => {
                                     const cfg = getAchievConfig(key);
                                     if (!cfg) return <></>;
@@ -1549,7 +1551,7 @@ export class UserMenuBlock extends Component<
                                               )}
                                               {cfg.reward.money ? (
                                                 <div>
-                                                  {LangString(
+                                                  {LangString( // 🈶 "+$"
                                                     "components.UserMenu.index.53eecdc2da04cf3be4a034e5d204f1b4"
                                                   )}
                                                   {system.numberFormat(
@@ -1640,7 +1642,7 @@ export class UserMenuBlock extends Component<
                                     </div>
                                   </div>
                                   <p className="descr">
-                                    {LangString(
+                                    {LangString( // 🈶 "Level"
                                       "components.UserMenu.index.1bc57422878088b5f522f608756e716e"
                                     )}
                                   </p>
@@ -1661,7 +1663,7 @@ export class UserMenuBlock extends Component<
                                     </div>
                                   </div>
                                   <p className="descr">
-                                    {LangString(
+                                    {LangString( // 🈶 "Hunger"
                                       "components.UserMenu.index.9b466294556bc5ff1fb1b7b611340822"
                                     )}
                                   </p>
@@ -1684,7 +1686,7 @@ export class UserMenuBlock extends Component<
                                     </div>
                                   </div>
                                   <p className="descr">
-                                    {LangString(
+                                    {LangString( // 🈶 "Thirst"
                                       "components.UserMenu.index.34ca2c7addb049eb6b2b66b5851e1bd1"
                                     )}
                                   </p>
@@ -1751,7 +1753,7 @@ export class UserMenuBlock extends Component<
                                   getVipConfig(this.state.vipId) ? (
                                     <>
                                       {getVipConfig(this.state.vipId).name}{" "}
-                                      {LangString(
+                                      {LangString( // 🈶 "in front of"
                                         "components.UserMenu.index.c40e0debbf122b7e36a7360a03516a30"
                                       )}{" "}
                                       {systemUtil.timeStampString(
@@ -1760,7 +1762,7 @@ export class UserMenuBlock extends Component<
                                     </>
                                   ) : (
                                     <>
-                                      {LangString(
+                                      {LangString( // 🈶 "VIP inactive"
                                         "components.UserMenu.index.825487186dab8f24b2a4effa8fe68452"
                                       )}
                                     </>
@@ -1776,24 +1778,24 @@ export class UserMenuBlock extends Component<
                                   </div>
                                   <p>
                                     <strong>
-                                      {LangString(
+                                      {LangString( // 🈶 "PLAY"
                                         "components.UserMenu.index.9a0570d5024d649a1dc40bbfa5ea9630"
                                       )}{" "}
                                       {Math.floor(
                                         MINUTES_FOR_PLAY_REWARD_MAX / 60
                                       )}{" "}
-                                      {LangString(
+                                      {LangString( // 🈶 "HOURS"
                                         "components.UserMenu.index.0a28ee6cd17b78daead7d602cc7b3c65"
                                       )}
                                       <br />
-                                      {LangString(
+                                      {LangString( // 🈶 "AND RECEIVE"
                                         "components.UserMenu.index.9838aa919cbd1ad4aa1c78bb2922c483"
                                       )}{" "}
                                       {CAR_NAME_FOR_CEF_FOR_PLAY_REWARD_MAX}
                                     </strong>
                                     <br />
                                     <span>
-                                      {LangString(
+                                      {LangString( // 🈶 "IN"
                                         "components.UserMenu.index.27a44f6c12df29b11b978b0a48c494f1"
                                       )}
                                     </span>{" "}
@@ -1812,17 +1814,17 @@ export class UserMenuBlock extends Component<
                                   {this.state.bonus >= PLAYTIME_TIME * 60 ? (
                                     <p>
                                       <strong>
-                                        {LangString(
+                                        {LangString( // 🈶 "YOU HAVE"
                                           "components.UserMenu.index.368f994a41ed656278dc013f79d725c8"
                                         )}{" "}
                                         {PLAYTIME_TIME}{" "}
-                                        {LangString(
+                                        {LangString( // 🈶 "HOURS PLAYED"
                                           "components.UserMenu.index.7fcc199bbbe67cc219599ec4b9a4dcc2"
                                         )}
                                       </strong>
                                       <br />
                                       <span>
-                                        {LangString(
+                                        {LangString( // 🈶 "REWARD ACCEPTED"
                                           "components.UserMenu.index.9fa6dd8532f950e005d4441a0d93bd75"
                                         )}
                                       </span>
@@ -1830,15 +1832,15 @@ export class UserMenuBlock extends Component<
                                   ) : (
                                     <p>
                                       <strong>
-                                        {LangString(
+                                        {LangString( // 🈶 "PLAY"
                                           "components.UserMenu.index.65d71eb34c40fd7755961bd002538af2"
                                         )}{" "}
                                         {PLAYTIME_TIME}{" "}
-                                        {LangString(
+                                        {LangString( // 🈶 "HOURS"
                                           "components.UserMenu.index.1cbe3310050f1f27a53c639ed856378b"
                                         )}
                                         <br />
-                                        {LangString(
+                                        {LangString( // 🈶 "AND RECEIVE"
                                           "components.UserMenu.index.0073b6545668fb5ce9b15be916a4f1f8"
                                         )}{" "}
                                         {PLAYTIME_TYPE === "donate" ? "" : "$"}
@@ -1851,7 +1853,7 @@ export class UserMenuBlock extends Component<
                                       </strong>
                                       <br />
                                       <span>
-                                        {LangString(
+                                        {LangString( // 🈶 "IN"
                                           "components.UserMenu.index.4ee7e1f9123260c87f57d2b36ac6022b"
                                         )}
                                       </span>{" "}
@@ -1896,7 +1898,7 @@ export class UserMenuBlock extends Component<
                                 {/* <p>{this.state.bans} блокировок</p> */}
                                 <p className="active">
                                   {this.state.warns}{" "}
-                                  {LangString(
+                                  {LangString( // 🈶 "Warnings"
                                     "components.UserMenu.index.057e088d35a776f2e2292dcb0389e266"
                                   )}
                                 </p>
@@ -1909,7 +1911,7 @@ export class UserMenuBlock extends Component<
                                 <div className="topline">
                                   <p className="mini-title">
                                     {this.state.house ||
-                                      LangString(
+                                      LangString( // 🈶 "You live nowhere"
                                         "components.UserMenu.index.04dda6b76965c21d6f32046d48f61209"
                                       )}
                                   </p>
@@ -1921,7 +1923,7 @@ export class UserMenuBlock extends Component<
                                     height="24"
                                   />
                                   <p>
-                                    {LangString(
+                                    {LangString( // 🈶 "Place of residence"
                                       "components.UserMenu.index.1b2db22758ef03d18847eca480447a83"
                                     )}
                                   </p>
@@ -1931,7 +1933,7 @@ export class UserMenuBlock extends Component<
                                 <div className="topline">
                                   <p className="mini-title">
                                     {this.state.business ||
-                                      LangString(
+                                      LangString( // 🈶 "You do not have your own business"
                                         "components.UserMenu.index.1e86263773f130e180e9b22854bc6f31"
                                       )}
                                   </p>
@@ -1943,7 +1945,7 @@ export class UserMenuBlock extends Component<
                                     height="24"
                                   />
                                   <p>
-                                    {LangString(
+                                    {LangString( // 🈶 "Business"
                                       "components.UserMenu.index.af9ddbf5fbfad77822327db6f00c553f"
                                     )}
                                   </p>
@@ -1952,7 +1954,7 @@ export class UserMenuBlock extends Component<
                               <div className="profile-location-grid-item">
                                 <div className="topline">
                                   <p className="mini-title">
-                                    {LangString(
+                                    {LangString( // 🈶 "Place of work"
                                       "components.UserMenu.index.b189982ace75da62936cd90e0b9b9763"
                                     )}
                                   </p>
@@ -1960,7 +1962,7 @@ export class UserMenuBlock extends Component<
                                     {this.state.work &&
                                     getJobData(this.state.work)
                                       ? getJobData(this.state.work).name
-                                      : LangString(
+                                      : LangString( // 🈶 "You do not work"
                                           "components.UserMenu.index.af41b02577533fa881ccdefb3a769832"
                                         )}
                                   </p>
@@ -1975,7 +1977,7 @@ export class UserMenuBlock extends Component<
                                     }
                                   >
                                     <p>
-                                      {LangString(
+                                      {LangString( // 🈶 "get a job"
                                         "components.UserMenu.index.e87579824c3b781e9e7a18fb52026538"
                                       )}
                                     </p>
@@ -1988,7 +1990,7 @@ export class UserMenuBlock extends Component<
                                     height="24"
                                   />
                                   <p>
-                                    {LangString(
+                                    {LangString( // 🈶 "Work"
                                       "components.UserMenu.index.ea19d9339216d55e964db46086a7c4ab"
                                     )}
                                   </p>
@@ -1998,7 +2000,7 @@ export class UserMenuBlock extends Component<
                                 <div className="topline">
                                   <p className="mini-title">
                                     {this.state.fraction ||
-                                      LangString(
+                                      LangString( // 🈶 "You are not registered with the organization"
                                         "components.UserMenu.index.2c164d27e75326a01845551b3622de91"
                                       )}
                                   </p>
@@ -2015,7 +2017,7 @@ export class UserMenuBlock extends Component<
                                     height="24"
                                   />
                                   <p>
-                                    {LangString(
+                                    {LangString( // 🈶 "Organization"
                                       "components.UserMenu.index.d6f8efd0762023209dc794a7610ccb67"
                                     )}
                                   </p>
@@ -2201,7 +2203,7 @@ export class UserMenuBlock extends Component<
                                       />
                                     </button>
                                     <p className="descr">
-                                      {LangString(
+                                      {LangString( // 🈶 "Highlight"
                                         "components.UserMenu.index.b74896b754e74697dcb74055a7ad0e46"
                                       )}
                                     </p>
@@ -2239,7 +2241,7 @@ export class UserMenuBlock extends Component<
                                       />
                                     </button>
                                     <p className="descr">
-                                      {LangString(
+                                      {LangString( // 🈶 "Highlight"
                                         "components.UserMenu.index.92fcc2b0e5d0d3d911a585cd571bf192"
                                       )}
                                     </p>
@@ -2275,7 +2277,7 @@ export class UserMenuBlock extends Component<
                           <div className="leftside leftside-dark">
                             <div className="topline">
                               <p className="middle-title">
-                                {LangString(
+                                {LangString( // 🈶 "Player list"
                                   "components.UserMenu.index.b80286758d9214a5fe36631f1e9b8518"
                                 )}
                               </p>
@@ -2297,7 +2299,7 @@ export class UserMenuBlock extends Component<
                                   }}
                                 >
                                   <p className="name">
-                                    {LangString(
+                                    {LangString( // 🈶 "Player list"
                                       "components.UserMenu.index.62501b94462e54ce5672c598399b548d"
                                     )}
                                   </p>
@@ -2319,7 +2321,7 @@ export class UserMenuBlock extends Component<
                                   }}
                                 >
                                   <p className="name">
-                                    {LangString(
+                                    {LangString( // 🈶 "The richest"
                                       "components.UserMenu.index.2b30ed0451962573fd96674d53f67392"
                                     )}
                                   </p>
@@ -2341,7 +2343,7 @@ export class UserMenuBlock extends Component<
                                   }}
                                 >
                                   <p className="name">
-                                    {LangString(
+                                    {LangString( // 🈶 "The most active"
                                       "components.UserMenu.index.fcfb5d22b9aefc647c0dc973860b2c2f"
                                     )}
                                   </p>
@@ -2363,7 +2365,7 @@ export class UserMenuBlock extends Component<
                                   }}
                                 >
                                   <p className="name">
-                                    {LangString(
+                                    {LangString( // 🈶 "Banlist"
                                       "components.UserMenu.index.9f458c7603040301cddfc55f2009d868"
                                     )}
                                   </p>
@@ -2385,7 +2387,7 @@ export class UserMenuBlock extends Component<
                                   }}
                                 >
                                   <p className="name">
-                                    {LangString(
+                                    {LangString( // 🈶 "Families"
                                       "components.UserMenu.index.5ee5df679f304a98926f4f3353a5148e"
                                     )}
                                   </p>
@@ -2398,7 +2400,7 @@ export class UserMenuBlock extends Component<
                                   {this.state.online}
                                 </p>
                                 <p className="descr">
-                                  {LangString(
+                                  {LangString( // 🈶 "Total online"
                                     "components.UserMenu.index.f7b37da5de055da8d59928359b99b4f7"
                                   )}
                                 </p>
@@ -2408,7 +2410,7 @@ export class UserMenuBlock extends Component<
                                   {this.state.total}
                                 </p>
                                 <p className="descr">
-                                  {LangString(
+                                  {LangString( // 🈶 "Total players"
                                     "components.UserMenu.index.f8e662c736ef7817b18b6f90fd154550"
                                   )}
                                 </p>
@@ -2450,21 +2452,21 @@ export class UserMenuBlock extends Component<
                             <div className="donat-wrapp">
                               <div className="donat-wrapper">
                                 <h4>
-                                  {LangString(
+                                  {LangString( // 🈶 "Account replenishment"
                                     "components.UserMenu.index.4754a21603e86ba9d7eabf3604ff7792"
                                   )}
                                 </h4>
                                 <p>
-                                  {LangString(
+                                  {LangString( // 🈶 "To top up your account, visit our website donate.gta5onyx.com"
                                     "components.UserMenu.index.35968acd1b111a0898922d6044cb2cc1"
                                   )}
                                 </p>
                                 <span>
-                                  {LangString(
+                                  {LangString( // 🈶 "1 € ="
                                     "components.UserMenu.index.9b82cddd25b98e0dc2e18d604d99a9cf"
                                   )}{" "}
                                   {COINS_FOR_ONE_ROUBLE}{" "}
-                                  {LangString(
+                                  {LangString( // 🈶 "Coins"
                                     "components.UserMenu.index.e0909f9a91b780b949be22970f020878"
                                   )}
                                 </span>
@@ -2474,13 +2476,13 @@ export class UserMenuBlock extends Component<
                           <div className="mm-shop-wrapper">
                             <div className="topline">
                               <p className="p-title">
-                                {LangString(
+                                {LangString( // 🈶 "Shop"
                                   "components.UserMenu.index.df5885fa637991897b0e847070ba7120"
                                 )}
                               </p>
                               <div className="mm-balance-wrapper">
                                 <p className="descr">
-                                  {LangString(
+                                  {LangString( // 🈶 "Balance"
                                     "components.UserMenu.index.032935820f935c5a947bd8e3807553f7"
                                   )}
                                 </p>
@@ -2506,7 +2508,7 @@ export class UserMenuBlock extends Component<
                                 }
                               >
                                 <p>
-                                  {LangString(
+                                  {LangString( // 🈶 "General"
                                     "components.UserMenu.index.2deebfbee446cfbb6f599dbe61405ee2"
                                   )}
                                 </p>
@@ -2530,7 +2532,7 @@ export class UserMenuBlock extends Component<
                                 }
                               >
                                 <p>
-                                  {LangString(
+                                  {LangString( // 🈶 "Deals"
                                     "components.UserMenu.index.bd72e62de2dcfffd1eff4d53b761f9c3"
                                   )}
                                 </p>
@@ -2544,7 +2546,7 @@ export class UserMenuBlock extends Component<
                                 }
                               >
                                 <p>
-                                  {LangString(
+                                  {LangString( // 🈶 "Bargains"
                                     "components.UserMenu.index.7029e6ce147a3eb02991e0c4ea19b8bc"
                                   )}
                                 </p>
@@ -2573,7 +2575,7 @@ export class UserMenuBlock extends Component<
                                 }`}
                               >
                                 <div className="mm-shop-general-wrap">
-                                  {Donate_Items.map((item, index) => {
+                                  {Donate_Items.map((item, index) => { // 🈶 "Buy"
                                     return (
                                       <div
                                         key={index}
@@ -2611,7 +2613,7 @@ export class UserMenuBlock extends Component<
                                                 height="32"
                                               />
                                               <p>
-                                                {LangString(
+                                                {LangString( // 🈶 "Buy"
                                                   "components.UserMenu.index.0bcdd89542f53d95e4a05dd5c56c5ba1"
                                                 )}
                                               </p>
@@ -2702,7 +2704,7 @@ export class UserMenuBlock extends Component<
                                                           item.payday_donate
                                                         )}
                                                       </span>{" "}
-                                                      {LangString(
+                                                      {LangString( // 🈶 "Currency donation per hour"
                                                         "components.UserMenu.index.69a96e5119c72619ccbef12d13b97a2e"
                                                       )}
                                                     </p>
@@ -2720,7 +2722,7 @@ export class UserMenuBlock extends Component<
                                                         )}
                                                         $
                                                       </span>{" "}
-                                                      {LangString(
+                                                      {LangString( // 🈶 "from paycheck to paycheck hour"
                                                         "components.UserMenu.index.b8f99fbe16186a434f86cc61ac37fee7"
                                                       )}
                                                     </p>
@@ -2734,7 +2736,7 @@ export class UserMenuBlock extends Component<
                                                       <span>
                                                         +{item.payday_exp}
                                                       </span>{" "}
-                                                      {LangString(
+                                                      {LangString( // 🈶 "Bonus experience per hour"
                                                         "components.UserMenu.index.94509d3c2de295a323eab030a1aa7df7"
                                                       )}
                                                     </p>
@@ -2752,7 +2754,7 @@ export class UserMenuBlock extends Component<
                                                         }
                                                         %
                                                       </span>{" "}
-                                                      {LangString(
+                                                      {LangString( // 🈶 "Experience at first works"
                                                         "components.UserMenu.index.0fbf88b6219d0c8807d1d660653978f0"
                                                       )}
                                                     </p>
@@ -2763,7 +2765,7 @@ export class UserMenuBlock extends Component<
                                                 {item.healmultipler ? (
                                                   <li>
                                                     <p>
-                                                      {LangString(
+                                                      {LangString( // 🈶 "Speed treatment in hospital increased by 2 times"
                                                         "components.UserMenu.index.15ac6640b16c24bea80c00573950ff1f"
                                                       )}
                                                     </p>
@@ -2774,14 +2776,14 @@ export class UserMenuBlock extends Component<
                                                 {item.afkminutes ? (
                                                   <li>
                                                     <p>
-                                                      {LangString(
+                                                      {LangString( // 🈶 "Ability to"
                                                         "components.UserMenu.index.167ccf3fc93621ecfdb5653f8cc907de"
                                                       )}{" "}
                                                       <span>
                                                         {item.afkminutes}
                                                       </span>
                                                       {""}
-                                                      {LangString(
+                                                      {LangString( // 🈶 "minutes without AFK status"
                                                         "components.UserMenu.index.04e960cd952d0542cacb1121aaf841b3"
                                                       )}
                                                     </p>
@@ -2792,7 +2794,7 @@ export class UserMenuBlock extends Component<
                                                 {item.sitepay ? (
                                                   <li>
                                                     <p>
-                                                      {LangString(
+                                                      {LangString( // 🈶 "Payment taxes online"
                                                         "components.UserMenu.index.d37b65cd704c4ff235a2f6804b3fe2af"
                                                       )}
                                                     </p>
@@ -2803,7 +2805,7 @@ export class UserMenuBlock extends Component<
                                                 {item.vipuninvite ? (
                                                   <li>
                                                     <p>
-                                                      {LangString(
+                                                      {LangString( // 🈶 "Access to command /vipuninvite"
                                                         "components.UserMenu.index.d420f29acabc7220c5c1e1cc449d4760"
                                                       )}
                                                     </p>
@@ -2814,7 +2816,7 @@ export class UserMenuBlock extends Component<
                                                 {item.casino ? (
                                                   <li>
                                                     <p>
-                                                      {LangString(
+                                                      {LangString( // 🈶 "VIP access to casino"
                                                         "components.UserMenu.index.54c74fc77d152145f059c17b7a5090d1"
                                                       )}
                                                     </p>
@@ -2825,7 +2827,7 @@ export class UserMenuBlock extends Component<
                                                 {item.taxPropertyMaxDays ? (
                                                   <li>
                                                     <p>
-                                                      {LangString(
+                                                      {LangString( // 🈶 "increase maximum payment taxes up to"
                                                         "components.UserMenu.index.b8666e06b1e132d4a4ef93ae3a45f9ce"
                                                       )}{" "}
                                                       <span>
@@ -2833,7 +2835,7 @@ export class UserMenuBlock extends Component<
                                                           item.taxPropertyMaxDays
                                                         }
                                                       </span>{" "}
-                                                      {LangString(
+                                                      {LangString( // 🈶 "days"
                                                         "components.UserMenu.index.1179e605e70cd5d1d5f3090cc594bb54"
                                                       )}
                                                     </p>
@@ -2844,7 +2846,7 @@ export class UserMenuBlock extends Component<
                                                 {item.jobPaymentMultiplier ? (
                                                   <li>
                                                     <p>
-                                                      {LangString(
+                                                      {LangString( // 🈶 "Increase wages in jobs"
                                                         "components.UserMenu.index.df483edcdfa4bb0e56dd4d5c820eae78"
                                                       )}
                                                       <span>
@@ -2861,14 +2863,14 @@ export class UserMenuBlock extends Component<
                                                 {item.deathScreenTime ? (
                                                   <li>
                                                     <p>
-                                                      {LangString(
+                                                      {LangString( // 🈶 "Reduce waiting time wait death up to"
                                                         "components.UserMenu.index.43fddb8ab83e15b77abdeb43be206849"
                                                       )}{" "}
                                                       <span>
                                                         {item.deathScreenTime /
                                                           1000}
                                                       </span>{" "}
-                                                      {LangString(
+                                                      {LangString( // 🈶 "seconds"
                                                         "components.UserMenu.index.5aa962ef2f1f3d3acb8140d8ad922564"
                                                       )}
                                                     </p>
@@ -2886,7 +2888,7 @@ export class UserMenuBlock extends Component<
                                                 className="mm-primary-btn mm-primary-btn-mini mm-primary-btn-noicon semi-bold vip-buy-btn"
                                               >
                                                 <p>
-                                                  {LangString(
+                                                  {LangString( // 🈶 "Buy"
                                                     "components.UserMenu.index.adb4e820d7801cf2a53f7b0391f76285"
                                                   )}
                                                 </p>
@@ -2928,7 +2930,7 @@ export class UserMenuBlock extends Component<
                                     (e.currentTarget.scrollLeft += e.deltaY / 3)
                                   }
                                 >
-                                  {PACKETS.map((data, id) => {
+                                  {PACKETS.map((data, id) => { // 🈶 "month"
                                     return (
                                       <div
                                         className={`mm-great-offer-item ${
@@ -2959,7 +2961,7 @@ export class UserMenuBlock extends Component<
                                                     ).name
                                                   }{" "}
                                                   für {data.items.vip.time}{" "}
-                                                  {LangString(
+                                                  {LangString( // 🈶 "month"
                                                     "components.UserMenu.index.3fc1da709da7dbc4abc13f0bc32e6fe7"
                                                   )}
                                                 </p>
@@ -2976,7 +2978,7 @@ export class UserMenuBlock extends Component<
                                               </div>
                                             ) : null}
                                             {data.items.licenses &&
-                                              data.items.licenses.map((lic) => {
+                                              data.items.licenses.map((lic) => { // 🈶 "for"
                                                 return (
                                                   <div className="bage-great-offer-item">
                                                     <p>
@@ -2986,7 +2988,7 @@ export class UserMenuBlock extends Component<
                                                           (q) => q.id === lic.id
                                                         ).name
                                                       }{" "}
-                                                      {LangString(
+                                                      {LangString( // 🈶 "for"
                                                         "components.UserMenu.index.0609526952f0481ee7a9bf8dfe750b62"
                                                       )}{" "}
                                                       {lic.days} Tage
@@ -3024,7 +3026,7 @@ export class UserMenuBlock extends Component<
                                             }
                                           >
                                             <p>
-                                              {LangString(
+                                              {LangString( // 🈶 "Buy"
                                                 "components.UserMenu.index.611c4f626ea87229bb2cf7e17cd08259"
                                               )}
                                             </p>
@@ -3052,7 +3054,7 @@ export class UserMenuBlock extends Component<
                                 }`}
                               >
                                 <div className="mm-shop-general-wrap">
-                                  {this.state.donateShops.map((item, index) => {
+                                  {this.state.donateShops.map((item, index) => { // 🈶 "In the shop"
                                     return (
                                       <div
                                         key={index}
@@ -3084,7 +3086,7 @@ export class UserMenuBlock extends Component<
                                                 height="32"
                                               />
                                               <p>
-                                                {LangString(
+                                                {LangString( // 🈶 "In the shop"
                                                   "components.UserMenu.index.d49134cde19045ac3a6422991d4cf8d6"
                                                 )}
                                               </p>
@@ -3128,7 +3130,7 @@ export class UserMenuBlock extends Component<
                           <div className="bg-radial-mm-profile"></div>
                           <div className="mm-only-text-wrap">
                             <p className="middle-title">
-                              {LangString(
+                              {LangString( // 🈶 "Rules"
                                 "components.UserMenu.index.45a4060abeb17de6528bd8afc1d25adb"
                               )}
                             </p>
@@ -3214,7 +3216,7 @@ export class UserMenuBlock extends Component<
                                   onClick={() => this.setPage("settings")}
                                 >
                                   <p>
-                                    {LangString(
+                                    {LangString( // 🈶 "Change password"
                                       "components.UserMenu.index.f2eadbfd08828e00f7cf164dfbf67ed1"
                                     )}
                                   </p>
@@ -3231,7 +3233,7 @@ export class UserMenuBlock extends Component<
                                   onClick={() => this.setPage("settings_voice")}
                                 >
                                   <p>
-                                    {LangString(
+                                    {LangString( // 🈶 "Sounds"
                                       "components.UserMenu.index.28c23a38bd9eef6b06fe64ce69a22aa1"
                                     )}
                                   </p>
@@ -3245,7 +3247,7 @@ export class UserMenuBlock extends Component<
                                   onClick={() => this.setPage("voiceBlance")}
                                 >
                                   <p>
-                                    {LangString(
+                                    {LangString( // 🈶 "Player volume"
                                       "components.UserMenu.index.8fef1885e1ac3de3355c001de322c353"
                                     )}
                                   </p>
@@ -3259,7 +3261,7 @@ export class UserMenuBlock extends Component<
                                   onClick={() => this.setPage("settings_promo")}
                                 >
                                   <p>
-                                    {LangString(
+                                    {LangString( // 🈶 "Promo code"
                                       "components.UserMenu.index.1dfe707dea3554e20533b83fde359c83"
                                     )}
                                   </p>
@@ -3271,7 +3273,7 @@ export class UserMenuBlock extends Component<
                                   onClick={() => this.setPage("mypromo")}
                                 >
                                   <p>
-                                    {LangString(
+                                    {LangString( // 🈶 "Partner"
                                       "components.UserMenu.index.8e94f8d1ec42633041798ef3422532a5"
                                     )}
                                   </p>
@@ -3285,7 +3287,7 @@ export class UserMenuBlock extends Component<
                                   onClick={() => this.setPage("aim")}
                                 >
                                   <p>
-                                    {LangString(
+                                    {LangString( // 🈶 "View"
                                       "components.UserMenu.index.fad9a7a3a8b3c3f65999192de6cf9055"
                                     )}
                                   </p>
@@ -3299,7 +3301,7 @@ export class UserMenuBlock extends Component<
                                   onClick={() => this.setPage("settings_alert")}
                                 >
                                   <p>
-                                    {LangString(
+                                    {LangString( // 🈶 "Settings"
                                       "components.UserMenu.index.2fed5a7a7887507739964eae8f77f1d6"
                                     )}
                                   </p>
@@ -3313,36 +3315,36 @@ export class UserMenuBlock extends Component<
                                     <p className="strong-in ln-1-4">
                                       <strong>
                                         <span className="upper">
-                                          {LangString(
+                                          {LangString( // 🈶 "Your promo code gives:"
                                             "components.UserMenu.index.73a8e713ff139f25ecc1f38fb7dd6ac2"
                                           )}
                                         </span>
                                       </strong>
                                       <br />+{" "}
                                       <strong>
-                                        {LangString(
+                                        {LangString( // 🈶 "$5 000"
                                           "components.UserMenu.index.7cfeaed8be01e9d2488f0daca4f34dae"
                                         )}
                                       </strong>{" "}
-                                      {LangString(
+                                      {LangString( // 🈶 "immediately"
                                         "components.UserMenu.index.4e24a2f27469fb017f6eb9ed5d7b7d2a"
                                       )}
                                       <br />+{" "}
                                       <strong>
-                                        {LangString(
+                                        {LangString( // 🈶 "$25 000"
                                           "components.UserMenu.index.ef7cdfb13b79b94606f3ba14cd08ae15"
                                         )}
                                       </strong>{" "}
-                                      {LangString(
+                                      {LangString( // 🈶 "at level 3"
                                         "components.UserMenu.index.d4dd6fa9f494f4ff1499c9b17aee981e"
                                       )}
                                       <br />+{" "}
                                       <strong>
-                                        {LangString(
+                                        {LangString( // 🈶 "Sapphire VIP"
                                           "components.UserMenu.index.4bf287dd06b95adcd724f6baa9fe8da6"
                                         )}
                                       </strong>{" "}
-                                      {LangString(
+                                      {LangString( // 🈶 "for 7 days (+1 EXP in PayDay, treatment speed in hospital x2)"
                                         "components.UserMenu.index.0f6c0f16784185963e8f379dd4bbd3c0"
                                       )}
                                     </p>
@@ -3380,23 +3382,23 @@ export class UserMenuBlock extends Component<
                                       <div>
                                         <div className="flex-line left mb40 title-partner">
                                           <p className="font40 fontw600 mr24">
-                                            {LangString(
+                                            {LangString( // 🈶 "Affiliate"
                                               "components.UserMenu.index.f4288ec5020796ce1a62281ecf957fae"
                                             )}
                                             <br />
-                                            {LangString(
+                                            {LangString( // 🈶 "program"
                                               "components.UserMenu.index.105e6dfa6be04ef3a388ac2d47720b52"
                                             )}
                                           </p>
                                           {!this.state.promocodeMy ? (
                                             <p className="font16 fontw400 ln-1-4 strong-in">
-                                              {LangString(
+                                              {LangString( // 🈶 "Create a promo code, invite friends and get bonuses!"
                                                 "components.UserMenu.index.3d41a51947297eb9a48c5a677b1e3a38"
                                               )}
                                             </p>
                                           ) : (
                                             <p className="font16 fontw400 ln-1-4 strong-in">
-                                              {LangString(
+                                              {LangString( // 🈶 "You have invited"
                                                 "components.UserMenu.index.d4c18678d3382354c42960a714feae2e"
                                               )}
                                               <br />
@@ -3411,12 +3413,12 @@ export class UserMenuBlock extends Component<
                                           )}
                                         </div>
                                         <p className="font14 fontw600 upper mb24">
-                                          {LangString(
+                                          {LangString( // 🈶 "Prizes for invited guests"
                                             "components.UserMenu.index.a5635010b1c0047c1593c72291d24e5b"
                                           )}
                                         </p>
                                         <ul className="promosystem-list">
-                                          {MEDIA_PROMOCODE.REWARD_STAGE_LIST.map(
+                                          {MEDIA_PROMOCODE.REWARD_STAGE_LIST.map( // 🈶 "Receive"
                                             (q, key) => {
                                               return (
                                                 <li
@@ -3447,7 +3449,7 @@ export class UserMenuBlock extends Component<
                                                         );
                                                       }}
                                                     >
-                                                      {LangString(
+                                                      {LangString( // 🈶 "Receive"
                                                         "components.UserMenu.index.48261f2c350afa58df19d18e72c331f8"
                                                       )}
                                                     </button>
@@ -3476,10 +3478,10 @@ export class UserMenuBlock extends Component<
                                         <div className="input-wrap input-labelin">
                                           <p>
                                             {this.state.promocodeMy
-                                              ? LangString(
+                                              ? LangString( // 🈶 "My promo code"
                                                   "components.UserMenu.index.a73a4530feb4170babf1a01b91a75b3b"
                                                 )
-                                              : LangString(
+                                              : LangString( // 🈶 "Name the promo code"
                                                   "components.UserMenu.index.67ca33583522e660ee3a02f2cd7ff190"
                                                 )}
                                           </p>
@@ -3512,7 +3514,7 @@ export class UserMenuBlock extends Component<
                                             }}
                                           >
                                             <p>
-                                              {LangString(
+                                              {LangString( // 🈶 "Copy"
                                                 "components.UserMenu.index.602b80dbd33254baa107ceaa22418c4d"
                                               )}
                                             </p>
@@ -3533,7 +3535,7 @@ export class UserMenuBlock extends Component<
                                             }}
                                           >
                                             <p>
-                                              {LangString(
+                                              {LangString( // 🈶 "create"
                                                 "components.UserMenu.index.c1971787ec5b209bbd11b87eedd0ddb9"
                                               )}
                                             </p>
@@ -3550,7 +3552,7 @@ export class UserMenuBlock extends Component<
                                       <div className="voice-settings-item">
                                         <div>
                                           <p className="font16 fontw600">
-                                            {LangString(
+                                            {LangString( // 🈶 "Minimum player level for voice"
                                               "components.UserMenu.index.16b8633177a55c5970dfb41175b0aa84"
                                             )}
                                           </p>
@@ -3577,13 +3579,13 @@ export class UserMenuBlock extends Component<
                                         </div>
                                       </div>
                                       <h2 className="mb24 fontw600 font16">
-                                        {LangString(
+                                        {LangString( // 🈶 "The number of players to"
                                           "components.UserMenu.index.39da1dcb7a1033d6243089f5669b1ef2"
                                         )}
                                       </h2>
                                       <div className="overflow-voicesize">
                                         <div className="voice-settings-overflow mb16">
-                                          {this.state.usersVoice.map(
+                                          {this.state.usersVoice.map( // 🈶 "ID"
                                             ([id, val]) => {
                                               return (
                                                 <div
@@ -3593,7 +3595,7 @@ export class UserMenuBlock extends Component<
                                                   <div>
                                                     <p className="font16 fontw600">
                                                       <span className="op4">
-                                                        {LangString(
+                                                        {LangString( // 🈶 "ID"
                                                           "components.UserMenu.index.3497e7bde0864fb44ad6510fe987fe11"
                                                         )}
                                                       </span>{" "}
@@ -3642,14 +3644,14 @@ export class UserMenuBlock extends Component<
                                       <div className="input-wrapper">
                                         <div className="topline">
                                           <p>
-                                            {LangString(
+                                            {LangString( // 🈶 "Change password"
                                               "components.UserMenu.index.aa3b71ac7b83a3074d34359d46a47637"
                                             )}
                                           </p>
                                         </div>
                                         <div className="input-wrap input-labelin change-pincode">
                                           <p>
-                                            {LangString(
+                                            {LangString( // 🈶 "Enter your old password"
                                               "components.UserMenu.index.c2ef99ad30bf77f077ddbb7a43bb7f0b"
                                             )}
                                           </p>
@@ -3690,7 +3692,7 @@ export class UserMenuBlock extends Component<
                                         </div>
                                         <div className="input-wrap input-labelin change-pincode">
                                           <p>
-                                            {LangString(
+                                            {LangString( // 🈶 "New password"
                                               "components.UserMenu.index.3c1c9e2882f7a4b6e61a85789201a327"
                                             )}
                                           </p>
@@ -3731,7 +3733,7 @@ export class UserMenuBlock extends Component<
                                         </div>
                                         <div className="input-wrap input-labelin change-pincode">
                                           <p>
-                                            {LangString(
+                                            {LangString( // 🈶 "Repeat new password"
                                               "components.UserMenu.index.6570b6e0c40e0ee190661b2dd1214109"
                                             )}
                                           </p>
@@ -3776,7 +3778,7 @@ export class UserMenuBlock extends Component<
                                           onClick={this.changePassword}
                                         >
                                           <p>
-                                            {LangString(
+                                            {LangString( // 🈶 "Save"
                                               "components.UserMenu.index.eed566875512b282c2719c58bcf1eb78"
                                             )}
                                           </p>
@@ -3790,13 +3792,13 @@ export class UserMenuBlock extends Component<
                                         <div className="authenticator-v1 active">
                                           <div className="topline">
                                             <p>
-                                              {LangString(
+                                              {LangString( // 🈶 "Turn off"
                                                 "components.UserMenu.index.6511690a1d799342a329204d23480de7"
                                               )}
                                             </p>
                                           </div>
                                           <p className="p-descr">
-                                            {LangString(
+                                            {LangString( // 🈶 "You can turn off Google Authenticator"
                                               "components.UserMenu.index.6fdc7dba21c6df7b6a1b55287f525d63"
                                             )}
                                           </p>
@@ -3812,7 +3814,7 @@ export class UserMenuBlock extends Component<
                                             }}
                                           >
                                             <p>
-                                              {LangString(
+                                              {LangString( // 🈶 "Turn off"
                                                 "components.UserMenu.index.866ffc507f268f001031c9a6c563bfe5"
                                               )}
                                             </p>
@@ -3822,7 +3824,7 @@ export class UserMenuBlock extends Component<
                                         <div className="authenticator-v2 active">
                                           <div className="topline">
                                             <p>
-                                              {LangString(
+                                              {LangString( // 🈶 "Scan the QR code"
                                                 "components.UserMenu.index.42296fa58bc02ff7e9a23111568a9fda"
                                               )}
                                             </p>
@@ -3832,7 +3834,7 @@ export class UserMenuBlock extends Component<
                                           </div>
                                           <div className="input-wrap change-pincode input-tc input-labelin">
                                             <p>
-                                              {LangString(
+                                              {LangString( // 🈶 "Enter the code"
                                                 "components.UserMenu.index.70fceea322da934bc0d7dc151b35546d"
                                               )}
                                             </p>
@@ -3858,7 +3860,7 @@ export class UserMenuBlock extends Component<
                                             }}
                                           >
                                             <p>
-                                              {LangString(
+                                              {LangString( // 🈶 "Save"
                                                 "components.UserMenu.index.3707e8058891e16d8e31f95108fada27"
                                               )}
                                             </p>
@@ -3875,7 +3877,7 @@ export class UserMenuBlock extends Component<
                                           className="tick-slider-header"
                                         >
                                           <h5>
-                                            {LangString(
+                                            {LangString( // 🈶 "Your microphone volume"
                                               "components.UserMenu.index.41883b57da8e9e0ba2eb0dc48c8ae3ee"
                                             )}
                                           </h5>
@@ -3898,7 +3900,7 @@ export class UserMenuBlock extends Component<
                                           className="tick-slider-header"
                                         >
                                           <h5>
-                                            {LangString(
+                                            {LangString( // 🈶 "Volume of surrounding voices"
                                               "components.UserMenu.index.d493f050c7e31d0470341fad960bb6c4"
                                             )}
                                           </h5>
@@ -3921,7 +3923,7 @@ export class UserMenuBlock extends Component<
                                           className="tick-slider-header"
                                         >
                                           <h5>
-                                            {LangString(
+                                            {LangString( // 🈶 "Radio and phone volume"
                                               "components.UserMenu.index.a0a245b36aef2b08618486c99b9fbc18"
                                             )}
                                           </h5>
@@ -3945,7 +3947,7 @@ export class UserMenuBlock extends Component<
                                           className="tick-slider-header"
                                         >
                                           <h5>
-                                            {LangString(
+                                            {LangString( // 🈶 "Music volume Player volume"
                                               "components.UserMenu.index.10f03bd351ee766f1c296ecb66370129"
                                             )}
                                           </h5>
@@ -3979,7 +3981,7 @@ export class UserMenuBlock extends Component<
                                         }}
                                       >
                                         <p>
-                                          {LangString(
+                                          {LangString( // 🈶 "Save"
                                             "components.UserMenu.index.4ba191e19b3ba2c82a8cc6e9fa061b3d"
                                           )}
                                         </p>
@@ -3994,14 +3996,14 @@ export class UserMenuBlock extends Component<
                                       >
                                         <div className="topline">
                                           <p>
-                                            {LangString(
+                                            {LangString( // 🈶 "Enter promo code"
                                               "components.UserMenu.index.f235e23cc744e5284d6ae0d7c6b791ef"
                                             )}
                                           </p>
                                         </div>
                                         <div className="input-wrap input-labelin change-pincode">
                                           <p>
-                                            {LangString(
+                                            {LangString( // 🈶 "Enter promo code"
                                               "components.UserMenu.index.6fe6da5cc8157f304d3c7a3af9db8d86"
                                             )}
                                           </p>
@@ -4022,7 +4024,7 @@ export class UserMenuBlock extends Component<
                                           onClick={this.inputPromo}
                                         >
                                           <p>
-                                            {LangString(
+                                            {LangString( // 🈶 "Use"
                                               "components.UserMenu.index.12a4e463571d47c8e1f05d399503f4d4"
                                             )}
                                           </p>
@@ -4035,7 +4037,7 @@ export class UserMenuBlock extends Component<
                                       <div className="voice-settings-item">
                                         <div>
                                           <p className="font16 fontw600">
-                                            {LangString(
+                                            {LangString( // 🈶 "Player draw"
                                               "components.UserMenu.index.1f8ae939beda4326a52bd13268d6309f"
                                             )}
                                           </p>
@@ -4064,7 +4066,7 @@ export class UserMenuBlock extends Component<
                                       <div className="voice-settings-item">
                                         <div>
                                           <p className="font16 fontw600">
-                                            {LangString(
+                                            {LangString( // 🈶 "Vehicle draw area"
                                               "components.UserMenu.index.fc6cde7e835bd9e5e7efe6bf21a76e3a"
                                             )}
                                           </p>
@@ -4158,14 +4160,14 @@ export class UserMenuBlock extends Component<
                       <>
                         <div className="aim">
                           <div className="aim__title">
-                            {LangString(
+                            {LangString( // 🈶 "Sight settings"
                               "components.UserMenu.index.959cbb76c8715d4c453320c9a15cb02f"
                             )}
                           </div>
 
                           <div className="aim-row">
                             <div className="aim-row__title">
-                              {LangString(
+                              {LangString( // 🈶 "Default settings"
                                 "components.UserMenu.index.822fea17c49854039badf833e7a94e0c"
                               )}
                             </div>
@@ -4173,14 +4175,14 @@ export class UserMenuBlock extends Component<
                             <div className="aim-row-slider">
                               <div className="aim-row-slider__title">
                                 <div>
-                                  {LangString(
+                                  {LangString( // 🈶 "Sight length"
                                     "components.UserMenu.index.f4af81a50b5da30e187f353dc57165a3"
                                   )}
                                 </div>
                                 <div>
                                   30{" "}
                                   <span>
-                                    {LangString(
+                                    {LangString( // 🈶 "px"
                                       "components.UserMenu.index.b95e011050b62fcbd9ebce02f35a02a5"
                                     )}
                                   </span>
@@ -4211,14 +4213,14 @@ export class UserMenuBlock extends Component<
                             <div className="aim-row-slider">
                               <div className="aim-row-slider__title">
                                 <div>
-                                  {LangString(
+                                  {LangString( // 🈶 "Sight width"
                                     "components.UserMenu.index.0905fb74584e787890c2cea4e6bf340f"
                                   )}
                                 </div>
                                 <div>
                                   30{" "}
                                   <span>
-                                    {LangString(
+                                    {LangString( // 🈶 "px"
                                       "components.UserMenu.index.e82adf2f406542670976fde53402e68e"
                                     )}
                                   </span>
@@ -4249,14 +4251,14 @@ export class UserMenuBlock extends Component<
                             <div className="aim-row-slider">
                               <div className="aim-row-slider__title">
                                 <div>
-                                  {LangString(
+                                  {LangString( // 🈶 "Release"
                                     "components.UserMenu.index.b0d2582efdd0c66420bd387e0148d3f7"
                                   )}
                                 </div>
                                 <div>
                                   10{" "}
                                   <span>
-                                    {LangString(
+                                    {LangString( // 🈶 "px"
                                       "components.UserMenu.index.bee7862ff1e5bee6d0d7a695df841913"
                                     )}
                                   </span>
@@ -4287,7 +4289,7 @@ export class UserMenuBlock extends Component<
                             <div className="aim-row-slider">
                               <div className="aim-row-slider__title">
                                 <div>
-                                  {LangString(
+                                  {LangString( // 🈶 "Transparency"
                                     "components.UserMenu.index.d8af01a83697d76342c554fc0f204a06"
                                   )}
                                 </div>
@@ -4320,13 +4322,13 @@ export class UserMenuBlock extends Component<
 
                           <div className="aim-row">
                             <div className="aim-row__title">
-                              {LangString(
+                              {LangString( // 🈶 "Appearance"
                                 "components.UserMenu.index.a1ad09f213449a4cdf24064ebeaa8b52"
                               )}
                             </div>
 
                             <div className="aim-row__name">
-                              {LangString(
+                              {LangString( // 🈶 "Vision color"
                                 "components.UserMenu.index.43ba0c6ad5fc636ca9276b792855315a"
                               )}
                             </div>
@@ -4350,7 +4352,7 @@ export class UserMenuBlock extends Component<
                             />
 
                             <div className="aim-row__name">
-                              {LangString(
+                              {LangString( // 🈶 "Color when aiming"
                                 "components.UserMenu.index.595c06a13baf2eec3ecb21e72115a334"
                               )}
                             </div>
@@ -4373,7 +4375,7 @@ export class UserMenuBlock extends Component<
                             />
 
                             <div className="aim-row__name">
-                              {LangString(
+                              {LangString( // 🈶 "Sight type"
                                 "components.UserMenu.index.691490e8b67020c4b16685d81d0ed515"
                               )}
                             </div>
@@ -4398,7 +4400,7 @@ export class UserMenuBlock extends Component<
                                   CustomEvent.trigger("crosshair:rerender");
                                 }}
                               >
-                                {LangString(
+                                {LangString( // 🈶 "Custom"
                                   "components.UserMenu.index.e1ee971587b49076105c4a6e2434b88e"
                                 )}
                               </div>
@@ -4421,7 +4423,7 @@ export class UserMenuBlock extends Component<
                                   //CustomEvent.trigger('crosshair:rerender')
                                 }}
                               >
-                                {LangString(
+                                {LangString( // 🈶 "System"
                                   "components.UserMenu.index.dd50870d8d562e225d32f347884e15d7"
                                 )}
                               </div>
@@ -4430,7 +4432,7 @@ export class UserMenuBlock extends Component<
 
                           <div className="aim-row">
                             <div className="aim-row__title">
-                              {LangString(
+                              {LangString( // 🈶 "Preview"
                                 "components.UserMenu.index.1dbb29887a83c8b2c4956c517aeed9d8"
                               )}
                             </div>
@@ -4454,12 +4456,12 @@ export class UserMenuBlock extends Component<
                                   CustomEvent.trigger("crosshair:rerender");
                                 }}
                               >
-                                {LangString(
+                                {LangString( // 🈶 "Save"
                                   "components.UserMenu.index.1d197a8eae55a898114293ee3f81a668"
                                 )}
                               </div>
                               <div onClick={() => this.setPage("settings")}>
-                                {LangString(
+                                {LangString( // 🈶 "Abolition of"
                                   "components.UserMenu.index.815fa5415dfa6d7e99fa1c9b2302a969"
                                 )}
                               </div>

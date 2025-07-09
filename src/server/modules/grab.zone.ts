@@ -14,42 +14,42 @@ import {User} from "./user";
 let exploded = new Map<number, boolean>();
 let currentMoney = new Map<number, number>();
 let currentItem = new Map<number, number[]>();
-GRAB_POS_LIST.map((item, id) => {
+GRAB_POS_LIST.map((item, id) => { // 🈶 "Cell "
     setTimeout(() => {
         restore(id);
     }, 100)
-    item.points.map((point, pointindex) => {
-        colshapes.new(new mp.Vector3(point.x, point.y, point.z), () => {
-            return langStringDefault("grab.zone.328c437ac7e3dd2c12d0300d01f90903") + (pointindex + 1)
+    item.points.map((point, pointindex) => { // 🈶 "Cell "
+        colshapes.new(new mp.Vector3(point.x, point.y, point.z), () => { // 🈶 "Cell "
+            return langStringDefault("grab.zone.328c437ac7e3dd2c12d0300d01f90903") + (pointindex + 1) // 🈶 "Cell "
         }, (player) => {
-            if (typeof player.grab_item === "number") return player.notify(player.user.LangString("grab.zone.5eaf2dce431db541bbf16fc72e46d823"), "error")
+            if (typeof player.grab_item === "number") return player.notify(player.user.LangString("grab.zone.5eaf2dce431db541bbf16fc72e46d823"), "error") // 🈶 "You are already collecting money"
             const user = player.user;
             const nwrk = notwork(id)
             if (nwrk) return player.notify(nwrk, "error");
             if (item.door && !exploded.has(id)) {
-                player.notify(player.user.LangString("grab.zone.a0031a49481e55a470a34cb396e48968"), "error")
+                player.notify(player.user.LangString("grab.zone.a0031a49481e55a470a34cb396e48968"), "error") // 🈶 "The door is not open"
                 return;
             }
             if (currentGrab(id) >= item.points.length) return player.notify(player.user.LangString("grab.zone.0f75d4e2b1fa8c812ccb193c287e68e7", item.points.length), "error");
             if (typeof item.fractions === "string") {
                 if (item.fractions === "family") {
                     if (!user.family || user.family.level < item.familyLevel) 
-                        return player.notify(player.user.LangString("grab.zone.7bb7d3e89b040c6aeb630d70b632d695"), "error");
+                        return player.notify(player.user.LangString("grab.zone.7bb7d3e89b040c6aeb630d70b632d695"), "error"); // 🈶 "You cannot rob"
                 }
                 else if (item.fractions !== "all") {
-                    if (item.fractions === "mafia" && (!user.fractionData?.mafia)) return player.notify(player.user.LangString("grab.zone.242fa65b8a881cfda2154e6cde7edd13"), "error");
-                    if (item.fractions === "gang" && (!user.fractionData?.gang)) return player.notify(player.user.LangString("grab.zone.c59830a6e3598e17e7d2c880c8fa84e5"), "error");
+                    if (item.fractions === "mafia" && (!user.fractionData?.mafia)) return player.notify(player.user.LangString("grab.zone.242fa65b8a881cfda2154e6cde7edd13"), "error"); // 🈶 "Only a mafia member can rob"
+                    if (item.fractions === "gang" && (!user.fractionData?.gang)) return player.notify(player.user.LangString("grab.zone.c59830a6e3598e17e7d2c880c8fa84e5"), "error"); // 🈶 "Only a gang member can rob"
                 }
                 else {
-                    if (!user.fractionData?.mafia && !user.fractionData?.gang) return player.notify(player.user.LangString("grab.zone.ff526562aa72002dca0a508694451316"), "error");
+                    if (!user.fractionData?.mafia && !user.fractionData?.gang) return player.notify(player.user.LangString("grab.zone.ff526562aa72002dca0a508694451316"), "error"); // 🈶 "You cannot rob"
                 }
             } else {
-                if (!item.fractions.includes(user.fraction)) return player.notify(player.user.LangString("grab.zone.8524469869301d8eaf0f1901cd2f05d3"), "error");
+                if (!item.fractions.includes(user.fraction)) return player.notify(player.user.LangString("grab.zone.8524469869301d8eaf0f1901cd2f05d3"), "error"); // 🈶 "You cannot rob"
             }
             const itm = user.haveItem(813)
-            if (!itm) return player.notify(player.user.LangString("grab.zone.7393e2c31552bddc9291e32ced4ccacf"), 'error');
+            if (!itm) return player.notify(player.user.LangString("grab.zone.7393e2c31552bddc9291e32ced4ccacf"), 'error'); // 🈶 "You don`t have lockpicks"
             player.grab_item = id;
-            CustomEvent.callClient(player, "grab:start", item.anim, point.x, point.y, point.z + 1, point.h, item.minigame).then((status: boolean) => {
+            CustomEvent.callClient(player, "grab:start", item.anim, point.x, point.y, point.z + 1, point.h, item.minigame).then((status: boolean) => { // 🈶 "The door is not open"
                 if (!mp.players.exists(player)) return;
                 const user = player.user;
                 player.grab_item = null;
@@ -57,15 +57,15 @@ GRAB_POS_LIST.map((item, id) => {
                 const nwrk = notwork(id)
                 if (nwrk) return player.notify(nwrk, "error");
                 if (item.door && !exploded.has(id)) {
-                    player.notify(player.user.LangString("grab.zone.3c9d709aa9f6bb6e1f355e51f21543a6"), "error")
+                    player.notify(player.user.LangString("grab.zone.3c9d709aa9f6bb6e1f355e51f21543a6"), "error") // 🈶 "The door is not open"
                     return;
                 }
                 const itm = user.haveItem(813)
-                if (!itm) return player.notify(player.user.LangString("grab.zone.92d914627033f2fcdba5f9cc9f96e99a"), 'error');
-                if (system.getRandomInt(1, 10) <= 2) itm.useCount(1, player), player.notify(player.user.LangString("grab.zone.e0aae7caa61b69dcc325c767ab7870b1"), 'error');
-                if (item.findChance && system.getRandomInt(0, 100) <= item.findChance) return player.notify(player.user.LangString("grab.zone.779ea9239e78ea6d56b00e86ad7141c1"), 'error');
+                if (!itm) return player.notify(player.user.LangString("grab.zone.92d914627033f2fcdba5f9cc9f96e99a"), 'error'); // 🈶 "You don`t have lockpicks"
+                if (system.getRandomInt(1, 10) <= 2) itm.useCount(1, player), player.notify(player.user.LangString("grab.zone.e0aae7caa61b69dcc325c767ab7870b1"), 'error'); // 🈶 "The lockpick broke"
+                if (item.findChance && system.getRandomInt(0, 100) <= item.findChance) return player.notify(player.user.LangString("grab.zone.779ea9239e78ea6d56b00e86ad7141c1"), 'error'); // 🈶 "You found nothing"
                 if (item.type === "money"){
-                    if (item.type === "money" && currentMoney.get(id) <= 0) return player.notify(player.user.LangString("grab.zone.8fd8ee1cf0855bec3109798d2da302b6"), "error");
+                    if (item.type === "money" && currentMoney.get(id) <= 0) return player.notify(player.user.LangString("grab.zone.8fd8ee1cf0855bec3109798d2da302b6"), "error"); // 🈶 "All cells have already been emptied"
                     let current = currentMoney.get(id);
                     let give = typeof item.money === "number" ? item.money : system.getRandomInt(item.money[0], item.money[1]);
                     if (current < give) give = current;
@@ -74,8 +74,8 @@ GRAB_POS_LIST.map((item, id) => {
                     player.notify(player.user.LangString("grab.zone.c49bfd165e32579a0948a5ca6a6847c3", system.numberFormat(give)), 'success');
                 } else {
                     const t = system.randomArrayElementIndex(item.giveItem);
-                    if (t == -1) return player.notify(player.user.LangString("grab.zone.5b0c77244c5126f4efdac8f98afb755a"), 'error');
-                    if (!currentItem.get(id)[t]) return player.notify(player.user.LangString("grab.zone.4ecaba5433b4ea5d273542163a6f38e8"), 'error');
+                    if (t == -1) return player.notify(player.user.LangString("grab.zone.5b0c77244c5126f4efdac8f98afb755a"), 'error'); // 🈶 "You found nothing, that`s strange."
+                    if (!currentItem.get(id)[t]) return player.notify(player.user.LangString("grab.zone.4ecaba5433b4ea5d273542163a6f38e8"), 'error'); // 🈶 "Empty"
                     const itemid = item.giveItem[t];
                     user.giveGrabItem(itemid.item)
                     const d = currentItem.get(id);
@@ -87,31 +87,31 @@ GRAB_POS_LIST.map((item, id) => {
         if (item.door) {
 
             /// Точка подрыва
-            colshapes.new(new mp.Vector3(item.door.x, item.door.y, item.door.z), player => player?.user?.LangString("grab.zone.4d0a8eeca5b85b6dbb6730a75ce2f689") ?? langStringDefault("grab.zone.4d0a8eeca5b85b6dbb6730a75ce2f689"), player => {
-                if (exploded.has(id)) return player.notify(player.user.LangString("grab.zone.da549a0c037613866db22d7af6ddbc62"));
+            colshapes.new(new mp.Vector3(item.door.x, item.door.y, item.door.z), player => player?.user?.LangString("grab.zone.4d0a8eeca5b85b6dbb6730a75ce2f689") ?? langStringDefault("grab.zone.4d0a8eeca5b85b6dbb6730a75ce2f689"), player => { // 🈶 "The point where the doors are blown open"
+                if (exploded.has(id)) return player.notify(player.user.LangString("grab.zone.da549a0c037613866db22d7af6ddbc62")); // 🈶 "The door has already been blown open"
                 const nwrk = notwork(id)
                 if (nwrk) return player.notify(nwrk, "error");
-                if (ScaleformTextMp.toArray().find(text => text.grab_item === id && system.distanceToPos(item.door, text.position) < 3)) return player.notify(player.user.LangString("grab.zone.ea5508182556b627096ed205ca4718cc"), "error")
+                if (ScaleformTextMp.toArray().find(text => text.grab_item === id && system.distanceToPos(item.door, text.position) < 3)) return player.notify(player.user.LangString("grab.zone.ea5508182556b627096ed205ca4718cc"), "error") // 🈶 "The door is already open"
                 const user = player.user;
                 const bomb = user.c4item;
                 if (!bomb) return player.notify(player.user.LangString("grab.zone.3e9fd1473b697fa82e13365a08f37ff2", getBaseItemNameById(854)), 'error');
                 if (typeof item.fractions === "string") {
                     if (item.fractions === "family") {
                         if (!user.family || user.family.level < item.familyLevel)
-                            return player.notify(player.user.LangString("grab.zone.c838abbe727a81aaffefa6e749354675"), "error");
+                            return player.notify(player.user.LangString("grab.zone.c838abbe727a81aaffefa6e749354675"), "error"); // 🈶 "You cannot rob"
                     }
                     else if (item.fractions !== "all") {
-                        if (item.fractions === "mafia" && (!user.fractionData?.mafia)) return player.notify(player.user.LangString("grab.zone.567e336870f6845f85e5fef851fb22d9"), "error");
-                        if (item.fractions === "gang" && (!user.fractionData?.gang)) return player.notify(player.user.LangString("grab.zone.04724022f151863d6b10c0589ee31b1b"), "error");
+                        if (item.fractions === "mafia" && (!user.fractionData?.mafia)) return player.notify(player.user.LangString("grab.zone.567e336870f6845f85e5fef851fb22d9"), "error"); // 🈶 "Only a mafia member can rob"
+                        if (item.fractions === "gang" && (!user.fractionData?.gang)) return player.notify(player.user.LangString("grab.zone.04724022f151863d6b10c0589ee31b1b"), "error"); // 🈶 "Only a gang member can rob"
                     }
                 } else {
-                    if (!item.fractions.includes(user.fraction)) return player.notify(player.user.LangString("grab.zone.8b3d126ff8d2e611d251ff9cb04350b4"), "error");
+                    if (!item.fractions.includes(user.fraction)) return player.notify(player.user.LangString("grab.zone.8b3d126ff8d2e611d251ff9cb04350b4"), "error"); // 🈶 "You cannot rob"
                 }
-                CustomEvent.callClient(player, 'grab:explode', item.door.x, item.door.y, item.door.z, item.door.h + 180).then((res: boolean) => {
+                CustomEvent.callClient(player, 'grab:explode', item.door.x, item.door.y, item.door.z, item.door.h + 180).then((res: boolean) => { // 🈶 "The door has already been blown open"
                     if (!res) return;
                     if (!mp.players.exists(player)) return;
-                    if (exploded.has(id)) return player.notify(player.user.LangString("grab.zone.9c4fd7c19889ca716d17ea9402526fdc"));
-                    if (ScaleformTextMp.toArray().find(text => text.grab_item === id && system.distanceToPos(item.door, text.position) < 3)) return player.notify(player.user.LangString("grab.zone.aa9b9a6a7c5bc7cec36d1fe418d31fd1"), "error")
+                    if (exploded.has(id)) return player.notify(player.user.LangString("grab.zone.9c4fd7c19889ca716d17ea9402526fdc")); // 🈶 "The door has already been blown open"
+                    if (ScaleformTextMp.toArray().find(text => text.grab_item === id && system.distanceToPos(item.door, text.position) < 3)) return player.notify(player.user.LangString("grab.zone.aa9b9a6a7c5bc7cec36d1fe418d31fd1"), "error") // 🈶 "The door is already open"
                     const bomb = user.c4item;
                     if (!bomb) return player.notify(player.user.LangString("grab.zone.dd5b0df8400aa1a6b5261b70d4625fb0", getBaseItemNameById(854)), 'error');
                     bomb.useCount(1, player)
@@ -147,11 +147,11 @@ GRAB_POS_LIST.map((item, id) => {
                 color: [0, 0, 0, 0]
             })
             /// Выход если дверь закрыта
-            colshapes.new(new mp.Vector3(item.door.exit_x, item.door.exit_y, item.door.exit_z), "", player => {
+            colshapes.new(new mp.Vector3(item.door.exit_x, item.door.exit_y, item.door.exit_z), "", player => { // 🈶 "The door was not opened, but the admin will not be teleported back"
                 if (exploded.has(id)) return;
-                if (player.user.isAdminNow()) return player.notify(player.user.LangString("grab.zone.f528dd73835b162b22544334bc68d8bf"), "error");
+                if (player.user.isAdminNow()) return player.notify(player.user.LangString("grab.zone.f528dd73835b162b22544334bc68d8bf"), "error"); // 🈶 "The door was not opened, but the admin will not be teleported back"
                 player.user.teleport(item.door.x, item.door.y, item.door.z, item.door.h);
-                player.notify(player.user.LangString("grab.zone.0ec68431caee8bfe4203602a41e12212"), "error");
+                player.notify(player.user.LangString("grab.zone.0ec68431caee8bfe4203602a41e12212"), "error"); // 🈶 "The door is not open"
             }, {
                 onenter: true,
                 radius: item.door.exit_r,
@@ -262,7 +262,7 @@ const notwork = (id: number) => {
     const cfg = GRAB_POS_LIST[id];
     if (!cfg) return;
     if(cfg.adminRun){
-        if(!adminGrabEnable.has(id)) return langStringDefault("grab.zone.ca21b6028fce314c0168e80eda235cb0")
+        if(!adminGrabEnable.has(id)) return langStringDefault("grab.zone.ca21b6028fce314c0168e80eda235cb0") // 🈶 "The administrator did not conduct this robbery."
         else return null;
     }
     if (cfg.online) {
@@ -278,7 +278,7 @@ const notwork = (id: number) => {
             cfg.worldTime.map(q => {
                 if(!access && tm.getHours() >= q[0] && tm.getHours() <= q[1]) access = true;
             })
-            if(!access) return langStringDefault("grab.zone.55157e86f059626103d8b51abc36de4d")
+            if(!access) return langStringDefault("grab.zone.55157e86f059626103d8b51abc36de4d") // 🈶 "The system is now down."
         }
     }
     if (cfg.days) {
@@ -288,23 +288,23 @@ const notwork = (id: number) => {
     return null;
 }
 
-CustomEvent.registerClient('admin:gamedata:restoregrab', player => {
+CustomEvent.registerClient('admin:gamedata:restoregrab', player => { // 🈶 "You do not have access"
     const user = player.user;
     if (!user) return;
-    if (!user.hasPermission('admin:gamedata:restoregrab')) return player.notify(player.user.LangString("grab.zone.ff0eaf3347c47af107bbe6e744a4295f"), 'error');
+    if (!user.hasPermission('admin:gamedata:restoregrab')) return player.notify(player.user.LangString("grab.zone.ff0eaf3347c47af107bbe6e744a4295f"), 'error'); // 🈶 "You do not have access"
 
-    const m = menu.new(player, player.user.LangString("grab.zone.28161f5796588ea1ff82d461ee9e9240"), player.user.LangString("grab.zone.87abe1af135150cc461bbd2bc674c9f3"));
+    const m = menu.new(player, player.user.LangString("grab.zone.28161f5796588ea1ff82d461ee9e9240"), player.user.LangString("grab.zone.87abe1af135150cc461bbd2bc674c9f3")); // 🈶 "Points for robberies"
 
-    GRAB_POS_LIST.map((item, id) => {
-        m.newItem({
+    GRAB_POS_LIST.map((item, id) => { // 🈶 "It is open"
+        m.newItem({ // 🈶 "It is open"
             name: item.name,
             more: `${system.numberFormat(currentMoney.get(id))}`,
-            desc: player.user.LangString("grab.zone.3a9c05278c16cde89041d5e7add8ea8e", item.door ? (exploded.has(id) ? player.user.LangString("grab.zone.441c13e4f5192dbf7c0c7674e3ec2a2a") : player.user.LangString("grab.zone.542d70120ccbe0a30269069bd805acd4")) : player.user.LangString("grab.zone.b0a774b70c07da55377cee42a9701091")),
+            desc: player.user.LangString("grab.zone.3a9c05278c16cde89041d5e7add8ea8e", item.door ? (exploded.has(id) ? player.user.LangString("grab.zone.441c13e4f5192dbf7c0c7674e3ec2a2a") : player.user.LangString("grab.zone.542d70120ccbe0a30269069bd805acd4")) : player.user.LangString("grab.zone.b0a774b70c07da55377cee42a9701091")), // 🈶 "It is open"
             onpress: () => {
-                menu.accept(player, player.user.LangString("grab.zone.e37d19db6972d0194ff71277eca80af6")).then(status => {
+                menu.accept(player, player.user.LangString("grab.zone.e37d19db6972d0194ff71277eca80af6")).then(status => { // 🈶 "Are you sure you want to perform a full recovery procedure?"
                     if (!status) return;
                     restore(id);
-                    player.notify(player.user.LangString("grab.zone.3d7df0889804a37344d21167e0276bb3"), "success");
+                    player.notify(player.user.LangString("grab.zone.3d7df0889804a37344d21167e0276bb3"), "success"); // 🈶 "The retrieval procedure is complete"
                 })
             }
         })

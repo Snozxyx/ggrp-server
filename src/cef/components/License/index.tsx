@@ -85,14 +85,14 @@ class License extends Component<any, LicenseState> {
                         <button className="closebutton" onClick={() => CEF.gui.setGui(null)}>
                             <img src={close} alt="" />
                         </button>
-                        <p className="lic-title">{LangString("components.License.index.8ee07c3c64105844125f2a23b3007d29")} {name}</p>
+                        <p className="lic-title">{LangString("components.License.index.8ee07c3c64105844125f2a23b3007d29")} {name}</p> // 🈶 "Licenses"
                         <div className="lic-grid">
                             <div>
                                 <img src={carImg} alt="" />
                                 <p>
-                                    {LangString("components.License.index.14aeeeb49589da524f99b6ae826f16a2")}
+                                    {LangString("components.License.index.14aeeeb49589da524f99b6ae826f16a2")} // 🈶 "Licenses for"
                   <br />
-                                    <strong>{LangString("components.License.index.e8deae473dfc55a18bc7a40692898c4d")}</strong>
+                                    <strong>{LangString("components.License.index.e8deae473dfc55a18bc7a40692898c4d")}</strong> // 🈶 "Vehicle management"
                                 </p>
                                 <ul className="lic-type">
                                     <li className={a_lic ? "on" : ""}>
@@ -120,12 +120,12 @@ class License extends Component<any, LicenseState> {
                             <div>
                                 <img src={flyImg} alt="" />
                                 <p>
-                                    {LangString("components.License.index.afc7ff15415fdbd4f1419f1e2ed62b84")}
+                                    {LangString("components.License.index.afc7ff15415fdbd4f1419f1e2ed62b84")} // 🈶 "License of"
                   <br />
-                                    <strong>{LangString("components.License.index.e653f95d195ec1d0129aa9174027cc02")}</strong>
+                                    <strong>{LangString("components.License.index.e653f95d195ec1d0129aa9174027cc02")}</strong> // 🈶 "Air transport"
                                 </p>
                                 <ul>
-                                    <li className={air_lic ? "on" : ""}>{air_lic ? "И" : LangString("components.License.index.4e7a6fda26d347d8da78f6afd4a13fe2")}{LangString("components.License.index.21a350f10f201e034776edd47604d27e")}</li>
+                                    <li className={air_lic ? "on" : ""}>{air_lic ? "И" : LangString("components.License.index.4e7a6fda26d347d8da78f6afd4a13fe2")}{LangString("components.License.index.21a350f10f201e034776edd47604d27e")}</li> // 🈶 "Not and"
                                 </ul>
                                 {/* <small>
                   Действительна
@@ -136,12 +136,12 @@ class License extends Component<any, LicenseState> {
                             <div>
                                 <img src={boatImg} alt="" />
                                 <p>
-                                    {LangString("components.License.index.6d0ce8d2ab6e76e10b2e65b8ad654f8c")}
+                                    {LangString("components.License.index.6d0ce8d2ab6e76e10b2e65b8ad654f8c")} // 🈶 "License of"
                   <br />
-                                    <strong>{LangString("components.License.index.6fef8e85e271a7d1da7eaa9b68b514b2")}</strong>
+                                    <strong>{LangString("components.License.index.6fef8e85e271a7d1da7eaa9b68b514b2")}</strong> // 🈶 "Water transport"
                                 </p>
                                 <ul>
-                                    <li className={ship_lic ? "on" : ""}>{ship_lic ? "И" : LangString("components.License.index.dded5b5a425ef95c97b2bc354cfa9620")}{LangString("components.License.index.3ed43b8082875e7ffac1c857e61de83a")}</li>
+                                    <li className={ship_lic ? "on" : ""}>{ship_lic ? "И" : LangString("components.License.index.dded5b5a425ef95c97b2bc354cfa9620")}{LangString("components.License.index.3ed43b8082875e7ffac1c857e61de83a")}</li> // 🈶 "Not and"
                                 </ul>
                                 {/* <small>
                   Действительна
@@ -152,78 +152,78 @@ class License extends Component<any, LicenseState> {
                             <div>
                                 <img src={gunImg} alt="" />
                                 <p>
-                                    {LangString("components.License.index.076bd87920598b532365b9cf52653480")}
+                                    {LangString("components.License.index.076bd87920598b532365b9cf52653480")} // 🈶 "License of"
                   <br />
-                                    <strong>{LangString("components.License.index.a3bcaea3f27bf143997018cc5281d802")}</strong>
+                                    <strong>{LangString("components.License.index.a3bcaea3f27bf143997018cc5281d802")}</strong> // 🈶 "Weapon"
                                 </p>
                                 <ul>
-                                    <li className={gun_lic ? "on" : ""}>{gun_lic ? "И" : LangString("components.License.index.954e0bdf59735501a49bb93f929cb1c1")}{LangString("components.License.index.66916e9d93ef0364ab22a90946652d9f")}</li>
+                                    <li className={gun_lic ? "on" : ""}>{gun_lic ? "И" : LangString("components.License.index.954e0bdf59735501a49bb93f929cb1c1")}{LangString("components.License.index.66916e9d93ef0364ab22a90946652d9f")}</li> // 🈶 "Not and"
                                 </ul>
                             </div>
                             <div>
                                 <img src={taxiImg} alt="" />
                                 <p>
-                                    {LangString("components.License.index.91e88756097b32df209b506ac617ddf3")}
+                                    {LangString("components.License.index.91e88756097b32df209b506ac617ddf3")} // 🈶 "License"
                   <br />
-                                    <strong>{LangString("components.License.index.d3c19b6f297152dc3c4e60d499fb5e04")}</strong>
+                                    <strong>{LangString("components.License.index.d3c19b6f297152dc3c4e60d499fb5e04")}</strong> // 🈶 "Taxi driver"
                                 </p>
                                 <ul>
-                                    <li className={taxi_lic ? "on" : ""}>{taxi_lic ? "И" : LangString("components.License.index.428adcf0ea6dd4b124004c267be4eb1b")}{LangString("components.License.index.8df10ec220cb8ffd1887d1e7ae5bc35e")}</li>
+                                    <li className={taxi_lic ? "on" : ""}>{taxi_lic ? "И" : LangString("components.License.index.428adcf0ea6dd4b124004c267be4eb1b")}{LangString("components.License.index.8df10ec220cb8ffd1887d1e7ae5bc35e")}</li> // 🈶 "Not and"
                                 </ul>
                             </div>
                             <div>
                                 <img src={lawImg} alt="" />
                                 <p>
-                                    {LangString("components.License.index.b9de1e6fcf40dfdaff2c9d4ef073243f")}
+                                    {LangString("components.License.index.b9de1e6fcf40dfdaff2c9d4ef073243f")} // 🈶 "License"
                   <br />
-                                    <strong>{LangString("components.License.index.3cfaa7d24860c8274a15d510caf29d43")}</strong>
+                                    <strong>{LangString("components.License.index.3cfaa7d24860c8274a15d510caf29d43")}</strong> // 🈶 "Lawyer"
                                 </p>
                                 <ul>
-                                    <li className={law_lic ? "on" : ""}>{law_lic ? "И" : LangString("components.License.index.0d266c253ea85fe901367f163ccd3c3b")}{LangString("components.License.index.9797da4337e555950535b7b9bc2da5df")}</li>
+                                    <li className={law_lic ? "on" : ""}>{law_lic ? "И" : LangString("components.License.index.0d266c253ea85fe901367f163ccd3c3b")}{LangString("components.License.index.9797da4337e555950535b7b9bc2da5df")}</li> // 🈶 "Not and"
                                 </ul>
                             </div>
                             <div>
                                 <img src={medImg} alt="" />
                                 <p>
-                                    {LangString("components.License.index.2bde646ef4a67bd7bae16a93a3843d21")}
+                                    {LangString("components.License.index.2bde646ef4a67bd7bae16a93a3843d21")} // 🈶 "Medical"
                   <br />
-                                    <strong>{LangString("components.License.index.23fb5ac2687b06d03f476a678dbc6e3c")}</strong>
+                                    <strong>{LangString("components.License.index.23fb5ac2687b06d03f476a678dbc6e3c")}</strong> // 🈶 "Insurance"
                                 </p>
                                 <ul>
-                                    <li className={med_lic ? "on" : ""}>{med_lic ? "И" : LangString("components.License.index.f0430253978e984d4ea8a45119c4fd70")}{LangString("components.License.index.c1fe39ec9748697ce0e39a73b59f97d4")}</li>
+                                    <li className={med_lic ? "on" : ""}>{med_lic ? "И" : LangString("components.License.index.f0430253978e984d4ea8a45119c4fd70")}{LangString("components.License.index.c1fe39ec9748697ce0e39a73b59f97d4")}</li> // 🈶 "Not and"
                                 </ul>
                             </div>
                             <div>
                                 <img src={bizImg} alt="" />
                                 <p>
-                                    {LangString("components.License.index.f2999ae5f61fc8564382b4a915957d45")}
+                                    {LangString("components.License.index.f2999ae5f61fc8564382b4a915957d45")} // 🈶 "License of"
                   <br />
-                                    <strong>{LangString("components.License.index.64da550297bcd3602599c5763b447b05")}</strong>
+                                    <strong>{LangString("components.License.index.64da550297bcd3602599c5763b447b05")}</strong> // 🈶 "Business"
                                 </p>
                                 <ul>
-                                    <li className={biz_lic ? "on" : ""}>{biz_lic ? "И" : LangString("components.License.index.fcfddd45e825eb8f1674ea0395451609")}{LangString("components.License.index.c1292bb6076e8d6e440af4b2a23f6edb")}</li>
+                                    <li className={biz_lic ? "on" : ""}>{biz_lic ? "И" : LangString("components.License.index.fcfddd45e825eb8f1674ea0395451609")}{LangString("components.License.index.c1292bb6076e8d6e440af4b2a23f6edb")}</li> // 🈶 "Not and"
                                 </ul>
                             </div>
                             <div>
                                 <img src={animalImg} alt="" />
                                 <p>
-                                    {LangString("components.License.index.fc65815d6826317d52e4678dcfebe39e")}
+                                    {LangString("components.License.index.fc65815d6826317d52e4678dcfebe39e")} // 🈶 "License of"
                   <br />
-                                    <strong>{LangString("components.License.index.855b43f8b0c3b146db6fedb743c2cc9b")}</strong>
+                                    <strong>{LangString("components.License.index.855b43f8b0c3b146db6fedb743c2cc9b")}</strong> // 🈶 "Hunting"
                                 </p>
                                 <ul>
-                                    <li className={animal_lic ? "on" : ""}>{animal_lic ? "И" : LangString("components.License.index.ee203fe5be4d9a19fcf3b13ff3ec5b4a")}{LangString("components.License.index.bb951f56efbda303db71a0c1ac315aa0")}</li>
+                                    <li className={animal_lic ? "on" : ""}>{animal_lic ? "И" : LangString("components.License.index.ee203fe5be4d9a19fcf3b13ff3ec5b4a")}{LangString("components.License.index.bb951f56efbda303db71a0c1ac315aa0")}</li> // 🈶 "Not and"
                                 </ul>
                             </div>
                             <div>
                                 <img src={fishImg} alt="" />
                                 <p>
-                                    {LangString("components.License.index.b3a4074311968e4f6c14bdab63d639fa")}
+                                    {LangString("components.License.index.b3a4074311968e4f6c14bdab63d639fa")} // 🈶 "License of"
                   <br />
-                                    <strong>{LangString("components.License.index.043f290ce9a3e662340c7fc258c0f7a4")}</strong>
+                                    <strong>{LangString("components.License.index.043f290ce9a3e662340c7fc258c0f7a4")}</strong> // 🈶 "Fishing"
                                 </p>
                                 <ul>
-                                    <li className={fish_lic ? "on" : ""}>{fish_lic ? "И" : LangString("components.License.index.934e5ecbf3011fa4af76db2c8cb194b4")}{LangString("components.License.index.f6dd96d4fae0b82ac6b62c70401b6f6e")}</li>
+                                    <li className={fish_lic ? "on" : ""}>{fish_lic ? "И" : LangString("components.License.index.934e5ecbf3011fa4af76db2c8cb194b4")}{LangString("components.License.index.f6dd96d4fae0b82ac6b62c70401b6f6e")}</li> // 🈶 "Not and"
                                 </ul>
                             </div>
                         </div>

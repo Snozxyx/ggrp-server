@@ -66,7 +66,7 @@ class EnterWordQuestStep extends QuestStep implements IQuestSavable {
         }
 
         if (word.toLowerCase() !== this._word) {
-            return player.notify(player.user.LangString("enterWordQuestStep.475b16d4d1a3ceb6747c05274226993d"), "error");
+            return player.notify(player.user.LangString("enterWordQuestStep.475b16d4d1a3ceb6747c05274226993d"), "error"); // 🈶 "Wrong word"
         }
 
         this._isCompleted = true;

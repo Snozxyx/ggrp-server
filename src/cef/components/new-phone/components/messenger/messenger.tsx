@@ -94,7 +94,7 @@ export class Messenger extends Component<{
                     <div className="np-messenger">
                         <div className="np-messenger-title-wrap">
                             <div className="np-messenger-title">
-                                {LangString("components.new-phone.components.messenger.messenger.5bfa95c9cec696c34ca8beae805cd21e")}
+                                {LangString("components.new-phone.components.messenger.messenger.5bfa95c9cec696c34ca8beae805cd21e")} // 🈶 "Messages"
                             </div>
                         </div>
                         <div className="np-messenger-search-bar">
@@ -111,7 +111,7 @@ export class Messenger extends Component<{
                                     fillOpacity="0.4"
                                 />
                             </svg>
-                            <input type="text" placeholder={LangString("components.new-phone.components.messenger.messenger.a56bbbf21aa635b405bb8469e09c2580")}/>
+                            <input type="text" placeholder={LangString("components.new-phone.components.messenger.messenger.a56bbbf21aa635b405bb8469e09c2580")}/> // 🈶 "Search"
                         </div>
                         <div className="np-messenger-chat-list">
                             {this.state.chatList.map((el, key) => {

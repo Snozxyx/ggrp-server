@@ -302,37 +302,37 @@ class SystemClass extends systemUtil {
 }
 
 
-CustomEvent.registerClient('admin:system:rebootstop', (player) => {
+CustomEvent.registerClient('admin:system:rebootstop', (player) => { // 🈶 "Restart not started"
     const user = player.user;
     if (!user) return;
     if (!user.hasPermission('admin:system:reboot')) return;
-    if (!rebootStart) return player.notify(langStringDefault("system.0a805d76caf9503b0df5cbe72caad1ab"), "error");
+    if (!rebootStart) return player.notify(langStringDefault("system.0a805d76caf9503b0df5cbe72caad1ab"), "error"); // 🈶 "Restart not started"
     rebootStart = false;
-    player.notify(langStringDefault("system.63c3ac417d2b58182333a8244b56af4d"), "success");
+    player.notify(langStringDefault("system.63c3ac417d2b58182333a8244b56af4d"), "success"); // 🈶 "Restart stopped"
     SyncClass.clearData('serverReboot')
 });
-CustomEvent.registerClient('admin:system:reboot', (player, minutes:number) => {
+CustomEvent.registerClient('admin:system:reboot', (player, minutes:number) => { // 🈶 "The restart has already begun"
     const user = player.user;
     if(!user) return;
     if (!user.hasPermission('admin:system:reboot')) return;
     if (!minutes) minutes = 0;
-    if (rebootStart) return player.notify(langStringDefault("system.e94912bb15aca08749f675e60b56d13e"), "error");
+    if (rebootStart) return player.notify(langStringDefault("system.e94912bb15aca08749f675e60b56d13e"), "error"); // 🈶 "The restart has already begun"
     system.reboot(minutes)
-    player.notify(langStringDefault("system.818bb365d1bd8eae8fbbfd6dc1190745"), "success");
+    player.notify(langStringDefault("system.818bb365d1bd8eae8fbbfd6dc1190745"), "success"); // 🈶 "Restart initiated"
 })
 let startUpdate = false;
-CustomEvent.registerClient('admin:system:update', (player) => {
+CustomEvent.registerClient('admin:system:update', (player) => { // 🈶 "The server is not a test server. Function is not feasible"
     const user = player.user;
     if(!user) return;
     if (!user.hasPermission('admin:system:reboot')) return;
-    if(mp.config.announce) return player.notify(langStringDefault("system.64e50f44a5909a56664c70494ce6188d"), "error");
-    if (startUpdate) return player.notify(langStringDefault("system.b52ad75126c0c3ed0582e69cc90415cf"), "error");
+    if(mp.config.announce) return player.notify(langStringDefault("system.64e50f44a5909a56664c70494ce6188d"), "error"); // 🈶 "The server is not a test server. Function is not feasible"
+    if (startUpdate) return player.notify(langStringDefault("system.b52ad75126c0c3ed0582e69cc90415cf"), "error"); // 🈶 "The update is now live"
     system.saveAll(true);
-    player.notify(langStringDefault("system.26afbdf0ae043e0cac61ac67e1cbbd5e"))
+    player.notify(langStringDefault("system.26afbdf0ae043e0cac61ac67e1cbbd5e")) // 🈶 "The upgrade system is operational. The server will now shut down and turn back on when the update is complete"
     startUpdate = true
-    exec(`sh ${!mp.config.announce ? 'update-beta' : 'update-main'}.sh`, () => {
+    exec(`sh ${!mp.config.announce ? 'update-beta' : 'update-main'}.sh`, () => { // 🈶 "The update code is uploaded, you can restart the server"
         startUpdate = false;
-        if(mp.players.exists(player)) player.notify(langStringDefault("system.655d28f4abe48855fc15766c5ab7c085"), 'success')
+        if(mp.players.exists(player)) player.notify(langStringDefault("system.655d28f4abe48855fc15766c5ab7c085"), 'success') // 🈶 "The update code is uploaded, you can restart the server"
     }) 
 })
 

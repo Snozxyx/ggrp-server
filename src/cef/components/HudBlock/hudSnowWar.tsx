@@ -76,7 +76,7 @@ export class HudSnowWar extends Component<{}, {
     render() {
         return <>
             {this.state.show && <><div className="hudSnowWar__time">
-                <div>{LangString("components.HudBlock.hudSnowWar.4e34fedb64eb9f638a80e4e93e498aa2")} <br/> {LangString("components.HudBlock.hudSnowWar.df298bc0300a8b734cc9901bd8a9e168")}</div>
+                <div>{LangString("components.HudBlock.hudSnowWar.4e34fedb64eb9f638a80e4e93e498aa2")} <br/> {LangString("components.HudBlock.hudSnowWar.df298bc0300a8b734cc9901bd8a9e168")}</div> // 🈶 "entirely"
                 <img src={alarm} alt=""/>
                 <span>{this.getTimer()}</span>
             </div>
@@ -100,7 +100,7 @@ export class HudSnowWar extends Component<{}, {
 
                 <div className="hudGunGame-block hudGunGame-block__bottom">
                     <div className="hudGunGame-block__left">
-                        {LangString("components.HudBlock.hudSnowWar.ff53c409fdc5e68c27912839869bef41")}
+                        {LangString("components.HudBlock.hudSnowWar.ff53c409fdc5e68c27912839869bef41")} // 🈶 "Your statistics"
                     </div>
                     <div className="hudGunGame-block__right">
                         {this.state.kills}
@@ -116,7 +116,7 @@ export class HudSnowWar extends Component<{}, {
                 <img src={snowball} className={`${this.state.health <= 1 ? "hudSnowWar__transparent" : null}`} alt=""/>
                 <img src={snowball} className={`${this.state.health <= 0 ? "hudSnowWar__transparent" : null}`} alt=""/>
 
-                <div>{LangString("components.HudBlock.hudSnowWar.fdc5e52e368215d139816df2ff62f4aa")}</div>
+                <div>{LangString("components.HudBlock.hudSnowWar.fdc5e52e368215d139816df2ff62f4aa")}</div> // 🈶 "HP"
             </div>
             </>}
         </>

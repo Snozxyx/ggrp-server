@@ -20,8 +20,8 @@ export default class FarmActivityUi {
 
         player.user.setGui("farm")
         CustomEvent.triggerCef(player, "farm:setComponent", "statistic")
-        CustomEvent.triggerCef(player, "farm:stats:open",
-            ownerUser?.rp_name ?? langStringDefault("ui.bce51614a01996779355d66016a2d8a3"),
+        CustomEvent.triggerCef(player, "farm:stats:open", // 🈶 "State"
+            ownerUser?.rp_name ?? langStringDefault("ui.bce51614a01996779355d66016a2d8a3"), // 🈶 "State"
             ownerUser?.farmerExp ?? 0,
             this._activity.name,
             player.farmWorker.totalEarned,
@@ -34,10 +34,10 @@ export default class FarmActivityUi {
 
         player.user.setGui("farm")
         CustomEvent.triggerCef(player, "farm:setComponent", "entrance")
-        CustomEvent.triggerCef(player, "farm:entrance:worker",
+        CustomEvent.triggerCef(player, "farm:entrance:worker", // 🈶 "State"
             getEntranceWorkerComponentByType(this._activity.type),
             this._activity.id,
-            ownerUser?.rp_name ?? langStringDefault("ui.e6f38cdcad73c51f1ae2ebaab3f96d25"),
+            ownerUser?.rp_name ?? langStringDefault("ui.e6f38cdcad73c51f1ae2ebaab3f96d25"), // 🈶 "State"
             this._activity.rentedAt,
             SALARY_PER_ACTION,
             getFarmerLevelByExp(player.user.entity.farmerExp))

@@ -27,10 +27,10 @@ const useCoupon = async (player: PlayerMp, code: string, activatorId: string, la
     const responseBody: IUseCouponResponse = await response.json()
     
     if (!responseBody.success)
-        return player.notify(player.user.LangString("donateCoupon.4809c987c362bbc15eacdd63704807e7"))
+        return player.notify(player.user.LangString("donateCoupon.4809c987c362bbc15eacdd63704807e7")) // 🈶 "Falsch eingegebener Coupon"
     
     if (isNaN(responseBody.coinsAmount))
-        return player.notify(player.user.LangString("donateCoupon.59a6a31eeaf59524066d81e85d4171cf"))
+        return player.notify(player.user.LangString("donateCoupon.59a6a31eeaf59524066d81e85d4171cf")) // 🈶 "Server-Fehler"
     
     player.user.addDonateMoney(responseBody.coinsAmount, player.user.LangString("donateCoupon.10591885783720fd8c1d848c4f38e7d0", code))
     player.notify(player.user.LangString("donateCoupon.c6f6bd5591f4183a2eb86641084fae97", responseBody.coinsAmount))

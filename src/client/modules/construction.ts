@@ -42,10 +42,10 @@ CustomEvent.registerServer("construction:set:enter", (configId: number, enables:
     }
 })
 
-setTimeout(() => {
-    CONSTRUCTION_HOUSES.map(item => {
-        item.sets.map(set => {
-            colshapes.new(new mp.Vector3(set[1], set[2], set[3]), set[5], ()=>{
+setTimeout(() => { // 🈶 "Requisite is displayed"
+    CONSTRUCTION_HOUSES.map(item => { // 🈶 "Requisite is displayed"
+        item.sets.map(set => { // 🈶 "Requisite is displayed"
+            colshapes.new(new mp.Vector3(set[1], set[2], set[3]), set[5], ()=>{ // 🈶 "Requisite is displayed"
                 mp.players.local.setHeading(set[4])
 
 
@@ -54,7 +54,7 @@ setTimeout(() => {
                     mp.game.interior.enableInteriorProp(interior, set[0]);
                     mp.game.interior.refreshInterior(interior);
                     user.notify("Gezeigte Requisiten")
-                    hudBar.timer(LangString("construction.37a24753ef150708e7149262c72fb4b8"), 5);
+                    hudBar.timer(LangString("construction.37a24753ef150708e7149262c72fb4b8"), 5); // 🈶 "Requisite is displayed"
                     setTimeout(() => {
                         mp.game.interior.disableInteriorProp(interior, set[0]);
                         mp.game.interior.refreshInterior(interior);
@@ -70,24 +70,24 @@ setTimeout(() => {
     })
 }, 5000)
 
-CustomEvent.registerServer("construction:set:start", (configId: number, id: number) => {
+CustomEvent.registerServer("construction:set:start", (configId: number, id: number) => { // 🈶 "Time to complete the task"
     const cfg = CONSTRUCTION_HOUSES[configId];
     if(!cfg) return;
     const item = cfg.sets[id];
     if(!item) return;
     if(current && current.exists) current.destroy();
     let ok = true;
-    let block = hudBar.timer(LangString("construction.ae717c0f34579320a0ae78a5c65d6ec5"), cfg.setSecond + item[7]);
-    user.notify(LangString("work.gotMaterials"))
-    let time = setTimeout(() => {
+    let block = hudBar.timer(LangString("construction.ae717c0f34579320a0ae78a5c65d6ec5"), cfg.setSecond + item[7]); // 🈶 "Time to complete the task"
+    user.notify(LangString("work.gotMaterials")) // 🈶 "You have received the materials. Go to your destination"
+    let time = setTimeout(() => { // 🈶 "You didn`t have time to complete your tasks"
         if(current && current.exists) current.destroy();
         current = null;
         ok = false
-        user.notify(LangString("construction.92b3401ac0fa7592a062e83e386d5ec9"), "error");
+        user.notify(LangString("construction.92b3401ac0fa7592a062e83e386d5ec9"), "error"); // 🈶 "You didn`t have time to complete your tasks"
         if(block && block.exists) block.destroy();
     }, (cfg.setSecond) * 1000)
     let donow = false;
-    current = colshapes.new(new mp.Vector3(item[1], item[2], item[3]), item[5], async () => {
+    current = colshapes.new(new mp.Vector3(item[1], item[2], item[3]), item[5], async () => { // 🈶 "Task fulfillment"
         if(!current || !current.exists) return;
         if(donow) return;
         donow = true;
@@ -97,7 +97,7 @@ CustomEvent.registerServer("construction:set:start", (configId: number, id: numb
             if(ok){
                 const scenario = scenarios[i];
                 CustomEvent.triggerCef("hud:flatStart", 10)
-                const status = await playAnimationWithResult(scenario, 10, LangString("construction.07141c826a08d51f19e7dfcc648bcd36"), item[4])
+                const status = await playAnimationWithResult(scenario, 10, LangString("construction.07141c826a08d51f19e7dfcc648bcd36"), item[4]) // 🈶 "Task fulfillment"
                 if(!status){
                     CustomEvent.triggerCef("hud:flatStop")
                     ok = false;

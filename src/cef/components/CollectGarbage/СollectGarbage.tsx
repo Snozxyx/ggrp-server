@@ -133,9 +133,9 @@ const CollectGarbage: React.FC = () => {
         <img src={png["bagFront"]} className='collectGarbage__bagFront' alt=""/>
 
         <div className="collectGarbage-titleTopLeft">
-            <span>{LangString("components.CollectGarbage.СollectGarbage.a9eea7ae0d49804d68f80da58dd665f6")} <br/> {LangString("components.CollectGarbage.СollectGarbage.b8303b073726441db978aa442fe11ba1")}</span>
+            <span>{LangString("components.CollectGarbage.СollectGarbage.a9eea7ae0d49804d68f80da58dd665f6")} <br/> {LangString("components.CollectGarbage.СollectGarbage.b8303b073726441db978aa442fe11ba1")}</span> // 🈶 "Collect"
             <p>
-                {LangString("components.CollectGarbage.СollectGarbage.9b5935f98c27d724852ad0ab716812b3")}
+                {LangString("components.CollectGarbage.СollectGarbage.9b5935f98c27d724852ad0ab716812b3")} // 🈶 "Take the Trash and Put It in a Bag"
             </p>
         </div>
 
@@ -161,8 +161,8 @@ const CollectGarbage: React.FC = () => {
 
         <div className="collectGarbage__bottomLeft">
             <img src={svg["mouse"]} alt=""/>
-            {LangString("components.CollectGarbage.СollectGarbage.90df490021a74d7a51b4d9d67f65af30")} <br/>
-            {LangString("components.CollectGarbage.СollectGarbage.73da92497c90f720f6e347c4b37ebe9d")}
+            {LangString("components.CollectGarbage.СollectGarbage.90df490021a74d7a51b4d9d67f65af30")} <br/> // 🈶 "Hold LMB,"
+            {LangString("components.CollectGarbage.СollectGarbage.73da92497c90f720f6e347c4b37ebe9d")} // 🈶 "to Drag Things Around"
         </div>
 
     </div>

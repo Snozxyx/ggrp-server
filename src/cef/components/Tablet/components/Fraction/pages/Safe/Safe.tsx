@@ -16,12 +16,12 @@ export class Safe extends React.Component<{
     render() {
         return <div className="tablet-fraction-body">
             <div className="tablet-fraction-body__title">
-                {LangString("components.Tablet.components.Fraction.pages.Safe.Safe.e85d9453632d85efaef1ffa245ae5d26")}
+                {LangString("components.Tablet.components.Fraction.pages.Safe.Safe.e85d9453632d85efaef1ffa245ae5d26")} // 🈶 "Safe"
             </div>
             <div className="tablet-fraction-safe">
 
                 <div className="tablet-fraction-safe__description">
-                    <span>{LangString("components.Tablet.components.Fraction.pages.Safe.Safe.c3effad89e333aaf8cacbb56412731af")}</span>
+                    <span>{LangString("components.Tablet.components.Fraction.pages.Safe.Safe.c3effad89e333aaf8cacbb56412731af")}</span> // 🈶 "Interaction history"
                 </div>
 
                 <div className="tablet-fraction-safe-list">

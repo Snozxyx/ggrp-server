@@ -127,7 +127,7 @@ export const driftData = {
     }
 }
 
-setInterval(() => {
+setInterval(() => { // 🈶 "+ Angle"
     if(driftData.block) return driftData.draw();
     const vehicle = player.vehicle;
     if(!user.inDriftMap || user.afk || !vehicle || !vehicle.getVariable("driftEnable") || vehicle.isInAir()) {
@@ -151,15 +151,15 @@ setInterval(() => {
             } else {
                 driftData.current.text = [];
                 let angleText = ""
-                if(vehparam[0] > 15) angleText = LangString("drift.c4649c99415975a1cbcfe70cb6eb9c1f");
-                if(vehparam[0] > 25) angleText = LangString("drift.0e764952a99d0ef59e38379d4329959a");
-                if(vehparam[0] > 30) angleText = LangString("drift.2b90c03907c2bfd04b293f706c793a58");
+                if(vehparam[0] > 15) angleText = LangString("drift.c4649c99415975a1cbcfe70cb6eb9c1f"); // 🈶 "+ Angle"
+                if(vehparam[0] > 25) angleText = LangString("drift.0e764952a99d0ef59e38379d4329959a"); // 🈶 "++ Angle"
+                if(vehparam[0] > 30) angleText = LangString("drift.2b90c03907c2bfd04b293f706c793a58"); // 🈶 "+++ Angle"
                 if(angleText)driftData.current.text.push(angleText);
                 let speedText = ""
                 let speedInKmh = vehparam[1] * 3.6
-                if(speedInKmh > 60) speedText = LangString("drift.4586a2a81ed218f85fc561df43d6e759");
-                if(speedInKmh > 90) speedText = LangString("drift.d91e7f23e930efa7b9fe73b342f0f739");
-                if(speedInKmh > 120) speedText = LangString("drift.e1cf224c52ac0538006c27a95956e186");
+                if(speedInKmh > 60) speedText = LangString("drift.4586a2a81ed218f85fc561df43d6e759"); // 🈶 "+ Speed"
+                if(speedInKmh > 90) speedText = LangString("drift.d91e7f23e930efa7b9fe73b342f0f739"); // 🈶 "++ Speed"
+                if(speedInKmh > 120) speedText = LangString("drift.e1cf224c52ac0538006c27a95956e186"); // 🈶 "+++ Speed"
                 if(speedText)driftData.current.text.push(speedText);
                 let addScore = Math.floor(((vehparam[0] * vehparam[1]) / 100) * driftData.current.multiple);
                 driftData.current.score += addScore
@@ -171,7 +171,7 @@ setInterval(() => {
                         let vehparam2 = angle(nearestVeh);
                         if (!isNaN(vehparam2[0]) && vehparam2[0] > 2 && vehparam2[1] > 10){
                             driftData.current.score += addScore
-                            driftData.current.text.push(LangString("drift.dd5766c0eba8b155551ee816a89ec0b6"));
+                            driftData.current.text.push(LangString("drift.dd5766c0eba8b155551ee816a89ec0b6")); // 🈶 "+ Paired"
                         } else {
                             // user.notify('no drift')
                         }

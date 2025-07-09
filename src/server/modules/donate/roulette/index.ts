@@ -54,11 +54,11 @@ CustomEvent.registerCef("droulette:sellDrops", (player: PlayerMp, ids: number[])
     ids.forEach(id => RouletteManager.sellDrop(player, id))
 })
 
-CustomEvent.registerCef("droulette:request", (player: PlayerMp, type: string, count: number) => {
+CustomEvent.registerCef("droulette:request", (player: PlayerMp, type: string, count: number) => { // 🈶 "Not enough ONYX-Coins to scroll"
     if (!player.user) return;
     const totalSpinCost = SPIN_COSTS[type] * count
     if (player.user.donate_money < totalSpinCost) {
-        player.notify(player.user.LangString("index.2a226e48d21237010db79cf0e30ae11f"), "error");
+        player.notify(player.user.LangString("index.2a226e48d21237010db79cf0e30ae11f"), "error"); // 🈶 "Not enough ONYX-Coins to scroll"
         return;
     }
     
@@ -70,7 +70,7 @@ CustomEvent.registerCef("droulette:request", (player: PlayerMp, type: string, co
     }
 
     console.log(randomDropIds)
-    player.user.removeDonateMoney(totalSpinCost, player.user.LangString("index.afe907d7924fef0d79253083d19ce6f8"));
+    player.user.removeDonateMoney(totalSpinCost, player.user.LangString("index.afe907d7924fef0d79253083d19ce6f8")); // 🈶 "roulette:spin"
     CustomEvent.triggerCef(player, "mainmenu:coins", player.user.donate_money);
     CustomEvent.triggerCef(player, "droulette:spin", randomDropIds);
 })

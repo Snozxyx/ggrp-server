@@ -74,16 +74,16 @@ export class Diagram extends Component<{}, {
 
             <div className="exit" onClick={() => this.close()}>
                 <div className="exit__icon"><img src={svg["closeIcon"]} alt="#"/></div>
-                <div className="exit__title">{LangString("components.ElectricianGames.components.Diagram.Diagram.a7ed5d21faabd808c1e958026bba3fe3")}</div>
+                <div className="exit__title">{LangString("components.ElectricianGames.components.Diagram.Diagram.a7ed5d21faabd808c1e958026bba3fe3")}</div> // 🈶 "Close"
             </div>
 
             <img src={png["diagramBackground"]} alt="" className="diagram__background"/>
 
-            <div className="diagram__title">{LangString("components.ElectricianGames.components.Diagram.Diagram.aa64649fe9178386de8ace3c37c231ce")}</div>
+            <div className="diagram__title">{LangString("components.ElectricianGames.components.Diagram.Diagram.aa64649fe9178386de8ace3c37c231ce")}</div> // 🈶 "Assemble the diagram"
 
             <div className="diagram__text">
-                <span>{LangString("components.ElectricianGames.components.Diagram.Diagram.647d994b726436cd7b60119cd530f0e6")}</span> <br/>
-                {LangString("components.ElectricianGames.components.Diagram.Diagram.ec00de912f2b510c6822cab768d52e9a")}
+                <span>{LangString("components.ElectricianGames.components.Diagram.Diagram.647d994b726436cd7b60119cd530f0e6")}</span> <br/> // 🈶 "Make your way from the start to the finish line."
+                {LangString("components.ElectricianGames.components.Diagram.Diagram.ec00de912f2b510c6822cab768d52e9a")} // 🈶 "Connect negative and positive particles."
             </div>
 
             <img src={png["prompt"]} alt="" className="diagram__prompt"/>

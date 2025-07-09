@@ -49,8 +49,8 @@ export interface FarmingItem {
 
 export const FARMING_POSITIONS: FarmingItem[] = [
     {
-    name: langStringDefault("farm.6046e10a9f7bae2693e8d764a8d16749"), 
-    desc: langStringDefault("farm.2a5f3a100f29d47a1ad83bb2b7248fdf"), 
+    name: langStringDefault("farm.6046e10a9f7bae2693e8d764a8d16749"),  // 🈶 "Work for Embassies"
+    desc: langStringDefault("farm.2a5f3a100f29d47a1ad83bb2b7248fdf"),  // 🈶 "Pick the Grapes"
     item: 879, 
     amount_max: 139, 
     restore_tick: 139,
@@ -62,7 +62,7 @@ export const FARMING_POSITIONS: FarmingItem[] = [
         color: 25,
     },
     fraction: [23,24,25],
-        anim: { task: ["amb@medic@standing@tendtodead@idle_a", "idle_a"], seconds: 20, text: langStringDefault("farm.5386818fe9a960811a0745dbf0d13e3b"), heading: 347 },
+        anim: { task: ["amb@medic@standing@tendtodead@idle_a", "idle_a"], seconds: 20, text: langStringDefault("farm.5386818fe9a960811a0745dbf0d13e3b"), heading: 347 }, // 🈶 "Harvest the Crop"
     cooldown: 2,
     markerType: 1,
     pos: [
@@ -208,8 +208,8 @@ export const FARMING_POSITIONS: FarmingItem[] = [
     ],
     },
     {
-        name: langStringDefault("farm.135995d626a9f1b5664d95de08ecc3cd"),
-        desc: langStringDefault("farm.372aab2afbf8e0db978986eb23d531d9"),
+        name: langStringDefault("farm.135995d626a9f1b5664d95de08ecc3cd"), // 🈶 "Work for Embassies"
+        desc: langStringDefault("farm.372aab2afbf8e0db978986eb23d531d9"), // 🈶 "Clear the Area of Garbage"
         item: 883,
         amount_max: 286,
         restore_tick: 286,
@@ -221,7 +221,7 @@ export const FARMING_POSITIONS: FarmingItem[] = [
             color: 25,
         },
         fraction: [23,24,25],
-        anim: {task: "WORLD_HUMAN_GARDENER_PLANT", seconds: 15, text: langStringDefault("farm.c5a63811caf02b485d56e8fd515a4298")},
+        anim: {task: "WORLD_HUMAN_GARDENER_PLANT", seconds: 15, text: langStringDefault("farm.c5a63811caf02b485d56e8fd515a4298")}, // 🈶 "Collecting Leaves"
         cooldown: 5,
         markerType: 1,
         pos: [
@@ -229,8 +229,8 @@ export const FARMING_POSITIONS: FarmingItem[] = [
         ],
     },
     {
-        name: langStringDefault("farm.71e5946a71d2c7b01ffca05be5aba4f4"),
-        desc: langStringDefault("farm.54ef2a64bc8a02e06b1d83a3e21ba680"),
+        name: langStringDefault("farm.71e5946a71d2c7b01ffca05be5aba4f4"), // 🈶 "Work for Embassies"
+        desc: langStringDefault("farm.54ef2a64bc8a02e06b1d83a3e21ba680"), // 🈶 "Gem Mining"
         item: [
             885, 885, 885, 885, 885, 885, 885, 885, 885, 885, 885, 885, 885, 885, 885, 885, 885, 885, 885, 885, 885, 885, 885,885, 885, 885, 885, 885, 885, 885, 885, 885, 885, 885, 885, 885, 885, 885, 885, 885, 885, 885, 885, 885, 885, 885,885, 885, 885, 885, 885, 885, 885, 885, 885, 885, 885, 885, 885, 885, 885, 885, 885, 885, 885, 885, 885, 885, 885,885, 885, 885, 885, 885, 885, 885, 885, 885, 885, 885, 885, 885, 885, 885, 885, 885, 885, 885, 885, 885, 885, 885,
             886, 886, 886,
@@ -244,7 +244,7 @@ export const FARMING_POSITIONS: FarmingItem[] = [
         fraction: [23,24,25],
         cooldown: 5,
         markerType: 20,
-        anim: { task: "WORLD_HUMAN_GARDENER_PLANT", seconds: 40, text: langStringDefault("farm.bf19c642cfeea6d8c57c61da04f7ab44") },
+        anim: { task: "WORLD_HUMAN_GARDENER_PLANT", seconds: 40, text: langStringDefault("farm.bf19c642cfeea6d8c57c61da04f7ab44") }, // 🈶 "Stone Quarrying"
         blip: {
             id: 206,
             color: 25,
@@ -302,8 +302,8 @@ export const FARMING_POSITIONS: FarmingItem[] = [
     
     },
     {
-        name: langStringDefault("farm.a4c5b7466647633bb1f9b6a93cb8cd32"),
-        desc: langStringDefault("farm.fca31ddaeca0ca84a28983823b315418"),
+        name: langStringDefault("farm.a4c5b7466647633bb1f9b6a93cb8cd32"), // 🈶 "Work for Embassies"
+        desc: langStringDefault("farm.fca31ddaeca0ca84a28983823b315418"), // 🈶 "Trim the Grass"
         item: 895,
         amount_max: 286,
         restore_tick: 286,
@@ -315,7 +315,7 @@ export const FARMING_POSITIONS: FarmingItem[] = [
             color: 25,
         },
         fraction: [23,24,25],
-        anim: { task: "WORLD_HUMAN_GARDENER_PLANT", seconds: 15, text: langStringDefault("farm.01e3b7f1b4a08e377af74b60fe2f9694") },
+        anim: { task: "WORLD_HUMAN_GARDENER_PLANT", seconds: 15, text: langStringDefault("farm.01e3b7f1b4a08e377af74b60fe2f9694") }, // 🈶 "Mow the Grass"
         cooldown: 5,
         markerType: 1,
         pos: [
@@ -325,8 +325,8 @@ export const FARMING_POSITIONS: FarmingItem[] = [
 
     },
     {
-        name: langStringDefault("farm.ec499722a66de325e90cfa77dd29e456"),
-        desc: langStringDefault("farm.97e0b21b0c43d40ba6d5a2cb9ff69fac"),
+        name: langStringDefault("farm.ec499722a66de325e90cfa77dd29e456"), // 🈶 "Work for Embassies"
+        desc: langStringDefault("farm.97e0b21b0c43d40ba6d5a2cb9ff69fac"), // 🈶 "Catch Fish for Sushi"
         item: 897,
         amount_max: 286,
         restore_tick: 286,
@@ -337,7 +337,7 @@ export const FARMING_POSITIONS: FarmingItem[] = [
             id: 206,
             color: 25,
         },
-        anim: { task: "WORLD_HUMAN_GARDENER_PLANT", seconds: 15, text: langStringDefault("farm.7e353e140c1c8ff00162ad93e23d673b") },
+        anim: { task: "WORLD_HUMAN_GARDENER_PLANT", seconds: 15, text: langStringDefault("farm.7e353e140c1c8ff00162ad93e23d673b") }, // 🈶 "Fishing"
         cooldown: 5,
         fraction: [23,24,25],
         markerType: 1,

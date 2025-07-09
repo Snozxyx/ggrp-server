@@ -208,20 +208,20 @@ export class Personage extends Component<any, PersonageState> {
     return (
       <div className="personage-create-block">
         <div className="personage-shadow-overlay-create"></div>
-        <p className="title-create"><span className="glyphicons glyphicons-parents"></span><br />{LangString("components.Personage.index.6da1089240abfc507df4896347e7e3a5")}</p>
+        <p className="title-create"><span className="glyphicons glyphicons-parents"></span><br />{LangString("components.Personage.index.6da1089240abfc507df4896347e7e3a5")}</p> // 🈶 "Character creation"
         <button className="primary-button create-this" onClick={this.confirm.bind(this)}>
           <span>
-            {LangString("components.Personage.index.8b7a667a8edc2be209d533024ca57142")} <img src={arrowRight} alt="" />
+            {LangString("components.Personage.index.8b7a667a8edc2be209d533024ca57142")} <img src={arrowRight} alt="" /> // 🈶 "create"
           </span>
         </button>
         <Wrap>
           <button className="random-buttom personage" onClick={this.random.bind(this)}>
-            {LangString("components.Personage.index.0b443003d9bee81404eccd342d4c86e6")}
+            {LangString("components.Personage.index.0b443003d9bee81404eccd342d4c86e6")} // 🈶 "Random"
           </button>
           <Sex setFloor={this.setFloor.bind(this)} />
-          <Dropdown title={LangString("components.Personage.index.7ef59f34d9e5571ec8c78d9472146dae")}>
+          <Dropdown title={LangString("components.Personage.index.7ef59f34d9e5571ec8c78d9472146dae")}> // 🈶 "Inheritance"
             <RgButton
-              title={LangString("components.Personage.index.c6258ffb3604c6417d5fff0de4af83d9")}
+              title={LangString("components.Personage.index.c6258ffb3604c6417d5fff0de4af83d9")} // 🈶 "Father"
               count={face[0].length}
               names={fathers}
               random={this.state.random}
@@ -231,7 +231,7 @@ export class Personage extends Component<any, PersonageState> {
               }}
             />
             <RgButton
-              title={LangString("components.Personage.index.69c55843620ac55178f5457818d343c6")}
+              title={LangString("components.Personage.index.69c55843620ac55178f5457818d343c6")} // 🈶 "Mother"
               count={face[1].length}
               names={mothers}
               random={this.state.random}
@@ -246,7 +246,7 @@ export class Personage extends Component<any, PersonageState> {
             </div>
             <div className="skin-data">
               <RgSlider
-                title={LangString("components.Personage.index.079498024fab534a60b2d2841128f8c8")}
+                title={LangString("components.Personage.index.079498024fab534a60b2d2841128f8c8")} // 🈶 "Skin color"
                 range={[0.0, 1.0]}
                 random={this.state.random}
                 handler={this.setSkin.bind(this)}
@@ -254,7 +254,7 @@ export class Personage extends Component<any, PersonageState> {
                 in
               />
               <RgSlider
-                title={LangString("components.Personage.index.70ac0e20ecf4d2e612453a2bf68d2df4")}
+                title={LangString("components.Personage.index.70ac0e20ecf4d2e612453a2bf68d2df4")} // 🈶 "Similarities"
                 range={[0.0, 1.0]}
                 random={this.state.random}
                 handler={this.setHeredity.bind(this)}
@@ -263,10 +263,10 @@ export class Personage extends Component<any, PersonageState> {
               />
             </div>
           </Dropdown>
-          <Dropdown title={LangString("components.Personage.index.3cc56c650dadbd096a0ed34d27cc4d8a")}>
+          <Dropdown title={LangString("components.Personage.index.3cc56c650dadbd096a0ed34d27cc4d8a")}> // 🈶 "Appearance"
             <RgGroup>
               <RgButton
-                title={LangString("components.Personage.index.c74625af46c592e3c0eeffe818cae400")}
+                title={LangString("components.Personage.index.c74625af46c592e3c0eeffe818cae400")} // 🈶 "Hairstyle"
                 count={hair[this.state.floor].length}
                 random={this.state.random}
                 handler={(value) => this.setAppearance("hair", hair[this.state.floor][value])}
@@ -280,7 +280,7 @@ export class Personage extends Component<any, PersonageState> {
                 handler={(value) => this.setAppearance('hairColor', value)}
                 in
               /> */}
-              {this.drawColorPicker(LangString("components.Personage.index.b5332e09fc10db51ed4d76b01491c780"), "hairColor")}
+              {this.drawColorPicker(LangString("components.Personage.index.b5332e09fc10db51ed4d76b01491c780"), "hairColor")} // 🈶 "Color"
               {/* <RgButton
                 title="Мелирование"
                 count={hairColor2}
@@ -288,11 +288,11 @@ export class Personage extends Component<any, PersonageState> {
                 handler={(value) => this.setAppearance('hairColor2', value)}
                 in
               /> */}
-              {this.drawColorPicker(LangString("components.Personage.index.7f73fc018b05ef49fea946ef006f7deb"), "hairColor2")}
+              {this.drawColorPicker(LangString("components.Personage.index.7f73fc018b05ef49fea946ef006f7deb"), "hairColor2")} // 🈶 "Melt"
             </RgGroup>
             <RgGroup>
               <RgButton
-                title={LangString("components.Personage.index.77452355209a22bdd47c6f600cd9b25f")}
+                title={LangString("components.Personage.index.77452355209a22bdd47c6f600cd9b25f")} // 🈶 "Eyebrows"
                 count={eyebrows}
                 random={this.state.random}
                 handler={(value) => this.setAppearance("eyebrows", value - 1)}
@@ -306,9 +306,9 @@ export class Personage extends Component<any, PersonageState> {
                 handler={(value) => this.setAppearance('eyebrowsColor', value)}
                 in
               /> */}
-              {this.drawColorPicker(LangString("components.Personage.index.571637aae16941fa2a27b31e1e3d464c"), "eyebrowsColor")}
+              {this.drawColorPicker(LangString("components.Personage.index.571637aae16941fa2a27b31e1e3d464c"), "eyebrowsColor")} // 🈶 "Eyebrow color"
               <RgSlider
-                title={LangString("components.Personage.index.76cd4dd4294e094b6da82f610e2640af")}
+                title={LangString("components.Personage.index.76cd4dd4294e094b6da82f610e2640af")} // 🈶 "Eyebrow intensity"
                 range={[0.0, 0.9]}
                 random={this.state.random}
                 handler={(value) => {
@@ -321,21 +321,21 @@ export class Personage extends Component<any, PersonageState> {
 
             <RgGroup>
               <RgButton
-                title={LangString("components.Personage.index.4ad51c105cfbb18f481b371b64e3e2d1")}
+                title={LangString("components.Personage.index.4ad51c105cfbb18f481b371b64e3e2d1")} // 🈶 "Eyes"
                 count={eyeColor}
                 random={this.state.random}
                 handler={(value) => this.setAppearance("eyeColor", value)}
                 in
               />
               <RgButton
-                title={LangString("components.Personage.index.f81ce9a5dd017693079f9102c05593c9")}
+                title={LangString("components.Personage.index.f81ce9a5dd017693079f9102c05593c9")} // 🈶 "Freckles"
                 count={freckles}
                 random={this.state.random}
                 handler={(value) => this.setAppearance("freckles", value)}
                 in
               />
               <RgSlider
-                title={LangString("components.Personage.index.8ad1d60b7e05203a6a0d14d66816ac9d")}
+                title={LangString("components.Personage.index.8ad1d60b7e05203a6a0d14d66816ac9d")} // 🈶 "Freckle intensity"
                 range={[0.0, 0.9]}
                 random={this.state.random}
                 handler={(value) => {
@@ -347,7 +347,7 @@ export class Personage extends Component<any, PersonageState> {
             </RgGroup>
             {!this.state.floor ? <RgGroup>
               <RgButton
-                title={LangString("components.Personage.index.983e535978b0c14956b40da0b99fb38a")}
+                title={LangString("components.Personage.index.983e535978b0c14956b40da0b99fb38a")} // 🈶 "Beard"
                 count={beard}
                 random={this.state.random}
                 handler={(value) => this.setAppearance("beard", value)}
@@ -361,9 +361,9 @@ export class Personage extends Component<any, PersonageState> {
                 handler={(value) => this.setAppearance('beardColor', value)}
                 in
               /> */}
-              {this.drawColorPicker(LangString("components.Personage.index.16f54d7b530ef3f0c9b1b10f4736920c"), "beardColor")}
+              {this.drawColorPicker(LangString("components.Personage.index.16f54d7b530ef3f0c9b1b10f4736920c"), "beardColor")} // 🈶 "Beard color"
               <RgSlider
-                title={LangString("components.Personage.index.9f41d377a709d48a2cea11c71d63bd6e")}
+                title={LangString("components.Personage.index.9f41d377a709d48a2cea11c71d63bd6e")} // 🈶 "Beard intensity"
                 range={[0.0, 0.9]}
                 random={this.state.random}
                 handler={(value) => {
@@ -374,7 +374,7 @@ export class Personage extends Component<any, PersonageState> {
               />
             </RgGroup> : ""}
           </Dropdown>
-          <Dropdown title={LangString("components.Personage.index.a992a46593ade22ea3649a710e9a9083")}>
+          <Dropdown title={LangString("components.Personage.index.a992a46593ade22ea3649a710e9a9083")}> // 🈶 "Features"
             <RgGroup>
               {features.map((i, id) => (
                 <RgSlider

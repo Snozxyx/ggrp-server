@@ -55,7 +55,7 @@ export class Best extends Component<{}, {
 
             <div className="exit" onClick={() => this.close()}>
                 <div className="exit__icon"><img src={svg["closeIcon"]} alt="#"/></div>
-                <div className="exit__title">{LangString("components.Farm.components.Best.Best.b1f8c35e6c2a0f5b214cf59b8082a3b9")}</div>
+                <div className="exit__title">{LangString("components.Farm.components.Best.Best.b1f8c35e6c2a0f5b214cf59b8082a3b9")}</div> // 🈶 "Close"
             </div>
 
             <div className="farm-best-content">
@@ -64,7 +64,7 @@ export class Best extends Component<{}, {
 
                 <div className="farm-best-content-block farm-best-content-block_0">
 
-                    <div className="farm-best-content-block__id">{LangString("components.Farm.components.Best.Best.cc6a93113183ea41ea61a958a8141f33")} {this.state.bestFarmers[0].id}</div>
+                    <div className="farm-best-content-block__id">{LangString("components.Farm.components.Best.Best.cc6a93113183ea41ea61a958a8141f33")} {this.state.bestFarmers[0].id}</div> // 🈶 "ID:"
                     <div className="farm-best-content-block__name">{this.state.bestFarmers[0].name}</div>
                     <div className="farm-best-content-block__exp">{this.state.bestFarmers[0].exp}<span>exp</span></div>
 
@@ -72,14 +72,14 @@ export class Best extends Component<{}, {
 
                 <div className="farm-best-content-block farm-best-content-block_1">
 
-                    <div className="farm-best-content-block__id">{LangString("components.Farm.components.Best.Best.6a3f0686aed10aa6e165995e52b6d967")} {this.state.bestFarmers[1].id}</div>
+                    <div className="farm-best-content-block__id">{LangString("components.Farm.components.Best.Best.6a3f0686aed10aa6e165995e52b6d967")} {this.state.bestFarmers[1].id}</div> // 🈶 "ID:"
                     <div className="farm-best-content-block__name">{this.state.bestFarmers[1].name}</div>
                     <div className="farm-best-content-block__exp">{this.state.bestFarmers[1].exp}<span>exp</span></div>
                 </div>
 
                 <div className="farm-best-content-block farm-best-content-block_2">
 
-                    <div className="farm-best-content-block__id">{LangString("components.Farm.components.Best.Best.e66df8b8c11c2d365fa7c4c7850bcda9")} {this.state.bestFarmers[2].id}</div>
+                    <div className="farm-best-content-block__id">{LangString("components.Farm.components.Best.Best.e66df8b8c11c2d365fa7c4c7850bcda9")} {this.state.bestFarmers[2].id}</div> // 🈶 "ID:"
                     <div className="farm-best-content-block__name">{this.state.bestFarmers[2].name}</div>
                     <div className="farm-best-content-block__exp">{this.state.bestFarmers[2].exp}<span>exp</span></div>
                 </div>

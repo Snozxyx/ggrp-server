@@ -55,8 +55,8 @@ export class LogsBlock extends Component<{}, {
                     <table className="table-main-information">
                         <tr>
                             <th>Name</th>
-                            <th>{LangString("components.Logs.index.de49ce38f04b344963022aa6f24e3ae4")}</th>
-                            <th>{LangString("components.Logs.index.a8fee3defcbc167911c9d6c5038280ec")}</th>
+                            <th>{LangString("components.Logs.index.de49ce38f04b344963022aa6f24e3ae4")}</th> // 🈶 "Time"
+                            <th>{LangString("components.Logs.index.a8fee3defcbc167911c9d6c5038280ec")}</th> // 🈶 "Action"
                         </tr>
                         {this.state.data.map((item, i) => {
                           return <tr key={`log_${i}`}>

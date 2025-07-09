@@ -82,11 +82,11 @@ export class FishCatching extends Component<{}, {
             
             <div className="fishing__helpImage">
                 <img src={png["helpImage"]} alt=""/>
-                <span>{LangString("components.Fishing.catching.catch.0bfa92ee5d436c9fb75105e5c231197f")}</span>
+                <span>{LangString("components.Fishing.catching.catch.0bfa92ee5d436c9fb75105e5c231197f")}</span> // 🈶 "Connect it!"
             </div>
 
             <div className="fishing__help">
-                {LangString("components.Fishing.catching.catch.63b21ca6eb2db09a1fe7a56bb51f0c5b")} <span>{LangString("components.Fishing.catching.catch.6a66e1ef8558c50e87b9e30a650abaaf")}</span> {LangString("components.Fishing.catching.catch.865c4fb4255d863b29161283cabdaf9e")}
+                {LangString("components.Fishing.catching.catch.63b21ca6eb2db09a1fe7a56bb51f0c5b")} <span>{LangString("components.Fishing.catching.catch.6a66e1ef8558c50e87b9e30a650abaaf")}</span> {LangString("components.Fishing.catching.catch.865c4fb4255d863b29161283cabdaf9e")} // 🈶 "Click on"
             </div>
             
             <div className="hud-fishing-catch">

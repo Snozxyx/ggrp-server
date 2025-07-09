@@ -15,9 +15,9 @@ import {HUNTING_ANIMALS_MODELS} from "../../shared/hunting";
 import {invokeHook} from "../../shared/hooks";
 
 const player = mp.players.local;
-CustomEvent.register("gpress", () => {
-    if(player.isDead()) return player.notify(LangString("ginteract.f939e2b1f2e528e877bb6bc8fc8f2a48"), "error");
-    if(user.cuffed) return player.notify(LangString("ginteract.582dcb1a4146abb7c2077368b6fa08f3"), "error");
+CustomEvent.register("gpress", () => { // 🈶 "You are dead"
+    if(player.isDead()) return player.notify(LangString("ginteract.f939e2b1f2e528e877bb6bc8fc8f2a48"), "error"); // 🈶 "You are dead"
+    if(user.cuffed) return player.notify(LangString("ginteract.582dcb1a4146abb7c2077368b6fa08f3"), "error"); // 🈶 "You are in handcuffs"
     if(player.vehicle && player.vehicle.remoteId && !player.vehicle.autosalon) return CustomEvent.triggerServer("vehicle:interaction", player.vehicle.remoteId);
     if(doorEvent()) return;
     let closest: {text?: string, handle: number, x: number, y: number, z: number, pl?:boolean, ped?:boolean, vh?:boolean}[] = entitysData.filter(q => system.distanceToPos(player.position, q) < 2);

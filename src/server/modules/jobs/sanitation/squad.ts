@@ -143,20 +143,20 @@ export class SanitationSquad {
                 this.task.step++;
                 this.task.completedPoints = [false, false];
 
-                this.players.forEach(target => {
+                this.players.forEach(target => { // 🈶 "Worked in the garbage collection session"
                     if (!target.user) return;
 
-                    target.user.addMoney(400, true, target.user.LangString("squad.d0c65de2cc80a9091a9e115eb3998bf8"));
+                    target.user.addMoney(400, true, target.user.LangString("squad.d0c65de2cc80a9091a9e115eb3998bf8")); // 🈶 "Worked in the garbage collection session"
                 })
             }
 
             this.syncSquad();
         }else{
             if (!player.vehicle)
-                return player.notify(player.user.LangString("squad.c7f251d1df5a708d2743f8cc3fb074b2"), "error");
+                return player.notify(player.user.LangString("squad.c7f251d1df5a708d2743f8cc3fb074b2"), "error"); // 🈶 "You are not in the car"
 
             if (!player.vehicle.getVariable("sanitation") || player.vehicle.getVariable("sanitation") !== this.id)
-                return player.notify(player.user.LangString("squad.e74479fca4d03632d28648b4f3488ab0"), "error");
+                return player.notify(player.user.LangString("squad.e74479fca4d03632d28648b4f3488ab0"), "error"); // 🈶 "This machine does not belong to your session"
 
             player.vehicle.trashBags = 0;
             this.task.completed = true;

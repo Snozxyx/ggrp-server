@@ -40,7 +40,7 @@ export const FIRE_STATIONS: FireStationParameters[] = [
             Heading: 97,
             Model: "s_m_y_fireman_01",
             //Name: "Stationsleiter" 
-            Name: langStringDefault("firefighter.Leader")
+            Name: langStringDefault("firefighter.Leader") // 🈶 "Station manager"
         },
         VehiclesSpawns: [
             { Position: new mp.Vector3(-372.41, 6129.86, 31.48), Heading: 40 },

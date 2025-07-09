@@ -82,7 +82,7 @@ export class DonateRoulette extends Component<
                     </g>
                   </svg>
                 </div>
-                <span>{LangString("components.UserMenu.components.donate-roulette.23d35de6c48328dbf3cd098ddbdc886d")}</span>
+                <span>{LangString("components.UserMenu.components.donate-roulette.23d35de6c48328dbf3cd098ddbdc886d")}</span> // 🈶 "Back"
               </button>
               {this.state.type === ModalType.STORE ? (
                 <></>
@@ -111,7 +111,7 @@ export class DonateRoulette extends Component<
                       <path d="M9.661 0H6.61016C6.30507 0 6.10168 0.18 6.10168 0.45V17.55C6.10168 17.82 6.30507 18 6.61016 18H9.661C9.96609 18 10.1695 17.82 10.1695 17.55V0.45C10.1695 0.18 9.96609 0 9.661 0Z" />
                     </svg>
                   </div>
-                  <span>{LangString("components.UserMenu.components.donate-roulette.5632654f47ded5cab547e163e2864685")}</span>
+                  <span>{LangString("components.UserMenu.components.donate-roulette.5632654f47ded5cab547e163e2864685")}</span> // 🈶 "Prize vault"
                 </button>
               : null}
             </div>
@@ -143,7 +143,7 @@ export class DonateRoulette extends Component<
           </div>
           {this.state.r === false ? (
             <div className="dr-wrap">
-              <div className="dr-title">{LangString("components.UserMenu.components.donate-roulette.2bfb80d06086813b0a9715c59c5cfcb2")}</div>
+              <div className="dr-title">{LangString("components.UserMenu.components.donate-roulette.2bfb80d06086813b0a9715c59c5cfcb2")}</div> // 🈶 "Roulette menu"
               <div className="dr-rouletts-list">
                 {this.state.roulettsList.map((r) => {
                   return (

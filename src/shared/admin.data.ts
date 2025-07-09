@@ -10,13 +10,13 @@ interface AdminItem {
     donate_money?: number;
 }
 export const ADMIN_DATA: AdminItem[] = [
-    {level: 1, name: langStringDefault("admin.data.fe54ef70f503f676cf509c7d12f0c9e1"), money: 0},
-    {level: 2, name: langStringDefault("admin.data.fc3ff7d9d1d90e6e9091638ee5993eb9"), money: 0},
-    {level: 3, name: langStringDefault("admin.data.cf2c4e4ea96eaf8e8eb887ddd9b47d5f"), money: 0},
-    {level: 4, name: langStringDefault("admin.data.072bf22a8b600a97f93333fdfedea183"), money: 0},
-    {level: 5, name: langStringDefault("admin.data.868c2f3a7618927b5dc685ce447e6e6b"), money: 0},
-    {level: 6, name: langStringDefault("admin.data.b6ac76d967c79212eafb43ad1a27854c"), money: 0},
-    {level: 7, name: langStringDefault("admin.data.63eac707cddb2164e56cb748a0e8ddea"), money: 0}
+    {level: 1, name: langStringDefault("admin.data.fe54ef70f503f676cf509c7d12f0c9e1"), money: 0}, // 🈶 "Moderator"
+    {level: 2, name: langStringDefault("admin.data.fc3ff7d9d1d90e6e9091638ee5993eb9"), money: 0}, // 🈶 "Administrator"
+    {level: 3, name: langStringDefault("admin.data.cf2c4e4ea96eaf8e8eb887ddd9b47d5f"), money: 0}, // 🈶 "Administrator"
+    {level: 4, name: langStringDefault("admin.data.072bf22a8b600a97f93333fdfedea183"), money: 0}, // 🈶 "Administrator"
+    {level: 5, name: langStringDefault("admin.data.868c2f3a7618927b5dc685ce447e6e6b"), money: 0}, // 🈶 "Administrator"
+    {level: 6, name: langStringDefault("admin.data.b6ac76d967c79212eafb43ad1a27854c"), money: 0}, // 🈶 "Chief Administrator"
+    {level: 7, name: langStringDefault("admin.data.63eac707cddb2164e56cb748a0e8ddea"), money: 0} // 🈶 "Project Management"
 ]
 
 /** PayDay-Helfer-Gehalt */

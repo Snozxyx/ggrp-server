@@ -191,7 +191,7 @@ export class ClothShop extends Component<{ test?: boolean }, {
                     <div className="clothes_buy" 
                          onClick={() => {
                          CustomEvent.triggerServer("cloth:buy", this.state.id, this.state.selectedItem, this.state.selectedVariation)}}>
-                        <img src={check}/>{LangString("components.ClothShop.index.844524d86c8e4a87c357751e2eab5ecd")}
+                        <img src={check}/>{LangString("components.ClothShop.index.844524d86c8e4a87c357751e2eab5ecd")} // 🈶 "Buy"
                     </div>
                  </> : null }
                </div>

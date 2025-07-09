@@ -5,7 +5,7 @@ import {getMarketRentCompensation, RENT_COMMON_TENT_COST, RENT_TICK_MINUTES} fro
 import {menu} from "../../menu";
 import {systemUtil} from "../../../../shared/system";
 
-CustomEvent.registerCef("market::finishRent", async (player) => {
+CustomEvent.registerCef("market::finishRent", async (player) => { // 🈶 "Refund for early termination of tent rental"
     player.user.setGui(null);
     const tent = getPlayerTent(player);
     if (!tent) {
@@ -21,11 +21,11 @@ CustomEvent.registerCef("market::finishRent", async (player) => {
     }
 
     tent.destroy();
-    player.user.addMoney(compensation, true, player.user.LangString("rentLogic.2c7c216de688133071af5a1d7331cc24"));
-    player.notify(player.user.LangString("rentLogic.da478ec5b4e4a48cceed670a4bcb5780"), "success");
+    player.user.addMoney(compensation, true, player.user.LangString("rentLogic.2c7c216de688133071af5a1d7331cc24")); // 🈶 "Refund for early termination of tent rental"
+    player.notify(player.user.LangString("rentLogic.da478ec5b4e4a48cceed670a4bcb5780"), "success"); // 🈶 "You ended your tent rental early, unsold items will be brought to the warehouse"
 });
 
-CustomEvent.registerCef("market::expandRent", async (player, expandTimeMin: number) => {
+CustomEvent.registerCef("market::expandRent", async (player, expandTimeMin: number) => { // 🈶 "Extension of tent rental"
     player.user.setGui(null);
     const tent = getPlayerTent(player);
     if (!tent) {
@@ -33,8 +33,8 @@ CustomEvent.registerCef("market::expandRent", async (player, expandTimeMin: numb
     }
 
     const expandRentCost = expandTimeMin / RENT_TICK_MINUTES * RENT_COMMON_TENT_COST;
-    const isPaymentSuccess = await player.user.tryPayment(expandRentCost, "all",
-        () => tent.exists, player.user.LangString("rentLogic.e2eea9f9d8b773ebe6e0dd46a95837b0"), player.user.LangString("rentLogic.edb7610fb8f26c36212ec0c728ac1ceb"));
+    const isPaymentSuccess = await player.user.tryPayment(expandRentCost, "all", // 🈶 "Extension of tent rental"
+        () => tent.exists, player.user.LangString("rentLogic.e2eea9f9d8b773ebe6e0dd46a95837b0"), player.user.LangString("rentLogic.edb7610fb8f26c36212ec0c728ac1ceb")); // 🈶 "Extension of tent rental"
 
     if (!isPaymentSuccess) {
         return;

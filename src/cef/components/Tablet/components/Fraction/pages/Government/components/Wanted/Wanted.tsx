@@ -55,20 +55,20 @@ export class Wanted extends Component<{}, {
                 <div className="online-size mb24">
                 <p className="font40 fontw300 mr12">{gosSuspects.length}</p>
             <p className="op4 font16">
-                {LangString("components.Tablet.components.Fraction.pages.Government.components.Wanted.Wanted.eb17edee06cbc4fd6c0ff2344b14ed23")}
+                {LangString("components.Tablet.components.Fraction.pages.Government.components.Wanted.Wanted.eb17edee06cbc4fd6c0ff2344b14ed23")} // 🈶 "Person"
                 <br />
-                {this.state.gosSuspectSearch.length ? LangString("components.Tablet.components.Fraction.pages.Government.components.Wanted.Wanted.cc663977ac65ed6109f53e66f3b30734") : LangString("components.Tablet.components.Fraction.pages.Government.components.Wanted.Wanted.db415c709946568cde178adf39f56e05")}
+                {this.state.gosSuspectSearch.length ? LangString("components.Tablet.components.Fraction.pages.Government.components.Wanted.Wanted.cc663977ac65ed6109f53e66f3b30734") : LangString("components.Tablet.components.Fraction.pages.Government.components.Wanted.Wanted.db415c709946568cde178adf39f56e05")} // 🈶 "found"
             </p>
         </div>
 
-        {gosSuspects.map(suspect => {
+        {gosSuspects.map(suspect => { // 🈶 "Stop surveillance"
             return <div className="item-wanted-wrapper">
                 <button className={`easy-button mini ${suspect.id == this.state.trackSuspect ? "green" : ""}`}
                         onClick={e => {
                             CustomEvent.triggerClient("tablet:suspect:track", suspect.id == this.state.trackSuspect ? -1 : suspect.id)
                             this.setState({trackSuspect: suspect.id == this.state.trackSuspect ? -1 : suspect.id})
                         }}>
-                    <p>{suspect.id == this.state.trackSuspect ? LangString("components.Tablet.components.Fraction.pages.Government.components.Wanted.Wanted.534c39a6841ddd28fdd0f5bb373c2011") : LangString("components.Tablet.components.Fraction.pages.Government.components.Wanted.Wanted.7978c76fb0c706fa6a498235b3eb2e1f")}</p>
+                    <p>{suspect.id == this.state.trackSuspect ? LangString("components.Tablet.components.Fraction.pages.Government.components.Wanted.Wanted.534c39a6841ddd28fdd0f5bb373c2011") : LangString("components.Tablet.components.Fraction.pages.Government.components.Wanted.Wanted.7978c76fb0c706fa6a498235b3eb2e1f")}</p> // 🈶 "Stop surveillance"
                 </button>
                 <div key={`suspect_${suspect.id}`} className="member-list-item item-wanted"
                      onClick={e => {
@@ -120,7 +120,7 @@ export class Wanted extends Component<{}, {
             <div className="tablet-search-wrap fam-size police-search-padding">
                 <input
                     type="text"
-                    placeholder={LangString("components.Tablet.components.Fraction.pages.Government.components.Wanted.Wanted.2666f18db711c75b5532e42ff346d560")}
+                    placeholder={LangString("components.Tablet.components.Fraction.pages.Government.components.Wanted.Wanted.2666f18db711c75b5532e42ff346d560")} // 🈶 "Enter the name or ID to be searched"
                     value={this.state.gosSuspectSearch}
                     onChange={(e) => {
                         e.preventDefault();

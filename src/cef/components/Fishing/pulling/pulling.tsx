@@ -80,9 +80,9 @@ export class FishPulling extends Component<{}, {
     }
     
     private startFishMoving() {
-        this._fishInterval = setInterval(() => {
+        this._fishInterval = setInterval(() => { // 🈶 "You missed the fish"
             if (this.state.fishMovingProgress >= FISH_MAX_LIMIT) {
-                CEF.alert.setAlert("error", LangString("components.Fishing.pulling.pulling.d56f715281a1c7b9ff1e83cc316276b9"))
+                CEF.alert.setAlert("error", LangString("components.Fishing.pulling.pulling.d56f715281a1c7b9ff1e83cc316276b9")) // 🈶 "You missed the fish"
                 this.sendResultToClient(false)
                 this.stopGame()
             }
@@ -100,10 +100,10 @@ export class FishPulling extends Component<{}, {
     }
 
     private startTensionMoving() {
-        this._tensionInterval = setInterval(() => {
+        this._tensionInterval = setInterval(() => { // 🈶 "Oops! You exceeded the limit"
             if (this.state.tensionProgress <= TENSION_MIN_LIMIT ||
                 this.state.tensionProgress >= TENSION_MAX_LIMIT) {
-                CEF.alert.setAlert("error", LangString("components.Fishing.pulling.pulling.67a45f246002d219fc69cf677422210b"))
+                CEF.alert.setAlert("error", LangString("components.Fishing.pulling.pulling.67a45f246002d219fc69cf677422210b")) // 🈶 "Oops! You exceeded the limit"
                 this.sendResultToClient(false)
                 this.stopGame()
             }
@@ -166,11 +166,11 @@ export class FishPulling extends Component<{}, {
 
             <div className="fishing__helpImage">
                 <img src={png["helpImage"]} alt=""/>
-                <span>{LangString("components.Fishing.pulling.pulling.2340f8abc51111423300660a8aac906b")}</span>
+                <span>{LangString("components.Fishing.pulling.pulling.2340f8abc51111423300660a8aac906b")}</span> // 🈶 "Don`t let it freak out!"
             </div>
 
             <div className="fishing__help">
-                {LangString("components.Fishing.pulling.pulling.eed8f4929064dff6bf490b4eaefd0f34")} <span>{this.state.keysToPress[0].keyName}</span> {LangString("components.Fishing.pulling.pulling.ca69c1a0f63101b695ffa32a336be706")} <span>{this.state.keysToPress[1].keyName}</span> {LangString("components.Fishing.pulling.pulling.ae697d5cdb4f75e2869ba80213b96b31")}
+                {LangString("components.Fishing.pulling.pulling.eed8f4929064dff6bf490b4eaefd0f34")} <span>{this.state.keysToPress[0].keyName}</span> {LangString("components.Fishing.pulling.pulling.ca69c1a0f63101b695ffa32a336be706")} <span>{this.state.keysToPress[1].keyName}</span> {LangString("components.Fishing.pulling.pulling.ae697d5cdb4f75e2869ba80213b96b31")} // 🈶 "Press"
             </div>
 
             <div className="fishing-progress__left">

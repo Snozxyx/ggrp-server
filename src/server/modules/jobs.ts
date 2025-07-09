@@ -13,7 +13,7 @@ import {getVipConfig} from "../../shared/vip";
 import {JOB_TASK_MANAGER_EVENT} from "./battlePass/tasks/jobTaskManager";
 
 
-CustomEvent.registerClient('job:success', (player, key: string) => {
+CustomEvent.registerClient('job:success', (player, key: string) => { // 🈶 "You cannot take on this type of job"
     const user = player.user;
     if (!user) return;
     if (!key) return;
@@ -27,7 +27,7 @@ CustomEvent.registerClient('job:success', (player, key: string) => {
     const level = getLevelByExp(user.getJobExp(user.job));
     if(task.level && level < task.level){
         system.debug.error(`${user.id} ${user.name} try run task without level`);
-        player.notify(player.user.LangString("jobs.2fd58e1a8563f9054ce0d3d902e708d4"), "error");
+        player.notify(player.user.LangString("jobs.2fd58e1a8563f9054ce0d3d902e708d4"), "error"); // 🈶 "You cannot take on this type of job"
         return;
     }
     const mon = task.money;
@@ -48,7 +48,7 @@ CustomEvent.registerClient('job:success', (player, key: string) => {
     const vipPaymentMultiplier = getVipConfig(user.vip)?.jobPaymentMultiplier ?? 1;
     sum *= vipPaymentMultiplier;
 
-    user.addMoney(sum, true, langStringDefault("jobs.f4eec84204b2803c16b5a3b1f36661b1") + task.name + langStringDefault("jobs.d5ea7e1a59acc817794797f63c2c4bfc") + job.name);
+    user.addMoney(sum, true, langStringDefault("jobs.f4eec84204b2803c16b5a3b1f36661b1") + task.name + langStringDefault("jobs.d5ea7e1a59acc817794797f63c2c4bfc") + job.name); // 🈶 "Task completion"
     if (job.id === 'builder') mp.events.call(JOB_TASK_MANAGER_EVENT, player, 'builder');
     if (job.id === 'cleaning') mp.events.call(JOB_TASK_MANAGER_EVENT, player, 'cleaning');
     if (job.id === 'garden') mp.events.call(JOB_TASK_MANAGER_EVENT, player, 'garden');
@@ -69,7 +69,7 @@ CustomEvent.registerCef('job:task:stop', (player) => {
     CustomEvent.triggerClient(player, 'job:stop')
 })
 
-CustomEvent.registerCef('job:task', (player, jobid: JobId, taskid: number) => {
+CustomEvent.registerCef('job:task', (player, jobid: JobId, taskid: number) => { // 🈶 "You have successfully completed the mission and your navigator has marked your target point"
     const user = player.user;
     if(!user) return;
     const item = getJobData(jobid);
@@ -80,32 +80,32 @@ CustomEvent.registerCef('job:task', (player, jobid: JobId, taskid: number) => {
     const dress = user.male ? item.dressMale : item.dressFemale
     if(dress) user.setJobDress(dress);
     if (task.level && level < task.level) return player.notify(player.user.LangString("jobs.adf20075b2e3359519c051061b725017", task.level), "error", 'CHAR_MP_BIKER_BOSS');
-    player.notify(player.user.LangString("jobs.b4c516b77e6bb90504ac406e63856d3c"), "success", 'CHAR_MP_BIKER_BOSS');
+    player.notify(player.user.LangString("jobs.b4c516b77e6bb90504ac406e63856d3c"), "success", 'CHAR_MP_BIKER_BOSS'); // 🈶 "You have successfully completed the mission and your navigator has marked your target point"
     user.jobkey = system.randomStr(5)
     user.jobtask = taskid
     CustomEvent.triggerClient(player, 'job:start', item.id, taskid, user.jobkey)
 })
 
-CustomEvent.registerCef('job:join', (player, job: JobId) => {
-    if(!player.user.mp_character) return player.notify(player.user.LangString("jobs.cfbed5ac3a7f4ed06cce2bcfcfc346cc"), 'error')
+CustomEvent.registerCef('job:join', (player, job: JobId) => { // 🈶 "You cannot work while using a non-standard skin"
+    if(!player.user.mp_character) return player.notify(player.user.LangString("jobs.cfbed5ac3a7f4ed06cce2bcfcfc346cc"), 'error') // 🈶 "You cannot work while using a non-standard skin"
 
     if (player.user.jobtask != null) {
-        player.notify(player.user.LangString("jobs.98b07b63eef17511fbb37e3aff1bb96b"));
+        player.notify(player.user.LangString("jobs.98b07b63eef17511fbb37e3aff1bb96b")); // 🈶 "You cannot get a job until you have finished your current task"
         return;
     }
 
     player.user.job = job;
-    player.notify(player.user.LangString("jobs.5b295296193e7c85432082ed7eeede8e"), 'error', 'CHAR_MP_BIKER_BOSS', 15000);
+    player.notify(player.user.LangString("jobs.5b295296193e7c85432082ed7eeede8e"), 'error', 'CHAR_MP_BIKER_BOSS', 15000); // 🈶 "You have successfully secured a job. Depending on your experience, you can take on various tasks"
 })
 
-CustomEvent.registerCef('job:leave', (player, job: JobId) => {
+CustomEvent.registerCef('job:leave', (player, job: JobId) => { // 🈶 "You have successfully quit your job"
     const user = player.user;
     if(!user) return;
     user.job = null;
     user.jobkey = null;
     user.jobtask = null;
     user.setJobDress(null);
-    player.notify(player.user.LangString("jobs.ee10efb1d00858e13499aabf23412f6c"), 'error', 'CHAR_MP_BIKER_BOSS');
+    player.notify(player.user.LangString("jobs.ee10efb1d00858e13499aabf23412f6c"), 'error', 'CHAR_MP_BIKER_BOSS'); // 🈶 "You have successfully quit your job"
     CustomEvent.triggerClient(player, 'job:stop')
 })
 

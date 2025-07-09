@@ -86,13 +86,13 @@ export class JailToilet extends Component<{
             <div className="provoda_browser" style={{zIndex: 10000, background: "none"}}>
                 <div className="provoda_info">
                     <div>
-                        <h1>{LangString("components.MiniGame.JailToilet.index.b8f11203264d5e39ac5918b6843135ee")}</h1>
-                        <h2>{LangString("components.MiniGame.JailToilet.index.ef8b4d1aa6cd45cd37f9f45bcc70308f")}</h2>
-                        <h3>{LangString("components.MiniGame.JailToilet.index.f37bae27636befd5b4e11255d95b2d4a")}</h3>
+                        <h1>{LangString("components.MiniGame.JailToilet.index.b8f11203264d5e39ac5918b6843135ee")}</h1> // 🈶 "Clean the"
+                        <h2>{LangString("components.MiniGame.JailToilet.index.ef8b4d1aa6cd45cd37f9f45bcc70308f")}</h2> // 🈶 "Toilets"
+                        <h3>{LangString("components.MiniGame.JailToilet.index.f37bae27636befd5b4e11255d95b2d4a")}</h3> // 🈶 "Remove dirt with a toothbrush"
                     </div>
                     <div className="provoda_bottom">
                         <img src={Mouse}/>
-                        <h4>{LangString("components.MiniGame.JailToilet.index.c545354917c93be046d98a4de20eb01c")}</h4>
+                        <h4>{LangString("components.MiniGame.JailToilet.index.c545354917c93be046d98a4de20eb01c")}</h4> // 🈶 "Move the mouse to move the brush"
                     </div>
                 </div>
                 <div style={{

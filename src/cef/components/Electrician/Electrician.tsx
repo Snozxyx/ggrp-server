@@ -37,22 +37,22 @@ export class Electrician extends Component<{}, {
         if (this.state.currentType === null) {
             if (this.state.exp < el.fromEXP) {
                 return <div className="electrician-content-boxes-block__accept">
-                    <img src={svg["notAvailable"]} alt=""/> {LangString("components.Electrician.Electrician.f75946fe0ca638cadff4ba29d8d47ffb")}
+                    <img src={svg["notAvailable"]} alt=""/> {LangString("components.Electrician.Electrician.f75946fe0ca638cadff4ba29d8d47ffb")} // 🈶 "NOT ALLOWED"
                 </div>
             } else {
                 return <div className="electrician-content-boxes-block__proceed"
                             onClick={() => this.startWork(el.index)}>
-                    <img src={svg["helmetIcon"]} alt=""/> {LangString("components.Electrician.Electrician.95ff8abbfe64e62b7de3d9b4445f1650")}
+                    <img src={svg["helmetIcon"]} alt=""/> {LangString("components.Electrician.Electrician.95ff8abbfe64e62b7de3d9b4445f1650")} // 🈶 "APPLY"
                 </div>
             }
         } else {
             if (this.state.currentType === el.index) {
                 return <div className="electrician-content-boxes-block__accept" onClick={() => this.stopWork()}>
-                    <img src={svg["checkMark"]} alt=""/> {LangString("components.Electrician.Electrician.f10de40163f5d9d4d2f780acab33a2a3")}
+                    <img src={svg["checkMark"]} alt=""/> {LangString("components.Electrician.Electrician.f10de40163f5d9d4d2f780acab33a2a3")} // 🈶 "WITHDRAW"
                 </div>
             } else {
                 return <div className="electrician-content-boxes-block__accept">
-                    <img src={svg["notAvailable"]} alt=""/> {LangString("components.Electrician.Electrician.45c43b2eaa0fbd9514494852ba728be1")}
+                    <img src={svg["notAvailable"]} alt=""/> {LangString("components.Electrician.Electrician.45c43b2eaa0fbd9514494852ba728be1")} // 🈶 "NOT ALLOWED"
                 </div>
             }
         }
@@ -78,7 +78,7 @@ export class Electrician extends Component<{}, {
 
             <div className="exit" onClick={() => this.close()}>
                 <div className="exit__icon"><img src={svg["closeIcon"]} alt="#"/></div>
-                <div className="exit__title">{LangString("components.Electrician.Electrician.6f514254b3608991b31bbd32ffd2e2fb")}</div>
+                <div className="exit__title">{LangString("components.Electrician.Electrician.6f514254b3608991b31bbd32ffd2e2fb")}</div> // 🈶 "Close"
             </div>
 
             <img src={svg["background"]} alt="" className="electrician__background"/>
@@ -94,22 +94,23 @@ export class Electrician extends Component<{}, {
                 <img src={svg["title"]} alt="" className="electrician-content__title"/>
 
                 <div className="electrician-content__text">
-                    {LangString("components.Electrician.Electrician.87948de666a257a2d02dc51d93de878c")}
+                    {LangString("components.Electrician.Electrician.87948de666a257a2d02dc51d93de878c")} // 🈶 "Welcome to the power plant job!"
                     <br/><br/>
-                    {LangString("components.Electrician.Electrician.e2171361cc4cf48fa1f989040f73309f")}
+                    {LangString("components.Electrician.Electrician.e2171361cc4cf48fa1f989040f73309f")} // 🈶 "To get started, choose the type of work available to you,
+                    Increase your EXP to improve your skills and earn more money."
                 </div>
 
                 <div className="electrician-content__exp">
-                    {LangString("components.Electrician.Electrician.9c9bc4611e15e3203a33164663ed86f6")} <span> {this.state.exp} exp</span>
+                    {LangString("components.Electrician.Electrician.9c9bc4611e15e3203a33164663ed86f6")} <span> {this.state.exp} exp</span> // 🈶 "You have"
                 </div>
 
                 <div className="electrician-content-boxes">
 
-                    {ELECTRICIAN_LEVELS.map((el, key) => {
+                    {ELECTRICIAN_LEVELS.map((el, key) => { // 🈶 "Level"
                         return <div className="electrician-content-boxes-block electrician-active" key={key}>
 
                             <div className="electrician-content-boxes-block__level">
-                                {el.index + 1} {LangString("components.Electrician.Electrician.22ba4c197da25eb7c64001a0db182137")} <span>{LangString("components.Electrician.Electrician.1db0d932e436266215701ba2baaf8f64")} {el.fromEXP} exp)</span>
+                                {el.index + 1} {LangString("components.Electrician.Electrician.22ba4c197da25eb7c64001a0db182137")} <span>{LangString("components.Electrician.Electrician.1db0d932e436266215701ba2baaf8f64")} {el.fromEXP} exp)</span> // 🈶 "Level"
                             </div>
 
                             <div className="electrician-content-boxes-block__text">
@@ -117,7 +118,7 @@ export class Electrician extends Component<{}, {
                             </div>
 
                             <div className="electrician-content-boxes-block__tag">
-                                {LangString("components.Electrician.Electrician.91664c46b99fa22f3ae828030dc8d86a")} {el.payment}$
+                                {LangString("components.Electrician.Electrician.91664c46b99fa22f3ae828030dc8d86a")} {el.payment}$ // 🈶 "Payment"
                             </div>
 
                             {

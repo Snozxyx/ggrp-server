@@ -55,19 +55,19 @@ export class List extends Component<ListProps, ListState> {
 
             <div className="exit" onClick={() => CEF.gui.close()}>
                 <div className="exit__icon"><img src={svg["closeIcon"]} alt="#"/></div>
-                <div className="exit__title">{LangString("components.Potions.components.List.List.b1f8c35e6c2a0f5b214cf59b8082a3b9")}</div>
+                <div className="exit__title">{LangString("components.Potions.components.List.List.b1f8c35e6c2a0f5b214cf59b8082a3b9")}</div> // 🈶 "Close"
             </div>
 
             <img src={png["background"]} alt="" className="potions__background"/>
 
-            <div className="potions__title">{LangString("components.Potions.components.List.List.8d46c80e61c5b9d600fb5022bc6b14d8")}</div>
+            <div className="potions__title">{LangString("components.Potions.components.List.List.8d46c80e61c5b9d600fb5022bc6b14d8")}</div> // 🈶 "Potion Making"
 
-            <div className="potions__text">{LangString("components.Potions.components.List.List.521168083cc08a1bd852ceeaa04ed1e8")}</div>
+            <div className="potions__text">{LangString("components.Potions.components.List.List.521168083cc08a1bd852ceeaa04ed1e8")}</div> // 🈶 "Collect all the components for the potion to brew it"
 
             <div className="potions-list">
 
 
-                {this.state.recipes.map((recipeDto, key) => {
+                {this.state.recipes.map((recipeDto, key) => { // 🈶 "Statistics"
                     const recipe = POTIONS_RECIPES.find(recipe => recipe.type === recipeDto.type);
                     const readyPercent = this.getReadyPercent(recipe, recipeDto);
 
@@ -83,12 +83,12 @@ export class List extends Component<ListProps, ListState> {
                         </div>
 
                         <div className="potions-list-block-progress">
-                            <div className="potions-list-block__title">{LangString("components.Potions.components.List.List.24342d0ad7779ba1fe9db4ce7e3f3f15")}</div>
+                            <div className="potions-list-block__title">{LangString("components.Potions.components.List.List.24342d0ad7779ba1fe9db4ce7e3f3f15")}</div> // 🈶 "Statistics"
 
                             <div className="potions-list-block-progress__percent">
                                 {readyPercent}%
                             </div>
-                            <span>{LangString("components.Potions.components.List.List.f60078540011cb413ce5c9c822e02146")}</span>
+                            <span>{LangString("components.Potions.components.List.List.f60078540011cb413ce5c9c822e02146")}</span> // 🈶 "Collected"
 
                             <div
                                 className={`potions-list-block-progress__button ${readyPercent >= 100 ? "potions-active" : ""}`}
@@ -101,13 +101,13 @@ export class List extends Component<ListProps, ListState> {
                                 }}
                             >
                                 <img src={svg["flaskIcon"]} alt=""/>
-                                {LangString("components.Potions.components.List.List.a1b33a22f75d0d1d0e244c5ad1fb3914")}
+                                {LangString("components.Potions.components.List.List.a1b33a22f75d0d1d0e244c5ad1fb3914")} // 🈶 "BREW"
                             </div>
                         </div>
 
                         <div className="potions-list-block-ingredients">
 
-                            <div className="potions-list-block__title">{LangString("components.Potions.components.List.List.42408a6c22d1ceb446f7f872184f1966")}</div>
+                            <div className="potions-list-block__title">{LangString("components.Potions.components.List.List.42408a6c22d1ceb446f7f872184f1966")}</div> // 🈶 "Ingredients"
 
                             <div className="potions-list-block-ingredients-list">
                                 {recipeDto.ingredients.map((ingredientDto, key) => {

@@ -61,7 +61,7 @@ export const SELL_FISH_POS = new mp.Vector3(10.77, -2765.96, 2.53)
 
 export const NPC_CUSTOMERS_LIST: NpcCustomer[] = [
     {
-        name: langStringDefault("npc.customer.92f75c79390c3f7e5645728af18706a7"),
+        name: langStringDefault("npc.customer.92f75c79390c3f7e5645728af18706a7"), // 🈶 "Alfredo"
         model: "a_m_m_prolhost_01",
         pos:  new mp.Vector3(-1604.16, -1061.38, 13.02),
         heading: 53,
@@ -84,7 +84,7 @@ export const NPC_CUSTOMERS_LIST: NpcCustomer[] = [
         background: "fisher"
     },
     {
-        name: langStringDefault("npc.customer.cc4ae0350fed1e0c121803dcb913388b"),
+        name: langStringDefault("npc.customer.cc4ae0350fed1e0c121803dcb913388b"), // 🈶 "Mason"
         model: "g_m_m_armlieut_01",
         pos: new mp.Vector3(-1607.10, -1073.28, 13.02),
         heading: 51,
@@ -100,7 +100,7 @@ export const NPC_CUSTOMERS_LIST: NpcCustomer[] = [
         background: "sellman"
     },
     {
-        name: langStringDefault("npc.customer.0038c8c70250baa23f06a66e53db24cc"),
+        name: langStringDefault("npc.customer.0038c8c70250baa23f06a66e53db24cc"), // 🈶 "Jordanian ore buyer"
         model: "s_m_m_janitor",
         pos: new mp.Vector3(-1627.47, -1088.61, 13.02),
         heading: 53,
@@ -115,7 +115,7 @@ export const NPC_CUSTOMERS_LIST: NpcCustomer[] = [
         background: "miner"
     },
     {
-        name: langStringDefault("npc.customer.85986e46b5dfcad0e07b24c9ed11f3f6"),
+        name: langStringDefault("npc.customer.85986e46b5dfcad0e07b24c9ed11f3f6"), // 🈶 "Meat buyer Gordon"
         model: "s_m_m_migrant_01",
         pos: new mp.Vector3(-1610.81, -1077.52, 13.02),
         heading: 54,
@@ -165,7 +165,7 @@ export const NPC_CUSTOMERS_LIST: NpcCustomer[] = [
     //     partToFraction: 20
     // }
     {
-        name: langStringDefault("npc.customer.02a9a0ad3dde2ecdbd0cc9164eefffc2"),
+        name: langStringDefault("npc.customer.02a9a0ad3dde2ecdbd0cc9164eefffc2"), // 🈶 "Collector"
         model: "a_m_m_hasjew_01",
         pos: new mp.Vector3(-1616.57, -1084.58, 13.02),
         heading: 52,
@@ -192,7 +192,7 @@ export const NPC_CUSTOMERS_LIST: NpcCustomer[] = [
         background: "sellman"
      },
      {
-         name: langStringDefault("npc.customer.ffc43dc356f7e9ccb44858f1e1b86336"),
+         name: langStringDefault("npc.customer.ffc43dc356f7e9ccb44858f1e1b86336"), // 🈶 "Stone"
          model: "s_m_m_cntrybar_01",
          pos: new mp.Vector3(-1608.25, -1066.29, 13.0),
          heading: 71,
@@ -219,7 +219,7 @@ export const NPC_CUSTOMERS_LIST: NpcCustomer[] = [
          background: "meat"
      },
      {
-         name: langStringDefault("npc.customer.55172934fc26b745bb44bfad8ad7b0f9"),
+         name: langStringDefault("npc.customer.55172934fc26b745bb44bfad8ad7b0f9"), // 🈶 "Treasure hunter"
          model: "s_m_m_janitor",
          pos: new mp.Vector3(-1628.46, -1097.32, 13.02),
          heading: 47,

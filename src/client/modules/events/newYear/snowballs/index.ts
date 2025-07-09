@@ -29,17 +29,17 @@ export class Snowballs {
     }
 
     async createHandle() {
-        if (this.inHand) return user.notify(LangString("index.094784ca413b64ad98b0ee4afd943060"), "error");
-        if (this.player.vehicle) return user.notify(LangString("index.a9004841bb76a370654302ffd26c7fc7"), "error");
+        if (this.inHand) return user.notify(LangString("index.094784ca413b64ad98b0ee4afd943060"), "error"); // 🈶 "You already have a snowball"
+        if (this.player.vehicle) return user.notify(LangString("index.a9004841bb76a370654302ffd26c7fc7"), "error"); // 🈶 "Get out of the car to make a snowball"
         if (mp.raycasting.testPointToPoint(this.player.position,
             new mp.Vector3(
                 this.player.position.x,
                 this.player.position.y,
                 797), null, 1))
-            return user.notify(LangString("index.bdf9b5901fbfb08dbbf995d12bc23d46"), "error");
+            return user.notify(LangString("index.bdf9b5901fbfb08dbbf995d12bc23d46"), "error"); // 🈶 "To make a snowball, you must be outdoors"
 
         if (this.weapon !== 2725352035)
-            return user.notify(LangString("index.44ca1473c8feee15cf0ac4e08dde998c"), "error");
+            return user.notify(LangString("index.44ca1473c8feee15cf0ac4e08dde998c"), "error"); // 🈶 "Put away your weapon to make a snowball"
 
         user.playAnim([[SNOWBALL_ANIMATION.dictionary, SNOWBALL_ANIMATION.name]], false, false);
 

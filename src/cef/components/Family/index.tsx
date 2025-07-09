@@ -77,24 +77,24 @@ export class CreateFamily extends Component<{}, {
         return <>
                 {this.state.succ === true ?
                     <section className="family-create-wrapper success" style={{background: `url(${png["create-bg"]}) no-repeat center center`, backgroundSize: "cover"}}>
-                        <h2 className="title-main large"><span className="thin">{LangString("components.Family.index.163c4b370684f0b13f3212bac92a8b38")}</span> {this.state.inputName} <span className="thin">{LangString("components.Family.index.062938b41e817a641ef1e99cf0a71179")}</span></h2>
-                        <p className="desc-main">{LangString("components.Family.index.989ac723b48b4174ddeb5c1664f9fade")}</p>
+                        <h2 className="title-main large"><span className="thin">{LangString("components.Family.index.163c4b370684f0b13f3212bac92a8b38")}</span> {this.state.inputName} <span className="thin">{LangString("components.Family.index.062938b41e817a641ef1e99cf0a71179")}</span></h2> // 🈶 "Family"
+                        <p className="desc-main">{LangString("components.Family.index.989ac723b48b4174ddeb5c1664f9fade")}</p> // 🈶 "You can manage your family through your tablet"
                         <div className="fc-create-succes-info">
                             <div>
                                 <i><img src={svg["man+"]} alt=""/></i>
-                                <p>{LangString("components.Family.index.57eb3cf8afb083c235afc7da03cf0eff")}</p>
+                                <p>{LangString("components.Family.index.57eb3cf8afb083c235afc7da03cf0eff")}</p> // 🈶 "Now you can invite people to your family"
                             </div>
                             <div>
                                 <i><img src={svg["flag"]} alt=""/></i>
-                                <p>{LangString("components.Family.index.966a39c3f3bed8ac3da8edc3b699cb39")}</p>
+                                <p>{LangString("components.Family.index.966a39c3f3bed8ac3da8edc3b699cb39")}</p> // 🈶 "Complete special tasks and compete with other families"
                             </div>
                             <div>
                                 <i><img src={svg["home"]} alt=""/></i>
-                                <p>{LangString("components.Family.index.abcbb6dd8140838fcc9773af3891a6ae")}</p>
+                                <p>{LangString("components.Family.index.abcbb6dd8140838fcc9773af3891a6ae")}</p> // 🈶 "You can now buy an apartment for your family"
                             </div>
                             <div>
                                 <i><img src={svg["up"]} alt=""/></i>
-                                <p>{LangString("components.Family.index.09129bdc0ee2dd251ebb50ecc27fd07a")}</p>
+                                <p>{LangString("components.Family.index.09129bdc0ee2dd251ebb50ecc27fd07a")}</p> // 🈶 "With a tablet, you can improve your family"
                             </div>
                         </div>
                         <div className="form-create-family">
@@ -102,7 +102,7 @@ export class CreateFamily extends Component<{}, {
                                 this.setState({show:false});
                                 CEF.gui.setGui(null);
                             }}>
-                                <p>{LangString("components.Family.index.92f2b8edef152ce9aaf918eae451946e")}</p>
+                                <p>{LangString("components.Family.index.92f2b8edef152ce9aaf918eae451946e")}</p> // 🈶 "Close"
                             </button>
                         </div>
                     </section> 
@@ -115,30 +115,30 @@ export class CreateFamily extends Component<{}, {
                                 <div className="family_paybox_box">
                                     <PayBox ref={this._child} />
                                     <div className="family_buy" onClick={this.create} >
-                                        <img src={check}/>{LangString("components.Family.index.62397f52737ec1a50e4b3c676d9b46eb")}
+                                        <img src={check}/>{LangString("components.Family.index.62397f52737ec1a50e4b3c676d9b46eb")} // 🈶 "Pay"
                                     </div>
                                 </div>
                             </div>
                         </>
                         : null }
-                        <h2 className="title-main large">{LangString("components.Family.index.3f479fb4bde59dffd630aca1a6e73a2c")} <span className="thin">{LangString("components.Family.index.2298ce9266cb3a4c414a7d6a21e1826d")}</span></h2>
-                        <p className="desc-main">{LangString("components.Family.index.c47457367344501ea8709500ecbea527")}</p>
+                        <h2 className="title-main large">{LangString("components.Family.index.3f479fb4bde59dffd630aca1a6e73a2c")} <span className="thin">{LangString("components.Family.index.2298ce9266cb3a4c414a7d6a21e1826d")}</span></h2> // 🈶 "Creation"
+                        <p className="desc-main">{LangString("components.Family.index.c47457367344501ea8709500ecbea527")}</p> // 🈶 "New opportunities open up for you"
                         <div className="fc-wows">
                             <div>
                                 <img src={png["create-1"]} alt=""/>
-                                <p>{LangString("components.Family.index.36ad94ec3221f8de89209f6efebf85d6")}<br /><span>{LangString("components.Family.index.04d433ec0c4fe0637851c61def5bf5e1")}</span></p>
+                                <p>{LangString("components.Family.index.36ad94ec3221f8de89209f6efebf85d6")}<br /><span>{LangString("components.Family.index.04d433ec0c4fe0637851c61def5bf5e1")}</span></p> // 🈶 "Families"
                             </div>
                             <div>
                                 <img src={png["create-2"]} alt=""/>
-                                <p>{LangString("components.Family.index.4346a062288f19eef6fc1ae52e9d7089")}<br /><span>{LangString("components.Family.index.eb0e1fe858add4361183ac9946a73cb4")}</span></p>
+                                <p>{LangString("components.Family.index.4346a062288f19eef6fc1ae52e9d7089")}<br /><span>{LangString("components.Family.index.eb0e1fe858add4361183ac9946a73cb4")}</span></p> // 🈶 "Individuals"
                             </div>
                             <div>
                                 <img src={png["create-3"]} alt=""/>
-                                <p>{LangString("components.Family.index.bad4055ae88b39fb9e79a78255bc3758")}<br /><span>{LangString("components.Family.index.4bdf8e734782830f557bfebf6caced5a")}</span></p>
+                                <p>{LangString("components.Family.index.bad4055ae88b39fb9e79a78255bc3758")}<br /><span>{LangString("components.Family.index.4bdf8e734782830f557bfebf6caced5a")}</span></p> // 🈶 "Ordinary and special"
                             </div>
                             <div>
                                 <img src={png["create-5"]} alt=""/>
-                                    <p>{LangString("components.Family.index.d5dfb9980d584f538f0ad243ab0a7305")}<br /><span>{LangString("components.Family.index.f6ca3c6376e46d61dfb2322a8645cd88")}</span></p>
+                                    <p>{LangString("components.Family.index.d5dfb9980d584f538f0ad243ab0a7305")}<br /><span>{LangString("components.Family.index.f6ca3c6376e46d61dfb2322a8645cd88")}</span></p> // 🈶 "Creation"
                             </div>
                         </div>
                         <div className="form-create-family">
@@ -147,7 +147,7 @@ export class CreateFamily extends Component<{}, {
                                         onClick={()=> { this.setState({ inputType: 0 })}}/>
                                 <label htmlFor="createFamilyCoins">
                                     <div className="money-info">
-                                        <p><small>{LangString("components.Family.index.c96dd17e1ad06cb28936f9b4814b5af9")}</small></p>
+                                        <p><small>{LangString("components.Family.index.c96dd17e1ad06cb28936f9b4814b5af9")}</small></p> // 🈶 "For coins"
                                         <p><img src={coin} alt=""/><strong>{systemUtil.numberFormat(this.state.price[0])}</strong></p>
                                     </div>
                                 </label>
@@ -155,14 +155,14 @@ export class CreateFamily extends Component<{}, {
                                        onClick={()=> { console.log("test"); this.setState({ inputType: 1 })}}/>
                                 <label htmlFor="createFamilyVirt">
                                     <div className="money-info">
-                                        <p><small>{LangString("components.Family.index.30f31189d08f5fbfd447ce3e7eb1006a")}</small></p>
+                                        <p><small>{LangString("components.Family.index.30f31189d08f5fbfd447ce3e7eb1006a")}</small></p> // 🈶 "For in-game currency"
                                         <p><strong>${systemUtil.numberFormat(this.state.price[1])}</strong></p>
                                     </div>
                                 </label>
                             </div>
                             <div className="input-wrap-all input-labelin input-centered w100">
-                                <p>{LangString("components.Family.index.797c8af2497b50aa7232de9aa4852dae")}</p>
-                                <input type="text" placeholder={LangString("components.Family.index.23f071bc6a408d3a9aa83f29c7b74832")}
+                                <p>{LangString("components.Family.index.797c8af2497b50aa7232de9aa4852dae")}</p> // 🈶 "Title"
+                                <input type="text" placeholder={LangString("components.Family.index.23f071bc6a408d3a9aa83f29c7b74832")} // 🈶 "Family name"
                                         value={this.state.inputName}
                                        onChange={(e:any)=> { 
                                             if( e.target.value.match(/^[a-zA-Z_-]{0,15}$/i) )
@@ -173,7 +173,7 @@ export class CreateFamily extends Component<{}, {
                                     if( this.state.inputName.length < 1 ) return; 
                                     return this.state.inputType === 0 ? this.create(): this.setState({showPay:true})
                                 }}>
-                                <p>{LangString("components.Family.index.024d58abbdd47578459bf0a4d7a39971")}</p>
+                                <p>{LangString("components.Family.index.024d58abbdd47578459bf0a4d7a39971")}</p> // 🈶 "Create a family"
                             </button>
                         </div>
 

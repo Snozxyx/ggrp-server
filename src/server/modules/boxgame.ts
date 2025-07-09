@@ -120,7 +120,7 @@ class BoxGame {
         if (!player.user || !this.currentBagItem) return;
         if (this.currentBagItem.owner_type == OWNER_TYPES.PLAYER && this.currentBagItem.owner_id == player.user.id) {
             if (mp.players.exists(player)) {
-                player.notify(player.user.LangString("boxgame.0c2351a8750509bf1bca70bb1d630677"), 'error')
+                player.notify(player.user.LangString("boxgame.0c2351a8750509bf1bca70bb1d630677"), 'error') // 🈶 "You dropped your bag"
                 player.user.boxgame_owner = false
                 CustomEvent.triggerClient(player, "boxgame:stopBag")
             }
@@ -132,9 +132,9 @@ class BoxGame {
     onBagFinish(player: PlayerMp) {
         const user = player.user;
         if(!user) return;
-        if(!this.currentBagItem) return system.debug.debug(langStringDefault("boxgame.c5b1664d0dd6de9782d4b264dae6a711"));
+        if(!this.currentBagItem) return system.debug.debug(langStringDefault("boxgame.c5b1664d0dd6de9782d4b264dae6a711")); // 🈶 "No this.currentBagItem"
         const item = user.allMyItems.find(q => q.id === this.currentBagItem.id);
-        if(!item) return system.debug.debug(langStringDefault("boxgame.44b595c20f39bc651735974467bfdd7e"));
+        if(!item) return system.debug.debug(langStringDefault("boxgame.44b595c20f39bc651735974467bfdd7e")); // 🈶 "No item in inventory"
         let wins = BOX_GAME_WINS_VALUES
 
         player.user.boxgame_owner = false
@@ -159,7 +159,7 @@ class BoxGame {
             this.gameStarted = false;
             startGlobalTimeout()
         }, 15000)
-        WinTaskCreate(player, player.user.LangString("boxgame.3ddd0b5414231818d69dc621c77d9c4f"), randomWinName, system.randomArrayElement(wins[randomWinName].items))
+        WinTaskCreate(player, player.user.LangString("boxgame.3ddd0b5414231818d69dc621c77d9c4f"), randomWinName, system.randomArrayElement(wins[randomWinName].items)) // 🈶 "Deliver the bag"
         if(this.goingTimeout) {
             clearTimeout(this.goingTimeout)
             this.goingTimeout = null;
@@ -190,30 +190,30 @@ class BoxGame {
     
 
      
-        this.colshape = colshapes.new(new mp.Vector3(randPos.x, randPos.y, randPos.z), langStringDefault("boxgame.5041efe9f1bf5f97dba6a01229c8a09a"), (player) => {
+        this.colshape = colshapes.new(new mp.Vector3(randPos.x, randPos.y, randPos.z), langStringDefault("boxgame.5041efe9f1bf5f97dba6a01229c8a09a"), (player) => { // 🈶 "Take a bag"
             const user = player.user
             if (player.vehicle) {
-                user.notify(user.LangString("boxgame.58d163e25199fa1bb13770f171a0bdd7"), 'error')
+                user.notify(user.LangString("boxgame.58d163e25199fa1bb13770f171a0bdd7"), 'error') // 🈶 "You need to be out of transport"
             }
             else if (this.isBoxTaking) {
-                if(this.isBoxTaking != player) user.notify(user.LangString("boxgame.c1a48e3ce8f2dee54b68563e975754b2"), 'error')
+                if(this.isBoxTaking != player) user.notify(user.LangString("boxgame.c1a48e3ce8f2dee54b68563e975754b2"), 'error') // 🈶 "One of the players is already picking up the bag"
             } 
             else {
                 this.isBoxTaking = player
                 setTimeout(() => {
                     this.isBoxTaking = null
                 }, this.takingTime*1000);
-                user.playAnimationWithResult(['anim@heists@money_grab@duffel', 'loop'], this.takingTime, user.LangString("boxgame.1379edf1a184694439d087603664070c")).then(isDone => {
+                user.playAnimationWithResult(['anim@heists@money_grab@duffel', 'loop'], this.takingTime, user.LangString("boxgame.1379edf1a184694439d087603664070c")).then(isDone => { // 🈶 "Pick up the bag"
                     if(!isDone) return;
                     if(!mp.players.exists(player)) return;
-                    if (!this.colshape) user.notify(user.LangString("boxgame.8cc8c7198e35b5c7f773de599ea06c07"), 'error')
+                    if (!this.colshape) user.notify(user.LangString("boxgame.8cc8c7198e35b5c7f773de599ea06c07"), 'error') // 🈶 "The bag has already been taken"
                     else if(isDone) this.takeBox(player)
-                    else user.notify(user.LangString("boxgame.8eea672bd8331b1641bc287e0e43fc28"), 'error')
+                    else user.notify(user.LangString("boxgame.8eea672bd8331b1641bc287e0e43fc28"), 'error') // 🈶 "You could not pick up the bag"
                 })
             }
         }, { color: [0, 0, 0, 0] , radius: 2})
         
-        this.startBlip = system.createDynamicBlip('boxgame', 586, 48, new mp.Vector3(randPos.x, randPos.y, randPos.z), langStringDefault("boxgame.f61669aa3c863ac6198d7c70fb35415a"), {
+        this.startBlip = system.createDynamicBlip('boxgame', 586, 48, new mp.Vector3(randPos.x, randPos.y, randPos.z), langStringDefault("boxgame.f61669aa3c863ac6198d7c70fb35415a"), { // 🈶 "Bag"
             isForBoxGame: true,
             shortRange: false
         })
@@ -297,7 +297,7 @@ class BoxGame {
 
         if (this.startBlip) this.startBlip.position = new mp.Vector3(pos.x, pos.y, pos.z)
         else {
-            this.startBlip = system.createDynamicBlip('boxgame', 586, 48, new mp.Vector3(pos.x, pos.y, pos.z), langStringDefault("boxgame.101531fa5c7ddac973161a5d13f38ef0"), {
+            this.startBlip = system.createDynamicBlip('boxgame', 586, 48, new mp.Vector3(pos.x, pos.y, pos.z), langStringDefault("boxgame.101531fa5c7ddac973161a5d13f38ef0"), { // 🈶 "Bag"
                 isForBoxGame: true,
                 shortRange: false
             })
@@ -320,7 +320,7 @@ class BoxGame {
             })
         }
 
-        player.user.notify(player.user.LangString("boxgame.a3398babb0002500b8e7b6d960469b18"))
+        player.user.notify(player.user.LangString("boxgame.a3398babb0002500b8e7b6d960469b18")) // 🈶 "Take the bag to the location indicated on the map"
         if (!this.endPosition) {
             let randPos = system.randomArrayElement(BOX_GAME_POS_END.filter(q => system.distanceToPos(q, player.position) > 200))
             this.endPosition = new mp.Vector3(randPos.x, randPos.y, randPos.z)

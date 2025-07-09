@@ -126,7 +126,7 @@ export class CasinoDice extends Component<{},
         key={`dice_player_${i}`}>
       {player ? <>
         {player.stage === "dice" ? <div className="dpi-timer">
-          <div>{LangString("components.CasinoRoulette.dice.095e2e5cbcfc18199bc9ab3f51b8ee4a")}</div>
+          <div>{LangString("components.CasinoRoulette.dice.095e2e5cbcfc18199bc9ab3f51b8ee4a")}</div> // 🈶 "Rolls"
           <div>{system.secondsToString(player.time)}</div>
         </div> : <></>}
         {player.stage !== "wait" ? <div className="dpi-bid animated fadeInUp">
@@ -137,7 +137,7 @@ export class CasinoDice extends Component<{},
         </div> : <></>}
 
         <div className="dpi-name mb24">{player.name.split(" ")[0]}<br/>{player.name.split(" ")[1]}</div>
-        <p className="casino-mini-font mb40">{LangString("components.CasinoRoulette.dice.3f2bc0b08770e7f0b21c0849e8a4f072")} {player.id}</p>
+        <p className="casino-mini-font mb40">{LangString("components.CasinoRoulette.dice.3f2bc0b08770e7f0b21c0849e8a4f072")} {player.id}</p> // 🈶 "ID"
         {player.scoreArr && player.scoreArr.length > 0 ? <div className="dpi-enter">
           {player.scoreArr.map((q,s) => {
             return <div className="dice-my-img" key={`player_${player.id}_roll_res_${s}`}><img src={svg[`dice-${q}`]} alt=""/></div>
@@ -148,33 +148,33 @@ export class CasinoDice extends Component<{},
               {this.state.data.stage === "wait" ? <button className="dpi-button" onClick={e => {
                     e.preventDefault();
                     CustomEvent.triggerServer("casino:dice:bet", this.state.data.id)
-                  }}><p>{LangString("components.CasinoRoulette.dice.948e42f0a6ce5ed8c33da7bae09d08b0")}</p></button> : <></>}
+                  }}><p>{LangString("components.CasinoRoulette.dice.948e42f0a6ce5ed8c33da7bae09d08b0")}</p></button> : <></>} // 🈶 "Set"
             </> : <></>}
-            {player.stage === "wait" && this.state.data.stage !== "wait" ? <button className="dpi-button border" disabled><p>{LangString("components.CasinoRoulette.dice.5b790962ec8a5a80c3116470ee779396")}</p></button> : <></>}
+            {player.stage === "wait" && this.state.data.stage !== "wait" ? <button className="dpi-button border" disabled><p>{LangString("components.CasinoRoulette.dice.5b790962ec8a5a80c3116470ee779396")}</p></button> : <></>} // 🈶 "You Are Not"
             {player.stage === "ready" ? <>
               {["wait", "ready"].includes(this.state.data.stage) ?
                   <button className="dpi-button border" onClick={e => {
                     e.preventDefault()
                     CustomEvent.triggerServer("casino:dice:betCancel", this.state.data.id)
-                  }}><p>{LangString("components.CasinoRoulette.dice.25f4d66477f95870a903efb78011302a")}</p></button> :
-                  <button className="dpi-button border"><p>{LangString("components.CasinoRoulette.dice.684a86c5a2a6c58fa2a3b267fa8f7e40")}</p></button>
+                  }}><p>{LangString("components.CasinoRoulette.dice.25f4d66477f95870a903efb78011302a")}</p></button> : // 🈶 "Cancel"
+                  <button className="dpi-button border"><p>{LangString("components.CasinoRoulette.dice.684a86c5a2a6c58fa2a3b267fa8f7e40")}</p></button> // 🈶 "Expectation"
               }
             </> : <></>}
           </> : <>
             {player.stage === "wait" ?
                 <>{this.state.data.stage === "wait" ?
-                    <button className="dpi-button border" disabled><p>{LangString("components.CasinoRoulette.dice.7c95a599cf33c7344aae838ae4052e36")}</p></button> :
-                    <button className="dpi-button border" disabled><p>{LangString("components.CasinoRoulette.dice.ac46bf8736c3ef0a8f0b2d85b0cc925f")}</p></button>}</> : <></>}
+                    <button className="dpi-button border" disabled><p>{LangString("components.CasinoRoulette.dice.7c95a599cf33c7344aae838ae4052e36")}</p></button> : // 🈶 "I`m Not Ready"
+                    <button className="dpi-button border" disabled><p>{LangString("components.CasinoRoulette.dice.ac46bf8736c3ef0a8f0b2d85b0cc925f")}</p></button>}</> : <></>} // 🈶 "Not Participating"
             {player.stage === "ready" ?
-                <button className="dpi-button border" disabled><p>{LangString("components.CasinoRoulette.dice.623f7e7b272479bc9dcd4bc193fdad2c")}</p></button> : <></>}
+                <button className="dpi-button border" disabled><p>{LangString("components.CasinoRoulette.dice.623f7e7b272479bc9dcd4bc193fdad2c")}</p></button> : <></>} // 🈶 "Expectation"
             {player.stage === "ok" ?
                 <button className="dpi-button border to-success" disabled><img src={svg["success"]} alt=""/>
-                  <p>{LangString("components.CasinoRoulette.dice.5ce927d2c0e1034ecb91f47bb122817f")}</p></button> : <></>}
+                  <p>{LangString("components.CasinoRoulette.dice.5ce927d2c0e1034ecb91f47bb122817f")}</p></button> : <></>} // 🈶 "Expectation"
           </>}
         </div>}
       </> : <>
         <div className="dpi-enter">
-          <button className="dpi-button border" disabled><p>{LangString("components.CasinoRoulette.dice.3c4b51c93a6a0073c8c10bfa1f25e6bf")}</p></button>
+          <button className="dpi-button border" disabled><p>{LangString("components.CasinoRoulette.dice.3c4b51c93a6a0073c8c10bfa1f25e6bf")}</p></button> // 🈶 "Space"
         </div>
       </>}
     </div>
@@ -294,12 +294,12 @@ export class CasinoDice extends Component<{},
     return <>
       <div className="cg1-buttons-grid-left animated fadeInLeft waiteone">
         <div className="casino-button-info-item">
-          <p className="cg1-keyboard mr24">{LangString("components.CasinoRoulette.dice.a74ff414b7dbb515834f3e846a876d8c")}</p>
-          <p>{LangString("components.CasinoRoulette.dice.e4cc4a6808f56534a7a64a8a023d62d8")}</p>
+          <p className="cg1-keyboard mr24">{LangString("components.CasinoRoulette.dice.a74ff414b7dbb515834f3e846a876d8c")}</p> // 🈶 "ESC"
+          <p>{LangString("components.CasinoRoulette.dice.e4cc4a6808f56534a7a64a8a023d62d8")}</p> // 🈶 "Leave"
         </div>
       </div>
       <div className="casino-balance">
-        <p className="casino-mini-font mb24">{LangString("components.CasinoRoulette.dice.b4540eab90c6f925df92c4b08ab73e56")}</p>
+        <p className="casino-mini-font mb24">{LangString("components.CasinoRoulette.dice.b4540eab90c6f925df92c4b08ab73e56")}</p> // 🈶 "Balance"
         <div className="casino-chips large mb24">
           <img src={png["chip"]} alt=""/>
           <p>{systemUtil.numberFormat(CEF.user.chips)}</p>
@@ -310,7 +310,7 @@ export class CasinoDice extends Component<{},
       </div>
       {this.state.seconds ? <div className="animated zoomIn">
         <div className="cg-timer">
-          <p className="casino-mini-font mb8">{LangString("components.CasinoRoulette.dice.d134e6f9a81243d0067777da7de915e1")}</p>
+          <p className="casino-mini-font mb8">{LangString("components.CasinoRoulette.dice.d134e6f9a81243d0067777da7de915e1")}</p> // 🈶 "Before the Game Starts"
           <p className="casino-timer-font">{system.secondsToString(this.state.seconds)}</p>
         </div>
       </div> : <></>}
@@ -321,14 +321,14 @@ export class CasinoDice extends Component<{},
 
       {this.state.data.stage === "wait" ? <>
         <div className="croupier-enter-bid-wrapper">
-          <p className="casino-mini-font mb40">{LangString("components.CasinoRoulette.dice.420f6ca0e6f76122de2df9d9bd5be097")}</p>
+          <p className="casino-mini-font mb40">{LangString("components.CasinoRoulette.dice.420f6ca0e6f76122de2df9d9bd5be097")}</p> // 🈶 "Select a Rate"
           <div className="croupier-enter-bid-grid mb40">
-            {DICE_TABLES_LIST[this.state.data.id].betsSum.map((sum) => {
+            {DICE_TABLES_LIST[this.state.data.id].betsSum.map((sum) => { // 🈶 "The Game Is Already in Progress"
               return <button key={`dice_bet_list_${sum}`}
                              className={`${this.state.selectedBet === sum ? "bid-enter" : ""}`} onClick={e => {
                 e.preventDefault()
-                if (this.state.data.stage !== "wait") return CEF.alert.setAlert("error", LangString("components.CasinoRoulette.dice.05f5ff2be3ea690554b137e884772a73"));
-                if (this.state.data.players.find(q => q && q.stage !== "wait")) return CEF.alert.setAlert("error", LangString("components.CasinoRoulette.dice.710cc8d5950cea219d796f7d3e7cd0e6"))
+                if (this.state.data.stage !== "wait") return CEF.alert.setAlert("error", LangString("components.CasinoRoulette.dice.05f5ff2be3ea690554b137e884772a73")); // 🈶 "The Game Is Already in Progress"
+                if (this.state.data.players.find(q => q && q.stage !== "wait")) return CEF.alert.setAlert("error", LangString("components.CasinoRoulette.dice.710cc8d5950cea219d796f7d3e7cd0e6")) // 🈶 "You Can Only Change a Bet if One of the Players Has Already Placed It."
                 this.setState({selectedBet: sum});
                 CustomEvent.triggerServer("casino:dice:setBet", this.state.data.id, sum)
               }}>
@@ -341,15 +341,15 @@ export class CasinoDice extends Component<{},
           </div>
           <button className="dpi-button" onClick={e => {
             e.preventDefault();
-            if (!this.state.selectedBet) return CEF.alert.setAlert("error", LangString("components.CasinoRoulette.dice.5f171be61fb02948042c6fd443ebbc82"));
-            if (this.state.data.players.filter(q => q).length < 2) return CEF.alert.setAlert("error", LangString("components.CasinoRoulette.dice.8c9c35dba25e6db3727f6f70c852dad9"));
-            if (this.state.data.players.filter(q => q && q.stage === "ready").length === 0) return CEF.alert.setAlert("error", LangString("components.CasinoRoulette.dice.2cdfa29de69adf7bf1d0b92c314340de"));
+            if (!this.state.selectedBet) return CEF.alert.setAlert("error", LangString("components.CasinoRoulette.dice.5f171be61fb02948042c6fd443ebbc82")); // 🈶 "Rate Not Selected"
+            if (this.state.data.players.filter(q => q).length < 2) return CEF.alert.setAlert("error", LangString("components.CasinoRoulette.dice.8c9c35dba25e6db3727f6f70c852dad9")); // 🈶 "Not Enough Participants"
+            if (this.state.data.players.filter(q => q && q.stage === "ready").length === 0) return CEF.alert.setAlert("error", LangString("components.CasinoRoulette.dice.2cdfa29de69adf7bf1d0b92c314340de")); // 🈶 "Not All Participants Are Ready"
             CustomEvent.triggerServer("casino:dice:start", this.state.data.id)
-          }}><p>{LangString("components.CasinoRoulette.dice.a4eda09d4dfce2ed7379ad85e74ed860")}</p></button>
+          }}><p>{LangString("components.CasinoRoulette.dice.a4eda09d4dfce2ed7379ad85e74ed860")}</p></button> // 🈶 "Start the Game"
         </div>
       </> : <></>}
       {this.state.showwinCr ? <div className="croupier-chips">
-        <p className="casino-mini-font mb8">{LangString("components.CasinoRoulette.dice.6ac27531bee5f7ed8a5ca68dcd44ba33")}</p>
+        <p className="casino-mini-font mb8">{LangString("components.CasinoRoulette.dice.6ac27531bee5f7ed8a5ca68dcd44ba33")}</p> // 🈶 "You Deserved It"
         <div className="casino-chips">
           <img src={png["chip"]} alt=""/>
           <p>{system.numberFormat(this.state.showwinCr)}</p>
@@ -363,16 +363,16 @@ export class CasinoDice extends Component<{},
     return <>
       <div className="cg1-buttons-grid-left animated fadeInLeft waiteone">
         <div className="casino-button-info-item">
-          <p className="cg1-keyboard mr24">{LangString("components.CasinoRoulette.dice.54f99953c0d9ff65a89231a50625fbc0")}</p>
-          <p>{LangString("components.CasinoRoulette.dice.02ec8d7fe4d97b6d0b178d1965ec5a4f")}</p>
+          <p className="cg1-keyboard mr24">{LangString("components.CasinoRoulette.dice.54f99953c0d9ff65a89231a50625fbc0")}</p> // 🈶 "ESC"
+          <p>{LangString("components.CasinoRoulette.dice.02ec8d7fe4d97b6d0b178d1965ec5a4f")}</p> // 🈶 "Next"
         </div>
         <div className="casino-button-info-item">
-          <p className="cg1-keyboard">{LangString("components.CasinoRoulette.dice.4afd5cc7e805bc087f723ae35501e731")}</p>
-          <p>{LangString("components.CasinoRoulette.dice.2f1516e8f3bcf701287256552321bfe9")}</p>
+          <p className="cg1-keyboard">{LangString("components.CasinoRoulette.dice.4afd5cc7e805bc087f723ae35501e731")}</p> // 🈶 "LMB"
+          <p>{LangString("components.CasinoRoulette.dice.2f1516e8f3bcf701287256552321bfe9")}</p> // 🈶 "Throw"
         </div>
       </div>
       <div className="casino-balance">
-        <p className="casino-mini-font mb24">{LangString("components.CasinoRoulette.dice.98e2f0a3bb523d5ae25f8957b2e6f8eb")}</p>
+        <p className="casino-mini-font mb24">{LangString("components.CasinoRoulette.dice.98e2f0a3bb523d5ae25f8957b2e6f8eb")}</p> // 🈶 "Balance"
         <div className="casino-chips large mb24">
           <img src={png["chip"]} alt=""/>
           <p>{systemUtil.numberFormat(CEF.user.chips)}</p>
@@ -383,16 +383,16 @@ export class CasinoDice extends Component<{},
       </div>
       {this.state.seconds ? <div className="animated zoomIn">
         <div className="cg-timer">
-          <p className="casino-mini-font mb8">{LangString("components.CasinoRoulette.dice.0f94c988bd4c53068b99d552a9c59d8a")}</p>
+          <p className="casino-mini-font mb8">{LangString("components.CasinoRoulette.dice.0f94c988bd4c53068b99d552a9c59d8a")}</p> // 🈶 "Before the Game Starts"
           <p className="casino-timer-font">{system.secondsToString(this.state.seconds)}</p>
         </div>
       </div> : <></>}
       {["dice"].includes(this.myData?.stage) ? <div className="cg-timer cg-dice-z animated fadeIn">
-          <p className="casino-mini-font mb8">{LangString("components.CasinoRoulette.dice.41ed26e32e5052add827e9b9a9b942a2")}</p>
+          <p className="casino-mini-font mb8">{LangString("components.CasinoRoulette.dice.41ed26e32e5052add827e9b9a9b942a2")}</p> // 🈶 "Throws Left"
           <p className="casino-timer-font">{DICE_PLAY_COUNT - this.state.roll.count} / {DICE_PLAY_COUNT}</p>
       </div> : <></>}
       {this.state.data.bet ? <div className="dice-bid">
-        <p className="casino-mini-font mb8">{LangString("components.CasinoRoulette.dice.d11e4cbf2a1eddd381cd29781c4d619f")}</p>
+        <p className="casino-mini-font mb8">{LangString("components.CasinoRoulette.dice.d11e4cbf2a1eddd381cd29781c4d619f")}</p> // 🈶 "Rate"
         <div className="casino-chips">
           <img src={png["chip"]} alt=""/>
           <p>{system.numberFormat(this.state.data.bet)}</p>
@@ -471,7 +471,7 @@ export class CasinoDice extends Component<{},
             <div className={`dice-wintask-wrapper animated ${this.state.showwin ? "zoomIn" : "zoomOut"}`}>
               <i className="fly-win-lines"><img src={svg["win-lines"]} alt=""/></i>
               <div className={`dice-wintask ${!this.state.showwinme && this.state.player ? "lose" : ""}`}>
-                <p className="dice-win-title">{LangString("components.CasinoRoulette.dice.6bc59488caa4e435f64ee640994412d4")}<br/><span>{this.state.showwinname}</span></p>
+                <p className="dice-win-title">{LangString("components.CasinoRoulette.dice.6bc59488caa4e435f64ee640994412d4")}<br/><span>{this.state.showwinname}</span></p> // 🈶 "Won"
                 <div className="dice-win-size">
                   <div className="casino-chips">
                     <img src={png["chip"]} alt=""/>

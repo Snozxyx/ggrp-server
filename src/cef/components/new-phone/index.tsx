@@ -63,40 +63,40 @@ export class NewPhone extends Component<
       phoneHistory: [],
       apps: [
         {
-          name: LangString("components.new-phone.index.06809e433672acb3d10d831ef350092d"),
+          name: LangString("components.new-phone.index.06809e433672acb3d10d831ef350092d"), // 🈶 "Weather"
           isBig: true,
           page: PhonePages.MENU,
           icon: "weather",
         },
         {
-          name: LangString("components.new-phone.index.401507e142e4caa7791c4fed873660ad"),
+          name: LangString("components.new-phone.index.401507e142e4caa7791c4fed873660ad"), // 🈶 "Onyx Drive"
           isBig: false,
           page: PhonePages.CONTACTS,
           icon: "onyx-drive",
           isBlock: true,
         },
         {
-          name: LangString("components.new-phone.index.9f3d567726cdb248ad1d1a19888828c2"),
+          name: LangString("components.new-phone.index.9f3d567726cdb248ad1d1a19888828c2"), // 🈶 "Onyx FM"
           isBig: false,
           page: PhonePages.CONTACTS,
           icon: "onyx-fm",
           isBlock: true,
         },
         {
-          name: LangString("components.new-phone.index.772fbe5aa3ca797e8b4f0706511a7843"),
+          name: LangString("components.new-phone.index.772fbe5aa3ca797e8b4f0706511a7843"), // 🈶 "Exchange"
           isBig: false,
           page: PhonePages.CRYPTO,
           icon: "exchange",
           isBlock: false,
         },
         {
-          name: LangString("components.new-phone.index.1e536fd6b0077c786cfb5727f818d7c6"),
+          name: LangString("components.new-phone.index.1e536fd6b0077c786cfb5727f818d7c6"), // 🈶 "Health"
           isBig: false,
           page: PhonePages.HEALTH,
           icon: "health",
         },
         {
-          name: LangString("components.new-phone.index.18fb8f54f44e16d657b937508b167f64"),
+          name: LangString("components.new-phone.index.18fb8f54f44e16d657b937508b167f64"), // 🈶 "Messenger"
           isBig: false,
           page: PhonePages.MESSENGER,
           icon: "messenger",
@@ -105,13 +105,13 @@ export class NewPhone extends Component<
       ],
       chosenApps: [
         {
-          name: LangString("components.new-phone.index.2995e33590bdab111e2fc35a5512f108"),
+          name: LangString("components.new-phone.index.2995e33590bdab111e2fc35a5512f108"), // 🈶 "Contacts"
           isBig: false,
           page: PhonePages.CONTACTS,
           icon: "calls",
         },
         {
-          name: LangString("components.new-phone.index.6dc31b0f7b6eb7ee74fce6ce8e0fcb0c"),
+          name: LangString("components.new-phone.index.6dc31b0f7b6eb7ee74fce6ce8e0fcb0c"), // 🈶 "Bank"
           isBig: false,
           page: PhonePages.BANK,
           icon: "bank",
@@ -123,7 +123,7 @@ export class NewPhone extends Component<
           icon: "gps",
         },
         {
-          name: LangString("components.new-phone.index.17eb75d0e1ef76ab72589bb06ffc5686"),
+          name: LangString("components.new-phone.index.17eb75d0e1ef76ab72589bb06ffc5686"), // 🈶 "Settings"
           isBig: false,
           page: PhonePages.SETTINGS,
           icon: "settings",
@@ -142,7 +142,7 @@ export class NewPhone extends Component<
       crypto: null
     };
 
-    CustomEvent.register(
+    CustomEvent.register( // 🈶 "My number"
       "phone:open",
       (
         id: number,
@@ -168,7 +168,7 @@ export class NewPhone extends Component<
           crypto
         });
 
-        this.setState({ contacts: [[LangString("components.new-phone.index.b4a36206c5abcc6e219a70e0e49c109a"), number], ["TAXI", 100], ["Police", 101], ["EMS", 102], ["News", 103], ...contacts] });
+        this.setState({ contacts: [[LangString("components.new-phone.index.b4a36206c5abcc6e219a70e0e49c109a"), number], ["TAXI", 100], ["Police", 101], ["EMS", 102], ["News", 103], ...contacts] }); // 🈶 "My number"
         
         CEF.gui.enableCusrsor();
         CustomEvent.triggerClient("phone:opened", true);
@@ -178,7 +178,7 @@ export class NewPhone extends Component<
 
     CustomEvent.register("phone:closephone", this.onPhoneClosed);
 
-    CustomEvent.register(
+    CustomEvent.register( // 🈶 "Now"
       "phone:showalert",
       (
         program: string,
@@ -186,7 +186,7 @@ export class NewPhone extends Component<
         text: string,
         type: "default" | "success" | "error" = "default",
         timer = 5000,
-        time = LangString("components.new-phone.index.34d30791710305e9aecabc5d71e77bbc")
+        time = LangString("components.new-phone.index.34d30791710305e9aecabc5d71e77bbc") // 🈶 "Now"
       ) => {
         if (!CEF.id || CEF.gui.currentGui === "personage") return;
         CEF.playSound("sms", 0.12);
@@ -321,7 +321,7 @@ export class NewPhone extends Component<
             </div>
           </div>
           <div className="np-notification-time">
-            {notification.time === undefined ? LangString("components.new-phone.index.60305a254e15df4fe744e5ed386b64b3") : notification.time}
+            {notification.time === undefined ? LangString("components.new-phone.index.60305a254e15df4fe744e5ed386b64b3") : notification.time} // 🈶 "Now"
           </div>
         </div>
         <div className="np-notification-body">

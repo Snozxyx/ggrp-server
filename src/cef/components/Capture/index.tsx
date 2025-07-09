@@ -20,14 +20,14 @@ export class Capture extends Component<{}, CaptureType> {
         this.state = {
             show: false,
             capture: [
-                { name: LangString("components.Capture.index.339b18df3da3b1093834e3b9a333a93a"), image: "f8", score: 0},
+                { name: LangString("components.Capture.index.339b18df3da3b1093834e3b9a333a93a"), image: "f8", score: 0}, // 🈶 "Russian Mafia"
                 { name: "LCN", image: "f9", score: 0}
             ], 
             killist: [
                 { killer: "Player Name", killed: "Player Name"},
             ],
             time: 120,
-            type: LangString("components.Capture.index.27ac5d41486d9c6d1773713483339199"),
+            type: LangString("components.Capture.index.27ac5d41486d9c6d1773713483339199"), // 🈶 "Business Capture"
             start: false
         };
 

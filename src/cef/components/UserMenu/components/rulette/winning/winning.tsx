@@ -101,8 +101,8 @@ export class WinningPage extends Component<
           </div>
         </div>
         <div className="winning-header">
-          <h1>{LangString("components.UserMenu.components.rulette.winning.winning.5a85448569efef3386e4882b32c3e155")}</h1>
-          <h1 className="header-bold">{LangString("components.UserMenu.components.rulette.winning.winning.22e1e47a397d47a63df1844e663d3dd9")}</h1>
+          <h1>{LangString("components.UserMenu.components.rulette.winning.winning.5a85448569efef3386e4882b32c3e155")}</h1> // 🈶 "Congratulations"
+          <h1 className="header-bold">{LangString("components.UserMenu.components.rulette.winning.winning.22e1e47a397d47a63df1844e663d3dd9")}</h1> // 🈶 "You won:"
         </div>
         <div className="winning-items">
           {this.props.displayDrops.map((item) => {
@@ -159,8 +159,8 @@ export class WinningPage extends Component<
             </div>
             <span>
               {this.props.displayDrops.length === 1
-                ? LangString("components.UserMenu.components.rulette.winning.winning.e116fa7b6e47cb09b21ae44bf91cabbb")
-                : LangString("components.UserMenu.components.rulette.winning.winning.8f7bf9311afd1a321d2b10e4aa0a307e")}
+                ? LangString("components.UserMenu.components.rulette.winning.winning.e116fa7b6e47cb09b21ae44bf91cabbb") // 🈶 "Claim the prize"
+                : LangString("components.UserMenu.components.rulette.winning.winning.8f7bf9311afd1a321d2b10e4aa0a307e")} // 🈶 "Claim prizes"
             </span>
           </button>
           <button className="btn orange empty" onClick={this.sellPress}>

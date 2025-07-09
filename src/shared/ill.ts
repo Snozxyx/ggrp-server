@@ -33,9 +33,9 @@ interface illItem {
 }
 /** База данных всех болезней */
 export const illData: illItem[] = [
-    { id: "narko", name: langStringDefault("ill.76a2e0dcf47e6b1b453f239969676cd2"), max: 1000, critical: 700, step: 5, healItem:903, step_critical: 30, hp: 10, healByMedicCostPerOne: 20 },
-    { id: "alco", name: langStringDefault("ill.7326341b07002f24f4fca843099a7ca2"), max: 1000, critical: 700, step: 10, step_critical: 20, hp: 5, healItem: 900, healItemMultiple: 100, healByMedicCostPerOne: 10 },
-    { id: "food", chance: 5, name: langStringDefault("ill.1b4604736f1d927a438720addc582b9c"), max: 1000, critical: 700, step: 10, step_critical: 20, hp: 5, healItem: 909, healItemMultiple: 100, healByMedicCostPerOne: 10 },
+    { id: "narko", name: langStringDefault("ill.76a2e0dcf47e6b1b453f239969676cd2"), max: 1000, critical: 700, step: 5, healItem:903, step_critical: 30, hp: 10, healByMedicCostPerOne: 20 }, // 🈶 "Drug Addiction"
+    { id: "alco", name: langStringDefault("ill.7326341b07002f24f4fca843099a7ca2"), max: 1000, critical: 700, step: 10, step_critical: 20, hp: 5, healItem: 900, healItemMultiple: 100, healByMedicCostPerOne: 10 }, // 🈶 "Alcohol Addiction"
+    { id: "food", chance: 5, name: langStringDefault("ill.1b4604736f1d927a438720addc582b9c"), max: 1000, critical: 700, step: 10, step_critical: 20, hp: 5, healItem: 909, healItemMultiple: 100, healByMedicCostPerOne: 10 }, // 🈶 "Poisoning"
 ]
 /** Местоположение маркера где медик сможет лечить игрока */
 export const HEAL_MEDIC_POSITION = [

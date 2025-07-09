@@ -11,14 +11,14 @@ import {MINIGAME_TYPE} from "../../../../../shared/minigame";
 export function createRobberyCheckpoints(player: PlayerMp, house: HouseEntity) {
     const interiorCfg = getInteriorHouseById(house.interrior);
     if (!interiorCfg) {
-        player.notify(player.user.LangString("robbering.6685d187b1f5b777eb4b05340522e346"), "error");
+        player.notify(player.user.LangString("robbering.6685d187b1f5b777eb4b05340522e346"), "error"); // 🈶 "An unexpected error occurred. Contact administration"
         return;
     }
 
     CustomEvent.triggerClient(player, "jobs:houseCracking:createRobberyPoints", house.interrior, house.id);
 }
 
-CustomEvent.registerClient("jobs:houseCracking:rob", async (player) => {
+CustomEvent.registerClient("jobs:houseCracking:rob", async (player) => { // 🈶 "Everything has been searched, let`s get out of here."
     if (!player.user || !player.housesCrackerData) {
         return;
     }
@@ -41,7 +41,7 @@ CustomEvent.registerClient("jobs:houseCracking:rob", async (player) => {
     generateRobberyItem(player);
 
     if (player.housesCrackerData.robbedPoints === interiorCfg.robberyPoints.length) {
-        player.notify(player.user.LangString("robbering.b4ccdd45d989eed6b8f165b1a4130241"));
+        player.notify(player.user.LangString("robbering.b4ccdd45d989eed6b8f165b1a4130241")); // 🈶 "Everything has been searched, let`s get out of here."
     }
 });
 

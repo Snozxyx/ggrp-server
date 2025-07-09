@@ -43,21 +43,21 @@ export const ELECTRICIAN_LEVELS: JobLevel[] = [
     {
         index: 0,
         fromEXP: 0,
-        description: langStringDefault("jobs.electrician.config.ad73a943d3c24b5d2f9382dda1037fc7"),
+        description: langStringDefault("jobs.electrician.config.ad73a943d3c24b5d2f9382dda1037fc7"), // 🈶 "Go around the station and fix"
         salary: 0,
         payment: 50,
     },
     {
         index: 1,
         fromEXP: 4000,
-        description: langStringDefault("jobs.electrician.config.f1c873895be5ab47650ac74ad2e00444"),
+        description: langStringDefault("jobs.electrician.config.f1c873895be5ab47650ac74ad2e00444"), // 🈶 "Go home and clean up"
         salary: 1,
         payment: 1000,
     },
     {
         index: 2,
         fromEXP: 10000,
-        description: langStringDefault("jobs.electrician.config.17aea4cf13e5c8c521eaeaf3eaf2d100"),
+        description: langStringDefault("jobs.electrician.config.17aea4cf13e5c8c521eaeaf3eaf2d100"), // 🈶 "Fix the large brushes"
         salary: 2,
         payment: 2000,
     }
@@ -95,7 +95,7 @@ export const EMPLOYER_NPC: EmployerNPC = {
     Position: new mp.Vector3(726.09, 135.78, 80.75),
     Heading: 341,
     Model: "s_m_m_dockwork_01",
-    Name: langStringDefault("jobs.electrician.config.692a53abe3f8e6f63c3a4e29c3a10197"),
+    Name: langStringDefault("jobs.electrician.config.692a53abe3f8e6f63c3a4e29c3a10197"), // 🈶 "Senior electrician"
     Range: 10,
     Dimension: 0
 }
@@ -106,7 +106,7 @@ export const EMPLOYER_BLIP: EmployerBlip = {
     Sprite: 354,
     Color: 46,
     Position: EMPLOYER_NPC.Position,
-    Name: langStringDefault("jobs.electrician.config.4826661b05bdf3775de0f69149b470e5")
+    Name: langStringDefault("jobs.electrician.config.4826661b05bdf3775de0f69149b470e5") // 🈶 "Power station"
 }
 
 /* Позиции спавна рабочего транспорта */
@@ -1668,7 +1668,7 @@ export const INSULATOR_GAME: InsulatorGame[] = [
 export const VEHICLE_SPAWN_BLIP = {
     sprite: 756,
     color: 83,
-    name: langStringDefault("jobs.electrician.config.cc6ee8e6dec150f145cfcd13d877f346")
+    name: langStringDefault("jobs.electrician.config.cc6ee8e6dec150f145cfcd13d877f346") // 🈶 "Your work vehicle"
 }
 
 

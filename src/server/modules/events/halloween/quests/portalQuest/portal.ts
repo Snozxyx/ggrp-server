@@ -31,7 +31,7 @@ for (let i = 0; i < 50; i++) {
     });
 }
 
-const enterPortalColshape = new colshapeHandle(HALLOWEEN_PORTAL_POSITION, player => player?.user?.LangString("portal.c28d0e2822a4dd80afaf88a728feb51a") ?? langStringDefault("portal.c28d0e2822a4dd80afaf88a728feb51a"), handlePlayerEnterPortal,
+const enterPortalColshape = new colshapeHandle(HALLOWEEN_PORTAL_POSITION, player => player?.user?.LangString("portal.c28d0e2822a4dd80afaf88a728feb51a") ?? langStringDefault("portal.c28d0e2822a4dd80afaf88a728feb51a"), handlePlayerEnterPortal, // 🈶 "Enter the portal"
     {
         type: -1,
         radius: 5
@@ -44,15 +44,15 @@ function handlePlayerEnterPortal(player: PlayerMp, index: number) {
     }
 
     if (!player.user.advancedQuests.isQuestActive(HALLOWEEN_PORTALS_QUEST_ID)) {
-        player.notify(player.user.LangString("portal.77dbf93d28ba41b178e3bad649846ad1"), "error");
+        player.notify(player.user.LangString("portal.77dbf93d28ba41b178e3bad649846ad1"), "error"); // 🈶 "You will not be able to enter the portal until you reach this task in the quest chain"
         return;
     }
 
     if (inventory.getItemsCountByType(player, ITEM_TYPE.WEAPON) < 1) {
-        player.notify(player.user.LangString("portal.dab60c75465ef48e33e6a6ea4b570bfc"), "warning");
+        player.notify(player.user.LangString("portal.dab60c75465ef48e33e6a6ea4b570bfc"), "warning"); // 🈶 "Don`t forget to take a weapon with you"
     }
 
-    player.notify(player.user.LangString("portal.2f93f2c5c46f3420772e7be29418f0ca"));
+    player.notify(player.user.LangString("portal.2f93f2c5c46f3420772e7be29418f0ca")); // 🈶 "The portal automatically teleports all nearby players at **:00"
 }
 
 let demolitionEvents: ZombiesDemolitionEvent[] = [];

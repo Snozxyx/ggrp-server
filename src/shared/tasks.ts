@@ -47,7 +47,7 @@ interface TaskNPCFraction {
 
 export const FRACTION_LIST_TASKS_NPC: TaskNPCFraction[] = [
     {
-        name: langStringDefault("tasks.c4d6cc35cbecfec7ae8d0adc1ac8de98"),
+        name: langStringDefault("tasks.c4d6cc35cbecfec7ae8d0adc1ac8de98"), // 🈶 "Jon"
         model: "s_m_y_cop_01",
         pos: new mp.Vector3(434.83, -991.76, 35.68),
         heading: 189,
@@ -159,8 +159,8 @@ export const FRACTION_LIST_TASKS_NPC: TaskNPCFraction[] = [
                     { x: 215.52, y: -284.83, z: 47.65, h: 341 },
                     { x: 193.81, y: -273.44, z: 48.49, h: 68 },
                 ],
-                name: langStringDefault("tasks.c83ae5ab8573de2edbdae50ea019b9c1"),
-                desc: langStringDefault("tasks.4bd8e645fe8772e6039be8b13be971a9"),
+                name: langStringDefault("tasks.c83ae5ab8573de2edbdae50ea019b9c1"), // 🈶 "Vehicle Recovery"
+                desc: langStringDefault("tasks.4bd8e645fe8772e6039be8b13be971a9"), // 🈶 "Remove 10 abandoned or illegally parked cars and collect the reward"
                 reward: 10000,
                 cooldown: 120,
                 count: 10,
@@ -169,7 +169,7 @@ export const FRACTION_LIST_TASKS_NPC: TaskNPCFraction[] = [
         ] 
     },
     {
-        name: langStringDefault("tasks.27c4f673e2e79dee5da671c6c78bf12d"),
+        name: langStringDefault("tasks.27c4f673e2e79dee5da671c6c78bf12d"), // 🈶 "Garry"
         model: "csb_cop",
         pos: new mp.Vector3(-448.32, 6012.21, 31.72),
         heading: 300,
@@ -281,8 +281,8 @@ export const FRACTION_LIST_TASKS_NPC: TaskNPCFraction[] = [
                     { x: 1329.25, y: 4465.17, z: 61.76, h: 316 },
                     { x: 1410.98, y: 4484.93, z: 50.70, h: 278 },
                 ],
-                name: langStringDefault("tasks.fe3e3c4ef1abcf9ff74311ec51fbdf4d"),
-                desc: langStringDefault("tasks.f9259a84dd12afdc423bfb63867a3a4e"),
+                name: langStringDefault("tasks.fe3e3c4ef1abcf9ff74311ec51fbdf4d"), // 🈶 "Vehicle Recovery"
+                desc: langStringDefault("tasks.f9259a84dd12afdc423bfb63867a3a4e"), // 🈶 "Remove 10 abandoned or illegally parked cars and collect the reward"
                 reward: 10000,
                 cooldown: 120,
                 count: 10,
@@ -563,44 +563,44 @@ export const DRUG_TASK_FRACTION_MONEY_PERCENT = 25;
 /** NPC для заданий по развозке наркотиков */
 export const DRUG_NPC_TASK: (TaskNPC & {errorCountString?: string})[] = [
     {
-        name: langStringDefault("tasks.a6c25661fc251d0aa3c220508b81f614"),
+        name: langStringDefault("tasks.a6c25661fc251d0aa3c220508b81f614"), // 🈶 "Jerry"
         model: "ig_ballasog",
         pos: new mp.Vector3(855.51, -2177.79, 30.65),
         heading: 162,
         fraction: [18],
-        errorCountString: langStringDefault("tasks.42b9c6cca604e62f9fdad73415239f84")
+        errorCountString: langStringDefault("tasks.42b9c6cca604e62f9fdad73415239f84") // 🈶 "You can buy them from the seller in front of Tony`s Garage"
 },
 {
-        name: langStringDefault("tasks.ad1d5c35300b7386f32e8d9a28dc1518"),
+        name: langStringDefault("tasks.ad1d5c35300b7386f32e8d9a28dc1518"), // 🈶 "Lucky"
         model: "ig_claypain",
         pos: new mp.Vector3(-452.42, -1692.52, 18.95),
         heading: 223,
         fraction: [21],
-        errorCountString: langStringDefault("tasks.9f2efd1baf64e70254e7ab3cdbffd47c")
+        errorCountString: langStringDefault("tasks.9f2efd1baf64e70254e7ab3cdbffd47c") // 🈶 "You can buy them from the seller in front of Tony`s Garage"
     },
     {
-        name: langStringDefault("tasks.ed357a97ff48ca57377170646c00423d"),
+        name: langStringDefault("tasks.ed357a97ff48ca57377170646c00423d"), // 🈶 "Joe"
         model: "g_m_y_famdnf_01",
         pos: new mp.Vector3(106.85, -1957.60, 20.74),
         heading: 111,
         fraction: [19],
-        errorCountString: langStringDefault("tasks.58eda42f3937addbaf53899e1d7522ce")
+        errorCountString: langStringDefault("tasks.58eda42f3937addbaf53899e1d7522ce") // 🈶 "You can buy them from the seller in front of Tony`s Garage"
     },
     {
-        name: langStringDefault("tasks.4bb049866c4b77382331d81860d32eea"),
+        name: langStringDefault("tasks.4bb049866c4b77382331d81860d32eea"), // 🈶 "Joe"
         model: "a_m_m_soucent_03",
         pos: new mp.Vector3(500.13, -1326.15, 29.32),
         heading: 111,
         fraction: [20],
-        errorCountString: langStringDefault("tasks.0a331e981e323e4b2d129d0b73443ed3")
+        errorCountString: langStringDefault("tasks.0a331e981e323e4b2d129d0b73443ed3") // 🈶 "You can buy them from the seller in front of Tony`s Garage"
     },
     {
-        name: langStringDefault("tasks.a4357bb7f3535403c659a59835d86fa4"),
+        name: langStringDefault("tasks.a4357bb7f3535403c659a59835d86fa4"), // 🈶 "Adrianne"
         model: "g_f_y_vagos_01",
         pos: new mp.Vector3(492.06, -1983.40, 24.85),
         heading: 85,
         fraction: [22],
-        errorCountString: langStringDefault("tasks.a49b896afda8d2b4d83086169db1eb2e")
+        errorCountString: langStringDefault("tasks.a49b896afda8d2b4d83086169db1eb2e") // 🈶 "You can buy them from the seller in front of Tony`s Garage"
     },
     
 ]

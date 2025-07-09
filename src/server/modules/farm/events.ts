@@ -37,16 +37,16 @@ CustomEvent.registerCef("farm:rent:stop", (player, id: number) => {
     player.user.setGui(null)
 })
 
-CustomEvent.registerCef("farm:capital:add", (player, sum: number) => {
+CustomEvent.registerCef("farm:capital:add", (player, sum: number) => { // 🈶 "Unexpected error!"
     if (!player.user) return;
     const activity = player.farmWorker?.activity
     
     if (!activity || activity.owner != player.user.id) 
-        return player.notify(player.user.LangString("events.1d129a92b8db2d3fa205765ec2e545a5"), "error")
+        return player.notify(player.user.LangString("events.1d129a92b8db2d3fa205765ec2e545a5"), "error") // 🈶 "Unexpected error!"
     if (isNaN(sum) || sum <= 0 || sum > 999999)
-        return player.notify(player.user.LangString("events.9fc022f6c702aa6c3a83375c3f535ef1"), "error")
-    if (player.user.money < sum || !player.user.removeMoney(sum, false, player.user.LangString("events.07578e7b705b6a076fb184bc704c9875")))
-        return player.notify(player.user.LangString("events.645f31d6c6a18c5e07c6c3568603d1df"), "warning")
+        return player.notify(player.user.LangString("events.9fc022f6c702aa6c3a83375c3f535ef1"), "error") // 🈶 "Incorrect amount entered"
+    if (player.user.money < sum || !player.user.removeMoney(sum, false, player.user.LangString("events.07578e7b705b6a076fb184bc704c9875"))) // 🈶 "Farm rent"
+        return player.notify(player.user.LangString("events.645f31d6c6a18c5e07c6c3568603d1df"), "warning") // 🈶 "Insufficient funds for rent"
     
     activity.capital += sum
     

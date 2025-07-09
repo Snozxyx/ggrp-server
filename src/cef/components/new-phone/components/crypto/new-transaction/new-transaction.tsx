@@ -60,7 +60,7 @@ export class NewTransaction extends Component<
               })
             }
           >
-            {LangString("components.new-phone.components.crypto.new-transaction.new-transaction.04aaef92d3cc645f7131955cd72e37d3")}
+            {LangString("components.new-phone.components.crypto.new-transaction.new-transaction.04aaef92d3cc645f7131955cd72e37d3")} // 🈶 "Withdraw"
           </button>
           <button
             className="np-crypto-nt-buy"
@@ -72,11 +72,11 @@ export class NewTransaction extends Component<
               })
             }
           >
-            {LangString("components.new-phone.components.crypto.new-transaction.new-transaction.e28d4e70f3be067bc0770ee873827177")}
+            {LangString("components.new-phone.components.crypto.new-transaction.new-transaction.e28d4e70f3be067bc0770ee873827177")} // 🈶 "Buy"
           </button>
         </div>
         <label className="np-crypto-form-field">
-          {LangString("components.new-phone.components.crypto.new-transaction.new-transaction.7c420511000bfe56b9dcabee0e44940a")}
+          {LangString("components.new-phone.components.crypto.new-transaction.new-transaction.7c420511000bfe56b9dcabee0e44940a")} // 🈶 "Enter the amount"
           <input
               type="number"
               placeholder="00000"
@@ -110,7 +110,7 @@ export class NewTransaction extends Component<
           </div>
         </label>
         <label className="np-crypto-form-field">
-          {LangString("components.new-phone.components.crypto.new-transaction.new-transaction.b436fba97026314d39099088c08dfd39")}
+          {LangString("components.new-phone.components.crypto.new-transaction.new-transaction.b436fba97026314d39099088c08dfd39")} // 🈶 "Amount ($)"
           <input
             type="number"
             placeholder="00000"

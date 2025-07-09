@@ -46,7 +46,7 @@ export const startDance = () => {
 }
 
 // Интенсивность
-registerHotkey(39, () => {
+registerHotkey(39, () => { // 🈶 "The intensity has changed"
     if (!dancing) return;
     if (block) return;
     if (intesityCounter < 2){
@@ -55,10 +55,10 @@ registerHotkey(39, () => {
         intesityCounter = 1;
     }
     dance()
-    user.notify(LangString("dance.be3b4cb4089d236f2c9b5e5947f147df"), "success")
+    user.notify(LangString("dance.be3b4cb4089d236f2c9b5e5947f147df"), "success") // 🈶 "The intensity has changed"
 })
 // Number
-registerHotkey(40, () => {
+registerHotkey(40, () => { // 🈶 "The number has been changed"
     if (!dancing) return;
     if (block) return;
     if (numCounter < 4) {
@@ -67,18 +67,18 @@ registerHotkey(40, () => {
         numCounter = 0;
     }
     dance()
-    user.notify(LangString("dance.8a2dc10972fd9bef16adaef619ed198b"), "success")
+    user.notify(LangString("dance.8a2dc10972fd9bef16adaef619ed198b"), "success") // 🈶 "The number has been changed"
 })
 // Version
-registerHotkey(37, () => {
+registerHotkey(37, () => { // 🈶 "Variation changed"
     if (!dancing) return;
     if (block) return;
     animVersion = animVersion === 1 ? 2 : 1
     dance()
-    user.notify(LangString("dance.e8b841b5be3eea7bd029b7c2cdc09e57"), "success")
+    user.notify(LangString("dance.e8b841b5be3eea7bd029b7c2cdc09e57"), "success") // 🈶 "Variation changed"
 })
 // Style
-registerHotkey(38, () => {
+registerHotkey(38, () => { // 🈶 "The styles have been changed"
     if (!dancing) return;
     if (block) return;
     if (animPos < 6 && animPos >= 1) {
@@ -87,7 +87,7 @@ registerHotkey(38, () => {
         animPos = 1 
     }
     dance()
-    user.notify(LangString("dance.1771529def29deb7d1a7d63dfe5d7ff3"), "success")
+    user.notify(LangString("dance.1771529def29deb7d1a7d63dfe5d7ff3"), "success") // 🈶 "The styles have been changed"
 })
 
 

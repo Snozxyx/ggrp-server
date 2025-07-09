@@ -23,14 +23,14 @@ class BoardGameManager {
     public readonly monopolyTables: Array<MonopolyGame> = new Array<MonopolyGame>()
 
     constructor() {
-        colshapes.new(
+        colshapes.new( // 🈶 "Play"
             new mp.Vector3(126.39, 185.15, 106.62),
-            player => player?.user?.LangString("index.df97e97e2023e1b3f80ae0e8734009c1") ?? langStringDefault("index.df97e97e2023e1b3f80ae0e8734009c1"),
+            player => player?.user?.LangString("index.df97e97e2023e1b3f80ae0e8734009c1") ?? langStringDefault("index.df97e97e2023e1b3f80ae0e8734009c1"), // 🈶 "Play"
             this.openMenu
         )
-        colshapes.new(
+        colshapes.new( // 🈶 "Exit"
             new mp.Vector3(120.34, 192.19, 98.66),
-            player => player?.user?.LangString("index.68fb2a17bf6186f41fc9a2777cd09bcc") ?? langStringDefault("index.68fb2a17bf6186f41fc9a2777cd09bcc"),
+            player => player?.user?.LangString("index.68fb2a17bf6186f41fc9a2777cd09bcc") ?? langStringDefault("index.68fb2a17bf6186f41fc9a2777cd09bcc"), // 🈶 "Exit"
             player => player.user.teleport(126.39, 185.15, 108.62, 0, 0),
             {dimension: -1}
         )
@@ -43,7 +43,7 @@ class BoardGameManager {
     }
 
     private openMenu(player: PlayerMp) {
-        const m = menu.new(player, player.user.LangString("index.bf65384400807050b38c662d0ac37ab4"))
+        const m = menu.new(player, player.user.LangString("index.bf65384400807050b38c662d0ac37ab4")) // 🈶 "Arcade"
         MONOPOLY_TABLES.forEach(t => {
             m.newItem({
                 name: langStringDefault("index.02d856fc817baa963125b204b2c57800", t.dimension),

@@ -19,12 +19,12 @@ export class Business extends React.Component<{
         return <div className="tablet-fraction-body">
 
             <div className="tablet-fraction-body__title">
-                {LangString("components.Tablet.components.Fraction.pages.Business.Business.2c7ebe9637728e6b770fd8d3cab46d59")}{this.props.mafiaData.length} {LangString("components.Tablet.components.Fraction.pages.Business.Business.23bb8a588693dfdba2fcc910b7b30b7f")}
+                {LangString("components.Tablet.components.Fraction.pages.Business.Business.2c7ebe9637728e6b770fd8d3cab46d59")}{this.props.mafiaData.length} {LangString("components.Tablet.components.Fraction.pages.Business.Business.23bb8a588693dfdba2fcc910b7b30b7f")} // 🈶 "Businesses under control ("
             </div>
 
             <div className="tablet-fraction-business">
                 {
-                    this.props.mafiaData.map((biz, key) => {
+                    this.props.mafiaData.map((biz, key) => { // 🈶 "Income per hour:"
                         return <div className="tablet-fraction-business-block" key={key}>
                             <img src={bizImg[biz.type]} alt="" className="tablet-fraction-business-block__img"/>
                             <div className="tablet-fraction-business-block__title">{biz.name} #{biz.id}</div>
@@ -34,7 +34,7 @@ export class Business extends React.Component<{
                                     ${biz.price}
                                 </div>
                                 <div className="tablet-fraction-business-block-flex__text">
-                                    {LangString("components.Tablet.components.Fraction.pages.Business.Business.05b8d14c3c7c9c0949100ed15d5b0be7")} <br/>
+                                    {LangString("components.Tablet.components.Fraction.pages.Business.Business.05b8d14c3c7c9c0949100ed15d5b0be7")} <br/> // 🈶 "Income per hour:"
                                     ${systemUtil.numberFormat(Math.floor((((biz.price / 100) * familyFractionPayDayRewardPercent) / 24)))}
                                 </div>
                             </div>

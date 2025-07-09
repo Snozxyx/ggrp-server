@@ -7,8 +7,8 @@ import {system} from "../system";
 import {runCasinoAchievWin} from "./achiev";
 let slots = new Map<number, PlayerMp>();
 
-CustomEvent.registerClient("casino:slots:enter", (player, id: number) => {
-    if(player.user.getJobDress) return player.user.LangString("slots.8b5e6a913fb41e1f29d70ab6839868e6");
+CustomEvent.registerClient("casino:slots:enter", (player, id: number) => { // 🈶 "Take off your work clothes before you start playing"
+    if(player.user.getJobDress) return player.user.LangString("slots.8b5e6a913fb41e1f29d70ab6839868e6"); // 🈶 "Take off your work clothes before you start playing"
     verifySlot(id);
     if(slots.get(id)) return false;
     slots.set(id, player);
@@ -33,23 +33,23 @@ const generateWin = () => {
     };
 }
 
-CustomEvent.registerClient("casino:slots:roll", (player, id: number, bet: number) => {
+CustomEvent.registerClient("casino:slots:roll", (player, id: number, bet: number) => { // 🈶 "You don`t have enough chips for this bet"
     const user = player.user;
     verifySlot(id);
     if(slots.get(id) != player) return null;
     if(user.chips < bet) {
-        user.notify(user.LangString("slots.0c27a51a53523946af706950c176602f"), "error");
+        user.notify(user.LangString("slots.0c27a51a53523946af706950c176602f"), "error"); // 🈶 "You don`t have enough chips for this bet"
         return null;
     }
-    user.removeChips(bet, false, user.LangString("slots.ce49b549d166d5ca294ecdeb70bca380"));
+    user.removeChips(bet, false, user.LangString("slots.ce49b549d166d5ca294ecdeb70bca380")); // 🈶 "Slot machine bet"
     const {winString, rule, isWinBet} = generateWin();
     const winBalance = bet * rule;
 
 
-    setTimeout(() => {
+    setTimeout(() => { // 🈶 "Win at the slot machine"
         if (player && mp.players.exists(player) && slots.get(id) == player) {
             if (isWinBet) {
-                user.addChips(winBalance, true, user.LangString("slots.5cdf77d3f6b8488dd04264502199b713"));
+                user.addChips(winBalance, true, user.LangString("slots.5cdf77d3f6b8488dd04264502199b713")); // 🈶 "Win at the slot machine"
                 runCasinoAchievWin(player, "Slots", winBalance)
             } else {
                 player.notify(player.user.LangString("slots.4a22437621d4298e1a40c3f5126291cf", system.numberFormat(bet)), "error");

@@ -18,7 +18,7 @@ class HomeMenu {
         coins: number
     ) => {
         if (furniture.currentHouseId !== houseId)
-            return user.notify(LangString("index.4c0ca2e31cfeab5a6879820725127096"), "error");
+            return user.notify(LangString("index.4c0ca2e31cfeab5a6879820725127096"), "error"); // 🈶 "You must be in your house"
         gui.setGui("interiorControl");
         CustomEvent.triggerCef("homeMenu:furniture", furnitureArray);
         CustomEvent.triggerCef("homeMenu:interior", interiorId);

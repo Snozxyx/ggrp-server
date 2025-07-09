@@ -61,10 +61,10 @@ const generateTask = () => {
     let randomPoint = system.randomArrayElement(currentTask.points);
     currentPoint = randomPoint;
     let pos = new mp.Vector3(currentPoint.x, currentPoint.y, currentPoint.z)
-    blip = system.createBlip(1, 1, pos, LangString("jobs.ef17e68b5726cdbe4044850361e76857"), 0, false)
-    shape = colshapes.new(pos, "", async player => {
+    blip = system.createBlip(1, 1, pos, LangString("jobs.ef17e68b5726cdbe4044850361e76857"), 0, false) // 🈶 "Goal"
+    shape = colshapes.new(pos, "", async player => { // 🈶 "Exit the vehicle"
         if(!currentJob) return;
-        if (player.vehicle && !currentJob.allowVehicle) return user.notify(LangString("jobs.9c8f3263567a82f0de63a4e739d1e03a"), "error");
+        if (player.vehicle && !currentJob.allowVehicle) return user.notify(LangString("jobs.9c8f3263567a82f0de63a4e739d1e03a"), "error"); // 🈶 "Exit the vehicle"
         clearJob();
         doJobNow = true
         if (currentPoint.entertext) user.notify(currentPoint.entertext);
@@ -89,7 +89,7 @@ const generateTask = () => {
             let randomPoint = system.randomArrayElement(currentTask.pointsEnd);
             currentPoint = randomPoint;
             let pos = new mp.Vector3(currentPoint.x, currentPoint.y, currentPoint.z)
-            blip = system.createBlip(1, 1, pos, LangString("jobs.c6123563a50b929b8a7f6bbd64140c84"), 0, false)
+            blip = system.createBlip(1, 1, pos, LangString("jobs.c6123563a50b929b8a7f6bbd64140c84"), 0, false) // 🈶 "Goal"
             shape = colshapes.new(pos, "", async player => {
                 clearJob();
                 doJobNow = true

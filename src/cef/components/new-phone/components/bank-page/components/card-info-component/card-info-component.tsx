@@ -45,7 +45,7 @@ export class CardInfoComponent extends Component<
       <div className="np-card-info-wrap">
         <img className="np-card-info-bg" src={png["card-info-bg"]} alt="" />
         <div className="np-card-info">
-          <div className="np-card-info-title">{LangString("components.new-phone.components.bank-page.components.card-info-component.card-info-component.444629ce69c0fbd9da51c84d49794aff")}</div>
+          <div className="np-card-info-title">{LangString("components.new-phone.components.bank-page.components.card-info-component.card-info-component.444629ce69c0fbd9da51c84d49794aff")}</div> // 🈶 "Card Information"
           <div
             className="np-card-info-close-btn"
             onClick={() => this.props.onPageChange(BankPages.MAIN)}
@@ -82,7 +82,7 @@ export class CardInfoComponent extends Component<
                 </svg>
               </div>
               <div className="np-card-info-item-description">
-                <div className="np-card-info-item-title">{LangString("components.new-phone.components.bank-page.components.card-info-component.card-info-component.525a17385df9d949c9ddc04d1b255f90")}</div>
+                <div className="np-card-info-item-title">{LangString("components.new-phone.components.bank-page.components.card-info-component.card-info-component.525a17385df9d949c9ddc04d1b255f90")}</div> // 🈶 "Card number"
                 <div className="np-card-info-item-value">
                   {this.props.cardNumber}
                 </div>
@@ -105,7 +105,7 @@ export class CardInfoComponent extends Component<
                 </svg>
               </div>
               <div className="np-card-info-item-description">
-                <div className="np-card-info-item-title">{LangString("components.new-phone.components.bank-page.components.card-info-component.card-info-component.cb3b91071c3fc5924cec02fde6daf67d")}</div>
+                <div className="np-card-info-item-title">{LangString("components.new-phone.components.bank-page.components.card-info-component.card-info-component.cb3b91071c3fc5924cec02fde6daf67d")}</div> // 🈶 "Tariff"
                 <div className="np-card-info-item-value">{this.props.rate}</div>
               </div>
             </div>
@@ -136,7 +136,7 @@ export class CardInfoComponent extends Component<
                 </svg>
               </div>
               <div className="np-card-info-item-description">
-                <div className="np-card-info-item-title">{LangString("components.new-phone.components.bank-page.components.card-info-component.card-info-component.82e11c01a357516f765ccaf24df73f73")}</div>
+                <div className="np-card-info-item-title">{LangString("components.new-phone.components.bank-page.components.card-info-component.card-info-component.82e11c01a357516f765ccaf24df73f73")}</div> // 🈶 "Card balance"
                 <div className="np-card-info-item-value">
                   $ {system.numberFormat(CEF.user.bank)}
                 </div>
@@ -189,7 +189,7 @@ export class CardInfoComponent extends Component<
                 </svg>
               </div>
               <div className="np-card-info-item-description">
-                <div className="np-card-info-item-title">{LangString("components.new-phone.components.bank-page.components.card-info-component.card-info-component.9e7c81ad4606667295dda99497a951f7")}</div>
+                <div className="np-card-info-item-title">{LangString("components.new-phone.components.bank-page.components.card-info-component.card-info-component.9e7c81ad4606667295dda99497a951f7")}</div> // 🈶 "Your Bank"
                 <div className="np-card-info-item-value">
                   #{this.state.bankId}
                 </div>
@@ -212,8 +212,8 @@ export class CardInfoComponent extends Component<
             <div onClick={(e) => {
               CustomEvent.triggerServer("gps:markClosestBank")
             }}>
-              {LangString("components.new-phone.components.bank-page.components.card-info-component.card-info-component.25d545ee446544230a64585992475a41")}
-              <br />{LangString("components.new-phone.components.bank-page.components.card-info-component.card-info-component.e018cea5d355045ddf171a01f9711e41")}
+              {LangString("components.new-phone.components.bank-page.components.card-info-component.card-info-component.25d545ee446544230a64585992475a41")} // 🈶 "Plan a route"
+              <br />{LangString("components.new-phone.components.bank-page.components.card-info-component.card-info-component.e018cea5d355045ddf171a01f9711e41")} // 🈶 "to the bank"
             </div>
           </div>
         </div>

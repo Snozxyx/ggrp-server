@@ -23,14 +23,14 @@ export const taxRun = async () => {
     system.debug.info('Steuerabschreibung')
 
     let resultSum = 0;
-    const businessToSave = business.data.map(businessEntity => {
+    const businessToSave = business.data.map(businessEntity => { // 🈶 "Other income"
         if (!businessEntity.userId) return;
         if (!businessEntity.price) return;
 
         const taxSum = businessEntity.taxDay
         resultSum += taxSum;
         if (taxSum * DAYLY_ADD_MONEY > 0)
-            business.addMoney(businessEntity, taxSum * DAYLY_ADD_MONEY, langStringDefault("tax.system.addMoney"), false, true, false, false)
+            business.addMoney(businessEntity, taxSum * DAYLY_ADD_MONEY, langStringDefault("tax.system.addMoney"), false, true, false, false) // 🈶 "Other income"
 
         businessEntity.tax -= taxSum;
 
@@ -60,7 +60,7 @@ export const taxRun = async () => {
     system.debug.info(`Von den Unternehmen wurden Steuern in Höhe von $${system.numberFormat(resultSum)}`)
 
     resultSum = 0
-    houses.data.forEach(async (house) => {
+    houses.data.forEach(async (house) => { // 🈶 "Tax service"
         if (!house.userId) return;
         if (!house.price || house.price < 100) return;
         // UKRANIANS LAST JOIN
@@ -80,7 +80,7 @@ export const taxRun = async () => {
                     fam.addMoney(returnSum, null, langStringDefault("tax.system.fam.addMoney", house.name, house.id))
                 }
             } else {
-                User.addBankMoney(house.userId, returnSum, langStringDefault("tax.system.fam.addMoney", house.name, house.id), langStringDefault("tax.system.fam.addMoney.init"))
+                User.addBankMoney(house.userId, returnSum, langStringDefault("tax.system.fam.addMoney", house.name, house.id), langStringDefault("tax.system.fam.addMoney.init")) // 🈶 "Tax service"
             }
 
             house.timeForPurchase = agency.getTimeForPurchase();
