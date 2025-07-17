@@ -24,19 +24,29 @@ const openShop = (player: PlayerMp, item: BusinessEntity) => {
         player.user.setGui("rent");
         if (player.rentCar) CustomEvent.triggerCef(player, "rentCar:denied", player.rentCar.modelname)
         const rentCars: { name: string, cost: number }[] = [];
-        item.catalog.map(car => {
-            const { name } = getVehicleConfigById(car.item)
-            rentCars.push({ name: name, cost: car.price })
-        })
+        if (item.catalog) {
+            item.catalog.map(car => {
+                const vehConfig = getVehicleConfigById(car.item);
+                if (vehConfig) {
+                    const { name } = vehConfig;
+                    rentCars.push({ name: name, cost: car.price })
+                }
+            })
+        }
         CustomEvent.triggerCef(player, "rentCar:open", item.id, rentCars)
         return;
     }
-    const catalog: AutosalonCarItem[] = item.catalog.filter(car => getVehicleConfigById(car.item)).map(car => {
-        const { name, fuel_type, fuel_max, fuel_min, model, stock } = getVehicleConfigById(car.item)
+    const catalog: AutosalonCarItem[] = item.catalog ? item.catalog.filter(car => {
+        const vehConfig = getVehicleConfigById(car.item);
+        return vehConfig !== null;
+    }).map(car => {
+        const vehConfig = getVehicleConfigById(car.item);
+        if (!vehConfig) return null; // This shouldn't happen due to filter above
+        const { name, fuel_type, fuel_max, fuel_min, model, stock } = vehConfig;
         return {
             ...car, name, fuel_type, fuel_max, fuel_min, model, stock
         }
-    })
+    }).filter(item => item !== null) : [];
     player.dimension = player.id + 1;
     CustomEvent.triggerClient(player, "autosalon:start", item.name, item.id, catalog, item.positions[0], item.positions[1], item.positions[2], item.donate, user.family && user.family.isCan(user.familyRank, "buyCar"))
 }
@@ -58,9 +68,15 @@ CustomEvent.registerCef("rentCar:rent", (player, shopId: number, modelName: stri
     const user = player.user;
     if (!user) return;
     const shop = business.get(shopId);
-    const car = shop.catalog.find(el => getVehicleConfigById(el.item).name == modelName)
+    if (!shop || !shop.catalog) return;
+    const car = shop.catalog.find(el => {
+        const vehConfig = getVehicleConfigById(el.item);
+        return vehConfig && vehConfig.name == modelName;
+    });
     if (!car) return;
-    const { name, fuel_type, fuel_max, fuel_min, model, stock, license } = getVehicleConfigById(car.item)
+    const vehConfig = getVehicleConfigById(car.item);
+    if (!vehConfig) return;
+    const { name, fuel_type, fuel_max, fuel_min, model, stock, license } = vehConfig;
     if (license && !user.haveActiveLicense(license)) return player.notify(player.user.LangString("autosalon.7a8cff631763c4494cf86adab5c444d8", name, LicenseName[license]), "error");
     user.tryPayment(car.price, "all", () => {
         return !player.rentCar
@@ -88,6 +104,7 @@ CustomEvent.registerClient("autosalon:buyCar", async (player, itemId: number, sh
     let shop = business.get(shopId);
     if (!shop) return;
     if (shop.type !== BUSINESS_TYPE.VEHICLE_SHOP) return;
+    if (!shop.catalog) return;
     if(user.myVehicles.find(veh => veh.onParkingFine)) return player.notify(player.user.LangString("autosalon.f2297924e94b2f07019aae5d6e6c3de1"), "error"); // 🈶 "You can`t buy anything as long as you have the vehicle in the parking lot"
     const conf = shop.catalog.find(q => q.item == itemId);
     if (!conf || !conf.price) return player.notify(player.user.LangString("autosalon.0a3974e6e1c234fb29c28e1717f6eaac"), "error"); // 🈶 "This vehicle is no longer for sale"

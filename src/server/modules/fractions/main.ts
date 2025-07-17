@@ -4,19 +4,16 @@ import {IFractionDTO} from "../../../shared/fractions/IFractionDTO";
 import {FRACTION_RIGHTS, IFractionRank} from "../../../shared/fractions/ranks";
 import {Fraction} from "./Fraction";
 import {system} from "../system";
+import {dbconnection} from "../typeorm";
 
 class FractionsManager {
     public fractionsList: FractionsEntity[] = []
     public fractionsDTOs: IFractionDTO[] = []
+    private initPromise: Promise<void> | null = null;
 
     constructor() {
-
-        setTimeout(() => {
-            this.init();
-        }, 5000);
-
-
         CustomEvent.registerClient("client:fractions-config:init", this.clientInit);
+        // Don't auto-initialize here, wait for explicit call
     }
 
     private clientInit = (player: PlayerMp) => {
@@ -32,41 +29,63 @@ class FractionsManager {
     }
 
     private async init() {
-        const result = await FractionsEntity.find({});
+        // Ensure database connection is available
+        if (!dbconnection || !dbconnection.isConnected) {
+            console.log('Database not ready, retrying fractions initialization in 1 second...');
+            setTimeout(() => this.init(), 1000);
+            return;
+        }
 
-        if (!result) return;
+        try {
+            const result = await FractionsEntity.find({});
 
-        this.fractionsList = result;
+            if (!result) return;
 
-        this.fractionsList.forEach(el => {
-            const dto: IFractionDTO = {
-                id: el.fractionId,
-                name: el.name,
-                desc: el.desc,
-                icon: el.icon,
-                gos: el.gos,
-                police: el.police,
-                government: el.government,
-                mafia: el.mafia,
-                gang: el.gang,
-                ranks: el.ranks.map(el => el.name),
-                moneybase: 400,
-                salaries: el.ranks.map(el => el.salary),
-                color: el.color,
-                blipgangcolor: el.blipgangcolor,
-                codes: el.codes,
-                spawn: el.spawn,
-                armour_male: el.armour_male,
-                armour_female: el.armour_female,
-                armour_male_small: el.armour_male_small,
-                armour_female_small: el.armour_female_small,
-                armorName: el.armorName
-            }
+            this.fractionsList = result;
 
-            this.fractionsDTOs.push(dto);
-        });
+            this.fractionsList.forEach(el => {
+                const dto: IFractionDTO = {
+                    id: el.fractionId,
+                    name: el.name,
+                    desc: el.desc,
+                    icon: el.icon,
+                    gos: el.gos,
+                    police: el.police,
+                    government: el.government,
+                    mafia: el.mafia,
+                    gang: el.gang,
+                    ranks: el.ranks.map(el => el.name),
+                    moneybase: 400,
+                    salaries: el.ranks.map(el => el.salary),
+                    color: el.color,
+                    blipgangcolor: el.blipgangcolor,
+                    codes: el.codes,
+                    spawn: el.spawn,
+                    armour_male: el.armour_male,
+                    armour_female: el.armour_female,
+                    armour_male_small: el.armour_male_small,
+                    armour_female_small: el.armour_female_small,
+                    armorName: el.armorName
+                }
 
-        console.log(`Loaded ${this.fractionsList.length} fractions`)
+                this.fractionsDTOs.push(dto);
+            });
+
+            console.log(`Loaded ${this.fractionsList.length} fractions`)
+        } catch (error) {
+            console.error('Error loading fractions:', error);
+            // Retry after 2 seconds if there's an error
+            setTimeout(() => this.init(), 2000);
+        }
+    }
+
+    public async initialize(): Promise<void> {
+        if (this.initPromise) {
+            return this.initPromise;
+        }
+
+        this.initPromise = this.init();
+        return this.initPromise;
     }
 
     public getFractionRanks(fractionId: number): IFractionRank[] {
@@ -98,6 +117,8 @@ const manager = new FractionsManager();
 export const fraction = new Fraction(manager.fractionsList);
 /** Storing timeouts for changing ranks in factions **/
 const timeouts = new Map<number, number>();
+/** Export manager for initialization **/
+export { manager as fractionsManager };
 
 CustomEvent.registerCef('fraction:getRights', (player: PlayerMp) => {
     if (!player.user || !player.user.fraction) return [];
@@ -123,7 +144,10 @@ export const fractionCfg = {
     list: manager.fractionsDTOs,
     /** Search for faction configuration by its ID */
     getFraction: (fractionid: number) => {
-        return manager.fractionsDTOs.find(item => item.id == fractionid)
+        if (!fractionid || !manager.fractionsDTOs || manager.fractionsDTOs.length === 0) {
+            return null;
+        }
+        return manager.fractionsDTOs.find(item => item.id == fractionid) || null;
     },
     /** Faction name */
     getFractionName: (fractionid: number) => {

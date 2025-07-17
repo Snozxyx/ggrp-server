@@ -1,4 +1,4 @@
-import {ISirenPlace} from "./ISirenPlace";
+    import {ISirenPlace} from "./ISirenPlace";
 
 export const SIREN_PLACES: ISirenPlace[] = [
     {

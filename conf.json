@@ -4,7 +4,7 @@
     "gamemode" : "roleplay",
     "language" : "en",
     "stream-distance" : 500,
-    "announce" : true,
+    "announce" : false,
     "csharp" : "disabled",
     "port": 22005,
     "allow-cef-debugging": true,

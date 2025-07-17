@@ -20,7 +20,7 @@
     "build:lang:pl": "node lang.js pl && npm run build:server && npm run build:client && npm run build:cef && node lang.js",
     "build:lang:rs": "node lang.js rs && npm run build:server && npm run build:client && npm run build:cef && node lang.js",
     "build": "concurrently \"npm run build:client\" \"npm run build:server\" \"npm run build:cef\" \"npm run build:lang:de\" \"npm run build:lang:es\" \"npm run build:lang:en\" \"npm run build:lang:kr\" \"npm run build:lang:pl\" \"npm run build:lang:rs\" \"npm run build:sound\"",
-    "build:sequential": "npm run build:server && npm run build:client && npm run build:sound && npm run build:cef"
+    "build:a": "npm run build:server && npm run build:client && npm run build:sound && npm run build:cef"
   },
   "author": "Snozxyx",
   "license": "ISC",

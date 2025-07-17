@@ -147,7 +147,13 @@ export const dress = {
         return staticDress
     },
     get dynamicConfig(){
-        return [...dress.data].filter(q => q.edited).map(d => {
+        return [...dress.data].filter(q => {
+            // Filter out items with invalid data
+            if (!q.data || (Array.isArray(q.data) && q.data.length === 0)) {
+                return false;
+            }
+            return q.edited;
+        }).map(d => {
             return {
                 id: d.id,
                 name: d.name,
@@ -199,21 +205,42 @@ export const dress = {
         console.time("Ladezeit der Kleidung")
         return new Promise((resolve, reject) => {
             DressEntity.find().then(data => { // 🈶 "  Number of clothing items"
-                // data.map(item => {
-                //     const newName = item.name.replace(/[^\da-zA-Zа-яА-Яё #()]/g, '');
-                //     if(item.name !== newName) {
-                //         debug.error("ERROR "+item.id, item.name, newName)
-                //         item.name = newName
-                //     }
-                // })
-                dress.data = data;
-                system.debug.info(langStringDefault("customization.a07555ae2737b0381d6c94ca213e6a8a"), data.length); // 🈶 "  Number of clothing items"
+                // Filter out any items with invalid/empty data
+                const validData = data.filter(item => {
+                    try {
+                        if (typeof item.data === 'string') {
+                            JSON.parse(item.data);
+                        }
+                        return item.data && (Array.isArray(item.data) || typeof item.data === 'object');
+                    } catch (e) {
+                        console.error(`Invalid dress data for item ${item.id}:`, e.message);
+                        return false;
+                    }
+                });
+                
+                dress.data = validData;
+                system.debug.info(langStringDefault("customization.a07555ae2737b0381d6c94ca213e6a8a"), validData.length); // 🈶 "  Number of clothing items"
                 console.timeEnd("Ladezeit der Kleidung")
                 system.debug.info(langStringDefault("customization.aa43c67db4ecaf18a5fab147c8e20fa8")) // 🈶 "  ------------------------"
-                staticDress = dress.dynamicConfig;
-                fs.writeFileSync('./client_packages/dress.json.js', `global.dressstatic = ${JSON.stringify(dress.dynamicConfig)}`);
+                
+                // Use all dress data instead of just dynamicConfig for client
+                const clientDressData = dress.data.map(d => {
+                    return {
+                        id: d.id,
+                        name: d.name,
+                        category: d.category,
+                        male: d.male,
+                        data: d.data,
+                    }
+                });
+                
+                staticDress = clientDressData;
+                fs.writeFileSync('./client_packages/dress.json.js', `global.dressstatic = ${JSON.stringify(clientDressData)}`);
                 system.debug.debug(langStringDefault("customization.1dff55c2790919d93c2b68b7ddf02a61")); // 🈶 "  The clothing configurations were retained."
                 resolve(null);
+            }).catch(err => {
+                console.error("Error loading dress data:", err);
+                reject(err);
             })
         })
     },
@@ -262,7 +289,12 @@ export const dress = {
                         items = dress.data.filter(q => q.category === 1000);
                         break;
                     default:
-                        items = dress.data.filter(q => q.category === category[0] && (q.data as ClothData[])[0].length >= (partsList.length - 2))
+                        items = dress.data.filter(q => {
+                            if (q.category !== category[0]) return false;
+                            const data = q.data as ClothData[];
+                            return data && Array.isArray(data) && data.length > 0 && 
+                                   Array.isArray(data[0]) && data[0].length >= (partsList.length - 2);
+                        });
                         break;
                 }
 

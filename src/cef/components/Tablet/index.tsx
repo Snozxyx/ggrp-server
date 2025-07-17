@@ -727,10 +727,10 @@ export class TabletClass extends Component<{
                     <div className="ipad-border" />
                     <div className="ipad-bg" ref={this.backgound} onMouseMove={e => {
                         if(this.state.currentPage !== "main") return;
-                        $(this.backgound.current).css({
-                            backgroundPositionX: `${-e.pageX / 25}px`,
-                            backgroundPositionY: `${-e.pageY / 25}px`,
-                        })
+                        // $(this.backgound.current).css({
+                        //     backgroundPositionX: `${-e.pageX / 25}px`,
+                        //     backgroundPositionY: `${-e.pageY / 25}px`,
+                        // })
                     }}>
                         {this.state.currentPage === "main" ? this.mainPage : <></>}
                         {this.state.currentPage === "house" ? this.housePage : <></>}

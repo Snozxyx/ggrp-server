@@ -2344,7 +2344,7 @@ CREATE TABLE IF NOT EXISTS `promocode1x_use` (
 ) ENGINE=InnoDB AUTO_INCREMENT=79 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci ROW_FORMAT=DYNAMIC;
 
 -- Dump data data test_xclusive.promocode1x_use: ~78 rows (approximately)
-INSERT INTO `promocode1x_use` (`id`, `promocodeId`, `userId`, `activatedAt`) VALUES
+-- (No data rows to insert)
 	
 
 -- Dump structure for table test_xclusive.promocodes1x

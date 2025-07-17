@@ -27,6 +27,7 @@ import {promocodes1x} from "./modules/onetimePromocodes";
 import { initLogsDatabaseConnection } from './modules/typeorm/logs'
 import {loadConfig} from "./modules/businesses/lsc";
 import { langStringDefault } from "../shared/lang";
+import { fractionsManager } from "./modules/fractions/main";
 
 const chalk = require('chalk');
 const os = require('os');
@@ -51,7 +52,7 @@ console.log(chalk.bold.magentaBright(`
 
 console.log(chalk.blueBright(`
   ONYX Version: ${chalk.cyanBright(version)}
-  Rework by: ${chalk.greenBright('Luk.cfx (github.com/zeroday-z)')}
+  Rework by: ${chalk.greenBright('Snozxyx (github.com/snozxyx)')}
   Licensed to: ${chalk.yellowBright(pcName)}
   Your current server-language is set to: ${chalk.redBright(currentLang)}
   Enjoy and report all bugs to their corresponding devs.
@@ -88,6 +89,7 @@ initDatabaseConnection().then(async (q) => {
     await duels.loadAll()
     await JobDress.loadAll()
     await loadAdsDB()
+    await fractionsManager.initialize()
     await Family.load();
     await fractionChest.loadAll()
     await fractionChestOrder.loadAll()

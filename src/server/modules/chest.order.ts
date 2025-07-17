@@ -303,7 +303,8 @@ export class fractionChestOrder {
 
     getOrderMenuStyle(): OrderMenuStyle {
         if (this.fraction) {
-            return fractionCfg.getFraction(this.fraction).gos ? 'gov' : 'gang';
+            const fractionData = fractionCfg.getFraction(this.fraction);
+            return fractionData?.gos ? 'gov' : 'gang';
         } else {
             return this.familyType === 0 ? 'PSC' : 'mafia';
         }

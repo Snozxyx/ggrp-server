@@ -245956,7 +245956,7 @@ setInterval(async () => {
   });
 }, 1000);
 mp.events.add('render', () => {
-  drawText.map(item => _gui.gui.drawText3D(`${item.text} (${item.locked ? '~r~Geschlossen' : '~g~Geöffnet'})`, item.x, item.y, item.z, null, true));
+  drawText.map(item => _gui.gui.drawText3D(`${item.text} (${item.locked ? '~r~Closed' : '~g~Opened'})`, item.x, item.y, item.z, null, true));
 });
 const getDoorStatus = id => {
   return doorsStatus.get(id);
