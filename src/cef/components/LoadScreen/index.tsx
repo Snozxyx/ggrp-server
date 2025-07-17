@@ -107,20 +107,14 @@ export class LoadScreenJoin extends Component<
       </div>
         <div style={styles.content}>
           <div style={styles.logo}>
-            <svg
-            xmlns="http://www.w3.org/2000/svg"
-            width="60"
-            height="60"
-            viewBox="0 0 22 15"
-            fill="none"
-          >
-            <path
-              d="M5.13315 2.1959C5.39147 1.54249 5.84782 0.983594 6.43997 0.595437C7.0267 0.203993 7.71958 -0.00353112 8.42788 4.54637e-05H22L16.8724 12.4814C16.6135 13.1361 16.155 13.6954 15.56 14.0819C14.9733 14.472 14.2796 14.6759 13.5721 14.6663H0L5.13315 2.1959ZM6.24063 10.444H12.6252C12.7986 10.4472 12.968 10.3934 13.107 10.291C13.247 10.1959 13.3565 10.0632 13.4226 9.90868L15.7815 4.22241H9.38032C9.20426 4.21389 9.03025 4.26277 8.88515 4.36149C8.74003 4.46019 8.63189 4.60327 8.5774 4.76865L6.24063 10.444Z"
-              fill="white"
-            />
-          </svg>
+              <img
+                src={require("./White_icon_logo_gg@1024x1024.svg").default}
+                alt="GG Logo"
+                width={124}
+                height={124}
+              />
             <div style={styles.logoText}>
-              <span style={styles.grandText}>ONYX</span>
+              <span style={styles.grandText}>GG</span>
               <span style={styles.rolePlayText}>ROLE PLAY</span>
             </div>
           </div>
