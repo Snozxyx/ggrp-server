@@ -117,12 +117,13 @@ class Agency {
             houses: IAgencyHouseDTO[] = [];
 
         this.freeHouses.map(el => {
+            const garageInterior = getInteriorGarageById(el.car_interrior);
             houses.push({
                 id: el.id,
                 name: el.name,
                 repository: el.stock !== 0,
-                garageSpaces: getInteriorGarageById(el.car_interrior).cars ?
-                    getInteriorGarageById(el.car_interrior).cars.length : -1,
+                garageSpaces: garageInterior && garageInterior.cars ?
+                    garageInterior.cars.length : -1,
                 stock: el.haveChest !== 0,
                 interior: getInteriorHouseById(el.interrior).name,
                 helicopter: el.air_x !== 0

@@ -1288,7 +1288,7 @@ export class UserMenuBlock extends Component<
                       onClick={() => this.setPage(item[0])}
                     >
                       <div className="icon-wrap">
-                        <img src={svg[item[2]]} width="32" height="32"></img>
+                        <img src={svg[item[2]]} width="24" height="24" alt=""></img>
                       </div>
                       <p>{item[1]}</p>
                     </li>
@@ -4551,73 +4551,131 @@ const addSliderAim = (
 
 const SliderStyles = createStyles({
   colorPrimary: {
-    color: "#000000",
+    color: "#4fc28b",
   },
   root: {
-    marginTop: 5,
+    marginTop: 8,
     color: "#C4C4C4",
-    height: 16,
+    height: 8,
     "&$vertical": {
       width: 8,
     },
   },
   markLabel: {
-    color: "#FFFFFFaa",
-    fontSize: "0.7vw",
+    color: "rgba(255, 255, 255, 0.7)",
+    fontSize: "0.75rem",
+    fontWeight: 500,
   },
   markLabelActive: {
-    color: "#FFFFFFee",
+    color: "rgba(255, 255, 255, 0.9)",
   },
   thumb: {
-    height: 8,
-    width: 8,
-    borderRadius: 4,
-    backgroundColor: "#F04D26",
-    marginTop: -3,
+    height: 20,
+    width: 20,
+    borderRadius: 10,
+    backgroundColor: "#4fc28b",
+    border: "3px solid #ffffff",
+    marginTop: -6,
+    marginLeft: -10,
+    boxShadow: "0 2px 8px rgba(0, 0, 0, 0.2)",
     "&:focus, &:hover, &$active": {
-      boxShadow: "0px 0px 30px #F04D26",
+      boxShadow: "0px 0px 0px 8px rgba(79, 194, 139, 0.16), 0 4px 16px rgba(0, 0, 0, 0.3)",
+      transform: "scale(1.1)",
+    },
+    "&:before": {
+      content: '""',
+      position: "absolute",
+      top: "50%",
+      left: "50%",
+      width: 0,
+      height: 0,
+      borderRadius: "50%",
+      backgroundColor: "#4fc28b",
+      transform: "translate(-50%, -50%)",
+      transition: "all 0.2s ease",
+    },
+    "&:hover:before": {
+      width: 32,
+      height: 32,
+      opacity: 0.2,
     },
   },
   track: {
-    backgroundColor: "#F04D26",
-    boxShadow: "0px 0px 3px #F04D26",
+    backgroundColor: "#4fc28b",
+    boxShadow: "0px 0px 6px rgba(79, 194, 139, 0.5)",
+    height: 8,
+    borderRadius: 4,
+  },
+  rail: {
+    backgroundColor: "rgba(255, 255, 255, 0.1)",
+    height: 8,
+    borderRadius: 4,
   },
 });
 
 const SliderAimStyles = createStyles({
   colorPrimary: {
-    color: "#000000",
+    color: "#4fc28b",
   },
   root: {
-    marginTop: "2vw",
+    marginTop: "1.5rem",
     color: "#C4C4C4",
-    height: "0.83vw",
+    height: "0.5rem",
     "&$vertical": {
-      width: "0.41vw",
+      width: "0.25rem",
     },
   },
   markLabel: {
-    color: "#FFFFFFaa",
-    fontSize: "0.7vw",
+    color: "rgba(255, 255, 255, 0.7)",
+    fontSize: "0.75rem",
+    fontWeight: 500,
     display: "flex",
   },
   markLabelActive: {
-    color: "#FFFFFFee",
+    color: "rgba(255, 255, 255, 0.9)",
   },
   thumb: {
-    height: "0.83vw",
-    width: "0.2vw",
+    height: "1.25rem",
+    width: "1.25rem",
     left: 0,
-    borderRadius: "0.2vw",
-    backgroundColor: "#F04D26",
-    marginTop: "-0.41vw",
+    borderRadius: "50%",
+    backgroundColor: "#4fc28b",
+    border: "3px solid #ffffff",
+    marginTop: "-0.625rem",
+    marginLeft: "-0.625rem",
+    boxShadow: "0 2px 8px rgba(0, 0, 0, 0.2)",
     "&:focus, &:hover, &$active": {
-      boxShadow: "0px 0px 30px #F04D26",
+      boxShadow: "0px 0px 0px 8px rgba(79, 194, 139, 0.16), 0 4px 16px rgba(0, 0, 0, 0.3)",
+      transform: "scale(1.1)",
+    },
+    "&:before": {
+      content: '""',
+      position: "absolute",
+      top: "50%",
+      left: "50%",
+      width: 0,
+      height: 0,
+      borderRadius: "50%",
+      backgroundColor: "#4fc28b",
+      transform: "translate(-50%, -50%)",
+      transition: "all 0.2s ease",
+    },
+    "&:hover:before": {
+      width: "2rem",
+      height: "2rem",
+      opacity: 0.2,
     },
   },
   track: {
-    backgroundColor: "#F04D26",
-    boxShadow: "0px 0px 3px #F04D26",
+    backgroundColor: "#4fc28b",
+    boxShadow: "0px 0px 6px rgba(79, 194, 139, 0.5)",
+    height: "0.5rem",
+    borderRadius: "0.25rem",
+  },
+  rail: {
+    backgroundColor: "rgba(255, 255, 255, 0.1)",
+    height: "0.5rem",
+    borderRadius: "0.25rem",
   },
 });
 
