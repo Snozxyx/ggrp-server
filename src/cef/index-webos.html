@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GG RP | Interfaces</title>
+    <!-- webOS specific meta tags -->
+    <meta name="application-name" content="GG RP Server Interface">
+    <meta name="theme-color" content="#000000">
+    
+    <!-- webOS TV specific optimizations -->
+    <style>
+        /* Ensure proper scaling for TV displays */
+        * {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        
+        /* webOS remote control focus styling */
+        *:focus {
+            outline: 3px solid #00adef;
+            outline-offset: 2px;
+        }
+        
+        /* Ensure content is visible on TV screens */
+        body {
+            margin: 0;
+            padding: 20px;
+            background: #000;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        }
+        
+        /* TV-safe area considerations */
+        #root {
+            max-width: calc(100vw - 40px);
+            max-height: calc(100vh - 40px);
+            margin: 0 auto;
+        }
+    </style>
+</head>
+<body>
+<div id="root"></div>
+
+<!-- webOS TV JavaScript API -->
+<script>
+    // webOS TV API polyfill for development
+    if (typeof webOSTV === 'undefined') {
+        window.webOSTV = {
+            platform: {
+                tv: true
+            },
+            service: {
+                request: function() {}
+            }
+        };
+    }
+</script>
+</body>
+<footer>
+    <script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.js"></script>
+    <script src="index.tsx"></script>
+</footer>
+</html>

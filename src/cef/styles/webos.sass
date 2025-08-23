@@ -1,0 +1,176 @@
+/* webOS TV specific styles */
+
+/* TV-safe area and scaling improvements */
+.webos-tv {
+  /* Ensure content fits within TV safe area */
+  padding: 40px;
+  box-sizing: border-box;
+}
+
+.webos-tv #root {
+  max-width: calc(100vw - 80px);
+  max-height: calc(100vh - 80px);
+  margin: 0 auto;
+}
+
+/* Remote control focus styling */
+.webos-tv *:focus {
+  outline: 3px solid #00adef !important;
+  outline-offset: 3px;
+  box-shadow: 0 0 10px rgba(0, 173, 239, 0.5);
+}
+
+/* Button styling for remote control */
+.webos-tv button,
+.webos-tv .clickable {
+  min-height: 44px;
+  min-width: 44px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.webos-tv button:focus,
+.webos-tv .clickable:focus {
+  transform: scale(1.05);
+  background-color: rgba(0, 173, 239, 0.1);
+}
+
+/* Text scaling for TV readability */
+.webos-tv {
+  font-size: 18px;
+  line-height: 1.4;
+}
+
+.webos-tv h1 { font-size: 2.5em; }
+.webos-tv h2 { font-size: 2.2em; }
+.webos-tv h3 { font-size: 1.8em; }
+.webos-tv h4 { font-size: 1.5em; }
+.webos-tv h5 { font-size: 1.3em; }
+.webos-tv h6 { font-size: 1.1em; }
+
+/* Grid and layout improvements for TV */
+.webos-tv .np-main-page-apps {
+  grid-gap: 20px;
+  padding: 60px 20px;
+}
+
+.webos-tv .np-main-page-app {
+  min-height: 80px;
+  border-radius: 16px;
+}
+
+.webos-tv .np-main-page-app-big {
+  border-radius: 24px;
+}
+
+/* Navigation improvements */
+.webos-tv .np-main-page-app:focus {
+  transform: scale(1.1);
+  z-index: 10;
+  position: relative;
+}
+
+/* Scrollbar styling for TV */
+.webos-tv ::-webkit-scrollbar {
+  width: 12px;
+}
+
+.webos-tv ::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 6px;
+}
+
+.webos-tv ::-webkit-scrollbar-thumb {
+  background: rgba(0, 173, 239, 0.8);
+  border-radius: 6px;
+}
+
+.webos-tv ::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 173, 239, 1);
+}
+
+/* Modal and popup improvements */
+.webos-tv .modal,
+.webos-tv .popup {
+  border: 2px solid rgba(0, 173, 239, 0.3);
+  border-radius: 12px;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.8);
+}
+
+/* Input field improvements */
+.webos-tv input,
+.webos-tv select,
+.webos-tv textarea {
+  min-height: 48px;
+  font-size: 16px;
+  padding: 12px;
+  border-radius: 8px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+}
+
+.webos-tv input:focus,
+.webos-tv select:focus,
+.webos-tv textarea:focus {
+  border-color: #00adef;
+  box-shadow: 0 0 10px rgba(0, 173, 239, 0.3);
+}
+
+/* Tablet component adjustments for TV */
+.webos-tv .tablet-wrapper {
+  transform: scale(1.1);
+  transform-origin: center;
+}
+
+/* Phone component adjustments for TV */
+.webos-tv .np-phone {
+  transform: scale(1.2);
+  transform-origin: center;
+}
+
+/* Animation improvements for TV */
+.webos-tv * {
+  transition: all 0.3s ease;
+}
+
+/* Disable text selection on TV */
+.webos-tv {
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+
+/* Allow text selection for input fields */
+.webos-tv input,
+.webos-tv textarea {
+  -webkit-user-select: text;
+  -moz-user-select: text;
+  -ms-user-select: text;
+  user-select: text;
+}
+
+/* Browser mode styles (for development) */
+.browser-mode {
+  padding: 20px;
+}
+
+.browser-mode #root {
+  max-width: 1920px;
+  margin: 0 auto;
+}
+
+/* High contrast mode for better visibility */
+@media (prefers-contrast: high) {
+  .webos-tv {
+    filter: contrast(1.2) brightness(1.1);
+  }
+}
+
+/* Reduced motion for accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .webos-tv * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

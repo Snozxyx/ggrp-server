@@ -79,3 +79,8 @@ yarn-error.log*
 node_modules
 packages
 .cache
+
+# webOS build artifacts
+webos_build/
+webos_app/
+*.ipk

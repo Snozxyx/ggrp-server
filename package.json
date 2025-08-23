@@ -6,6 +6,9 @@
   "scripts": {
     "dev:cef": "parcel serve  ./src/cef/index.html --out-dir client_packages/cef --target browser",
     "build:cef": "npx --node-options=\"--max_old_space_size=8192\" cross-env NODE_ENV=production parcel build ./src/cef/index.html --out-dir client_packages/cef --target browser --no-source-maps --no-minify --public-url ./",
+    "dev:webos": "parcel serve  ./src/cef/index-webos.html --out-dir webos_build --target browser --port 1234",
+    "build:webos": "npx --node-options=\"--max_old_space_size=8192\" cross-env NODE_ENV=production parcel build ./src/cef/index-webos.html --out-dir webos_build --target browser --no-source-maps --public-url ./ && npm run package:webos",
+    "package:webos": "mkdir -p webos_app && cp appinfo.json webos_app/ && cp -r webos_build/* webos_app/ && echo 'webOS app packaged in webos_app directory'",
     "dev:sound": "parcel serve  ./src/cef/sound.html --out-dir client_packages/cef --target browser --port 1237 --global sound",
     "build:sound": "parcel build ./src/cef/sound.html --out-dir client_packages/cef --target browser --global sound --public-url ./",
     "build:server": "parcel build src/server/index.ts --no-minify --out-dir packages/server --target node",

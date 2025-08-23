@@ -1,0 +1,32 @@
+{
+  "id": "com.ggrp.server",
+  "version": "2.1.2",
+  "vendor": "Snozxyx",
+  "type": "web",
+  "main": "index.html",
+  "title": "GG RP Server Interface",
+  "icon": "icon.png",
+  "largeIcon": "largeIcon.png",
+  "splashicon": "splashicon.png",
+  "resolution": "1920x1080",
+  "supportGIP": false,
+  "uiRevision": 2,
+  "platform": "tv",
+  "webOSTV": {
+    "minVersion": "6.0.0"
+  },
+  "requiredPermissions": [
+    "tv.webos.service.ime",
+    "tv.webos.service.webappmanager"
+  ],
+  "allowedAudios": ["notification"],
+  "allowedVideos": ["*"],
+  "allowedCursor": true,
+  "allowedLocalAccess": true,
+  "allowedExternalAccess": [
+    "http://*",
+    "https://*",
+    "ws://*",
+    "wss://*"
+  ]
+}

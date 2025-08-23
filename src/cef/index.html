@@ -4,6 +4,35 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>GG RP | Interfaces</title>
+    <!-- TV compatibility improvements -->
+    <meta name="application-name" content="GG RP Server Interface">
+    <meta name="theme-color" content="#000000">
+    
+    <style>
+        /* Basic TV-safe styling for better webOS compatibility */
+        * {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        
+        /* Ensure focus is visible for remote control navigation */
+        *:focus {
+            outline: 2px solid #00adef !important;
+            outline-offset: 2px;
+        }
+        
+        /* TV-safe area and scaling */
+        body {
+            margin: 0;
+            padding: 10px;
+            background: #000;
+        }
+        
+        #root {
+            max-width: calc(100vw - 20px);
+            max-height: calc(100vh - 20px);
+        }
+    </style>
 </head>
 <body>
 <div id="root"></div>
