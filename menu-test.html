@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu Component Test</title>
+  <style>
+    :root {
+      color-scheme: dark;
+    }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: #0f1115;
+      color: #e6e6e6;
+      font-family: Segoe UI, Roboto, Arial, sans-serif;
+    }
+    .wrap {
+      max-width: 900px;
+      margin: 24px auto;
+      padding: 16px 20px;
+      background: #151922;
+      border: 1px solid #22283a;
+      border-radius: 10px;
+      box-shadow: 0 10px 30px rgba(0,0,0,.35);
+    }
+    h1, h2, h3 { color: #65d46e; margin: 0 0 12px; }
+    p { color: #b7c1c9; }
+    .btns { display: flex; flex-wrap: wrap; gap: 10px; margin: 12px 0 20px; }
+    button {
+      background: #2a3143;
+      color: #e6e6e6;
+      border: 1px solid #36415a;
+      border-radius: 8px;
+      padding: 10px 14px;
+      cursor: pointer;
+    }
+    button:hover { background: #323a50; }
+    .hint { font-size: 12px; color: #94a3b8; margin-top: 8px; }
+    .kbd { font-family: Consolas, Menlo, monospace; background: #0b0e14; border: 1px solid #1f2433; border-radius: 4px; padding: 1px 6px; }
+    .log { white-space: pre-wrap; font-family: Consolas, Menlo, monospace; background: #0b0e14; color: #d1d7e0; padding: 10px; border: 1px solid #1f2433; border-radius: 8px; margin-top: 12px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Menu Component Tester</h1>
+    <p>This standalone page stubs mp and the CEF CustomEvent bus so you can open the in-game Menu (src/cef/components/Menu) without running the full client.</p>
+
+    <div class="btns">
+      <button id="openDemo">Open Demo Menu</button>
+      <button id="addItems">Add 3 Items</button>
+      <button id="setItemsOnPage">Set Items Per Page = 10</button>
+      <button id="loadDefaultPos">Load Default Pos (0, 0)</button>
+      <button id="close">Close Menu</button>
+    </div>
+
+    <div class="hint">
+      Keyboard: <span class="kbd">↑</span>/<span class="kbd">↓</span> navigate, <span class="kbd">←</span>/<span class="kbd">→</span> change list, <span class="kbd">Enter</span> select, <span class="kbd">Backspace</span> close
+    </div>
+
+    <h3>How it works</h3>
+    <p>
+      The in-game Menu listens to CustomEvent events like <code>menu:open</code> and <code>menu:close</code>. This page registers a minimal dispatcher that logs the calls and simulates how the CEF side receives them.
+    </p>
+
+    <div id="out" class="log"></div>
+  </div>
+
+  <script>
+    // Minimal mp stub used by the Menu component
+    window.mp = {
+      trigger: function(name) {
+        log('[mp.trigger] ' + name + ' ' + JSON.stringify([].slice.call(arguments,1)));
+      },
+      invoke: function(name) {
+        log('[mp.invoke] ' + name + ' ' + JSON.stringify([].slice.call(arguments,1)));
+      }
+    };
+
+    // A tiny CustomEvent bus compatible with our CEF expectations for tests
+    (function(){
+      const handlers = new Map();
+      function on(name, cb) {
+        if (!handlers.has(name)) handlers.set(name, []);
+        handlers.get(name).push(cb);
+      }
+      function off(name, cb) {
+        if (!handlers.has(name)) return;
+        const arr = handlers.get(name).filter(fn => fn !== cb);
+        handlers.set(name, arr);
+      }
+      function trigger(name) {
+        const args = [].slice.call(arguments, 1);
+        log('[CustomEvent.trigger] ' + name + ' ' + JSON.stringify(args));
+        if (!handlers.has(name)) return;
+        handlers.get(name).forEach(fn => {
+          try { fn.apply(null, args); } catch (e) { console.error(e); }
+        });
+      }
+      window.customevent = { on, off, trigger };
+    })();
+
+    // Wire Menu-facing events so you can see calls in the console/log
+    // These mirror what the in-game client would send to CEF
+    customevent.on('menu:open', function(data){ log('menu:open => ' + JSON.stringify(data, null, 2)); });
+    customevent.on('menu:addItems', function(){ log('menu:addItems => ' + JSON.stringify([].slice.call(arguments), null, 2)); });
+    customevent.on('menu:setItemsOnPage', function(n){ log('menu:setItemsOnPage => ' + n); });
+    customevent.on('menu:loadDefaultPos', function(x,y,count){ log('menu:loadDefaultPos => ' + [x,y,count].join(', ')); });
+    customevent.on('menu:close', function(){ log('menu:close'); });
+
+    // UI Buttons
+    document.getElementById('openDemo').addEventListener('click', function(){
+      const payload = {
+        fromserver: false,
+        widthMultipler: 1.2,
+        id: 1001,
+        open: true,
+        hidden: false,
+        cursor: true,
+        select: 0,
+        title: '~b~Demo Menu',
+        subtitle: 'Choose an option',
+        sprite: 'sprite1',
+        items: [
+          { name: 'Start', type: 'select', desc: 'Run action' },
+          { name: 'Mode', type: 'list', list: ['A','B','C'], listSelected: 1 },
+          { name: 'Tint', type: 'color', color: { r: 255, g: 80, b: 80 }, desc: 'Pick a color' }
+        ],
+        menuX: 0,
+        menuY: 0,
+        controlsBlocked: false
+      };
+      customevent.trigger('menu:open', payload);
+    });
+
+    document.getElementById('addItems').addEventListener('click', function(){
+      customevent.trigger('menu:addItems',
+        { name: 'New option', type: 'select', more: 'Option X' },
+        { name: 'Quality', type: 'list', list: ['Low','Med','High'], listSelected: 2 },
+        { name: 'Hue', type: 'color', color: { r: 80, g: 160, b: 255 } }
+      );
+    });
+
+    document.getElementById('setItemsOnPage').addEventListener('click', function(){
+      customevent.trigger('menu:setItemsOnPage', 10);
+    });
+
+    document.getElementById('loadDefaultPos').addEventListener('click', function(){
+      customevent.trigger('menu:loadDefaultPos', 0, 0, 10);
+    });
+
+    document.getElementById('close').addEventListener('click', function(){
+      customevent.trigger('menu:close');
+    });
+
+    function log(msg){
+      const el = document.getElementById('out');
+      el.textContent += (msg + '\n');
+      el.scrollTop = el.scrollHeight;
+      console.log(msg);
+    }
+  </script>
+</body>
+</html>

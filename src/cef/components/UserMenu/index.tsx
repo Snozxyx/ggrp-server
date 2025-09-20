@@ -1385,6 +1385,7 @@ export class UserMenuBlock extends Component<
                                             <img
                                               src={achievesvg["clipboard"]}
                                               alt=""
+                                              loading="lazy"
                                             />{" "}
                                             {LangString(
                                               "components.UserMenu.index.2dfaca448c1120edee5b6b528a2028d2"
@@ -1396,6 +1397,9 @@ export class UserMenuBlock extends Component<
                                               achievementsLogo["img-achieve"]
                                             }
                                             alt=""
+                                            loading="lazy"
+                                            width="64"
+                                            height="64"
                                           />
                                         </div>
                                         <div className="ach-item-content">
@@ -1514,6 +1518,9 @@ export class UserMenuBlock extends Component<
                                               achievementsLogo["img-achieve"]
                                             }
                                             alt=""
+                                            loading="lazy"
+                                            width="64"
+                                            height="64"
                                           />
                                         </div>
                                         <div className="ach-item-content">

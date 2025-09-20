@@ -23,19 +23,23 @@ export class DressDrop extends DropBase {
     protected onDropActivated(player: PlayerMp): boolean {
         const user = player.user;
         let dressCfgs = dress.data.filter(q => q.name === this.data.clothName);
-        if (!dressCfgs) return false;
+        if (!dressCfgs || dressCfgs.length === 0) return false;
 
         if (dressCfgs.length > 1 && dressCfgs.some(dress => dress.male === user.is_male)) {
             dressCfgs = dressCfgs.filter(dress => dress.male === user.is_male);
         }
 
         const dressCfg = dressCfgs[0];
-        const variationIndex = dressCfg.data.findIndex(dressComponents => dressComponents?.some(component => component.name === this.data.clothComponentName));
+        if (!dressCfg || !Array.isArray((dressCfg as any).data)) return false;
+        const variationIndex = (dressCfg as any).data.findIndex((dressComponents: any[]) => dressComponents && dressComponents.some(component => component.name === this.data.clothComponentName));
         const variation = (variationIndex === -1) ? 0 : variationIndex;
         const advancedNumber = dressCfg.id + variation * CLOTH_VARIATION_ID_MULTIPLER;
 
+        const itemId = dressConfigCategoryToItemId.get(dressCfg.category);
+        if (!itemId) return false;
+
         player.user.giveItem({
-            item_id: dressConfigCategoryToItemId.get(dressCfg.category),
+            item_id: itemId,
             serial: dressCfg.name,
             advancedNumber: advancedNumber
         }, true);

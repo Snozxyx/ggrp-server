@@ -1,0 +1,42 @@
+# File Storage Server Logs
+logs/
+*.log
+
+# Node modules
+node_modules/
+
+# Environment variables
+.env
+.env.local
+.env.production
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary files
+tmp/
+temp/
+
+# Uploaded files (optional - remove if you want to track uploads)
+public/files/signatures/*
+public/files/business/*
+public/files/homes/*
+public/files/anims/*
+
+# Keep directory structure
+!public/files/signatures/.gitkeep
+!public/files/business/.gitkeep
+!public/files/homes/.gitkeep
+!public/files/anims/.gitkeep

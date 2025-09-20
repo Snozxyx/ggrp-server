@@ -6,7 +6,7 @@ import frame2 from "./assets/frame2.svg";
 import frame3 from "./assets/frame3.svg";
 //import china from "./assets/login_woman.png";
 import china from './assets/chinapers.webp';
-import logo from "./assets/logo.svg";
+import logo from "./assets/GG_Rp_text.png";
 import eye from "./assets/openeye.svg";
 import colse_eye from "./assets/closeeye.svg";
 import { CustomEvent } from "./../../modules/custom.event";
@@ -758,8 +758,8 @@ export default class NewAuth extends React.Component<
                     <img src={frame3} />{" "}
                   </div>
                   <div className="auth_form_box">
-                    <div className="auth_form_logo">
-                      <img src={logo} />
+                    <div className="auth_form_logo" style={{ width: 50, height: 50 }}>
+                      <img src={logo} style={{ width: "20%", height: "20%", objectFit: "contain" }} />
                     </div>
                     <h1>
                       {LangString(

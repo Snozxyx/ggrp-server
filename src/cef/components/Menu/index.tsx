@@ -12,6 +12,7 @@ import Draggable from "react-draggable";
 import {CustomPicker, HSLColor, RGBColor} from "react-color";
 import i from "./img/i.svg";
 import {Hue, Saturation} from "react-color/lib/components/common";
+import { registerDebugPage } from "../../modules/dev.mode";
 
 let blockPress = new Map<number, boolean>();
 
@@ -487,5 +488,35 @@ const Picker = ( type:number ) => {
       }}
     />
   );
+}
+
+// Register a one-click Dev Menu entry to open a demo Menu in browser dev mode
+if (CEF.test) {
+  try {
+    registerDebugPage("Menu (demo)", "init", () => {
+      CustomEvent.trigger("menu:open", {
+        fromserver: false,
+        widthMultipler: 1.2,
+        id: 999,
+        open: true,
+        hidden: false,
+        cursor: true,
+        select: 0,
+        title: "~b~Demo Menu",
+        subtitle: "Choose an option",
+        sprite: "sprite1",
+        items: [
+          { name: "Start", type: "select", desc: "Run action" },
+          { name: "Mode", type: "list", list: ["A", "B", "C"], listSelected: 1 },
+          { name: "Tint", type: "color", color: { r: 255, g: 80, b: 80 }, desc: "Pick a color" },
+        ],
+        menuX: 10,
+        menuY: 0,
+        controlsBlocked: false,
+      } as MenuInterface);
+    });
+  } catch (e) {
+    // no-op in production or if debug registry isn’t available
+  }
 }
 

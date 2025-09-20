@@ -103,6 +103,7 @@ import CollectGarbage from "./components/CollectGarbage";
 import SortGarbage from "./components/SortGarbage";
 import Garbage from "./components/Garbage";
 import GarbageLobby from "./components/GarbageLobby";
+import { DebudClass } from "./components/Dev";
 
 import WalkieStore from "./stores/Walkie";
 import WalkieStoreEvents from "./stores/Walkie/events";
@@ -550,6 +551,7 @@ export class App extends Component<
 
         <div className="alert-wrapper" />
         <div className="hud-alert-wrapper" />
+  {CEF.test && <DebudClass />}
       </>
     );
   }

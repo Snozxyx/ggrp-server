@@ -1,1 +1,1 @@
-export const FILE_STORAGE_URL = "gta5onyxrp.com"
+export const FILE_STORAGE_URL = "127.0.0.1:3001"; // Default URL for file storage server

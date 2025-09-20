@@ -12,6 +12,7 @@ import {ClothData} from "../../shared/cloth";
 import { FetchedData, ServerData } from "../../shared/log"
 import { UserEntity } from "./typeorm/entities/user"
 import { Between, MoreThan } from "typeorm"
+import { dbconnection } from "./typeorm"
 import cors from "cors";
 
 let ip_address = ip.address();
@@ -35,7 +36,7 @@ export const fetchIp = async () => {
     if (ipStorage.data[0]){
         if (system.timestamp < ipStorage.data[0].time){
             ip_address = ipStorage.data[0].ip;
-            system.debug.info("Externe IP in Dateien gespeichert", ip_address)
+            system.debug.info("External IP stored in files", ip_address)
             return;
         }
     }
@@ -74,10 +75,23 @@ export const incrementAuthCounter = () => {
 
 let serverData: ServerData = { online: 0, maxplayers: 0, masterposition: 0, allservers: 0, peak: 0, name: "NoName" };
 const updateOnline = async () => {
-    regToday = await UserEntity.count({ where: { date_reg: MoreThan(methoods.startOfDay()) } })
-    regYesterday = await UserEntity.count({ where: {
-            date_reg: Between(methoods.startOfYesterday(), methoods.startOfDay())
-        } })
+    try {
+        // Check if database connection is available before using static methods
+        if (!dbconnection || !dbconnection.isConnected) {
+            console.log('[Web] Database connection not ready yet, skipping stats update');
+            return;
+        }
+        
+        regToday = await UserEntity.count({ where: { date_reg: MoreThan(methoods.startOfDay()) } })
+        regYesterday = await UserEntity.count({ where: {
+                date_reg: Between(methoods.startOfYesterday(), methoods.startOfDay())
+            } })
+    } catch (error) {
+        console.error('[Web] Error updating registration stats:', error.message);
+        // Continue with other stats instead of crashing
+        return;
+    }
+    
     authYesterday = 0
     let online = mp.players.toArray().length;
     if(online > maxplayers) maxplayers = online;
@@ -114,15 +128,20 @@ const methoods = {
     }
 }
 
-setInterval(async () => {
-    updateOnline();
-}, 60000)
-setTimeout(async () => {
-    updateOnline();
+// Start the update timers with a delay to ensure database connection is ready
+setTimeout(() => {
+    setInterval(async () => {
+        updateOnline();
+    }, 60000)
+    
+    // Run initial update after 10 seconds to give database time to fully initialize
+    setTimeout(async () => {
+        updateOnline();
+    }, 10000)
 }, 5000)
 
 app.get("/api/fetchdata", cors({
-    origin: "https://admin.onyx-gta.ru",
+    origin: "https://admin.onyx-gta.ru", //we will build admin panel
 }), async (req, res) => {
     let result: FetchedData = {
         regToday,

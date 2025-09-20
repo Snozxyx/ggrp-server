@@ -2,6 +2,7 @@ import React, {Component, ErrorInfo} from "react";
 import {CustomEventHandler} from "../../../shared/custom.event";
 import {CEF} from "../../modules/CEF";
 import {guiNames} from "../../../shared/gui";
+import { devPages } from "../../modules/dev.mode";
 import "./style.less";
 import Draggable from "react-draggable";
 
@@ -59,7 +60,7 @@ export class DebudClass extends Component<{}, { pages: { name: string, gui: guiN
                         e.preventDefault();
                         this.setState({ hide: !this.state.hide})
                     }}>[{this.state.hide ? "+" : "-"}]</div>
-                    {!this.state.hide ? this.state.pages.map((page, pageid) => {
+                    {!this.state.hide ? (this.state.pages.length ? this.state.pages : devPages).map((page, pageid) => {
                         return <button className='debug_menu_item' key={`debug_menu_item_${pageid}`} onClick={e => {
                             e.preventDefault();
                             if(CEF.gui.currentGui !== page.gui) CEF.gui.setGui(page.gui);

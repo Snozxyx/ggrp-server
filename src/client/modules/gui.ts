@@ -30,7 +30,7 @@ setInterval(() => {
     // Safety check to ensure the player exists
     if (!mp.players.local) return;
     // mp.game.gxt.reset("PM_PAUSE_HDR")
-    mp.game.gxt.set("PM_PAUSE_HDR", `<font color="${system.randomArrayElement(pauseMenuColorArray)}">Astro ${user.name} [${user.id}] ~r~|~w~ Online: ${mp.players.length}`);
+    mp.game.gxt.set("PM_PAUSE_HDR", `<font color="${system.randomArrayElement(pauseMenuColorArray)}">GG RP ${user.name} [${user.id}] ~r~|~w~ Online: ${mp.players.length}`);
     CustomEvent.triggerCef("hud:zone", escape(gui.zone.getCurrentZone()), escape(gui.zone.getCurrentStreet()))
 }, 2000)
 

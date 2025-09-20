@@ -1,12 +1,12 @@
 {
-    "host": "127.0.0.1",
+    "host": "localhost",
     "db_user": "root",
     "password": "",
     "database": "ggrp",
     "type": "mariadb",
     "port": 3306,
 
-    "logs_host": "127.0.0.1",
+    "logs_host": "localhost",
     "logs_db_user": "root",
     "logs_password": "",
     "logs_database": "ggrp_logs",

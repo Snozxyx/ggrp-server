@@ -201,8 +201,8 @@ export const dress = {
     },
     load: () => {
         system.debug.info(langStringDefault("customization.0c83498fa6b82d283a2a8165dd2e1ab1")) // 🈶 "  ------------------------"
-        console.time("Verladen von Kleidung")
-        console.time("Ladezeit der Kleidung")
+        console.time("Clothes loading time 1")
+        console.time("Clothes loading time")
         return new Promise((resolve, reject) => {
             DressEntity.find().then(data => { // 🈶 "  Number of clothing items"
                 // Filter out any items with invalid/empty data
@@ -220,7 +220,7 @@ export const dress = {
                 
                 dress.data = validData;
                 system.debug.info(langStringDefault("customization.a07555ae2737b0381d6c94ca213e6a8a"), validData.length); // 🈶 "  Number of clothing items"
-                console.timeEnd("Ladezeit der Kleidung")
+                console.timeEnd("Clothes loading time")
                 system.debug.info(langStringDefault("customization.aa43c67db4ecaf18a5fab147c8e20fa8")) // 🈶 "  ------------------------"
                 
                 // Use all dress data instead of just dynamicConfig for client

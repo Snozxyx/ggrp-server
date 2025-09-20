@@ -2,6 +2,7 @@ import { langStringDefault } from "../../../shared/lang";
 import {BATTLE_PASS_SEASON, IBattlePassRating} from "../../../shared/battlePass/main";
 import {IBattlePassSeason} from "../../../shared/battlePass/season";
 import {BattlePassEntity} from "../typeorm/entities/battlePass";
+import {dbconnection} from "../typeorm";
 import {CustomEvent} from "../custom.event";
 import {system} from "../system";
 import {RatingDTO, TaskDTO} from "../../../shared/battlePass/DTOs";
@@ -35,7 +36,8 @@ class BattlePass {
 
         this._expInterval = setInterval(() => this.expIntervalHandle(), 120000);
 
-        setTimeout(() => this.init(), 5000);
+        // Increase delay to ensure database connection is established
+        setTimeout(() => this.init(), 15000);
 
         setInterval(() => this.updatePublicRating(), 10000);
     }
@@ -103,22 +105,36 @@ class BattlePass {
     }
 
     private async init() {
-        const result = await BattlePassEntity.find({
-            where: {
-                battlePassId: this._season.id
+        try {
+            // Check if database connection is available
+            if (!dbconnection || !dbconnection.isConnected) {
+                console.log('[BattlePass] Database connection not ready, retrying in 10 seconds...');
+                setTimeout(() => this.init(), 10000);
+                return;
             }
-        })
-        if (!result) return;
 
-        result.forEach(async (el) => {
-            const UserEntity = await User.getData(el.userId);
-            this._rating.set(el.userId, {
-                name: UserEntity.rp_name,
-                exp: el.exp
+            const result = await BattlePassEntity.find({
+                where: {
+                    battlePassId: this._season.id
+                }
             })
-        });
+            if (!result) return;
 
-        this.updatePublicRating();
+            result.forEach(async (el) => {
+                const UserEntity = await User.getData(el.userId);
+                this._rating.set(el.userId, {
+                    name: UserEntity.rp_name,
+                    exp: el.exp
+                })
+            });
+
+            this.updatePublicRating();
+            console.log(`[BattlePass] Successfully initialized with ${result.length} entries`);
+        } catch (error) {
+            console.error('[BattlePass] Error during initialization:', error.message);
+            console.log('[BattlePass] Retrying initialization in 15 seconds...');
+            setTimeout(() => this.init(), 15000);
+        }
     }
 
     private updatePublicRating = () => {

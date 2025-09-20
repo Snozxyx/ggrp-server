@@ -190,7 +190,7 @@ export const CEF = {
         return `https://${FILE_STORAGE_URL}/files/homes/${interrior}.png`
     },
     getVehicleURL(model: string){
-        return `https://cdn.majestic-files.com/img/vehicles/${model.toLowerCase()}.png`
+        return `http://127.0.0.1:3001/files/vehicles/${model.toLowerCase()}.png`
     },
     getAnimsURL(animName: string) {
         return `https://${FILE_STORAGE_URL}/files/anims/animations.list.${animName}.webm`;
@@ -203,7 +203,7 @@ export const CEF = {
             let formData = new FormData();
 
             formData.append("photo", signature);
-            req.open("POST", `https://api.services-gta5onyx.com/signature/load?lang=${DEFAULT_SELECTED_LANG}&id=${CEF.id}&code=${CEF.signature}&document_name=${testServer ? "test_" : ""}${document}`);
+            req.open("POST", `http://127.0.0.1:3001/signature/load?lang=${DEFAULT_SELECTED_LANG}&id=${CEF.id}&code=${CEF.signature}&document_name=${testServer ? "test_" : ""}${document}`);
             req.send(formData);
 
             req.onload = function () {

@@ -22,11 +22,12 @@
 
 
   &-center {
-    width: @108px;
-    height: @108px;
+    width: 108px;
+    // height: 500px;
     display: flex;
     justify-content: center;
     align-items: center;
+    gap: 30px;
     position: relative;
 
     &__homeButton {
@@ -35,22 +36,25 @@
       display: flex;
       justify-content: center;
       align-items: center;
-      transform: rotate(45deg);
-      background-color: #141B1F;
-      border: @1px solid #141B1F;
+      background: linear-gradient(135deg, #2a3540, #1a2226);
+      border: 2px solid #3a4650;
+      border-radius: 50%;
       transition: .3s;
-      opacity: .5;
+      opacity: 1;
       font-size: @20px;
+      z-index: 10;
+      cursor: pointer;
 
       &:hover {
         opacity: .9;
+        border-color: #4a5660;
       }
 
       img {
-        transform: rotate(-45deg);
         transition: .3s;
         pointer-events: none;
         height: @33px;
+        filter: brightness(0) invert(1);
       }
     }
 
@@ -60,172 +64,226 @@
       display: flex;
       justify-content: center;
       align-items: center;
-      background-color: #141B1F;
+      background: linear-gradient(135deg, #2a3540, #1a2226);
       color: #fff !important;
-      padding: @23px @30px;
-      height: @66px;
-      border-radius: @100px;
-      font-size: @20px;
-      //opacity: .6;
-      transition: .3s;
+      width: 75px;
+      height: 75px;
+      clip-path: polygon(30% 0%, 70% 0%, 100% 30%, 100% 70%, 70% 100%, 30% 100%, 0% 70%, 0% 30%);
+      font-size: 10px;
+      transition: all .3s ease;
       white-space: nowrap;
+      flex-direction: column;
+      border: 2px solid #3a4650;
+      position: relative;
+      cursor: pointer;
 
       img {
-        margin-right: @19px;
-        width: @23px;
-        transform: translateY(@1px);
+        width: 22px;
+        height: 22px;
+        margin-bottom: 4px;
+        filter: brightness(0) invert(1);
+      }
+
+      span {
+        font-weight: 500;
+        text-align: center;
+        line-height: 1;
+        max-width: 55px;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        font-size: 9px;
       }
 
       &:hover {
-        background-color: #F04E27;
-        box-shadow: 0px 6px 60px #F04E27;
+        background: linear-gradient(135deg, #4a5660, #3a4650);
+        transform: scale(1.05);
+        box-shadow: 0 0 15px rgba(74, 86, 96, 0.4);
+        border-color: #4a5660;
 
         img {
-          //filter: invert(100%) sepia(0%) saturate(7500%) hue-rotate(62deg) brightness(97%) contrast(108%);
           filter: brightness(0) invert(1);
         }
       }
     }
 
+    &__backButton {
+      background: linear-gradient(135deg, #2a3540, #1a2226);
+      border: 2px solid #3a4650;
+      clip-path: polygon(30% 0%, 70% 0%, 100% 30%, 100% 70%, 70% 100%, 30% 100%, 0% 70%, 0% 30%);
+      width: 120px;
+      height: 75px;
+      color: #fff;
+      cursor: pointer;
+      transition: .3s;
+      z-index: 10;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+      font-weight: 500;
+
+      &:hover {
+        background: linear-gradient(135deg, #4a5660, #3a4650);
+        border-color: #4a5660;
+      }
+
+      img {
+        width: 16px;
+        height: 16px;
+        filter: brightness(0) invert(1);
+      }
+
+      span {
+        white-space: nowrap;
+      }
+    }
+
     &-slot {
       position: absolute;
-      height: @69px;
-      width: @400px;
-      display: flex;
-      white-space: nowrap;
-      pointer-events: none;
-
+      cursor: pointer;
+      
       div {
         pointer-events: all;
       }
 
       &-top, &-bottom {
-
-        height: @68px;
-        width: @800px;
         position: absolute;
-        top: -@170px;
         display: flex;
         justify-content: center;
+        gap: 30px;
+      }
+
+      &-top {
+        top: -180px;
       }
 
       &-bottom {
-        top: @210px;
+        top: 180px;
       }
     }
   }
 
+  // Hexagonal arrangement - positions for each slot with more spacing
   &-slot0 {
-    top: -@80px;
-    left: -@430px;
-    justify-content: flex-end;
-
+    top: -85px;
+    left: -40px;
   }
 
   &-slot1 {
-    bottom: -@80px;
-    right: -@430px;
+    top: -85px;
+    right: -40px;
   }
 
   &-slot2 {
-    top: -@80px;
-    left: @130px;
+    top: -15px;
+    left: -90px;
   }
 
   &-slot3 {
-    bottom: -@80px;
-    right: @130px;
-    justify-content: flex-end;
+    top: -15px;
+    right: -90px;
   }
 
   &-slot4 {
-    justify-content: flex-end;
-    right: @190px;
+    top: 55px;
+    left: -40px;
   }
 
   &-slot5 {
-    left: @190px;
+    top: 55px;
+    right: -40px;
   }
 
-  &-slot6, &-slot7 {
-    width: auto;
-    margin: 0 @12px;
+  &-slot6, &-slot7, &-slot8, &-slot9 {
     position: relative;
     display: flex;
     justify-content: center;
   }
 
-
-  &-slot8, &-slot9 {
-    width: auto;
-    margin: 0 @12px;
-    position: relative;
+  // Exit button styling
+  &-exitButton {
+    position: absolute;
+    top: 140px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 70px;
+    height: 70px;
+    background: linear-gradient(135deg, #dc3545, #b02a37);
+    clip-path: polygon(30% 0%, 70% 0%, 100% 30%, 100% 70%, 70% 100%, 30% 100%, 0% 70%, 0% 30%);
     display: flex;
     justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: all .3s ease;
+    border: 2px solid #dc3545;
+    color: #fff;
+    font-size: 16px;
+    font-weight: bold;
+
+    &:hover {
+      background: linear-gradient(135deg, #c82333, #a02029);
+      transform: translateX(-50%) scale(1.05);
+      box-shadow: 0 0 15px rgba(220, 53, 69, 0.4);
+    }
   }
 
 }
 
 .interactionMenu-longDistance {
   .interactionMenu {
-
     &-slot0 {
-      top: -@105px;
-      left: -@480px;
+      top: -80px;
+      left: -40px;
     }
 
     &-slot1 {
-      bottom: -@105px;
-      right: -@480px;
+      top: -80px;
+      right: -40px;
     }
 
     &-slot2 {
-      top: -@105px;
-      left: @180px;
+      top: -15px;
+      left: -85px;
     }
 
     &-slot3 {
-      bottom: -@105px;
-      right: @180px;
+      top: -15px;
+      right: -85px;
     }
 
     &-slot4 {
-      right: @240px;
+      top: 50px;
+      left: -40px;
     }
 
     &-slot5 {
-      left: @240px;
+      top: 50px;
+      right: -40px;
     }
 
-    &-slot6, &-slot7 {
-      margin: 0 @19px;
+    &-center-slot-top {
+      top: -140px;
+      gap: 20px;
     }
 
-
-    &-slot8, &-slot9 {
-      margin: 0 @19px;
+    &-center-slot-bottom {
+      top: 140px;
+      gap: 20px;
     }
-  }
 
-  .interactionMenu-center-slot-top {
-    top: -@220px;
-  }
-
-  .interactionMenu-center-slot-bottom {
-    top: @260px;
-  }
-
-  .interactionMenu-for5 {
-    left: @240px;
-    transform: translateY(-@125px);
+    &-exitButton {
+      top: 140px;
+    }
   }
 }
 
 
 .interactionMenu-for5 {
-  left: @190px;
-  transform: translateY(-@100px);
-
+  // Special positioning for 5 items to maintain hexagonal balance
+  &.interactionMenu-slot1 {
+    top: 50px;
+    right: -35px;
+  }
 }
 
 .displayNone {

@@ -42,6 +42,7 @@ import {FractionsEntity} from "./entities/fractions";
 import {LscConfigEntity} from "./entities/lscConfig";
 import {BusinessClientsRatingEntity} from "./entities/businessClientsRating";
 import {BusinessTaxLogEntity} from "./entities/businessTaxLog";
+// import {GalleryEntity, ChatterMessageEntity, ChatterReplyEntity, ChatterLikeEntity, ChatterReplyLikeEntity, ChatterFollowEntity, MinstagramPostEntity, MinstagramLikeEntity, MinstagramCommentEntity, MinstagramCommentLikeEntity, MinstagramLiveStreamEntity, MinstagramFollowEntity} from "./entities/phone-apps";
 
 
 export let dbconnection: Connection;
@@ -64,6 +65,9 @@ export const initDatabaseConnection = (): Promise<any> => {
                 VehicleEntity,
                 VehicleConfigsEntity,
                 ItemEntity,
+                LogEntity,
+                LogFamilyEntity,
+                LogItemsEntity,
                 BusinessEntity,
                 HouseEntity,
                 DressEntity,
@@ -104,7 +108,19 @@ export const initDatabaseConnection = (): Promise<any> => {
                 IslandBattleEntity,
                 LscConfigEntity,
                 BusinessClientsRatingEntity,
-                BusinessTaxLogEntity
+                BusinessTaxLogEntity,
+                // GalleryEntity,
+                // ChatterMessageEntity,
+                // ChatterReplyEntity,
+                // ChatterLikeEntity,
+                // ChatterReplyLikeEntity,
+                // ChatterFollowEntity,
+                // MinstagramPostEntity,
+                // MinstagramLikeEntity,
+                // MinstagramCommentEntity,
+                // MinstagramCommentLikeEntity,
+                // MinstagramLiveStreamEntity,
+                // MinstagramFollowEntity
             ],
             synchronize: true,
             logging: false
@@ -121,7 +137,7 @@ export const initDatabaseConnection = (): Promise<any> => {
 
 setTimeout(async () => {
     const fractions = await FractionsEntity.find();
-    console.log("Fraktionen erfolgreich geladen");
+    console.log("Factions successfully loaded");
 }, 2000); // 2 Sekunden warten
 
 export const saveEntity = <T extends BaseEntity>(entity: T, count = 1): Promise<T> => {

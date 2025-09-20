@@ -134,10 +134,19 @@ export class RewardManager {
             clothComponentName: string | string[] = user.male ? reward.maleClothComponentName : reward.femaleClothComponentName;
         
         let dressCfgs = dress.data.filter(q => q.name === clothName);
-        if (!dressCfgs) return;
+        if (!dressCfgs || dressCfgs.length === 0) {
+            // No matching dress config found; abort gracefully
+            user.notify(user.LangString("rewardManager.a368bf3391f9d199717c3325c8a0ee06"));
+            return;
+        }
 
         if (dressCfgs.length > 1 && dressCfgs.some(dress => dress.male === user.is_male)) {
             dressCfgs = dressCfgs.filter(dress => dress.male === user.is_male);
+        }
+
+        if (!dressCfgs || dressCfgs.length === 0) {
+            user.notify(user.LangString("rewardManager.a368bf3391f9d199717c3325c8a0ee06"));
+            return;
         }
 
         if (typeof clothComponentName !== "string")
@@ -145,13 +154,23 @@ export class RewardManager {
 
 
         const dressCfg = dressCfgs[0];
+        if (!dressCfg || !Array.isArray((dressCfg as any).data)) {
+            user.notify(user.LangString("rewardManager.a368bf3391f9d199717c3325c8a0ee06"));
+            return;
+        }
         // @ts-ignore
-        const variationIndex = dressCfg.data.findIndex(dressComponents => dressComponents.some(component => component.name === clothComponentName));
+        const variationIndex = (dressCfg as any).data.findIndex((dressComponents: any[]) => dressComponents && dressComponents.some(component => component.name === clothComponentName));
         const variation = (variationIndex === -1) ? 0 : variationIndex;
         const advancedNumber = dressCfg.id + variation * CLOTH_VARIATION_ID_MULTIPLER;
 
+        const itemId = dressConfigCategoryToItemId.get(dressCfg.category);
+        if (!itemId) {
+            user.notify(user.LangString("rewardManager.a368bf3391f9d199717c3325c8a0ee06"));
+            return;
+        }
+
         player.user.giveItem({
-            item_id: dressConfigCategoryToItemId.get(dressCfg.category),
+            item_id: itemId,
             serial: dressCfg.name,
             advancedNumber: advancedNumber,
             advancedString: BATTLE_PASS_SEASON.id

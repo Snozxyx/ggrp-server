@@ -117,7 +117,7 @@ parcelRequire = (function (modules, cache, entry, globalName) {
   }
 
   return newRequire;
-})({"qXEq":[function(require,module,exports) {
+})({"../shared/lang/de.json":[function(require,module,exports) {
 module.exports = {
   "wintask.reward": "Auszeichnung (%1%)",
   "wedding.divorce.male": "sollte deine Frau sein",
@@ -23525,7 +23525,7 @@ module.exports = {
   "family.beladungBox": "Beladung der Box",
   "family.Zone": "Zonenhaltung"
 };
-},{}],"c4ct":[function(require,module,exports) {
+},{}],"../shared/lang/en.json":[function(require,module,exports) {
 module.exports = {
   "wintask.reward": "Reward (%1%)",
   "wedding.divorce.male": "should be your wife",
@@ -28129,9 +28129,9 @@ module.exports = {
   "adminPanel.cd789939fc885c6c46c4fe978f204b25": "Enable/Disable gift distribution",
   "adminPanel.3821dfa38c1d1404699e2ffa426d1de2": "~g~Enabled",
   "adminPanel.adc7fa9951f870c084941db3a45585ab": "~r~Disabled",
-  "greeting.aa5b266c1158842dccaa515171ab0cb9": "!{%1%} We wish you a Happy New Year %2%! With love, ONYX RolePlay Team.",
-  "greeting.fdbda2b8c9dc1a21973652558ed84b26": "!{%1%} We wish you a Happy New Year %2%! Best regards, ONYX RolePlay Team.",
-  "greeting.4ed4420eb02ca60592d29c6dcb9711f6": "!{%1%} We wish you a Happy New Year %2%! With love, ONYX RolePlay Team.",
+  "greeting.aa5b266c1158842dccaa515171ab0cb9": "!{%1%} We wish you a Happy New Year %2%! With love, GG RolePlay Team.",
+  "greeting.fdbda2b8c9dc1a21973652558ed84b26": "!{%1%} We wish you a Happy New Year %2%! Best regards, GG RolePlay Team.",
+  "greeting.4ed4420eb02ca60592d29c6dcb9711f6": "!{%1%} We wish you a Happy New Year %2%! With love, GG RolePlay Team.",
   "index.a7c878b3d0aqsdwbaf84f8c8d148d54f": "Unfortunately, there are no gifts left for you",
   "index.a7c878b3d0a6e2ebaf84f8c8d148d54f": "Get a gift",
   "index.a805e40b6875c116c2cb66b0112b32b3": "The item is not in your inventory",
@@ -28236,7 +28236,7 @@ module.exports = {
   "sixth.quest.dialogs.cd91ffa8076f9c64cb9cb6a505515fa1": "Okay, is there anything else for me?",
   "sixth.quest.dialogs.0486ad9574be1a503553b2df368da60f": "No, that`s all.",
   "sixth.quest.dialogs.72eea6fec18fc07711f89caee6ffbd5f": "The story ends?",
-  "sixth.quest.dialogs.d9cf9a8bb44c2a2ba2b292de9a9fa2ef": "Everything ends sometime. On behalf of the entire Onyx RolePlay team, I would like to wish you a Happy New Year. Thank you for going through all this.",
+  "sixth.quest.dialogs.d9cf9a8bb44c2a2ba2b292de9a9fa2ef": "Everything ends sometime. On behalf of the entire GG RolePlay team, I would like to wish you a Happy New Year. Thank you for going through all this.",
   "sixth.quest.dialogs.5d04e896300bb2c633e3980783d3faee": "May the year of the Tiger 2022 bring you all that you have long dreamed of! We wish you a fabulously happy life and success in all your endeavors and undertakings!",
   "sixth.quest.dialogs.007ae861b5ad596eb1b30512ba87e665": "May the New Year`s miracle knock on your door and bring you a sea of ​​joy, positivity and goodness! Surround yourself only with good people, appreciate every moment of life and fill it with everything that brings you pleasure!",
   "sixth.quest.dialogs.16de114e9c72fd81405a5fe1c9f53aa8": "Thank you for these quests.",
@@ -28808,7 +28808,7 @@ module.exports = {
   "ghostbuster.b99525c83204deaaf51d77c61d3183e3": "Why did you come again? Don`t bother me, I have others to work with besides you",
   "ghostbuster.07e2074b55b9610a2c2c5af0a1df99de": "Fair enough",
   "index.d98adab1943f90129f97ef995c7d09ed": "setdrop %1%",
-  "index.2a226e48d21237010db79cf0e30ae11f": "Not enough ONYX-Coins to scroll",
+  "index.2a226e48d21237010db79cf0e30ae11f": "Not enough GG-Coins to scroll",
   "index.afe907d7924fef0d79253083d19ce6f8": "roulette:spin",
   "plateDrop.553ccfb23d09129fde790eb0ba69987b": "Select a car",
   "plateDrop.58e7d46ced03bccbaaa3c9c73104df30": "List",
@@ -31343,7 +31343,7 @@ module.exports = {
   "components.HudBlock.payday.e0ea85a97ba3d702f0fe310b31b33679": "Level",
   "components.HudBlock.payday.948b79a9610e9601b1c8f79cb400389f": "+$",
   "components.HudBlock.payday.7683d934df3072bf6ea966dc08970289": "+$",
-  "components.IdCard.index.903ff58a7594b495c9ca002207fd2ca1": "onyx ID Card",
+  "components.IdCard.index.903ff58a7594b495c9ca002207fd2ca1": "GG ID Card",
   "components.IdCard.index.5d686a2f0057c8baca705eedf9275cd2": "Lives",
   "components.IdCard.index.bce8d8c6eb96b0e71aaa9ce337a74406": "Year",
   "components.IdCard.index.3e2aac901244a06b872a5ec833f132cd": "Years",
@@ -31505,7 +31505,7 @@ module.exports = {
   "components.License.index.934e5ecbf3011fa4af76db2c8cb194b4": "Not and",
   "components.LoadScreen.index.510edaaf8e7ddcbba063077d66e6428d": "Press",
   "components.LoadScreen.index.aece48faa69c5ace26d0dbfe8768762e": "to continue!",
-  "components.LoadScreen.index.f420b0a002087b44d448a310826527da": "Astro is not affiliated with or endorsed by Take-Two, Rockstar North Interactive, or any other rights holder. All trademarks used belong to their respective owners and are not affiliated with or endorsed by Take-Two, Rockstar North Interactive.",
+  "components.LoadScreen.index.f420b0a002087b44d448a310826527da": "GG Roleplay is not affiliated with or endorsed by Take-Two, Rockstar North Interactive, or any other rights holder. All trademarks used belong to their respective owners and are not affiliated with or endorsed by Take-Two, Rockstar North Interactive.",
   "components.Logs.index.de49ce38f04b344963022aa6f24e3ae4": "Time",
   "components.Logs.index.a8fee3defcbc167911c9d6c5038280ec": "Action",
   "components.LollipopsExchanger.LollipopsExchanger.ed4899b3a40966541ce6a0587414e01f": "Choose gifts!",
@@ -31837,8 +31837,8 @@ module.exports = {
   "components.Monopoly.components.Auction.Auction.93bb4d86457aebacc9cc9c2740c1d0e4": "Raise bid by $100",
   "components.Monopoly.components.Auction.Auction.0f8e0b831f225fc9178b181bb5f336f2": "Skip turn",
   "components.new-phone.index.06809e433672acb3d10d831ef350092d": "Weather",
-  "components.new-phone.index.401507e142e4caa7791c4fed873660ad": "Onyx Drive",
-  "components.new-phone.index.9f3d567726cdb248ad1d1a19888828c2": "Onyx FM",
+  "components.new-phone.index.401507e142e4caa7791c4fed873660ad": "GG Drive",
+  "components.new-phone.index.9f3d567726cdb248ad1d1a19888828c2": "GG FM",
   "components.new-phone.index.772fbe5aa3ca797e8b4f0706511a7843": "Exchange",
   "components.new-phone.index.1e536fd6b0077c786cfb5727f818d7c6": "Health",
   "components.new-phone.index.18fb8f54f44e16d657b937508b167f64": "Messenger",
@@ -32041,7 +32041,7 @@ module.exports = {
   "components.NewAuth.NewPersonage.0c4347f879ee05c83c5b721d52277146": "Authorization error",
   "components.NewAuth.NewPersonage.52e5471929ba8709850ad49aa45d3cc4": "unlock",
   "components.NewAuth.NewPersonage.73b650124f2e769876e455673c29bde9": "not enough coins",
-  "components.NewIDCard.idcard.708ff8cf8ecfce7fd5f806e4efbfd06c": "ONYX ID Card",
+  "components.NewIDCard.idcard.708ff8cf8ecfce7fd5f806e4efbfd06c": "GG ID Card",
   "components.NewIDCard.idcard.c4b708caa4ed3cee135da2a659c5f64d": "Press",
   "components.NewYearsGift.components.SendGift.SendGift.a116ccb3e11b0e36660487725d64f0c4": "Incorrect player ID specified",
   "components.NewYearsGift.components.SendGift.SendGift.e39e554e1766a6d8a4736ae39da3aca1": "Incorrect item selected",
@@ -32784,7 +32784,7 @@ module.exports = {
   "components.UserMenu.index.f7b37da5de055da8d59928359b99b4f7": "Total online",
   "components.UserMenu.index.f8e662c736ef7817b18b6f90fd154550": "Total players",
   "components.UserMenu.index.4754a21603e86ba9d7eabf3604ff7792": "Account replenishment",
-  "components.UserMenu.index.35968acd1b111a0898922d6044cb2cc1": "To top up your account, visit our website donate.gta5onyx.com",
+  "components.UserMenu.index.35968acd1b111a0898922d6044cb2cc1": "To top up your account, visit our website donate.gta5GG.com",
   "components.UserMenu.index.9b82cddd25b98e0dc2e18d604d99a9cf": "1 € =",
   "components.UserMenu.index.e0909f9a91b780b949be22970f020878": "Coins",
   "components.UserMenu.index.df5885fa637991897b0e847070ba7120": "Shop",
@@ -33679,7 +33679,7 @@ module.exports = {
   "static.npc.784c1bb14e8b7bf7183ed08629b8b679": "Doctor",
   "static.npc.c1deaf11209ce92fb5fb8d819acea692": "Doctor",
   "static.npc.61e8787bf330b769dda5ae38c80c2266": "Doctor",
-  "static.npc.81631766f87ef56daf719e0a66dde51b": "Hello! I`m a teacher at our driving school, you can read the ONYX state rules with me by selecting the desired section, then go to Lui and take the exam, good luck!",
+  "static.npc.81631766f87ef56daf719e0a66dde51b": "Hello! I`m a teacher at our driving school, you can read the GG state rules with me by selecting the desired section, then go to Lui and take the exam, good luck!",
   "static.npc.5274369a33f49b42ff71c29f9ca41d6e": "Traffic regulations",
   "static.npc.b9b51ded5b193df92c8f3b8b3d07aad7": "General rules",
   "static.npc.5d27e51bd4dff00eab25aa878ad7cdf9": "Start of movement, Maneuvering",
@@ -33732,8 +33732,8 @@ module.exports = {
   "static.npc.e3a19b5a24b6f3ce7b769f08756e2225": "After mining the rocks, you can sell them to the buyers. There are two fences, one at the construction site in Paleto, the other at the entrance to the port, each fence has a different price and it changes every hour. Stone rocks are the cheapest, silver and gold are more expensive, but the chance to get them is much lower.",
   "static.npc.c230d1d038259e7fcc5adf0a767c06e2": "I understand. Thank you.",
   "shooting.569f7478f38ac873d5e16d4f0eb5fda5": "Army Shooting Range",
-  "rules.600ddafe8ca0201a14e62d5fd97456f9": "Basic Definitions: Terms for role-playing. \n1. IC - Information related to the role-playing process. Spoken or used directly in the name of game characters.\n2. OOC - Information not related to the role-playing process. Spoken or used directly in the name of the player.\n3. NonRP - Unrealistic behavior. Unrealistic behavior is defined by the deviation of the character from the mental, psychological, and physical abilities of a real person. The character`s behavior should closely resemble the real-life model of behavior of an average person in the specific context of the played role.\n4. NonRP Drive - Unrealistic driving.\n Unrealistic driving is defined by the deviation of the vehicle`s movement from the real model of driving, including the real physics and capabilities of the vehicle.\n5. PG - Lack of self-preservation instinct and fear for their life.\n6. DM - Inflicting damage to another character without an IC reason.\n7. SK - Inflicting damage to a faction member within the territory of their organization.\n8. DB - Damaging another character with vehicles.\n9. MG - Using OOC in IC. If your character learns information that he could not have learned in any other way available to him in the game.\nRolePlay Commands. \n/me - Description of your character`s actions. (Example: /me took the phone out of his pocket.)\n/do - Description of actions of inanimate objects or phenomena.\n/do is also used to describe the environment. (Example: /do There is a phone on the table.)\n/try - Description of an attempted action of your character with random outcome. (Example: /try threw a coin and got heads)\nYou can read more detailed rules on our forum: https://forum.gta5onyx.com",
-  "rules.6477e4853c4bf62b325101c640512da7": "Welcome to Onyx! Before starting the game, familiarize yourself with all the points in the player menu - press M. In the Binder section, you will find the meaning of the keys and the ability to change them. If you don`t find answers in the help section, ask questions and you will be helped! Good luck in the game!",
+  "rules.600ddafe8ca0201a14e62d5fd97456f9": "Basic Definitions: Terms for role-playing. \n1. IC - Information related to the role-playing process. Spoken or used directly in the name of game characters.\n2. OOC - Information not related to the role-playing process. Spoken or used directly in the name of the player.\n3. NonRP - Unrealistic behavior. Unrealistic behavior is defined by the deviation of the character from the mental, psychological, and physical abilities of a real person. The character`s behavior should closely resemble the real-life model of behavior of an average person in the specific context of the played role.\n4. NonRP Drive - Unrealistic driving.\n Unrealistic driving is defined by the deviation of the vehicle`s movement from the real model of driving, including the real physics and capabilities of the vehicle.\n5. PG - Lack of self-preservation instinct and fear for their life.\n6. DM - Inflicting damage to another character without an IC reason.\n7. SK - Inflicting damage to a faction member within the territory of their organization.\n8. DB - Damaging another character with vehicles.\n9. MG - Using OOC in IC. If your character learns information that he could not have learned in any other way available to him in the game.\nRolePlay Commands. \n/me - Description of your character`s actions. (Example: /me took the phone out of his pocket.)\n/do - Description of actions of inanimate objects or phenomena.\n/do is also used to describe the environment. (Example: /do There is a phone on the table.)\n/try - Description of an attempted action of your character with random outcome. (Example: /try threw a coin and got heads)\nYou can read more detailed rules on our forum: https://forum.gta5GG.com",
+  "rules.6477e4853c4bf62b325101c640512da7": "Welcome to GG! Before starting the game, familiarize yourself with all the points in the player menu - press M. In the Binder section, you will find the meaning of the keys and the ability to change them. If you don`t find answers in the help section, ask questions and you will be helped! Good luck in the game!",
   "rules.a249a047c1f259757989a19cc913707a": "Accept",
   "rules.83b1ac4da196633f8314fd6fc3b30a05": "General",
   "rules.7c76b96a99abdd01c70f4915412d2589": "The clock in the upper right corner shows the game time.\nActions available on the server:\n - Coins, if you play for 5 hours, you will receive 200 donated coins to your account. The action is valid every day. You can see the action by clicking the M - Profile button.\nThe server has the following system events, such as: \n- Family Loads start at: 14:30, 15:30, 17:30, 18:30, 19:30, 21:30 \n- \"Battle Royale\" event 16:00 and 20:00 \n- \"Take the Bag\" event 14:00, 18:00, 22:00 \n- \"Race\" event 00:00, 1:00, 10:00, 11:00, 12:00, 13:00, 15:00, 17:00, 19:00, 21:00, 23:00.",
@@ -46338,27 +46338,27 @@ module.exports = {
   "battlePass.seasons.july.7bd6318c7d38418aaf1f3e6d8abed3f5": "Green",
   "battlePass.seasons.july.0afdae8b3d065c29cc59937ff97fe049": "Coins",
   "battlePass.seasons.july.55571518b5324e9bd6def983c59e7537": "VIP Sapfire",
-  "battlePass.seasons.july.281bbc4b0046ba599a85251aaaa5b3dd": "Onyx Black Panama Hat",
-  "battlePass.seasons.july.c6b5b4b9efd078e6dfb48d3e0f9a8538": "Onyx Black Panama Hat M",
-  "battlePass.seasons.july.1dac33296ed2f91f76f223208c11671c": "Onyx Black Panama Hat",
+  "battlePass.seasons.july.281bbc4b0046ba599a85251aaaa5b3dd": "GG Black Panama Hat",
+  "battlePass.seasons.july.c6b5b4b9efd078e6dfb48d3e0f9a8538": "GG Black Panama Hat M",
+  "battlePass.seasons.july.1dac33296ed2f91f76f223208c11671c": "GG Black Panama Hat",
   "battlePass.seasons.july.965952ec32bf4d0e63f239cca1e07793": "Black",
   "battlePass.seasons.july.aa7d989685b5341ea1dfd0b285a19552": "Black",
   "battlePass.seasons.july.314de6e0c15bb7bf0ff1fec766a08b06": "Money",
   "battlePass.seasons.july.f8c56b8718dd376d898057a0ff9b6dea": "Spin Wheel of Fortune",
-  "battlePass.seasons.july.97c43c9ef271fc11d8bc179a5dc10778": "Onyx Black Hoodie",
-  "battlePass.seasons.july.09ea8d507cf8a54bde829f863ec163d9": "Onyx Black Hoodie M",
-  "battlePass.seasons.july.7703182b1975609e0cad91d652fd2826": "Onyx Black Hoodie",
+  "battlePass.seasons.july.97c43c9ef271fc11d8bc179a5dc10778": "GG Black Hoodie",
+  "battlePass.seasons.july.09ea8d507cf8a54bde829f863ec163d9": "GG Black Hoodie M",
+  "battlePass.seasons.july.7703182b1975609e0cad91d652fd2826": "GG Black Hoodie",
   "battlePass.seasons.july.f59d9adb915555c5a03b06adfc06614a": "VIP Sapfire",
-  "battlePass.seasons.july.02563bb79de1aaae2fe76995f1f50c49": "Onyx Black Shorts",
-  "battlePass.seasons.july.9382fdbd515a41d2962d4e8166df75e9": "Onyx Black Shorts M",
-  "battlePass.seasons.july.3a24193bd95bb0c5d3db5fe55498a42c": "Onyx Black Shorts",
+  "battlePass.seasons.july.02563bb79de1aaae2fe76995f1f50c49": "GG Black Shorts",
+  "battlePass.seasons.july.9382fdbd515a41d2962d4e8166df75e9": "GG Black Shorts M",
+  "battlePass.seasons.july.3a24193bd95bb0c5d3db5fe55498a42c": "GG Black Shorts",
   "battlePass.seasons.july.de41b0e5c6d2a27691e8dfe08c493dac": "Black",
   "battlePass.seasons.july.3139d2b01c59209106ac219547910c15": "Black",
   "battlePass.seasons.july.eed0445a6d4a1a7bf36cdf18d08cc6a8": "Money",
   "battlePass.seasons.july.1009a9bfe51f69c4cac3c4f5fb027820": "Golden Camouflage",
-  "battlePass.seasons.july.faf0b456548f980d67c29e01c7cfed69": "Onyx Black Sneakers",
-  "battlePass.seasons.july.583b32cb7756e6007555c9a9e0fe9fd3": "Onyx Black Sneakers M",
-  "battlePass.seasons.july.05a050b97b538a34d3d65ca3a6bfe975": "Onyx Black Sneakers",
+  "battlePass.seasons.july.faf0b456548f980d67c29e01c7cfed69": "GG Black Sneakers",
+  "battlePass.seasons.july.583b32cb7756e6007555c9a9e0fe9fd3": "GG Black Sneakers M",
+  "battlePass.seasons.july.05a050b97b538a34d3d65ca3a6bfe975": "GG Black Sneakers",
   "battlePass.seasons.july.fa758582a50636bb8928ef48a99d6c53": "Black",
   "battlePass.seasons.july.0163197ba36a462edea7c6e139964704": "Black",
   "battlePass.seasons.july.ab72c8d0a384414cd7646f18622e94d0": "Coins",
@@ -46890,7 +46890,7 @@ module.exports = {
   "family.Zone": "Zone holding",
   "A": "a9a040ad28fbe34f57ce1a5dd257a587"
 };
-},{}],"bBpS":[function(require,module,exports) {
+},{}],"../shared/lang/es.json":[function(require,module,exports) {
 module.exports = {
   "wintask.reward": "Recompensa (%1%)",
   "wedding.divorce.male": "debería ser tu esposa",
@@ -70319,7 +70319,7 @@ module.exports = {
   "family.beladungBox": "Carga de la caja",
   "family.Zone": "Mantenimiento de zona"
 };
-},{}],"GVTx":[function(require,module,exports) {
+},{}],"../shared/lang/pl.json":[function(require,module,exports) {
 module.exports = {
   "wintask.reward": "Nagroda (%1%)",
   "wedding.divorce.male": "powinna być twoją żoną",
@@ -93748,7 +93748,7 @@ module.exports = {
   "family.beladungBox": "Ładowanie pudełka",
   "family.Zone": "PRZEJMOWANIE STREFY"
 };
-},{}],"pg2N":[function(require,module,exports) {
+},{}],"../shared/lang/kr.json":[function(require,module,exports) {
 module.exports = {
   "wintask.reward": "수상 내역(%1%)",
   "wedding.divorce.male": "당신의 아내가 되어야 합니다",
@@ -117176,7 +117176,7 @@ module.exports = {
   "family.wrongBox": "이 상자는 다른 업무용이므로 여기로 가져올 수 없습니다.",
   "family.beladungBox": "상자 로드하기"
 };
-},{}],"ZOny":[function(require,module,exports) {
+},{}],"../shared/lang/rs.json":[function(require,module,exports) {
 module.exports = {
   "wintask.reward": "Nagrada (%1%)",
   "wedding.divorce.male": "Treba da bude tvoja žena",
@@ -140540,7 +140540,7 @@ module.exports = {
   "family.beladungBox": "Učitavanje kutije",
   "family.Zone": "Zonsko držanje"
 };
-},{}],"vFr1":[function(require,module,exports) {
+},{}],"../shared/lang/shared.json":[function(require,module,exports) {
 module.exports = {
   "battlePass": {
     "seasons": {
@@ -140551,7 +140551,7 @@ module.exports = {
   },
   "example": "Example"
 };
-},{}],"auFu":[function(require,module,exports) {
+},{}],"../shared/lang/default.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -140559,7 +140559,7 @@ Object.defineProperty(exports, "__esModule", {
 });
 exports.DEFAULT_SELECTED_LANG = void 0;
 const DEFAULT_SELECTED_LANG = exports.DEFAULT_SELECTED_LANG = 'en';
-},{}],"Y5Ch":[function(require,module,exports) {
+},{}],"../shared/lang/index.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -140677,7 +140677,7 @@ const getAllLangData = () => {
   return langs;
 };
 exports.getAllLangData = getAllLangData;
-},{"./de.json":"qXEq","./en.json":"c4ct","./es.json":"bBpS","./pl.json":"GVTx","./kr.json":"pg2N","./rs.json":"ZOny","./shared.json":"vFr1","./default":"auFu"}],"mVNW":[function(require,module,exports) {
+},{"./de.json":"../shared/lang/de.json","./en.json":"../shared/lang/en.json","./es.json":"../shared/lang/es.json","./pl.json":"../shared/lang/pl.json","./kr.json":"../shared/lang/kr.json","./rs.json":"../shared/lang/rs.json","./shared.json":"../shared/lang/shared.json","./default":"../shared/lang/default.ts"}],"../shared/alertsSettings.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -140697,7 +140697,7 @@ const ALERTS_SETTINGS = exports.ALERTS_SETTINGS = {
   hitMaker: (0, _index.langStringDefault)("alertsSettings.aef48ac03a5f910a44267a0d0f1b4df8"),
   personalHitMarker: (0, _index.langStringDefault)("alertsSettings.6666909bbb801ceb24a84bacdc12285d")
 };
-},{"./lang/index":"Y5Ch"}],"jPpR":[function(require,module,exports) {
+},{"./lang/index":"../shared/lang/index.ts"}],"extensions/EntityMpExtensions.ts":[function(require,module,exports) {
 const entitiesPrototypes = [mp.Checkpoint.prototype, mp.Colshape.prototype, mp.Marker.prototype, mp.Object.prototype, mp.Ped.prototype, mp.Pickup.prototype, mp.Player.prototype, mp.TextLabel.prototype, mp.Vehicle.prototype, mp.DummyEntity.prototype];
 function extendEntity(key, func) {
   for (let prototype of entitiesPrototypes) {
@@ -140707,11 +140707,11 @@ function extendEntity(key, func) {
 extendEntity("getCoordsAutoAlive", function () {
   return this.getCoords(this.getHealth() > 0);
 });
-},{}],"DPuw":[function(require,module,exports) {
+},{}],"extensions/index.ts":[function(require,module,exports) {
 "use strict";
 
 require("./EntityMpExtensions");
-},{"./EntityMpExtensions":"jPpR"}],"k0IF":[function(require,module,exports) {
+},{"./EntityMpExtensions":"extensions/EntityMpExtensions.ts"}],"modules/lang.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -140737,7 +140737,7 @@ const LangString = function (key) {
 };
 exports.LangString = LangString;
 const langStringDefault = exports.langStringDefault = _lang.langStringDefault;
-},{"../../shared/lang/default":"auFu","../../shared/lang":"Y5Ch"}],"vBRx":[function(require,module,exports) {
+},{"../../shared/lang/default":"../shared/lang/default.ts","../../shared/lang":"../shared/lang/index.ts"}],"../shared/arrays.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -140791,7 +140791,7 @@ function getRandomInt(min, max) {
 function paginate(array, page_size, page_number) {
   return array.slice((page_number - 1) * page_size, page_number * page_size);
 }
-},{}],"N668":[function(require,module,exports) {
+},{}],"../shared/quests.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -141698,7 +141698,7 @@ const QUEST_BOT_DATA = exports.QUEST_BOT_DATA = [{
   model: "s_m_m_fiboffice_01",
   freeError: (0, _index.langStringDefault)("quests.9ea3ea404ea86b710ef7a09adeeec415")
 }];
-},{"./lang/index":"Y5Ch"}],"SNxO":[function(require,module,exports) {
+},{"./lang/index":"../shared/lang/index.ts"}],"../shared/system.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -142164,7 +142164,7 @@ systemUtil.blipBaseNeeded = 0.9;
 systemUtil.TELEPORT_TIME = 1000;
 systemUtil.randomArrayElement = _arrays.randomArrayElement;
 systemUtil.randomArrayElementIndex = _arrays.randomArrayElementIndex;
-},{"./arrays":"vBRx","./quests":"N668","./lang/index":"Y5Ch"}],"J335":[function(require,module,exports) {
+},{"./arrays":"../shared/arrays.ts","./quests":"../shared/quests.ts","./lang/index":"../shared/lang/index.ts"}],"../shared/custom.event.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -142210,7 +142210,7 @@ class CustomEventBase {
 exports.CustomEventBase = CustomEventBase;
 CustomEventBase.registerLocalIds = 1;
 CustomEventBase.registerHanldes = [];
-},{}],"py8h":[function(require,module,exports) {
+},{}],"modules/custom.event.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -142388,7 +142388,7 @@ mp.events.add("testDebug", () => {
   _user.user.notify(`event with max count: ${max.event}, (${max.count})`);
   _user.user.notify("test");
 });
-},{"./lang":"k0IF","../../shared/custom.event":"J335","./user":"ggMw","./system":"pi2J"}],"PABs":[function(require,module,exports) {
+},{"./lang":"modules/lang.ts","../../shared/custom.event":"../shared/custom.event.ts","./user":"modules/user.ts","./system":"modules/system.ts"}],"../shared/dynamicBlip.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -142406,7 +142406,7 @@ class DynamicBlipBase {
   }
 }
 exports.DynamicBlipBase = DynamicBlipBase;
-},{}],"TK9Y":[function(require,module,exports) {
+},{}],"modules/dynamicBlip.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -142528,7 +142528,7 @@ setInterval(() => {
   if (!_user.user.login) return;
   DynamicBlip.pool.forEach(item => item.tick());
 }, 1000);
-},{"./lang":"k0IF","./custom.event":"py8h","../../shared/dynamicBlip":"PABs","./user":"ggMw","./system":"pi2J"}],"YLDX":[function(require,module,exports) {
+},{"./lang":"modules/lang.ts","./custom.event":"modules/custom.event.ts","../../shared/dynamicBlip":"../shared/dynamicBlip.ts","./user":"modules/user.ts","./system":"modules/system.ts"}],"modules/bars/util.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -142609,7 +142609,7 @@ function drawTextLabel(label, position, options) {
   setTextEntry(label);
   drawText(position[0], position[1]);
 }
-},{}],"Sqs5":[function(require,module,exports) {
+},{}],"modules/bars/coordsAndSizes.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -142647,7 +142647,7 @@ var _default = exports.default = {
   textWrap: 0.95,
   playerTitleScale: 0.447
 };
-},{}],"ORIu":[function(require,module,exports) {
+},{}],"modules/bars/index.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -142717,7 +142717,7 @@ const timerBarPool = exports.timerBarPool = {
     timerBarPoolArr = [];
   }
 };
-},{"./coordsAndSizes":"Sqs5","./classes/TimerBarBase":"MPzd","../custom.event":"py8h","../system":"pi2J"}],"MPzd":[function(require,module,exports) {
+},{"./coordsAndSizes":"modules/bars/coordsAndSizes.ts","./classes/TimerBarBase":"modules/bars/classes/TimerBarBase.ts","../custom.event":"modules/custom.event.ts","../system":"modules/system.ts"}],"modules/bars/classes/TimerBarBase.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -142806,7 +142806,7 @@ class TimerBarBase {
 }
 exports.TimerBarBase = TimerBarBase;
 ;
-},{"../util":"YLDX","../coordsAndSizes":"Sqs5","..":"ORIu"}],"CjKg":[function(require,module,exports) {
+},{"../util":"modules/bars/util.ts","../coordsAndSizes":"modules/bars/coordsAndSizes.ts","..":"modules/bars/index.ts"}],"modules/bars/classes/TextTimerBar.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -142868,7 +142868,7 @@ class TextTimerBar extends _TimerBarBase.TimerBarBase {
 }
 exports.TextTimerBar = TextTimerBar;
 ;
-},{"../util":"YLDX","../coordsAndSizes":"Sqs5","./TimerBarBase":"MPzd","..":"ORIu"}],"WSqW":[function(require,module,exports) {
+},{"../util":"modules/bars/util.ts","../coordsAndSizes":"modules/bars/coordsAndSizes.ts","./TimerBarBase":"modules/bars/classes/TimerBarBase.ts","..":"modules/bars/index.ts"}],"modules/hudBar.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -142911,7 +142911,7 @@ const hudBar = exports.hudBar = {
     mp.game.invoke("0x10D373323E5B9C0D");
   }
 };
-},{"./bars/classes/TextTimerBar":"CjKg","./system":"pi2J","./custom.event":"py8h"}],"iqLK":[function(require,module,exports) {
+},{"./bars/classes/TextTimerBar":"modules/bars/classes/TextTimerBar.ts","./system":"modules/system.ts","./custom.event":"modules/custom.event.ts"}],"../shared/sync.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -142933,7 +142933,7 @@ class SyncShared {
 exports.SyncShared = SyncShared;
 SyncShared.data = new Map();
 SyncShared.events = [];
-},{}],"nW4K":[function(require,module,exports) {
+},{}],"modules/sync.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -142966,7 +142966,7 @@ _custom.CustomEvent.registerSocket("sync:join", data => {
   if (!val) return;
   val.map(item => SyncClass.setData(item[0], item[1]));
 });
-},{"../../shared/sync":"iqLK","./custom.event":"py8h"}],"pi2J":[function(require,module,exports) {
+},{"../../shared/sync":"../shared/sync.ts","./custom.event":"modules/custom.event.ts"}],"modules/system.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -146355,7 +146355,7 @@ const rebTm = time => {
 let timerReboot;
 _custom.CustomEvent.registerServer("server:reboot:timer", time => rebTm(time));
 const system = exports.system = SystemClass;
-},{"./lang":"k0IF","../../shared/system":"SNxO","./custom.event":"py8h","./user":"ggMw","./dynamicBlip":"TK9Y","./hudBar":"WSqW","./sync":"nW4K"}],"AMC0":[function(require,module,exports) {
+},{"./lang":"modules/lang.ts","../../shared/system":"../shared/system.ts","./custom.event":"modules/custom.event.ts","./user":"modules/user.ts","./dynamicBlip":"modules/dynamicBlip.ts","./hudBar":"modules/hudBar.ts","./sync":"modules/sync.ts"}],"../shared/gui.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -146363,7 +146363,7 @@ Object.defineProperty(exports, "__esModule", {
 });
 exports.guiNotHideList = void 0;
 const guiNotHideList = exports.guiNotHideList = ["interaction", "tablet", "phone"];
-},{}],"LUGS":[function(require,module,exports) {
+},{}],"../shared/cameraLoadingScreen.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -150768,7 +150768,7 @@ const CAMERA_LOADING_SCREEN_SCENES = exports.CAMERA_LOADING_SCREEN_SCENES = [{
   disableStaticEmitters: ["collision_781bnhb", "collision_8cue4t5"],
   loadIPL: ["mj_startscreen_spring"]
 }];
-},{}],"NnaS":[function(require,module,exports) {
+},{}],"../shared/anim.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -157208,7 +157208,7 @@ const WALKING_STYLES = exports.WALKING_STYLES = [{
   name: "anim.d3854929a0144b22901a1487d87f1065",
   animSet: "move_m@bag"
 }];
-},{}],"c0dc":[function(require,module,exports) {
+},{}],"../shared/licence.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -158063,7 +158063,7 @@ const LICENCE_CENTER_LIST = exports.LICENCE_CENTER_LIST = [{
   icon: 77,
   name: (0, _index.langStringDefault)("licence.f8839ce53f864e53738171eb3ce8d6e0")
 }];
-},{"./lang/index":"Y5Ch"}],"EDxI":[function(require,module,exports) {
+},{"./lang/index":"../shared/lang/index.ts"}],"../shared/documents.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -158140,7 +158140,7 @@ const getDocumentData = (document, date, code, id, name, social, idCreator, name
   };
 };
 exports.getDocumentData = getDocumentData;
-},{"./lang/index":"Y5Ch","./system":"SNxO"}],"OpP5":[function(require,module,exports) {
+},{"./lang/index":"../shared/lang/index.ts","./system":"../shared/system.ts"}],"../shared/clothesData.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -200245,7 +200245,7 @@ const componentsFemale = exports.componentsFemale = [{
   texture: 0,
   name: (0, _index.langStringDefault)("clothesData.7e50d7aae62f0a335be2f345cd725e89")
 }];
-},{"./lang/index":"Y5Ch"}],"Vt6D":[function(require,module,exports) {
+},{"./lang/index":"../shared/lang/index.ts"}],"../shared/cloth.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -200354,7 +200354,7 @@ const getAllShoes = function () {
   return (male ? _clothesData.componentsMale : _clothesData.componentsFemale).filter(q => q.component === 6);
 };
 exports.getAllShoes = getAllShoes;
-},{"./lang/index":"Y5Ch","./clothesData":"OpP5"}],"tsnK":[function(require,module,exports) {
+},{"./lang/index":"../shared/lang/index.ts","./clothesData":"../shared/clothesData.ts"}],"../shared/vehicles.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -200429,7 +200429,7 @@ const npcGrabCarSetting = exports.npcGrabCarSetting = {
   },
   incorrectCarText: ["Das ist mir klar, aber ich brauche dieses Verkehrsmittel nicht.", "Nein, ich brauche es nicht.", "Ich habe dieses Modell eigentlich nicht gewollt.", "Bringen Sie mir nichts, nur das, was ich verlange", (0, _index.langStringDefault)("vehicles.dccb67fe1c1a20ac8d120c0cd3fa2252")]
 };
-},{"./lang/index":"Y5Ch"}],"ixde":[function(require,module,exports) {
+},{"./lang/index":"../shared/lang/index.ts"}],"../shared/phone/locationCategories.enum.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -200463,7 +200463,7 @@ var GPSPointType;
   GPSPointType[GPSPointType["Business"] = 0] = "Business";
   GPSPointType[GPSPointType["Event"] = 1] = "Event";
 })(GPSPointType || (exports.GPSPointType = GPSPointType = {}));
-},{"../lang/index":"Y5Ch"}],"ZFkC":[function(require,module,exports) {
+},{"../lang/index":"../shared/lang/index.ts"}],"../shared/business.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -200524,7 +200524,7 @@ const StaticVehicle = exports.StaticVehicle = [{
   color1: [1, 1, 1],
   color2: [1, 1, 1]
 }];
-},{"./lang/index":"Y5Ch","./cloth":"Vt6D","./vehicles":"tsnK","./phone/locationCategories.enum":"ixde"}],"JcVt":[function(require,module,exports) {
+},{"./lang/index":"../shared/lang/index.ts","./cloth":"../shared/cloth.ts","./vehicles":"../shared/vehicles.ts","./phone/locationCategories.enum":"../shared/phone/locationCategories.enum.ts"}],"../shared/parking.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -200595,7 +200595,7 @@ const PARKING_AVIA = exports.PARKING_AVIA = [{
   z: -25.64,
   h: 326
 }];
-},{}],"nzl1":[function(require,module,exports) {
+},{}],"../shared/economy.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -200804,7 +200804,7 @@ var DONATE_STATUS;
   DONATE_STATUS[DONATE_STATUS["DONE"] = 2] = "DONE";
 })(DONATE_STATUS || (exports.DONATE_STATUS = DONATE_STATUS = {}));
 const ARREST_MONEY = exports.ARREST_MONEY = 0;
-},{"./lang/index":"Y5Ch","./business":"ZFkC","./parking":"JcVt"}],"bCq5":[function(require,module,exports) {
+},{"./lang/index":"../shared/lang/index.ts","./business":"../shared/business.ts","./parking":"../shared/parking.ts"}],"../shared/fractions.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -201240,7 +201240,7 @@ const fractionList = exports.fractionList = [{
   },
   armorName: _cloth.ArmorNames.LCNArmor
 }];
-},{"./lang/index":"Y5Ch","./cloth":"Vt6D"}],"vpPR":[function(require,module,exports) {
+},{"./lang/index":"../shared/lang/index.ts","./cloth":"../shared/cloth.ts"}],"../shared/inventory.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -213125,7 +213125,7 @@ const inventoryShared = exports.inventoryShared = {
     return weapon_list;
   }
 };
-},{"./lang/index":"Y5Ch","./licence":"c0dc","./system":"SNxO","./documents":"EDxI","./economy":"nzl1","./fractions":"bCq5"}],"TxUd":[function(require,module,exports) {
+},{"./lang/index":"../shared/lang/index.ts","./licence":"../shared/licence.ts","./system":"../shared/system.ts","./documents":"../shared/documents.ts","./economy":"../shared/economy.ts","./fractions":"../shared/fractions.ts"}],"../shared/attach.system.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -213139,7 +213139,7 @@ const WEAPON_ATTACH_LIST = exports.WEAPON_ATTACH_LIST = {
   BAT: [[24818, 0.205, -0.130, 0.025, 354, 270, 7]]
 };
 const ATTACH_BONES_LIST = exports.ATTACH_BONES_LIST = [["SKEL_ROOT", 0], ["FB_R_Brow_Out_000", 1356], ["SKEL_L_Toe0", 2108], ["MH_R_Elbow", 2992], ["SKEL_L_Finger01", 4089], ["SKEL_L_Finger02", 4090], ["SKEL_L_Finger31", 4137], ["SKEL_L_Finger32", 4138], ["SKEL_L_Finger41", 4153], ["SKEL_L_Finger42", 4154], ["SKEL_L_Finger11", 4169], ["SKEL_L_Finger12", 4170], ["SKEL_L_Finger21", 4185], ["SKEL_L_Finger22", 4186], ["RB_L_ArmRoll", 5232], ["IK_R_Hand", 6286], ["RB_R_ThighRoll", 6442], ["SKEL_R_Clavicle", 10706], ["FB_R_Lip_Corner_000", 11174], ["SKEL_Pelvis", 11816], ["IK_Head", 12844], ["SKEL_L_Foot", 14201], ["MH_R_Knee", 16335], ["FB_LowerLipRoot_000", 17188], ["FB_R_Lip_Top_000", 17719], ["SKEL_L_Hand", 18905], ["FB_R_CheekBone_000", 19336], ["FB_UpperLipRoot_000", 20178], ["FB_L_Lip_Top_000", 20279], ["FB_LowerLip_000", 20623], ["SKEL_R_Toe0", 20781], ["FB_L_CheekBone_000", 21550], ["MH_L_Elbow", 22711], ["SKEL_Spine0", 23553], ["RB_L_ThighRoll", 23639], ["PH_R_Foot", 24806], ["SKEL_Spine1", 24816], ["SKEL_Spine2", 24817], ["SKEL_Spine3", 24818], ["FB_L_Eye_000", 25260], ["SKEL_L_Finger00", 26610], ["SKEL_L_Finger10", 26611], ["SKEL_L_Finger20", 26612], ["SKEL_L_Finger30", 26613], ["SKEL_L_Finger40", 26614], ["FB_R_Eye_000", 27474], ["SKEL_R_Forearm", 28252], ["PH_R_Hand", 28422], ["FB_L_Lip_Corner_000", 29868], ["SKEL_Head", 31086], ["IK_R_Foot", 35502], ["RB_Neck_1", 35731], ["IK_L_Hand", 36029], ["SKEL_R_Calf", 36864], ["RB_R_ArmRoll", 37119], ["FB_Brow_Centre_000", 37193], ["SKEL_Neck_1", 39317], ["SKEL_R_UpperArm", 40269], ["FB_R_Lid_Upper_000", 43536], ["RB_R_ForeArmRoll", 43810], ["SKEL_L_UpperArm", 45509], ["FB_L_Lid_Upper_000", 45750], ["MH_L_Knee", 46078], ["FB_Jaw_000", 46240], ["FB_L_Lip_Bot_000", 47419], ["FB_Tongue_000", 47495], ["FB_R_Lip_Bot_000", 49979], ["SKEL_R_Thigh", 51826], ["SKEL_R_Foot", 52301], ["IK_Root", 56604], ["SKEL_R_Hand", 57005], ["SKEL_Spine_Root", 57597], ["PH_L_Foot", 57717], ["SKEL_L_Thigh", 58271], ["FB_L_Brow_Out_000", 58331], ["SKEL_R_Finger00", 58866], ["SKEL_R_Finger10", 58867], ["SKEL_R_Finger20", 58868], ["SKEL_R_Finger30", 58869], ["SKEL_R_Finger40", 58870], ["PH_L_Hand", 60309], ["RB_L_ForeArmRoll", 61007], ["SKEL_L_Forearm", 61163], ["FB_UpperLip_000", 61839], ["SKEL_L_Calf", 63931], ["SKEL_R_Finger01", 64016], ["SKEL_R_Finger02", 64017], ["SKEL_R_Finger31", 64064], ["SKEL_R_Finger32", 64065], ["SKEL_R_Finger41", 64080], ["SKEL_R_Finger42", 64081], ["SKEL_R_Finger11", 64096], ["SKEL_R_Finger12", 64097], ["SKEL_R_Finger21", 64112], ["SKEL_R_Finger22", 64113], ["SKEL_L_Clavicle", 64729], ["FACIAL_facialRoot", 65068], ["IK_L_Foot", 65245]];
-},{}],"sXtZ":[function(require,module,exports) {
+},{}],"modules/attach.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -213386,7 +213386,7 @@ _inventory.inventoryShared.itemsAttachBody.map(item => _attach.WEAPON_ATTACH_LIS
 _custom.CustomEvent.registerServer("attach:removeLocal", id => {
   AttachSystem.removeLocal(id);
 });
-},{"./lang":"k0IF","../../shared/inventory":"vpPR","./user":"ggMw","./gui":"bk91","./custom.event":"py8h","../../shared/attach.system":"TxUd","./system":"pi2J"}],"KnNo":[function(require,module,exports) {
+},{"./lang":"modules/lang.ts","../../shared/inventory":"../shared/inventory.ts","./user":"modules/user.ts","./gui":"modules/gui.ts","./custom.event":"modules/custom.event.ts","../../shared/attach.system":"../shared/attach.system.ts","./system":"modules/system.ts"}],"modules/minigame.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -213416,7 +213416,7 @@ mp.events.add("minigame:status", (id, status) => {
   handle(status);
   handlers.delete(id);
 });
-},{"./custom.event":"py8h","./gui":"bk91"}],"elL5":[function(require,module,exports) {
+},{"./custom.event":"modules/custom.event.ts","./gui":"modules/gui.ts"}],"../shared/carry.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -213482,7 +213482,7 @@ const CARRY_LIST = exports.CARRY_LIST = [{
     rotation: new mp.Vector3(0, 0, 0.0)
   }
 }];
-},{"./lang/index":"Y5Ch"}],"Aiz7":[function(require,module,exports) {
+},{"./lang/index":"../shared/lang/index.ts"}],"modules/menu.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -213779,7 +213779,7 @@ function openMenu(id, title, subtitle, items, customParams) {
   m.open(customParams.selected);
   reopen = false;
 }
-},{"./lang":"k0IF","./custom.event":"py8h","./gui":"bk91","./controls":"yuOK"}],"ghdA":[function(require,module,exports) {
+},{"./lang":"modules/lang.ts","./custom.event":"modules/custom.event.ts","./gui":"modules/gui.ts","./controls":"modules/controls.ts"}],"modules/raycast.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -213960,7 +213960,7 @@ function sub(vector1, vector2) {
 function mulNumber(vector1, value) {
   return new mp.Vector3(vector1.x * value, vector1.y * value, vector1.z * value);
 }
-},{"../../shared/system":"SNxO"}],"yuOK":[function(require,module,exports) {
+},{"../../shared/system":"../shared/system.ts"}],"modules/controls.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -214230,7 +214230,7 @@ mp.events.add("enableCursor", () => {
 mp.events.add("disableCursor", () => {
   tempCursorStatus(false);
 });
-},{"./gui":"bk91","./custom.event":"py8h","./menu":"Aiz7","./raycast":"ghdA","./system":"pi2J"}],"QJy9":[function(require,module,exports) {
+},{"./gui":"modules/gui.ts","./custom.event":"modules/custom.event.ts","./menu":"modules/menu.ts","./raycast":"modules/raycast.ts","./system":"modules/system.ts"}],"modules/carry.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -214373,7 +214373,7 @@ mp.events.add("playerStartedEnterVehicle", handle => {
   if (!isPlayerCarryOrCarried()) return;
   removeCarry(mp.players.local);
 });
-},{"./lang":"k0IF","../../shared/carry":"elL5","./controls":"yuOK","./user":"ggMw","./gui":"bk91","./custom.event":"py8h","./anim":"stJJ"}],"e4XL":[function(require,module,exports) {
+},{"./lang":"modules/lang.ts","../../shared/carry":"../shared/carry.ts","./controls":"modules/controls.ts","./user":"modules/user.ts","./gui":"modules/gui.ts","./custom.event":"modules/custom.event.ts","./anim":"modules/anim.ts"}],"../shared/anticheat.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -214387,7 +214387,7 @@ _inventory.weapon_list.map(weap => {
     if (mp.players.local) weapon_hashes.push([weap.hash.toUpperCase(), Number(mp.game.joaat(weap.hash))]);else weapon_hashes.push([weap.hash.toUpperCase(), Number(mp.joaat(weap.hash))]);
   }
 });
-},{"./inventory":"vpPR"}],"dSZZ":[function(require,module,exports) {
+},{"./inventory":"../shared/inventory.ts"}],"../shared/construction.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -214413,7 +214413,7 @@ const CONSTRUCTION_HOUSES = exports.CONSTRUCTION_HOUSES = [{
   reward: 86000,
   sets: [["pp_floor1", -787.48, 321.0757, 127.14, 0, (0, _index.langStringDefault)("construction.5f07d1e309c9f93a3477a4cadbe825ec"), "WORLD_HUMAN_GARDENER_PLANT", 10, 1], ["pp_floor2", -783.9006, 318.7404, 127.14, 0, (0, _index.langStringDefault)("construction.232b0770cdf5f889ccacea07c541215f"), "WORLD_HUMAN_GARDENER_PLANT", 10, 1], ["pp_floor3", -780.076, 318.7404, 127.14, 0, (0, _index.langStringDefault)("construction.fdd47834e8afbf0cdf33f7fe52a4c1d3"), "WORLD_HUMAN_GARDENER_PLANT", 10, 1], ["pp_floor4", -778.1946, 318.7404, 127.14, 0, (0, _index.langStringDefault)("construction.a0358a62357f7e9b3bab9168db8ee7d3"), "WORLD_HUMAN_GARDENER_PLANT", 10, 1], ["pp_floor5", -775.2689, 318.7404, 127.14, 0, (0, _index.langStringDefault)("construction.d50e13c386c5179817a56a049dbeb905"), "WORLD_HUMAN_GARDENER_PLANT", 10, 1], ["pp_floor6", -775.7347, 318.7404, 127.14, 0, (0, _index.langStringDefault)("construction.2ab84c72533b54c52db5064aed1d4db3"), "WORLD_HUMAN_GARDENER_PLANT", 10, 1], ["pp_floor7", -775.7347, 327.3982, 127.14, 0, (0, _index.langStringDefault)("construction.7cf30ac20b0b26f3b3ae7fee6b9d5ae9"), "WORLD_HUMAN_GARDENER_PLANT", 10, 1], ["pp_floor8", -778.6219, 327.3982, 127.14, 0, (0, _index.langStringDefault)("construction.ab103fc73a2293421e3079894fd08520"), "WORLD_HUMAN_GARDENER_PLANT", 10, 1], ["pp_floor9", -776.2374, 330.5549, 127.14, 0, (0, _index.langStringDefault)("construction.17b389906978fb4e9eb338a6efeb5eff"), "WORLD_HUMAN_GARDENER_PLANT", 10, 1], ["pp_floor10", -787.4617, 328.8468, 127.14, 0, (0, _index.langStringDefault)("construction.b5eca94106e9e1f6b82b14659d0ba4a1"), "WORLD_HUMAN_GARDENER_PLANT", 10, 1], ["pp_floor11", -783.7022, 328.3, 127.14, 0, (0, _index.langStringDefault)("construction.3717a0d5c896d02e54ce7b1d010086ad"), "WORLD_HUMAN_GARDENER_PLANT", 10, 1], ["pp_floor12", -780.0383, 328.3, 127.14, 0, (0, _index.langStringDefault)("construction.e05ef914e04708a4e988c1f46bfbdcbb"), "WORLD_HUMAN_GARDENER_PLANT", 10, 1], ["pp_floor13", -778.1489, 328.3, 127.14, 0, (0, _index.langStringDefault)("construction.d0a91a527b6196051ba5e582445a24e2"), "WORLD_HUMAN_GARDENER_PLANT", 10, 1], ["pp_floor14", -773.9064, 333.7294, 127.14, 0, (0, _index.langStringDefault)("construction.341151b75a66ef701924933782e8daee"), "WORLD_HUMAN_GARDENER_PLANT", 10, 1], ["pp_floor15", -769.773, 334.8942, 127.14, 0, (0, _index.langStringDefault)("construction.13a8ed0b7fcd50d574eee7873407fad7"), "WORLD_HUMAN_GARDENER_PLANT", 10, 1], ["pp_floor16", -767.7822, 337.6885, 127.14, 0, (0, _index.langStringDefault)("construction.513e96df77986a1068bf8eb5b6250f79"), "WORLD_HUMAN_GARDENER_PLANT", 10, 1], ["pp_floor17", -770.8292, 337.1935, 127.14, 0, (0, _index.langStringDefault)("construction.5a8c047e58ee498de62e31606cfe52aa"), "WORLD_HUMAN_GARDENER_PLANT", 10, 1], ["pp_wall1", -790.6187, 319.5262, 127.14, 88, (0, _index.langStringDefault)("construction.5ce72de12acc88a41bc3fa1767c7d1a4"), "WORLD_HUMAN_HAMMERING", 10, 2], ["pp_wall2", -789.3102, 323.6355, 127.14, 353, (0, _index.langStringDefault)("construction.434725ec828d74e0c4b7b15ccc01fe0b"), "WORLD_HUMAN_HAMMERING", 10, 2], ["pp_wall3", -787.4655, 324.6894, 127.14, 96, (0, _index.langStringDefault)("construction.cd51d0ff6422ecfc847a7f7637024290"), "WORLD_HUMAN_HAMMERING", 10, 2], ["pp_wall4", -789.3287, 325.7908, 127.14, 182, (0, _index.langStringDefault)("construction.109725a9f592795c9fd3cedd2b7b25fc"), "WORLD_HUMAN_HAMMERING", 10, 2], ["pp_wall5", -790.0692, 328.319, 127.14, 93, (0, _index.langStringDefault)("construction.c9c05df0f88105de47c24d2238e3df7c"), "WORLD_HUMAN_HAMMERING", 10, 2], ["pp_wall6", -785.418, 331.7086, 127.14, 359, (0, _index.langStringDefault)("construction.bb1853029b1c2f3f188486d157b689aa"), "WORLD_HUMAN_HAMMERING", 10, 2], ["pp_wall7", -779.5437, 330.6489, 127.14, 356, (0, _index.langStringDefault)("construction.4de74e85182ca4c1f7a7e0eeb6e1796a"), "WORLD_HUMAN_HAMMERING", 10, 2], ["pp_wall8", -774.2369, 331.459, 127.14, 358, (0, _index.langStringDefault)("construction.f15fb2299865f347935444394ef75afb"), "WORLD_HUMAN_HAMMERING", 10, 2], ["pp_wall9", -773.8049, 326.1978, 127.14, 270, (0, _index.langStringDefault)("construction.7e39dd932b0e1221f16c66b0f79a784c"), "WORLD_HUMAN_HAMMERING", 10, 2], ["pp_wall10", -773.8049, 317.7644, 127.14, 270, (0, _index.langStringDefault)("construction.506be6695bdf8d73507d71aacc7c350b"), "WORLD_HUMAN_HAMMERING", 10, 2], ["pp_wall11", -776.147, 314.5254, 127.14, 184, (0, _index.langStringDefault)("construction.7537fb414f8deb4d372382d09d829cd3"), "WORLD_HUMAN_HAMMERING", 10, 2], ["pp_wall12", -780.5873, 314.2187, 127.14, 231, (0, _index.langStringDefault)("construction.b725440b0f21e224fa7670f3055807fd"), "WORLD_HUMAN_HAMMERING", 10, 2], ["pp_wall13", -787.3307, 316.3463, 127.14, 88, (0, _index.langStringDefault)("construction.249123b169a1f17eafbad7b8e081cd99"), "WORLD_HUMAN_HAMMERING", 10, 2], ["pp_wall14", -789.3861, 318.601, 127.14, 181, (0, _index.langStringDefault)("construction.b4b3d0fcc56ddcb076396af3ff727636"), "WORLD_HUMAN_HAMMERING", 10, 2], ["pp_wall15", -777.7453, 324.7846, 127.14, 99, (0, _index.langStringDefault)("construction.7616d6e4107ba64485b59c912e34d228"), "WORLD_HUMAN_HAMMERING", 10, 2], ["pp_wall16", -777.9772, 332.547, 127.14, 181, (0, _index.langStringDefault)("construction.6be9b1efc39d39ace2ef3d5615227897"), "WORLD_HUMAN_HAMMERING", 10, 2], ["pp_wall17", -779.3784, 333.5221, 127.14, 86, (0, _index.langStringDefault)("construction.8666a6dbd22acaf328a815a0cf3e0d84"), "WORLD_HUMAN_HAMMERING", 10, 2], ["pp_wall18", -776.8394, 334.6281, 127.14, 359, (0, _index.langStringDefault)("construction.e58ae1a5dbf5154aba66e8df8640b435"), "WORLD_HUMAN_HAMMERING", 10, 2], ["pp_wall19", -773.7628, 337.7965, 127.14, 91, (0, _index.langStringDefault)("construction.68413dd2c4eb4f5741982df200c364c8"), "WORLD_HUMAN_HAMMERING", 10, 2], ["pp_wall20", -769.863, 339.9488, 127.14, 357, (0, _index.langStringDefault)("construction.63aad7fccb28f325a476551d85c755ec"), "WORLD_HUMAN_HAMMERING", 10, 2], ["pp_wall21", -766.056, 336.4696, 127.14, 271, (0, _index.langStringDefault)("construction.78ede0d6df7871708511a5d9f405e1e9"), "WORLD_HUMAN_HAMMERING", 10, 2], ["pp_wall22", -769.4066, 332.6429, 127.14, 171, (0, _index.langStringDefault)("construction.b17ef6467969a4ad672c0dafaac61c9c"), "WORLD_HUMAN_HAMMERING", 10, 2], ["pp_door1", -790.5096, 321.0173, 127.14, 0, (0, _index.langStringDefault)("construction.4e402afc4496392e145ec063a37cfd1d"), "CODE_HUMAN_MEDIC_TEND_TO_DEAD", 10, 3], ["pp_door2", -776.1579, 331.6445, 127.14, 0, (0, _index.langStringDefault)("construction.128f5f84cf7128bcf466687afde8c088"), "CODE_HUMAN_MEDIC_TEND_TO_DEAD", 10, 3], ["pp_kitchen1", -784.2786, 330.5264, 127.14, 0, (0, _index.langStringDefault)("construction.04a4e7b16179e404ccf7bef78adca04f"), "CODE_HUMAN_MEDIC_TEND_TO_DEAD", 10, 4], ["pp_kitchen2", -788.6039, 328.5783, 127.14, 0, (0, _index.langStringDefault)("construction.840f79d16bb192bbe536c28408e77573"), "CODE_HUMAN_MEDIC_TEND_TO_DEAD", 10, 4], ["pp_stroykabed", -771.0731, 336.9496, 127.14, 0, (0, _index.langStringDefault)("construction.d7cc55c36ed650dd3aca599a39f5d3e1"), "CODE_HUMAN_MEDIC_TEND_TO_DEAD", 10, 4], ["pp_stroykabedraz", -773.6128, 335.3019, 127.14, 0, (0, _index.langStringDefault)("construction.f5421747e83241ad5390dce4d2a5c6a5"), "CODE_HUMAN_MEDIC_TEND_TO_DEAD", 10, 4], ["pp_stroykabeddec", -771.7029, 332.9954, 127.14, 0, (0, _index.langStringDefault)("construction.fc648739e995be97fafc0691b291d599"), "CODE_HUMAN_MEDIC_TEND_TO_DEAD", 10, 4], ["pp_kitchendec", -783.7343, 326.3725, 127.14, 0, (0, _index.langStringDefault)("construction.8de3296f0853253f46164c18ec852549"), "CODE_HUMAN_MEDIC_TEND_TO_DEAD", 10, 5], ["pp_mainlounge", -778.3633, 317.5556, 127.14, 0, (0, _index.langStringDefault)("construction.bb0d4e0a97274efa0ce7e4317d8c2ea3"), "CODE_HUMAN_MEDIC_TEND_TO_DEAD", 10, 5], ["pp_maindec", -774.7797, 324.3287, 127.14, 0, (0, _index.langStringDefault)("construction.c1092c928c6adfdbace6185ed42c06f5"), "CODE_HUMAN_MEDIC_TEND_TO_DEAD", 10, 5], ["pp_decorderevo", -789.1453, 322.7384, 127.14, 0, (0, _index.langStringDefault)("construction.22f8987a9db79652969968bba6e7376a"), "CODE_HUMAN_MEDIC_TEND_TO_DEAD", 10, 5]]
 }];
-},{"./lang/index":"Y5Ch"}],"WVCz":[function(require,module,exports) {
+},{"./lang/index":"../shared/lang/index.ts"}],"../shared/savezone.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -214811,7 +214811,7 @@ const REDZONE_POSITIONS = exports.REDZONE_POSITIONS = [{
   z: 0,
   r: 0
 }];
-},{"./construction":"dSZZ"}],"rRJw":[function(require,module,exports) {
+},{"./construction":"../shared/construction.ts"}],"../shared/GameVisualElement.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -214882,7 +214882,7 @@ const SendUpdate = (player, type) => {
   mp.events.call(`_userUpdated_${type}`, player);
 };
 exports.SendUpdate = SendUpdate;
-},{}],"mP1f":[function(require,module,exports) {
+},{}],"../shared/checkpoints.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -215027,7 +215027,7 @@ class colshapeHandleBase extends _GameVisualElement.GameVisualElement {
   }
 }
 exports.colshapeHandleBase = colshapeHandleBase;
-},{"./GameVisualElement":"rRJw"}],"Q8Qb":[function(require,module,exports) {
+},{"./GameVisualElement":"../shared/GameVisualElement.ts"}],"../shared/scaleform.mp.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -215039,7 +215039,7 @@ const DEFAULT_SCALE = exports.DEFAULT_SCALE = {
   y: 1,
   z: 1
 };
-},{}],"p2OF":[function(require,module,exports) {
+},{}],"modules/scaleform.mp.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -215328,7 +215328,7 @@ mp.events.add("render", () => {
     item.render();
   });
 });
-},{"./system":"pi2J","../../shared/scaleform.mp":"Q8Qb","./custom.event":"py8h","./user":"ggMw"}],"FJpA":[function(require,module,exports) {
+},{"./system":"modules/system.ts","../../shared/scaleform.mp":"../shared/scaleform.mp.ts","./custom.event":"modules/custom.event.ts","./user":"modules/user.ts"}],"../shared/casino/main.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -215392,7 +215392,7 @@ const CASINO_BUY_CHIPS_INTERFACE = exports.CASINO_BUY_CHIPS_INTERFACE = [{
 }];
 const getChipIndexBySum = sum => CHIPS_TYPE.findIndex(q => q === sum);
 exports.getChipIndexBySum = getChipIndexBySum;
-},{}],"qT91":[function(require,module,exports) {
+},{}],"../shared/casino/roulette.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -215643,7 +215643,7 @@ const ROULETTE_MAP_ANIMS = exports.ROULETTE_MAP_ANIMS = {
   [30]: 9,
   [0]: 38
 };
-},{"../lang/index":"Y5Ch","./main":"FJpA"}],"mcyQ":[function(require,module,exports) {
+},{"../lang/index":"../shared/lang/index.ts","./main":"../shared/casino/main.ts"}],"modules/cameraManager.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -215861,7 +215861,7 @@ const drawCameraConf = function (conf) {
   });
 };
 exports.drawCameraConf = drawCameraConf;
-},{"./system":"pi2J"}],"lLPJ":[function(require,module,exports) {
+},{"./system":"modules/system.ts"}],"modules/casino/advanced.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -215881,7 +215881,7 @@ const needCasinoExit = () => {
   return status;
 };
 exports.needCasinoExit = needCasinoExit;
-},{}],"ngv5":[function(require,module,exports) {
+},{}],"../shared/vip.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -216075,7 +216075,7 @@ const PACKETS = exports.PACKETS = [{
     }]
   }
 }];
-},{"./lang/index":"Y5Ch"}],"YFCp":[function(require,module,exports) {
+},{"./lang/index":"../shared/lang/index.ts"}],"modules/casino/roulette.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -216953,7 +216953,7 @@ mp.events.add("click", (x, y, upOrDown, leftOrRight) => {
     }
   }
 });
-},{"../lang":"k0IF","../../../shared/casino/roulette":"qT91","../cameraManager":"mcyQ","../system":"pi2J","../custom.event":"py8h","../user":"ggMw","../../../shared/casino/main":"FJpA","../gui":"bk91","../controls":"yuOK","./advanced":"lLPJ","../../../shared/vip":"ngv5"}],"L17Q":[function(require,module,exports) {
+},{"../lang":"modules/lang.ts","../../../shared/casino/roulette":"../shared/casino/roulette.ts","../cameraManager":"modules/cameraManager.ts","../system":"modules/system.ts","../custom.event":"modules/custom.event.ts","../user":"modules/user.ts","../../../shared/casino/main":"../shared/casino/main.ts","../gui":"modules/gui.ts","../controls":"modules/controls.ts","./advanced":"modules/casino/advanced.ts","../../../shared/vip":"../shared/vip.ts"}],"../shared/casino/slots.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -217101,7 +217101,7 @@ const slotMachineData = exports.slotMachineData = {
   rulesMap,
   rulesPercentage
 };
-},{}],"scHn":[function(require,module,exports) {
+},{}],"modules/casino/slots.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -217442,7 +217442,7 @@ mp.events.add("render", () => {
     }
   }
 });
-},{"../lang":"k0IF","../../../shared/casino/slots":"L17Q","../system":"pi2J","../custom.event":"py8h","../user":"ggMw","../../../shared/casino/main":"FJpA","../gui":"bk91","./advanced":"lLPJ"}],"EbPE":[function(require,module,exports) {
+},{"../lang":"modules/lang.ts","../../../shared/casino/slots":"../shared/casino/slots.ts","../system":"modules/system.ts","../custom.event":"modules/custom.event.ts","../user":"modules/user.ts","../../../shared/casino/main":"../shared/casino/main.ts","../gui":"modules/gui.ts","./advanced":"modules/casino/advanced.ts"}],"../shared/casino/dice.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -217600,7 +217600,7 @@ const getCasinoDiceTable = id => {
   return DICE_TABLES_LIST[id];
 };
 exports.getCasinoDiceTable = getCasinoDiceTable;
-},{"../lang/index":"Y5Ch","./main":"FJpA"}],"UScX":[function(require,module,exports) {
+},{"../lang/index":"../shared/lang/index.ts","./main":"../shared/casino/main.ts"}],"modules/casino/dice.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -217877,7 +217877,7 @@ setInterval(() => {
     mp.game.invoke("0x971DA0055324D033", object.handle, (0, _dice.getCasinoDiceTable)(table.id).isVip ? _dice.DICE_TABLE_SETTINGS.TABLE_COLOR.VIP : _dice.DICE_TABLE_SETTINGS.TABLE_COLOR.DEFAULT);
   });
 }, 2000);
-},{"../lang":"k0IF","../../../shared/casino/dice":"EbPE","../user":"ggMw","../../../shared/casino/roulette":"qT91","../checkpoints":"XCJl","../custom.event":"py8h","../system":"pi2J","../../../shared/casino/main":"FJpA","../cameraManager":"mcyQ","../gui":"bk91","./advanced":"lLPJ"}],"XCJl":[function(require,module,exports) {
+},{"../lang":"modules/lang.ts","../../../shared/casino/dice":"../shared/casino/dice.ts","../user":"modules/user.ts","../../../shared/casino/roulette":"../shared/casino/roulette.ts","../checkpoints":"modules/checkpoints.ts","../custom.event":"modules/custom.event.ts","../system":"modules/system.ts","../../../shared/casino/main":"../shared/casino/main.ts","../cameraManager":"modules/cameraManager.ts","../gui":"modules/gui.ts","./advanced":"modules/casino/advanced.ts"}],"modules/checkpoints.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -218136,7 +218136,7 @@ const playerExitColshape = () => {
   mp.events.call("playerExitColshape");
 };
 exports.playerExitColshape = playerExitColshape;
-},{"./menu":"Aiz7","./custom.event":"py8h","../../shared/checkpoints":"mP1f","./controls":"yuOK","./gui":"bk91","./user":"ggMw","./system":"pi2J","./scaleform.mp":"p2OF","./casino/roulette":"YFCp","./casino/slots":"scHn","./casino/dice":"UScX"}],"Q1Tk":[function(require,module,exports) {
+},{"./menu":"modules/menu.ts","./custom.event":"modules/custom.event.ts","../../shared/checkpoints":"../shared/checkpoints.ts","./controls":"modules/controls.ts","./gui":"modules/gui.ts","./user":"modules/user.ts","./system":"modules/system.ts","./scaleform.mp":"modules/scaleform.mp.ts","./casino/roulette":"modules/casino/roulette.ts","./casino/slots":"modules/casino/slots.ts","./casino/dice":"modules/casino/dice.ts"}],"modules/construction.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -218255,7 +218255,7 @@ _custom.CustomEvent.registerServer("construction:set:start", (configId, id) => {
     drawStaticName: "scaleform"
   });
 });
-},{"./lang":"k0IF","./custom.event":"py8h","../../shared/construction":"dSZZ","./checkpoints":"XCJl","./anim":"stJJ","./user":"ggMw","./hudBar":"WSqW","./gui":"bk91"}],"nff8":[function(require,module,exports) {
+},{"./lang":"modules/lang.ts","./custom.event":"modules/custom.event.ts","../../shared/construction":"../shared/construction.ts","./checkpoints":"modules/checkpoints.ts","./anim":"modules/anim.ts","./user":"modules/user.ts","./hudBar":"modules/hudBar.ts","./gui":"modules/gui.ts"}],"modules/jobs/firefighter/config.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -218273,7 +218273,7 @@ const FIREPLACE_TYPE_CONFIGS = exports.FIREPLACE_TYPE_CONFIGS = new Map([["small
   scale: 5,
   hp: 700
 }]]);
-},{}],"eKKM":[function(require,module,exports) {
+},{}],"modules/jobs/firefighter/firespots.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -218377,7 +218377,7 @@ function createParticleFx(assetName, effectName, position, scale) {
   mp.game.graphics.setPtfxAssetNextCall(assetName);
   return mp.game.graphics.startParticleFxLoopedAtCoord(effectName, position.x, position.y, position.z, 0, 0, 0, scale, false, false, false, true);
 }
-},{"../../custom.event":"py8h","../../../../shared/system":"SNxO","./config":"nff8"}],"ae5U":[function(require,module,exports) {
+},{"../../custom.event":"modules/custom.event.ts","../../../../shared/system":"../shared/system.ts","./config":"modules/jobs/firefighter/config.ts"}],"modules/jobs/firefighter/extinguishing.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -218420,7 +218420,7 @@ function fireplacesComparerByDistance(a, b, position) {
 _custom.CustomEvent.registerServer("firefighter:getMixtureInWeapon", () => {
   return _user.user.currentAmmo;
 });
-},{"./firespots":"eKKM","../../../../shared/system":"SNxO","../../custom.event":"py8h","../../user":"ggMw"}],"ehdN":[function(require,module,exports) {
+},{"./firespots":"modules/jobs/firefighter/firespots.ts","../../../../shared/system":"../shared/system.ts","../../custom.event":"modules/custom.event.ts","../../user":"modules/user.ts"}],"modules/savezone.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -218502,7 +218502,7 @@ _custom.CustomEvent.registerServer("safezone:init", disabledZones => {
     _savezone.safeZones[zone].disabled = true;
   });
 });
-},{"../../shared/savezone":"WVCz","./system":"pi2J","./custom.event":"py8h","./user":"ggMw","./controls":"yuOK","./construction":"Q1Tk","../../shared/casino/main":"FJpA","./jobs/firefighter/extinguishing":"ae5U","./businesses/autosalon":"eXav"}],"Qh13":[function(require,module,exports) {
+},{"../../shared/savezone":"../shared/savezone.ts","./system":"modules/system.ts","./custom.event":"modules/custom.event.ts","./user":"modules/user.ts","./controls":"modules/controls.ts","./construction":"modules/construction.ts","../../shared/casino/main":"../shared/casino/main.ts","./jobs/firefighter/extinguishing":"modules/jobs/firefighter/extinguishing.ts","./businesses/autosalon":"modules/businesses/autosalon.ts"}],"modules/protection.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -218698,7 +218698,7 @@ mp.events.add("render", () => {
     }
   }
 });
-},{"./lang":"k0IF","../../shared/anticheat":"e4XL","./user":"ggMw","./custom.event":"py8h","./system":"pi2J","./savezone":"ehdN"}],"eXav":[function(require,module,exports) {
+},{"./lang":"modules/lang.ts","../../shared/anticheat":"../shared/anticheat.ts","./user":"modules/user.ts","./custom.event":"modules/custom.event.ts","./system":"modules/system.ts","./savezone":"modules/savezone.ts"}],"modules/businesses/autosalon.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -218887,7 +218887,7 @@ const respawnVehicle = function () {
     vehColor();
   }, 10);
 };
-},{"../lang":"k0IF","../custom.event":"py8h","../user":"ggMw","../gui":"bk91","../controls":"yuOK","../protection":"Qh13","../camera":"h8FB"}],"ZNkb":[function(require,module,exports) {
+},{"../lang":"modules/lang.ts","../custom.event":"modules/custom.event.ts","../user":"modules/user.ts","../gui":"modules/gui.ts","../controls":"modules/controls.ts","../protection":"modules/protection.ts","../camera":"modules/camera.ts"}],"../shared/player.in.vehicle.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -220997,7 +220997,7 @@ const PLAYER_IN_VEHICLE_CONFIG = exports.PLAYER_IN_VEHICLE_CONFIG = [{
   place_z: 0.00
 }];
 const OPENING_HOOD_LIST = exports.OPENING_HOOD_LIST = ["benson", "biff", "cerberus", "cerberus2", "cerberus3", "packer", "phantom", "phantom3", "pounder", "pounder2", "stockade", "stockade3", "terbyte", "asbo", "blista", "brioso", "club", "dilettante", "dilettante2", "kanjo", "issi2", "issi3", "issi4", "issi5", "issi6", "panto", "prairie", "rhapsody", "cogcabrio", "exemplar", "f620", "felon", "felon2", "jackal", "oracle", "oracle2", "sentinel", "sentinel2", "windsor", "windsor2", "zion", "zion2", "ambulance", "fbi", "fbi2", "lguard", "pbus", "police", "police2", "police3", "police4", "policeold1", "policeold2", "pranger", "riot", "sheriff", "sheriff2", "flatbed", "guardian", "mixer", "mixer2", "rubble", "tiptruck", "tiptruck2", "barracks", "barracks2", "barracks3", "crusader", "blade", "buccaneer", "buccaneer2", "chino", "chino2", "clique", "coquette3", "deviant", "dominator", "dominator2", "dominator3", "dominator4", "dominator5", "dominator6", "dukes", "dukes2", "dukes3", "faction", "faction2", "faction3", "ellie", "gauntlet", "gauntlet2", "gauntlet3", "gauntlet4", "gauntlet5", "hermes", "hotknife", "hustler", "impaler", "impaler2", "impaler3", "impaler4", "imperator", "imperator2", "imperator3", "lurcher", "moonbeam", "moonbeam2", "nightshade", "phoenix", "picador", "ratloader", "ratloader2", "ruiner", "ruiner2", "sabregt", "sabregt2", "slamvan", "slamvan2", "slamvan3", "slamvan4", "slamvan5", "slamvan6", "stalion", "stalion2", "tampa", "tampa3", "tulip", "vamos", "vigero", "virgo", "virgo2", "virgo3", "voodoo", "voodoo2", "yosemite", "yosemite2", "yosemite3", "bfinjection", "bodhi2", "brawler", "bruiser", "bruiser2", "bruiser3", "caracara", "caracara2", "dloader", "dubsta3", "everon", "freecrawler", "hellion", "kalahari", "kamacho", "marshall", "mesa3", "monster", "monster3", "monster4", "monster5", "rancherxl", "rancherxl2", "rebel", "rebel2", "riata", "sandking", "sandking2", "technical", "technical2", "technical3", "baller", "baller2", "baller3", "baller4", "baller5", "baller6", "bjxl", "cavalcade", "cavalcade2", "contender", "dubsta", "dubsta2", "fq2", "granger", "gresley", "habanero", "huntley", "landstalker", "landstalker2", "mesa", "mesa2", "novak", "patriot", "patriot2", "radi", "rebla", "rocoto", "seminole", "seminole2", "serrano", "toros", "xls", "xls2", "asea", "asea2", "asterope", "cog55", "cog552", "cognoscenti", "cognoscenti2", "emperor", "emperor2", "emperor3", "fugitive", "glendale", "glendale2", "ingot", "intruder", "limo2", "premier", "primo", "primo2", "regina", "romero", "stafford", "stanier", "stratum", "stretch", "superd", "surge", "tailgater", "warrener", "washington", "pbus2", "rentalbus", "taxi", "tourbus", "alpha", "banshee", "bestiagts", "blista2", "blista3", "buffalo", "buffalo2", "buffalo3", "carbonizzare", "comet2", "comet3", "comet4", "comet5", "coquette", "coquette4", "drafter", "elegy", "elegy2", "feltzer2", "flashgt", "furoregt", "fusilade", "futo", "gb200", "komoda", "imorgon", "issi7", "italigto", "jugular", "jester", "jester2", "jester3", "khamelion", "kuruma", "kuruma2", "locust", "lynx", "massacro", "massacro2", "neo", "neon", "ninef", "ninef2", "omnis", "paragon", "paragon2", "pariah", "penumbra", "penumbra2", "raiden", "rapidgt", "rapidgt2", "revolter", "schafter2", "schafter3", "schafter4", "schafter5", "schafter6", "schlagen", "schwarzer", "sentinel3", "seven70", "specter", "specter2", "streiter", "sugoi", "sultan", "sultan2", "surano", "tampa2", "tropos", "verlierer2", "vstr", "ardent", "btype", "btype3", "casco", "cheetah2", "coquette2", "deluxo", "dynasty", "fagaloa", "feltzer3", "gt500", "infernus2", "jb7002", "jb700", "mamba", "manana", "manana2", "michelli", "nebula", "peyote", "peyote3", "pigalle", "rapidgt3", "retinue", "retinue2", "savestra", "stinger", "stingergt", "stromberg", "swinger", "torero", "tornado", "tornado2", "tornado3", "tornado4", "tornado5", "turismo2", "viseris", "z190", "ztype", "zion", "cheburek", "adder", "autarch", "banshee2", "bullet", "cyclone", "entity2", "entityxf", "emerus", "furia", "gp1", "infernus", "italigtb", "italigtb2", "krieger", "nero", "nero2", "osiris", "pfister811", "reaper", "sc1", "sheava", "sultanrs", "t20", "tempesta", "thrax", "tyrant", "tyrus", "vacca", "voltic", "voltic2", "xa21", "zentorno", "zorrusso", "sadler", "sadler2", "scrap", "towtruck", "towtruck2", "tractor2", "tractor3", "utillitruck", "utillitruck2", "utillitruck3", "bison", "bison2", "bison3", "bobcatxl", "boxville", "boxville2", "boxville3", "boxville4", "burrito", "burrito2", "burrito3", "burrito4", "burrito5", "camper", "gburrito", "gburrito2", "minivan", "minivan2", "paradise", "pony", "pony2", "rumpo", "rumpo2", "rumpo3", "speedo", "speedo2", "speedo4", "taco", "youga", "youga2"];
-},{}],"J8pg":[function(require,module,exports) {
+},{}],"modules/vehicles.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -221335,7 +221335,7 @@ _custom.CustomEvent.register("engineveh", () => {
   if (veh.getVariable("fraction") && _user.user.fraction !== veh.getVariable("fraction") && !_user.user.isAdminNow()) return _user.user.notify((0, _lang.LangString)("vehicles.12335051819585869c50d2c1599f5455"), "error");
   _custom.CustomEvent.triggerServer("engineveh", veh.remoteId);
 });
-},{"./lang":"k0IF","./custom.event":"py8h","./system":"pi2J","./user":"ggMw","./businesses/autosalon":"eXav","../../shared/player.in.vehicle":"ZNkb","./controls":"yuOK","../../shared/business":"ZFkC"}],"Sp7p":[function(require,module,exports) {
+},{"./lang":"modules/lang.ts","./custom.event":"modules/custom.event.ts","./system":"modules/system.ts","./user":"modules/user.ts","./businesses/autosalon":"modules/businesses/autosalon.ts","../../shared/player.in.vehicle":"../shared/player.in.vehicle.ts","./controls":"modules/controls.ts","../../shared/business":"../shared/business.ts"}],"modules/cloth.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -222008,7 +222008,7 @@ mp.events.add("render", () => {
   }
   _custom.CustomEvent.triggerServer("playerDamage", healthLoss, armorLoss, currentHealth, currentArmor);
 });
-},{"./lang":"k0IF","./menu":"Aiz7","./system":"pi2J","../../shared/cloth":"Vt6D","./user":"ggMw","./custom.event":"py8h","./gui":"bk91","./controls":"yuOK","./camera":"h8FB"}],"gNQw":[function(require,module,exports) {
+},{"./lang":"modules/lang.ts","./menu":"modules/menu.ts","./system":"modules/system.ts","../../shared/cloth":"../shared/cloth.ts","./user":"modules/user.ts","./custom.event":"modules/custom.event.ts","./gui":"modules/gui.ts","./controls":"modules/controls.ts","./camera":"modules/camera.ts"}],"modules/dance.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -222095,7 +222095,7 @@ _custom.CustomEvent.register("stopanim", () => {
   animVersion = 1;
   animPos = 1;
 });
-},{"./lang":"k0IF","./system":"pi2J","./user":"ggMw","./controls":"yuOK","./custom.event":"py8h"}],"sFZG":[function(require,module,exports) {
+},{"./lang":"modules/lang.ts","./system":"modules/system.ts","./user":"modules/user.ts","./controls":"modules/controls.ts","./custom.event":"modules/custom.event.ts"}],"../shared/houses/furniture/furniture.config.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -225099,7 +225099,7 @@ const furnitureList = exports.furnitureList = [{
   cost: 25000,
   cat: "plumbing"
 }];
-},{"../../lang/index":"Y5Ch"}],"tEee":[function(require,module,exports) {
+},{"../../lang/index":"../shared/lang/index.ts"}],"modules/houses/furniturePlace/objectManager.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -225191,7 +225191,7 @@ class ObjectManager {
   }
 }
 exports.ObjectManager = ObjectManager;
-},{"../../../../shared/houses/furniture/furniture.config":"sFZG"}],"okT1":[function(require,module,exports) {
+},{"../../../../shared/houses/furniture/furniture.config":"../shared/houses/furniture/furniture.config.ts"}],"../shared/houses/furniture/config.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -225284,7 +225284,7 @@ const LOAD_INTERIORS = exports.LOAD_INTERIORS = [{
   position: new mp.Vector3(-691.3727, 325.8996, 129.6608),
   prop: "appartmedictowerv3"
 }];
-},{}],"O0M1":[function(require,module,exports) {
+},{}],"../shared/houses/menu/interiors.config.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -225490,7 +225490,7 @@ const interiorsData = exports.interiorsData = [{
   img: "interior44",
   layoutId: 6
 }];
-},{"../../lang/index":"Y5Ch"}],"lp8x":[function(require,module,exports) {
+},{"../../lang/index":"../shared/lang/index.ts"}],"modules/houses/furniture/index.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -225605,7 +225605,7 @@ class Furniture {
   }
 }
 const furniture = exports.furniture = new Furniture();
-},{"../../../../shared/houses/furniture/config":"okT1","../../custom.event":"py8h","../../../../shared/houses/furniture/furniture.config":"sFZG","../../../../shared/houses/menu/interiors.config":"O0M1"}],"opsa":[function(require,module,exports) {
+},{"../../../../shared/houses/furniture/config":"../shared/houses/furniture/config.ts","../../custom.event":"modules/custom.event.ts","../../../../shared/houses/furniture/furniture.config":"../shared/houses/furniture/furniture.config.ts","../../../../shared/houses/menu/interiors.config":"../shared/houses/menu/interiors.config.ts"}],"modules/houses/furniturePlace/index.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -225667,7 +225667,7 @@ class FurniturePlace {
   }
 }
 const furniturePlace = exports.furniturePlace = new FurniturePlace();
-},{"../../custom.event":"py8h","./objectManager":"tEee","../furniture":"lp8x","../../gui":"bk91"}],"E5lg":[function(require,module,exports) {
+},{"../../custom.event":"modules/custom.event.ts","./objectManager":"modules/houses/furniturePlace/objectManager.ts","../furniture":"modules/houses/furniture/index.ts","../../gui":"modules/gui.ts"}],"modules/inventory.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -226041,7 +226041,7 @@ setInterval(() => {
     if (val) setWeaponAddons(target, val, null, true);
   });
 }, 1000);
-},{"./lang":"k0IF","./custom.event":"py8h","../../shared/inventory":"vpPR","./gui":"bk91","./user":"ggMw","./cloth":"Sp7p","./menu":"Aiz7","./system":"pi2J","./dance":"gNQw","./houses/furniturePlace":"opsa"}],"XwUR":[function(require,module,exports) {
+},{"./lang":"modules/lang.ts","./custom.event":"modules/custom.event.ts","../../shared/inventory":"../shared/inventory.ts","./gui":"modules/gui.ts","./user":"modules/user.ts","./cloth":"modules/cloth.ts","./menu":"modules/menu.ts","./system":"modules/system.ts","./dance":"modules/dance.ts","./houses/furniturePlace":"modules/houses/furniturePlace/index.ts"}],"../shared/npc.park.zone.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -229493,7 +229493,7 @@ const vehicleSpawnPoints = exports.vehicleSpawnPoints = [{
   models: [],
   id: 490
 }];
-},{}],"n8Tl":[function(require,module,exports) {
+},{}],"../shared/cameraWaypoints.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -229711,7 +229711,7 @@ const CAMERA_WAYPOINTS = exports.CAMERA_WAYPOINTS = [{
   }],
   cameraForLoadScreen: true
 }];
-},{}],"RT6N":[function(require,module,exports) {
+},{}],"modules/accept.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -229779,7 +229779,7 @@ _custom.CustomEvent.registerServer("dialog:accept", function (text, type) {
   let cancel = arguments.length > 4 && arguments[4] !== undefined ? arguments[4] : (0, _lang.LangString)("accept.f35537e52d446554b57942463954facc");
   return DialogAccept(text, type, time, accept, cancel);
 });
-},{"./lang":"k0IF","./controls":"yuOK","./custom.event":"py8h"}],"cBiX":[function(require,module,exports) {
+},{"./lang":"modules/lang.ts","./controls":"modules/controls.ts","./custom.event":"modules/custom.event.ts"}],"../shared/gangwar.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -230396,7 +230396,7 @@ const GANGWAR_ZONES = exports.GANGWAR_ZONES = [{
   z: 18.66,
   default: 22
 }];
-},{}],"JP2j":[function(require,module,exports) {
+},{}],"modules/splineCamera.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -230483,7 +230483,7 @@ class SplineCamera {
   }
 }
 let cam = new SplineCamera();
-},{"./lang":"k0IF","./menu":"Aiz7","./user":"ggMw","./cameraManager":"mcyQ","./gui":"bk91"}],"s4Xg":[function(require,module,exports) {
+},{"./lang":"modules/lang.ts","./menu":"modules/menu.ts","./user":"modules/user.ts","./cameraManager":"modules/cameraManager.ts","./gui":"modules/gui.ts"}],"modules/admin.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -232289,7 +232289,7 @@ mp.events.add("render", () => {
     noClipEntity.setCollision(true, true);
   }
 });
-},{"./lang":"k0IF","./controls":"yuOK","./menu":"Aiz7","./custom.event":"py8h","./user":"ggMw","../../shared/inventory":"vpPR","./gui":"bk91","./system":"pi2J","./vehicles":"J8pg","./inventory":"E5lg","../../shared/npc.park.zone":"XwUR","../../shared/cameraWaypoints":"n8Tl","./cameraManager":"mcyQ","./accept":"RT6N","../../shared/gangwar":"cBiX","../../shared/attach.system":"TxUd","./cloth":"Sp7p","./splineCamera":"JP2j","../../shared/lang":"Y5Ch"}],"knjE":[function(require,module,exports) {
+},{"./lang":"modules/lang.ts","./controls":"modules/controls.ts","./menu":"modules/menu.ts","./custom.event":"modules/custom.event.ts","./user":"modules/user.ts","../../shared/inventory":"../shared/inventory.ts","./gui":"modules/gui.ts","./system":"modules/system.ts","./vehicles":"modules/vehicles.ts","./inventory":"modules/inventory.ts","../../shared/npc.park.zone":"../shared/npc.park.zone.ts","../../shared/cameraWaypoints":"../shared/cameraWaypoints.ts","./cameraManager":"modules/cameraManager.ts","./accept":"modules/accept.ts","../../shared/gangwar":"../shared/gangwar.ts","../../shared/attach.system":"../shared/attach.system.ts","./cloth":"modules/cloth.ts","./splineCamera":"modules/splineCamera.ts","../../shared/lang":"../shared/lang/index.ts"}],"modules/sound.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -232484,7 +232484,7 @@ mp.events.add("render", () => {
     updateSoundData();
   }
 });
-},{"./user":"ggMw","./system":"pi2J","./gui":"bk91","./admin":"s4Xg","./custom.event":"py8h"}],"stJJ":[function(require,module,exports) {
+},{"./user":"modules/user.ts","./system":"modules/system.ts","./gui":"modules/gui.ts","./admin":"modules/admin.ts","./custom.event":"modules/custom.event.ts"}],"modules/anim.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -232930,7 +232930,7 @@ _custom.CustomEvent.register("stopanim", () => {
   }
   _user.user.stopAnim();
 });
-},{"./lang":"k0IF","./system":"pi2J","./custom.event":"py8h","./user":"ggMw","./gui":"bk91","../../shared/anim":"NnaS","./hudBar":"WSqW","./attach":"sXtZ","./minigame":"KnNo","./carry":"QJy9","./sound":"knjE"}],"ODwk":[function(require,module,exports) {
+},{"./lang":"modules/lang.ts","./system":"modules/system.ts","./custom.event":"modules/custom.event.ts","./user":"modules/user.ts","./gui":"modules/gui.ts","../../shared/anim":"../shared/anim.ts","./hudBar":"modules/hudBar.ts","./attach":"modules/attach.ts","./minigame":"modules/minigame.ts","./carry":"modules/carry.ts","./sound":"modules/sound.ts"}],"modules/cameraLoadingScreen.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -233121,7 +233121,7 @@ mp.events.add("loadingscreen:load", () => {
     }, 200);
   }, 1000);
 });
-},{"../../shared/cameraLoadingScreen":"LUGS","./system":"pi2J","./anim":"stJJ","./cameraManager":"mcyQ","./camera":"h8FB"}],"j6No":[function(require,module,exports) {
+},{"../../shared/cameraLoadingScreen":"../shared/cameraLoadingScreen.ts","./system":"modules/system.ts","./anim":"modules/anim.ts","./cameraManager":"modules/cameraManager.ts","./camera":"modules/camera.ts"}],"modules/world.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -233486,7 +233486,7 @@ mp.game.audio.setStaticEmitterEnabled("se_dlc_aw_arena_crowd_interior_lobby", fa
 mp.game.audio.startAudioScene("CHARACTER_CHANGE_IN_SKY_SCENE");
 mp.game.audio.startAudioScene("DLC_MPHEIST_TRANSITION_TO_APT_FADE_IN_RADIO_SCENE");
 mp.game.audio.startAudioScene("FBI_HEIST_H5_MUTE_AMBIENCE_SCENE");
-},{"./system":"pi2J","./custom.event":"py8h","./cameraLoadingScreen":"ODwk","./lang":"k0IF"}],"l6KF":[function(require,module,exports) {
+},{"./system":"modules/system.ts","./custom.event":"modules/custom.event.ts","./cameraLoadingScreen":"modules/cameraLoadingScreen.ts","./lang":"modules/lang.ts"}],"../shared/tattoos.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -233566,7 +233566,7 @@ const tattoosShared = exports.tattoosShared = {
   categorys: [[(0, _index.langStringDefault)("tattoos.9f9964f6862d2318fdda1935388c2976"), "ZONE_HEAD", 31086, 0.5, 2.5, 1], [(0, _index.langStringDefault)("tattoos.4b0b81cccbdbe1ac1cbefab8225d4dea"), "ZONE_TORSO", 24818, 0, 3.5, 0.3], [(0, _index.langStringDefault)("tattoos.ed80741d589c759ab24a9c4b72d9b90a"), "ZONE_LEFT_ARM", 61163, -1.0, 3.0, 0], [(0, _index.langStringDefault)("tattoos.7c7bdbff6ad905dcf25bff26e8605419"), "ZONE_RIGHT_ARM", 28252, 1.0, 3.0, 0], [(0, _index.langStringDefault)("tattoos.f8182483204ec585cedd9792928a71d4"), "ZONE_LEFT_LEG", 63931, -1.0, 3.0, 0], [(0, _index.langStringDefault)("tattoos.07583d5921f97201e274a03491581e49"), "ZONE_RIGHT_LEG", 36864, 1.0, 3.0, 0]],
   data: [[(0, _index.langStringDefault)("tattoos.3c7683581d609ea07939847c1457b2b3"), "mpbeach_overlays", "", "MP_Bea_F_Back_000", "ZONE_TORSO", 10240, 567], [(0, _index.langStringDefault)("tattoos.6178cd60350324bca3ef7eb13bf782f3"), "mpbeach_overlays", "", "MP_Bea_F_Stom_001", "ZONE_TORSO", 10500, 1], [(0, _index.langStringDefault)("tattoos.4d6e336bb06fee640e2deaf924ba55c8"), "mpbeach_overlays", "", "MP_Bea_F_Back_002", "ZONE_TORSO", 12700, 2], [(0, _index.langStringDefault)("tattoos.5a813af071fe17665b4eec2275b7cca0"), "mpbeach_overlays", "", "MP_Bea_F_Chest_001", "ZONE_TORSO", 11800, 3], [(0, _index.langStringDefault)("tattoos.4cb583200811bb11ab1ea53b79d3bbc5"), "mpbeach_overlays", "", "MP_Bea_F_Chest_002", "ZONE_TORSO", 12900, 4], [(0, _index.langStringDefault)("tattoos.c63357900762bd2930ac43501dccad14"), "mpbeach_overlays", "", "MP_Bea_F_RSide_000", "ZONE_TORSO", 12400, 5], [(0, _index.langStringDefault)("tattoos.476535eef2ed01a97846ba52bfbbf5aa"), "mpbeach_overlays", "", "MP_Bea_F_Should_000", "ZONE_TORSO", 12400, 6], [(0, _index.langStringDefault)("tattoos.da2463381c340ea97d328d28fa0bdb0c"), "mpbeach_overlays", "", "MP_Bea_F_Should_001", "ZONE_TORSO", 12700, 7], [(0, _index.langStringDefault)("tattoos.dff5d86a4f211603287c73bf39c0777d"), "mpbeach_overlays", "", "MP_Bea_F_Stom_000", "ZONE_TORSO", 12600, 8], [(0, _index.langStringDefault)("tattoos.6779e0c4d95f83693c30d8da4a3f80f1"), "mpbeach_overlays", "", "MP_Bea_F_Stom_002", "ZONE_TORSO", 12900, 9], [(0, _index.langStringDefault)("tattoos.56afc6d59c1558367fe96117ba475ae3"), "mpbeach_overlays", "MP_Bea_M_Back_000", "", "ZONE_TORSO", 12300, 10], [(0, _index.langStringDefault)("tattoos.3ede7511e769fbfccc7223a186a8fe09"), "mpbeach_overlays", "MP_Bea_M_Chest_000", "", "ZONE_TORSO", 13500, 11], [(0, _index.langStringDefault)("tattoos.b16a669efb0caa1e3d4b74b491eed2ad"), "mpbeach_overlays", "MP_Bea_M_Chest_001", "", "ZONE_TORSO", 13300, 12], [(0, _index.langStringDefault)("tattoos.f4bc33f9f5dd78c2ece5fc0898b40ac4"), "mpbeach_overlays", "MP_Bea_M_Stom_000", "", "ZONE_TORSO", 13600, 13], [(0, _index.langStringDefault)("tattoos.8e8448977babab4fd8edd1b03c4f7ef1"), "mpbeach_overlays", "MP_Bea_M_Stom_001", "", "ZONE_TORSO", 18000, 14], [(0, _index.langStringDefault)("tattoos.d04e1ec63a2eca175e4612d98bdd8f0f"), "mpbusiness_overlays", "MP_Buis_M_Stomach_000", "", "ZONE_TORSO", 16200, 15], [(0, _index.langStringDefault)("tattoos.1a47fb66700f67ff7837f9a21396caaa"), "mpbusiness_overlays", "MP_Buis_M_Chest_000", "", "ZONE_TORSO", 13300, 16], [(0, _index.langStringDefault)("tattoos.e828d315e8b303c76c2009c032cd5c49"), "mpbusiness_overlays", "MP_Buis_M_Chest_001", "", "ZONE_TORSO", 14600, 17], [(0, _index.langStringDefault)("tattoos.7575fe7ba54100f1a501a02335585d0a"), "mpbusiness_overlays", "MP_Buis_M_Back_000", "", "ZONE_TORSO", 12700, 18], [(0, _index.langStringDefault)("tattoos.c44ea591f364c18ca4c12089d9812b47"), "mpbusiness_overlays", "", "MP_Buis_F_Chest_000", "ZONE_TORSO", 13700, 19], [(0, _index.langStringDefault)("tattoos.ff4db864b52a921eb5320a9064bc4c73"), "mpbusiness_overlays", "", "MP_Buis_F_Chest_001", "ZONE_TORSO", 12600, 20], [(0, _index.langStringDefault)("tattoos.c15823b65ace302f07cc2d6771160698"), "mpbusiness_overlays", "", "MP_Buis_F_Chest_002", "ZONE_TORSO", 12500, 21], ["Diamond", "mpbusiness_overlays", "", "MP_Buis_F_Stom_000", "ZONE_TORSO", 12100, 22], [(0, _index.langStringDefault)("tattoos.49e5375c00d4ac1b12e5422b196206cf"), "mpbusiness_overlays", "", "MP_Buis_F_Stom_001", "ZONE_TORSO", 16900, 23], [(0, _index.langStringDefault)("tattoos.3ae646465b701121d843e1e15fa50c50"), "mpbusiness_overlays", "", "MP_Buis_F_Stom_002", "ZONE_TORSO", 13900, 24], [(0, _index.langStringDefault)("tattoos.9753100b3df9919874bff1a1389030c3"), "mpbusiness_overlays", "", "MP_Buis_F_Back_000", "ZONE_TORSO", 15900, 25], [(0, _index.langStringDefault)("tattoos.7a77bd3b4bdbef27ec4c0f996783e90b"), "mpbusiness_overlays", "", "MP_Buis_F_Back_001", "ZONE_TORSO", 11700, 26], [(0, _index.langStringDefault)("tattoos.b99f0b2db38bdb8c11e4f0912af632a7"), "mpbusiness_overlays", "MP_Male_Crew_Tat_001", "MP_Female_Crew_Tat_001", "ZONE_TORSO", 15700, 27], [(0, _index.langStringDefault)("tattoos.06904e4dd85e50960a30279bb87ca000"), "mphipster_overlays", "FM_Hip_M_Tat_000", "FM_Hip_F_Tat_000", "ZONE_TORSO", 13600, 28], [(0, _index.langStringDefault)("tattoos.9405755a93ec60c851e4af3983b7c26d"), "mphipster_overlays", "FM_Hip_M_Tat_002", "FM_Hip_F_Tat_002", "ZONE_TORSO", 11800, 29], [(0, _index.langStringDefault)("tattoos.b5cf495eacd81e506e2b0eff0dea103a"), "mphipster_overlays", "FM_Hip_M_Tat_006", "FM_Hip_F_Tat_006", "ZONE_TORSO", 14800, 30], [(0, _index.langStringDefault)("tattoos.a650e4e1a5ca79db3721c128aa1e8725"), "mphipster_overlays", "FM_Hip_M_Tat_011", "FM_Hip_F_Tat_011", "ZONE_TORSO", 10400, 31], [(0, _index.langStringDefault)("tattoos.26ed947cdfeb45793b3a7621d129127e"), "mphipster_overlays", "FM_Hip_M_Tat_012", "FM_Hip_F_Tat_012", "ZONE_TORSO", 12400, 32], [(0, _index.langStringDefault)("tattoos.8eaca24eab8277547d386b0e552d450a"), "mphipster_overlays", "FM_Hip_M_Tat_013", "FM_Hip_F_Tat_013", "ZONE_TORSO", 15600, 33], [(0, _index.langStringDefault)("tattoos.3cefc3ed5551852ce21d45ba2f6d9cb7"), "mphipster_overlays", "FM_Hip_M_Tat_024", "FM_Hip_F_Tat_024", "ZONE_TORSO", 14900, 34], [(0, _index.langStringDefault)("tattoos.055898b26598d352c50b05e5c750e808"), "mphipster_overlays", "FM_Hip_M_Tat_025", "FM_Hip_F_Tat_025", "ZONE_TORSO", 16500, 35], [(0, _index.langStringDefault)("tattoos.b1de39ced5d13a9bd364d733e10866a4"), "mphipster_overlays", "FM_Hip_M_Tat_029", "FM_Hip_F_Tat_029", "ZONE_TORSO", 12100, 36], [(0, _index.langStringDefault)("tattoos.cf266829d0aa1268e7948fc0d77d4228"), "mphipster_overlays", "FM_Hip_M_Tat_030", "FM_Hip_F_Tat_030", "ZONE_TORSO", 14900, 37], [(0, _index.langStringDefault)("tattoos.2f433de9eeccf425327becda6f5aec0d"), "mphipster_overlays", "FM_Hip_M_Tat_031", "FM_Hip_F_Tat_031", "ZONE_TORSO", 14200, 38], [(0, _index.langStringDefault)("tattoos.194e1e2223771c5d2464e7db706b44bd"), "mphipster_overlays", "FM_Hip_M_Tat_032", "FM_Hip_F_Tat_032", "ZONE_TORSO", 12000, 39], [(0, _index.langStringDefault)("tattoos.03e7138c3258956826a1953b6bbf3373"), "mphipster_overlays", "FM_Hip_M_Tat_033", "FM_Hip_F_Tat_033", "ZONE_TORSO", 12400, 40], [(0, _index.langStringDefault)("tattoos.13450dd6cabd267354beaec5237f7ccc"), "mphipster_overlays", "FM_Hip_M_Tat_035", "FM_Hip_F_Tat_035", "ZONE_TORSO", 12900, 41], [(0, _index.langStringDefault)("tattoos.13ce78dd75160a755d36d948e408ea06"), "mphipster_overlays", "FM_Hip_M_Tat_041", "FM_Hip_F_Tat_041", "ZONE_TORSO", 12000, 42], [(0, _index.langStringDefault)("tattoos.a866d40d62902cf5bea612a7e5fe03e7"), "mphipster_overlays", "FM_Hip_M_Tat_046", "FM_Hip_F_Tat_046", "ZONE_TORSO", 13200, 43], [(0, _index.langStringDefault)("tattoos.0a78edda5a4ce12f822109892ef0756e"), "mphipster_overlays", "FM_Hip_M_Tat_047", "FM_Hip_F_Tat_047", "ZONE_TORSO", 14700, 44], [(0, _index.langStringDefault)("tattoos.387997d51ec47a18e7e69ece8c62aef4"), "mpairraces_overlays", "MP_Airraces_Tattoo_007_M", "MP_Airraces_Tattoo_007_F", "ZONE_TORSO", 14700, 45], [(0, _index.langStringDefault)("tattoos.01f33bd45a06048322d0235232389e88"), "mpbiker_overlays", "MP_MP_Biker_Tat_000_M", "MP_MP_Biker_Tat_000_F", "ZONE_TORSO", 13800, 46], [(0, _index.langStringDefault)("tattoos.2595365412c6fabdc8ac31095be889a9"), "mpbiker_overlays", "MP_MP_Biker_Tat_001_M", "MP_MP_Biker_Tat_001_F", "ZONE_TORSO", 16500, 47], [(0, _index.langStringDefault)("tattoos.88f86a99095fb793a7f0805fdf0f0ba4"), "mpbiker_overlays", "MP_MP_Biker_Tat_003_M", "MP_MP_Biker_Tat_003_F", "ZONE_TORSO", 14100, 48], [(0, _index.langStringDefault)("tattoos.1c5945f20dfaa53e245015dea769138c"), "mpbiker_overlays", "MP_MP_Biker_Tat_005_M", "MP_MP_Biker_Tat_005_F", "ZONE_TORSO", 15500, 49], [(0, _index.langStringDefault)("tattoos.c7ae59c5926930e3ce5cefbf8982a8c0"), "mpbiker_overlays", "MP_MP_Biker_Tat_006_M", "MP_MP_Biker_Tat_006_F", "ZONE_TORSO", 16700, 50], [(0, _index.langStringDefault)("tattoos.f968ac7ab993a42317fa15fc902e4e6f"), "mpbiker_overlays", "MP_MP_Biker_Tat_008_M", "MP_MP_Biker_Tat_008_F", "ZONE_TORSO", 14300, 51], [(0, _index.langStringDefault)("tattoos.7e57f75d86da23c25573a70032041173"), "mpbiker_overlays", "MP_MP_Biker_Tat_010_M", "MP_MP_Biker_Tat_010_F", "ZONE_TORSO", 13900, 52], [(0, _index.langStringDefault)("tattoos.4f2e8881590db73095bb55e16b1e0543"), "mpbiker_overlays", "MP_MP_Biker_Tat_011_M", "MP_MP_Biker_Tat_011_F", 10800, 53], [(0, _index.langStringDefault)("tattoos.1d09efea877e958d4fa86114fa83e11b"), "mpbiker_overlays", "MP_MP_Biker_Tat_013_M", "MP_MP_Biker_Tat_013_F", "ZONE_TORSO", 18900, 54], [(0, _index.langStringDefault)("tattoos.d1d1a59a6a26de31d7d1d2c7edad1326"), "mpbiker_overlays", "MP_MP_Biker_Tat_017_M", "MP_MP_Biker_Tat_017_F", "ZONE_TORSO", 13300, 55], [(0, _index.langStringDefault)("tattoos.74aeb99e5cc74f4b982e41851e378e64"), "mpbiker_overlays", "MP_MP_Biker_Tat_018_M", "MP_MP_Biker_Tat_018_F", "ZONE_TORSO", 14900, 56], [(0, _index.langStringDefault)("tattoos.107acb1d1ad4be6017639919e27db4d1"), "mpbiker_overlays", "MP_MP_Biker_Tat_019_M", "MP_MP_Biker_Tat_019_F", "ZONE_TORSO", 19300, 57], [(0, _index.langStringDefault)("tattoos.513f246ad39c729f5e15318cc088a1c9"), "mpbiker_overlays", "MP_MP_Biker_Tat_021_M", "MP_MP_Biker_Tat_021_F", "ZONE_TORSO", 19800, 58], [(0, _index.langStringDefault)("tattoos.2e8c42af9760b7075ab83bc36309a324"), "mpbiker_overlays", "MP_MP_Biker_Tat_023_M", "MP_MP_Biker_Tat_023_F", "ZONE_TORSO", 15800, 59], [(0, _index.langStringDefault)("tattoos.f2330eafb4083b36e44f549d2fb7096e"), "mpbiker_overlays", "MP_MP_Biker_Tat_026_M", "MP_MP_Biker_Tat_026_F", "ZONE_TORSO", 13400, 60], [(0, _index.langStringDefault)("tattoos.329fc4d20e0948e7cd00ec0243e36f94"), "mpbiker_overlays", "MP_MP_Biker_Tat_029_M", "MP_MP_Biker_Tat_029_F", "ZONE_TORSO", 14700, 61], [(0, _index.langStringDefault)("tattoos.5c0287d8ac5143dbb78c0bd8a6664a4c"), "mpbiker_overlays", "MP_MP_Biker_Tat_030_M", "MP_MP_Biker_Tat_030_F", "ZONE_TORSO", 14600, 62], [(0, _index.langStringDefault)("tattoos.09508b797e8f6e33ad29b5b02bb983f9"), "mpbiker_overlays", "MP_MP_Biker_Tat_031_M", "MP_MP_Biker_Tat_031_F", "ZONE_TORSO", 14500, 63], [(0, _index.langStringDefault)("tattoos.14ef14057c3e5e1c3da65608caca1e5e"), "mpbiker_overlays", "MP_MP_Biker_Tat_032_M", "MP_MP_Biker_Tat_032_F", "ZONE_TORSO", 13700, 64], [(0, _index.langStringDefault)("tattoos.e8b4cadccb1c78cdfed61a3b6a1855ee"), "mpbiker_overlays", "MP_MP_Biker_Tat_034_M", "MP_MP_Biker_Tat_034_F", "ZONE_TORSO", 13700, 65], [(0, _index.langStringDefault)("tattoos.0579da9369c1f03640c12a34a9ed36d4"), "mpbiker_overlays", "MP_MP_Biker_Tat_039_M", "MP_MP_Biker_Tat_039_F", "ZONE_TORSO", 15700, 66], [(0, _index.langStringDefault)("tattoos.ef10aad862b90f85b8c5cd1eb45dc148"), "mpbiker_overlays", "MP_MP_Biker_Tat_041_M", "MP_MP_Biker_Tat_041_F", "ZONE_TORSO", 12800, 67], [(0, _index.langStringDefault)("tattoos.7e6b357e663aa7c0d048288acaff72ca"), "mpbiker_overlays", "MP_MP_Biker_Tat_043_M", "MP_MP_Biker_Tat_043_F", "ZONE_TORSO", 15600, 68], [(0, _index.langStringDefault)("tattoos.f531438e0612145a4466cc593ce73cf0"), "mpbiker_overlays", "MP_MP_Biker_Tat_050_M", "MP_MP_Biker_Tat_050_F", "ZONE_TORSO", 13000, 69], [(0, _index.langStringDefault)("tattoos.d7d89b3622268253f85bff77f21a6f61"), "mpbiker_overlays", "MP_MP_Biker_Tat_052_M", "MP_MP_Biker_Tat_052_F", "ZONE_TORSO", 16200, 70], [(0, _index.langStringDefault)("tattoos.10627f04f39ce2e4075a26b15f1847f5"), "mpbiker_overlays", "MP_MP_Biker_Tat_058_M", "MP_MP_Biker_Tat_058_F", "ZONE_TORSO", 16600, 71], [(0, _index.langStringDefault)("tattoos.ba0e4f83d11aa3f0c519db21bca968ed"), "mpbiker_overlays", "MP_MP_Biker_Tat_059_M", "MP_MP_Biker_Tat_059_F", "ZONE_TORSO", 13200, 72], [(0, _index.langStringDefault)("tattoos.92ef7609da5f8123843b4c6b591db738"), "mpbiker_overlays", "MP_MP_Biker_Tat_060_M", "MP_MP_Biker_Tat_060_F", "ZONE_TORSO", 14700, 73], [(0, _index.langStringDefault)("tattoos.66bd91573a72d40bd6beb0d9be42705c"), "mpchristmas2_overlays", "MP_Xmas2_M_Tat_005", "MP_Xmas2_F_Tat_005", "ZONE_TORSO", 17200, 74], [(0, _index.langStringDefault)("tattoos.c2aa3525caa84398179471637e7eb311"), "mpchristmas2_overlays", "MP_Xmas2_M_Tat_006", "MP_Xmas2_F_Tat_006", "ZONE_TORSO", 22400, 75], [(0, _index.langStringDefault)("tattoos.1ca489672df3dbccb3592380bf259414"), "mpchristmas2_overlays", "MP_Xmas2_M_Tat_009", "MP_Xmas2_F_Tat_009", "ZONE_TORSO", 14900, 76], [(0, _index.langStringDefault)("tattoos.e2d94b7b8d647e9308b55e92a5f45d91"), "mpchristmas2_overlays", "MP_Xmas2_M_Tat_011", "MP_Xmas2_F_Tat_011", "ZONE_TORSO", 15800, 77], [(0, _index.langStringDefault)("tattoos.ab794c20c9f49c07b2536e0f7c19a30c"), "mpchristmas2_overlays", "MP_Xmas2_M_Tat_013", "MP_Xmas2_F_Tat_013", "ZONE_TORSO", 14700, 78], [(0, _index.langStringDefault)("tattoos.21d7ebeeb3b7de40ce0a85c0ac2cf62a"), "mpchristmas2_overlays", "MP_Xmas2_M_Tat_015", "MP_Xmas2_F_Tat_015", "ZONE_TORSO", 13500, 79], [(0, _index.langStringDefault)("tattoos.a463e8137ff025c779a602f4ddf9cd29"), "mpchristmas2_overlays", "MP_Xmas2_M_Tat_016", "MP_Xmas2_F_Tat_016", "ZONE_TORSO", 12400, 80], [(0, _index.langStringDefault)("tattoos.b14a7ee8e8974f761fae26e80837204a"), "mpchristmas2_overlays", "MP_Xmas2_M_Tat_017", "MP_Xmas2_F_Tat_017", "ZONE_TORSO", 14500, 81], [(0, _index.langStringDefault)("tattoos.e8d2249708e0760fc857905d22e0979f"), "mpchristmas2_overlays", "MP_Xmas2_M_Tat_018", "MP_Xmas2_F_Tat_018", "ZONE_TORSO", 14500, 82], [(0, _index.langStringDefault)("tattoos.36cd85e16b009c3a17faeea5f85b5107"), "mpchristmas2_overlays", "MP_Xmas2_M_Tat_019", "MP_Xmas2_F_Tat_019", "ZONE_TORSO", 16900, 83], [(0, _index.langStringDefault)("tattoos.635c6aefd94b6ffb2f236f81191d5d5f"), "mpchristmas2_overlays", "MP_Xmas2_M_Tat_028", "MP_Xmas2_F_Tat_028", "ZONE_TORSO", 16900, 84], [(0, _index.langStringDefault)("tattoos.36939842402900ef3e5b48a13d3a8a51"), "mpchristmas2017_overlays", "MP_Christmas2017_Tattoo_000_M", "MP_Christmas2017_Tattoo_000_F", "ZONE_TORSO", 10000, 85], [(0, _index.langStringDefault)("tattoos.932ef112aebf6709435edb0eb0bdf39d"), "mpchristmas2017_overlays", "MP_Christmas2017_Tattoo_002_M", "MP_Christmas2017_Tattoo_002_F", "ZONE_TORSO", 12800, 86], [(0, _index.langStringDefault)("tattoos.e62f5dee661836dc9f1217e32982e7b3"), "mpchristmas2017_overlays", "MP_Christmas2017_Tattoo_003_M", "MP_Christmas2017_Tattoo_003_F", "ZONE_TORSO", 11200, 87], [(0, _index.langStringDefault)("tattoos.b614dbfd2b83603b6923b22dcc89acd0"), "mpchristmas2017_overlays", "MP_Christmas2017_Tattoo_005_M", "MP_Christmas2017_Tattoo_005_F", "ZONE_TORSO", 17100, 88], [(0, _index.langStringDefault)("tattoos.d1f88fa6decb8cafaaf7e38ca90580da"), "mpchristmas2017_overlays", "MP_Christmas2017_Tattoo_008_M", "MP_Christmas2017_Tattoo_008_F", "ZONE_TORSO", 19700, 89], [(0, _index.langStringDefault)("tattoos.8f44679c081379a470812d4c959a9a1f"), "mpchristmas2017_overlays", "MP_Christmas2017_Tattoo_009_M", "MP_Christmas2017_Tattoo_009_F", "ZONE_TORSO", 14600, 90], [(0, _index.langStringDefault)("tattoos.12d5a5a5e4623f58efc8f770ee1c69d5"), "mpchristmas2017_overlays", "MP_Christmas2017_Tattoo_010_M", "MP_Christmas2017_Tattoo_010_F", "ZONE_TORSO", 18300, 91], [(0, _index.langStringDefault)("tattoos.ed525a22d0a46f048b4fc330d0ce844e"), "mpchristmas2017_overlays", "MP_Christmas2017_Tattoo_011_M", "MP_Christmas2017_Tattoo_011_F", "ZONE_TORSO", 19800, 92], [(0, _index.langStringDefault)("tattoos.bbb6a60fb3d5bfa0d0bde3b6c3d3543f"), "mpchristmas2017_overlays", "MP_Christmas2017_Tattoo_015_M", "MP_Christmas2017_Tattoo_015_F", "ZONE_TORSO", 18300, 93], [(0, _index.langStringDefault)("tattoos.acfc55b56fb9f45213e92e20cac85a8f"), "mpchristmas2017_overlays", "MP_Christmas2017_Tattoo_016_M", "MP_Christmas2017_Tattoo_016_F", "ZONE_TORSO", 13500, 94], [(0, _index.langStringDefault)("tattoos.29b20843b5d0afb92933ff5a2b0988e4"), "mpchristmas2017_overlays", "MP_Christmas2017_Tattoo_019_M", "MP_Christmas2017_Tattoo_019_F", "ZONE_TORSO", 14700, 95], [(0, _index.langStringDefault)("tattoos.4003b18939b5439fd9143f47f8b81ee6"), "mpchristmas2017_overlays", "MP_Christmas2017_Tattoo_020_M", "MP_Christmas2017_Tattoo_020_F", "ZONE_TORSO", 15200, 96], [(0, _index.langStringDefault)("tattoos.d16fb1f5290dfb59ebe6f658251d37b3"), "mpchristmas2017_overlays", "MP_Christmas2017_Tattoo_021_M", "MP_Christmas2017_Tattoo_021_F", "ZONE_TORSO", 15900, 97], [(0, _index.langStringDefault)("tattoos.87ec263515584e18fe4326b7efd9b488"), "mpchristmas2017_overlays", "MP_Christmas2017_Tattoo_022_M", "MP_Christmas2017_Tattoo_022_F", "ZONE_TORSO", 17700, 98], [(0, _index.langStringDefault)("tattoos.793d25db405959c7e3056828c13939b2"), "mpchristmas2017_overlays", "MP_Christmas2017_Tattoo_024_M", "MP_Christmas2017_Tattoo_024_F", "ZONE_TORSO", 16700, 99], [(0, _index.langStringDefault)("tattoos.0f06498cf214bff814c93880e14eabc3"), "mpchristmas2017_overlays", "MP_Christmas2017_Tattoo_026_M", "MP_Christmas2017_Tattoo_026_F", "ZONE_TORSO", 12400, 100], [(0, _index.langStringDefault)("tattoos.49416cd76fda3e85ebeb5e9f931c3125"), "mpchristmas2017_overlays", "MP_Christmas2017_Tattoo_027_M", "MP_Christmas2017_Tattoo_027_F", "ZONE_TORSO", 15800, 101], [(0, _index.langStringDefault)("tattoos.e0fa4dc77fe54c64cc77df262f54b2ea"), "mpchristmas2018_overlays", "MP_Christmas2018_Tat_000_M", "MP_Christmas2018_Tat_000_F", "ZONE_TORSO", 14500, 102], [(0, _index.langStringDefault)("tattoos.4dd8b71673ff1aab17d612e15b5d14fa"), "mpgunrunning_overlays", "MP_Gunrunning_Tattoo_000_M", "MP_Gunrunning_Tattoo_000_F", "ZONE_TORSO", 13200, 103], [(0, _index.langStringDefault)("tattoos.2c7f293d6773f7ea9b6ba37540914f4f"), "mpgunrunning_overlays", "MP_Gunrunning_Tattoo_001_M", "MP_Gunrunning_Tattoo_001_F", "ZONE_TORSO", 14320, 104], [(0, _index.langStringDefault)("tattoos.f9922f18e3372e1c33b050425441dd1a"), "mpgunrunning_overlays", "MP_Gunrunning_Tattoo_009_M", "MP_Gunrunning_Tattoo_009_F", "ZONE_TORSO", 15900, 105], [(0, _index.langStringDefault)("tattoos.f6f9bdad53ed62cb214935f8803a8ca7"), "mpgunrunning_overlays", "MP_Gunrunning_Tattoo_010_M", "MP_Gunrunning_Tattoo_010_F", "ZONE_TORSO", 13800, 106], [(0, _index.langStringDefault)("tattoos.1cbd1b8bf25cb3909237d7b855ca4811"), "mpgunrunning_overlays", "MP_Gunrunning_Tattoo_012_M", "MP_Gunrunning_Tattoo_012_F", "ZONE_TORSO", 15300, 107], [(0, _index.langStringDefault)("tattoos.46c02d369359fa0d128157989c17f298"), "mpgunrunning_overlays", "MP_Gunrunning_Tattoo_013_M", "MP_Gunrunning_Tattoo_013_F", "ZONE_TORSO", 15900, 108], [(0, _index.langStringDefault)("tattoos.873a6f05a14eea703a222d647aeac214"), "mpgunrunning_overlays", "MP_Gunrunning_Tattoo_014_M", "MP_Gunrunning_Tattoo_014_F", "ZONE_TORSO", 14500, 109], [(0, _index.langStringDefault)("tattoos.eb68607a6deac70c0a0681b2cd87274a"), "mpgunrunning_overlays", "MP_Gunrunning_Tattoo_017_M", "MP_Gunrunning_Tattoo_017_F", "ZONE_TORSO", 16100, 110], [(0, _index.langStringDefault)("tattoos.3c7aef166929841d0fe2682f85dc014e"), "mpgunrunning_overlays", "MP_Gunrunning_Tattoo_018_M", "MP_Gunrunning_Tattoo_018_F", "ZONE_TORSO", 16900, 111], [(0, _index.langStringDefault)("tattoos.8ca60620fd9890ea0489903cfa4f0239"), "mpgunrunning_overlays", "MP_Gunrunning_Tattoo_019_M", "MP_Gunrunning_Tattoo_019_F", "ZONE_TORSO", 19300, 112], [(0, _index.langStringDefault)("tattoos.7cbd5fa754929981d4b0f072c351318f"), "mpgunrunning_overlays", "MP_Gunrunning_Tattoo_020_M", "MP_Gunrunning_Tattoo_020_F", "ZONE_TORSO", 13400, 113], [(0, _index.langStringDefault)("tattoos.6155f670ee8842b07d777361aea0bc2d"), "mpgunrunning_overlays", "MP_Gunrunning_Tattoo_022_M", "MP_Gunrunning_Tattoo_022_F", "ZONE_TORSO", 15400, 114], [(0, _index.langStringDefault)("tattoos.e4c4a2a55a8bc95380dd95b1d7128cc9"), "mpgunrunning_overlays", "MP_Gunrunning_Tattoo_028_M", "MP_Gunrunning_Tattoo_028_F", "ZONE_TORSO", 14300, 115], [(0, _index.langStringDefault)("tattoos.0143d9d2ce63411ccb1109403a93ee5d"), "mpgunrunning_overlays", "MP_Gunrunning_Tattoo_029_M", "MP_Gunrunning_Tattoo_029_F", "ZONE_TORSO", 13900, 116], [(0, _index.langStringDefault)("tattoos.e1b2c7836af57cd28cb332a94e7223d5"), "mpheist3_overlays", "mpHeist3_Tat_023_M", "mpHeist3_Tat_023_F", "ZONE_TORSO", 14700, 117], [(0, _index.langStringDefault)("tattoos.159563ddd44f744899d2b957ab69fce2"), "mpheist3_overlays", "mpHeist3_Tat_024_M", "mpHeist3_Tat_024_F", "ZONE_TORSO", 14100, 118], [(0, _index.langStringDefault)("tattoos.846273c3a97b31e12efd4e3689ec978f"), "mpheist3_overlays", "mpHeist3_Tat_025_M", "mpHeist3_Tat_025_F", "ZONE_TORSO", 14600, 119], [(0, _index.langStringDefault)("tattoos.ff1894d65f701170ee93d1d68c703fb4"), "mpheist3_overlays", "mpHeist3_Tat_026_M", "mpHeist3_Tat_026_F", "ZONE_TORSO", 16900, 120], [(0, _index.langStringDefault)("tattoos.656db47d6f14a52ab2f06469606efd2d"), "mpheist3_overlays", "mpHeist3_Tat_027_M", "mpHeist3_Tat_027_F", "ZONE_TORSO", 13800, 121], [(0, _index.langStringDefault)("tattoos.0bdab4bd5b9f0b9663a07869e2709b18"), "mpheist3_overlays", "mpHeist3_Tat_028_M", "mpHeist3_Tat_028_F", "ZONE_TORSO", 14100, 122], [(0, _index.langStringDefault)("tattoos.1b298b162f0f3e7dc3348cb6aac21f1c"), "mpheist3_overlays", "mpHeist3_Tat_029_M", "mpHeist3_Tat_029_F", "ZONE_TORSO", 13500, 123], [(0, _index.langStringDefault)("tattoos.12f250bf8ad71c8b1a75cc119551d092"), "mpheist3_overlays", "mpHeist3_Tat_030_M", "mpHeist3_Tat_030_F", "ZONE_TORSO", 14000, 124], [(0, _index.langStringDefault)("tattoos.66218d09d23efb2af7748496af2e1060"), "mpheist3_overlays", "mpHeist3_Tat_033_M", "mpHeist3_Tat_033_F", "ZONE_TORSO", 15100, 125], [(0, _index.langStringDefault)("tattoos.5d9c718ba330cda639b44734667f6d43"), "mpheist3_overlays", "mpHeist3_Tat_035_M", "mpHeist3_Tat_035_F", "ZONE_TORSO", 13700, 126], [(0, _index.langStringDefault)("tattoos.881de3f81664f535ed5d07662220b437"), "mpheist3_overlays", "mpHeist3_Tat_036_M", "mpHeist3_Tat_036_F", "ZONE_TORSO", 13300, 127], [(0, _index.langStringDefault)("tattoos.583d527fd08a429c5899508eb0596f84"), "mpheist3_overlays", "mpHeist3_Tat_037_M", "mpHeist3_Tat_037_F", "ZONE_TORSO", 15100, 128], [(0, _index.langStringDefault)("tattoos.f1d82ab35d0b696b6e03ab6fd215ccfd"), "mpheist3_overlays", "mpHeist3_Tat_038_M", "mpHeist3_Tat_038_F", "ZONE_TORSO", 18200, 129], [(0, _index.langStringDefault)("tattoos.629eea3eb979b8b905a6e9d368d2b22a"), "mpheist3_overlays", "mpHeist3_Tat_039_M", "mpHeist3_Tat_039_F", "ZONE_TORSO", 13004, 130], [(0, _index.langStringDefault)("tattoos.6f2efdd0f2c5df74d3ec53dc2b674e77"), "mpimportexport_overlays", "MP_MP_ImportExport_Tat_000_M", "MP_MP_ImportExport_Tat_000_F", "ZONE_TORSO", 14500, 131], [(0, _index.langStringDefault)("tattoos.d0ff4bd123afbdc38223fb1b0cb83b39"), "mpimportexport_overlays", "MP_MP_ImportExport_Tat_001_M", "MP_MP_ImportExport_Tat_001_F", "ZONE_TORSO", 13800, 132], [(0, _index.langStringDefault)("tattoos.1860f7959264fd0e86ff65f951f9145b"), "mpimportexport_overlays", "MP_MP_ImportExport_Tat_002_M", "MP_MP_ImportExport_Tat_002_F", "ZONE_TORSO", 16000, 133], [(0, _index.langStringDefault)("tattoos.8dee0f53322f63e35d881615d269e76e"), "mpimportexport_overlays", "MP_MP_ImportExport_Tat_009_M", "MP_MP_ImportExport_Tat_009_F", "ZONE_TORSO", 15400, 134], [(0, _index.langStringDefault)("tattoos.027160dab4f3155ea4b2027e868a9de3"), "mpimportexport_overlays", "MP_MP_ImportExport_Tat_010_M", "MP_MP_ImportExport_Tat_010_F", "ZONE_TORSO", 14900, 135], [(0, _index.langStringDefault)("tattoos.9e832092085436a82b7553390b1bb0ea"), "mpimportexport_overlays", "MP_MP_ImportExport_Tat_011_M", "MP_MP_ImportExport_Tat_011_F", "ZONE_TORSO", 13700, 136], [(0, _index.langStringDefault)("tattoos.d549a172c611bb86e121f921968a3ce5"), "mplowrider_overlays", "MP_LR_Tat_001_M", "MP_LR_Tat_001_F", "ZONE_TORSO", 14800, 137], [(0, _index.langStringDefault)("tattoos.ade2119c578346bc56360e36f9560cd6"), "mplowrider_overlays", "MP_LR_Tat_002_M", "MP_LR_Tat_002_F", "ZONE_TORSO", 14600, 138], [(0, _index.langStringDefault)("tattoos.25837974dc017dcec1f17febd4dd27a3"), "mplowrider_overlays", "MP_LR_Tat_004_M", "MP_LR_Tat_004_F", "ZONE_TORSO", 15900, 139], [(0, _index.langStringDefault)("tattoos.43ff3e381bae9126dac8614341a5edd9"), "mplowrider_overlays", "MP_LR_Tat_009_M", "MP_LR_Tat_009_F", "ZONE_TORSO", 16000, 140], [(0, _index.langStringDefault)("tattoos.7b009c73d9e3045ab09dca7fbd975b34"), "mplowrider_overlays", "MP_LR_Tat_010_M", "MP_LR_Tat_010_F", "ZONE_TORSO", 15600, 141], [(0, _index.langStringDefault)("tattoos.6ac333c2f80eec3eb5ed5277f5c1efbd"), "mplowrider_overlays", "MP_LR_Tat_013_M", "MP_LR_Tat_013_F", "ZONE_TORSO", 14800, 142], [(0, _index.langStringDefault)("tattoos.2981339605e076128a6334db95dbd8db"), "mplowrider_overlays", "MP_LR_Tat_014_M", "MP_LR_Tat_014_F", "ZONE_TORSO", 14200, 143], [(0, _index.langStringDefault)("tattoos.11d0801b8108bafeff1475d2e8b99f5c"), "mplowrider_overlays", "MP_LR_Tat_021_M", "MP_LR_Tat_021_F", "ZONE_TORSO", 14100, 144], [(0, _index.langStringDefault)("tattoos.e7a681725507a30c3bf585d65b4ccd88"), "mplowrider_overlays", "MP_LR_Tat_026_M", "MP_LR_Tat_026_F", "ZONE_TORSO", 15100, 145], [(0, _index.langStringDefault)("tattoos.ef2da13c1131af81b6bc86a786dd955b"), "mplowrider2_overlays", "MP_LR_Tat_000_M", "MP_LR_Tat_000_F", "ZONE_TORSO", 11300, 146], [(0, _index.langStringDefault)("tattoos.84fe0907e8845e5e6da4ddba46cee831"), "mplowrider2_overlays", "MP_LR_Tat_008_M", "MP_LR_Tat_008_F", "ZONE_TORSO", 14000, 147], [(0, _index.langStringDefault)("tattoos.253c270e2f6730c352fbb9ab54012693"), "mplowrider2_overlays", "MP_LR_Tat_011_M", "MP_LR_Tat_011_F", "ZONE_TORSO", 17100, 148], [(0, _index.langStringDefault)("tattoos.95cefee508e29a4db10fa443929db586"), "mplowrider2_overlays", "MP_LR_Tat_012_M", "MP_LR_Tat_012_F", "ZONE_TORSO", 19100, 149], [(0, _index.langStringDefault)("tattoos.bd6c98c888babc966ad869431ec354c5"), "mplowrider2_overlays", "MP_LR_Tat_016_M", "MP_LR_Tat_016_F", "ZONE_TORSO", 17900, 150], [(0, _index.langStringDefault)("tattoos.3d66c03955dec44d1e8c0f5e425eefc0"), "mplowrider2_overlays", "MP_LR_Tat_019_M", "MP_LR_Tat_019_F", "ZONE_TORSO", 16200, 151], [(0, _index.langStringDefault)("tattoos.ef8ad06816263ccd241f2d56e2247281"), "mplowrider2_overlays", "MP_LR_Tat_031_M", "MP_LR_Tat_031_F", "ZONE_TORSO", 22200, 152], [(0, _index.langStringDefault)("tattoos.be3f131cac70d5586a63804ff6a329d3"), "mplowrider2_overlays", "MP_LR_Tat_032_M", "MP_LR_Tat_032_F", "ZONE_TORSO", 18400, 153], [(0, _index.langStringDefault)("tattoos.500351f0e2c38638b4822a46ab4722af"), "mpluxe_overlays", "MP_LUXE_TAT_024_M", "MP_LUXE_TAT_024_F", "ZONE_TORSO", 16100, 154], [(0, _index.langStringDefault)("tattoos.88f9fece273ba48e169140691ab5d3be"), "mpluxe_overlays", "MP_LUXE_ENEMA_000_M", "", "ZONE_TORSO", 17900, 155], [(0, _index.langStringDefault)("tattoos.7c2d4846162cdf89a55b063eaa21cc64"), "mpluxe2_overlays", "MP_LUXE_TAT_031_M", "MP_LUXE_TAT_031_F", "ZONE_TORSO", 45800, 156], [(0, _index.langStringDefault)("tattoos.516cf72e4e8bca024600b4ea9ae94663"), "mpsmuggler_overlays", "MP_Smuggler_Tattoo_000_M", "MP_Smuggler_Tattoo_000_F", "ZONE_TORSO", 16200, 157], [(0, _index.langStringDefault)("tattoos.7f9d42f1a9f9fb1ddf1bb8831b00c91d"), "mpsmuggler_overlays", "MP_Smuggler_Tattoo_002_M", "MP_Smuggler_Tattoo_002_F", "ZONE_TORSO", 18500, 158], [(0, _index.langStringDefault)("tattoos.5985865891becb9952cbd88d869b36d8"), "mpsmuggler_overlays", "MP_Smuggler_Tattoo_003_M", "MP_Smuggler_Tattoo_003_F", "ZONE_TORSO", 12500, 159], [(0, _index.langStringDefault)("tattoos.d63b03b3e317e40f7af6dab9a810ef9e"), "mpsmuggler_overlays", "MP_Smuggler_Tattoo_006_M", "MP_Smuggler_Tattoo_006_F", "ZONE_TORSO", 12500, 160], [(0, _index.langStringDefault)("tattoos.87d5c5451e426486e41ee908f0a8e12e"), "mpsmuggler_overlays", "MP_Smuggler_Tattoo_007_M", "MP_Smuggler_Tattoo_007_F", "ZONE_TORSO", 16500, 161], [(0, _index.langStringDefault)("tattoos.c0758562d9b6a88a82571c2d98c770d7"), "mpsmuggler_overlays", "MP_Smuggler_Tattoo_009_M", "MP_Smuggler_Tattoo_009_F", "ZONE_TORSO", 16900, 162], [(0, _index.langStringDefault)("tattoos.f36d4cbfc4b0223cfc16cba9af9431dc"), "mpsmuggler_overlays", "MP_Smuggler_Tattoo_010_M", "MP_Smuggler_Tattoo_010_F", "ZONE_TORSO", 19000, 163], [(0, _index.langStringDefault)("tattoos.320d12134b29cf7e50b697bae58be339"), "mpsmuggler_overlays", "MP_Smuggler_Tattoo_013_M", "MP_Smuggler_Tattoo_013_F", "ZONE_TORSO", 12900, 164], [(0, _index.langStringDefault)("tattoos.bc383a51f43762edbfbf4d324ed8baaf"), "mpsmuggler_overlays", "MP_Smuggler_Tattoo_015_M", "MP_Smuggler_Tattoo_015_F", "ZONE_TORSO", 13200, 165], [(0, _index.langStringDefault)("tattoos.db4d9c1d82fba471371ba2b3c568fcae"), "mpsmuggler_overlays", "MP_Smuggler_Tattoo_016_M", "MP_Smuggler_Tattoo_016_F", "ZONE_TORSO", 14600, 166], [(0, _index.langStringDefault)("tattoos.38674514f9324c005a0b55f9ea611170"), "mpsmuggler_overlays", "MP_Smuggler_Tattoo_017_M", "MP_Smuggler_Tattoo_017_F", "ZONE_TORSO", 15500, 167], [(0, _index.langStringDefault)("tattoos.06ea87c2788d5762866472ec8fb7d7ee"), "mpsmuggler_overlays", "MP_Smuggler_Tattoo_018_M", "MP_Smuggler_Tattoo_018_F", 15000, 168], [(0, _index.langStringDefault)("tattoos.8b4d36b1c208c91ad4f4cb44d0fe80b2"), "mpsmuggler_overlays", "MP_Smuggler_Tattoo_019_M", "MP_Smuggler_Tattoo_019_F", "ZONE_TORSO", 13000, 169], [(0, _index.langStringDefault)("tattoos.f0f83e4250d3d484c072b8df6dea3173"), "mpsmuggler_overlays", "MP_Smuggler_Tattoo_021_M", "MP_Smuggler_Tattoo_021_F", "ZONE_TORSO", 14000, 170], [(0, _index.langStringDefault)("tattoos.aede7d105637ea3550e6d43ef6a170e7"), "mpsmuggler_overlays", "MP_Smuggler_Tattoo_022_M", "MP_Smuggler_Tattoo_022_F", "ZONE_TORSO", 16000, 171], [(0, _index.langStringDefault)("tattoos.b52664a8a2dc7692d2e3d47ccb0087e5"), "mpsmuggler_overlays", "MP_Smuggler_Tattoo_024_M", "MP_Smuggler_Tattoo_024_F", "ZONE_TORSO", 28000, 172], [(0, _index.langStringDefault)("tattoos.353e33bcff46f5fdb1374b0c3ddb04af"), "mpsmuggler_overlays", "MP_Smuggler_Tattoo_025_M", "MP_Smuggler_Tattoo_025_F", "ZONE_TORSO", 32200, 173], [(0, _index.langStringDefault)("tattoos.cf6c6e24b78c3abe40055e097c3a4b0d"), "mpvinewood_overlays", "MP_Vinewood_Tat_000_M", "MP_Vinewood_Tat_000_F", "ZONE_TORSO", 14600, 174], [(0, _index.langStringDefault)("tattoos.9ed531ed1ef0773ce68048e6fa865c0c"), "mpvinewood_overlays", "MP_Vinewood_Tat_001_M", "MP_Vinewood_Tat_001_F", "ZONE_TORSO", 15700, 175], [(0, _index.langStringDefault)("tattoos.36fdbc8eed04917d54d98d3e520fda2a"), "mpvinewood_overlays", "MP_Vinewood_Tat_003_M", "MP_Vinewood_Tat_003_F", "ZONE_TORSO", 17900, 176], [(0, _index.langStringDefault)("tattoos.7f711b1e516db0c1c9ef5380d6daef77"), "mpvinewood_overlays", "MP_Vinewood_Tat_006_M", "MP_Vinewood_Tat_006_F", "ZONE_TORSO", 14500, 177], ["777", "mpvinewood_overlays", "MP_Vinewood_Tat_007_M", "MP_Vinewood_Tat_007_F", "ZONE_TORSO", 13800, 178], [(0, _index.langStringDefault)("tattoos.4ed5b7c292769b933a43a3c4fd846576"), "mpvinewood_overlays", "MP_Vinewood_Tat_008_M", "MP_Vinewood_Tat_008_F", "ZONE_TORSO", 15000, 179], [(0, _index.langStringDefault)("tattoos.bcb519ea52b2b85e6ec17f6c58669bb2"), "mpvinewood_overlays", "MP_Vinewood_Tat_009_M", "MP_Vinewood_Tat_009_F", "ZONE_TORSO", 18000, 180], [(0, _index.langStringDefault)("tattoos.953e057962225c23443b0fa3715c2a1d"), "mpvinewood_overlays", "MP_Vinewood_Tat_010_M", "MP_Vinewood_Tat_010_F", "ZONE_TORSO", 15700, 181], [(0, _index.langStringDefault)("tattoos.9b816a6223680e3b3ade15a534df573f"), "mpvinewood_overlays", "MP_Vinewood_Tat_011_M", "MP_Vinewood_Tat_011_F", "ZONE_TORSO", 13700, 182], [(0, _index.langStringDefault)("tattoos.d6f675634f56709b39104d696c335098"), "mpvinewood_overlays", "MP_Vinewood_Tat_012_M", "MP_Vinewood_Tat_012_F", "ZONE_TORSO", 12400, 183], [(0, _index.langStringDefault)("tattoos.4eae54d8191b933f73a490733bafa8b5"), "mpvinewood_overlays", "MP_Vinewood_Tat_015_M", "MP_Vinewood_Tat_015_F", "ZONE_TORSO", 25800, 184], [(0, _index.langStringDefault)("tattoos.4aaf89c2421fc9f542b6ef69bb74900e"), "mpvinewood_overlays", "MP_Vinewood_Tat_016_M", "MP_Vinewood_Tat_016_F", "ZONE_TORSO", 14500, 185], [(0, _index.langStringDefault)("tattoos.c208d915909c3e3d4e40146466dd5428"), "mpvinewood_overlays", "MP_Vinewood_Tat_017_M", "MP_Vinewood_Tat_017_F", "ZONE_TORSO", 16400, 186], [(0, _index.langStringDefault)("tattoos.ae9485128ed23efbf0f81e31cca730a1"), "mpvinewood_overlays", "MP_Vinewood_Tat_021_M", "MP_Vinewood_Tat_021_F", "ZONE_TORSO", 12500, 187], [(0, _index.langStringDefault)("tattoos.f3eb7a1f2e072612bdaf9d62f9b87744"), "mpvinewood_overlays", "MP_Vinewood_Tat_022_M", "MP_Vinewood_Tat_022_F", "ZONE_TORSO", 13900, 188], [(0, _index.langStringDefault)("tattoos.141200da9af6d24da143ab6a6dc91a56"), "mpvinewood_overlays", "MP_Vinewood_Tat_023_M", "MP_Vinewood_Tat_023_F", "ZONE_TORSO", 18900, 189], [(0, _index.langStringDefault)("tattoos.f483f13357cc175fdbd99438cec1b2cb"), "mpvinewood_overlays", "MP_Vinewood_Tat_024_M", "MP_Vinewood_Tat_024_F", "ZONE_TORSO", 13200, 190], [(0, _index.langStringDefault)("tattoos.23c3f02f42dc10ccccad45dd258952be"), "mpvinewood_overlays", "MP_Vinewood_Tat_029_M", "MP_Vinewood_Tat_029_F", "ZONE_TORSO", 27000, 191], [(0, _index.langStringDefault)("tattoos.4bf42f636d8a9e89d6f7d3f1f29b9cf0"), "mpvinewood_overlays", "MP_Vinewood_Tat_030_M", "MP_Vinewood_Tat_030_F", "ZONE_TORSO", 17300, 192], [(0, _index.langStringDefault)("tattoos.d07e4294374153e67a9d1f90e7bbe79e"), "mpvinewood_overlays", "MP_Vinewood_Tat_031_M", "MP_Vinewood_Tat_031_F", "ZONE_TORSO", 14500, 193], [(0, _index.langStringDefault)("tattoos.10ca2c8aa9cc7097d816977c92195ba4"), "mpvinewood_overlays", "MP_Vinewood_Tat_032_M", "MP_Vinewood_Tat_032_F", "ZONE_TORSO", 27500, 194], [(0, _index.langStringDefault)("tattoos.2b9eb65f8c0e2023109614536f16860f"), "mpxmas_604490_overlays", "MP_IHeartLC_000_M", "MP_IHeartLC_001_F", "ZONE_TORSO", 16000, 195], [(0, _index.langStringDefault)("tattoos.b72e885876eb05bf7fa3b90ac3b16a9d"), "mpairraces_overlays", "MP_Airraces_Tattoo_000_M", "MP_Airraces_Tattoo_000_F", "ZONE_TORSO", 13500, 196], [(0, _index.langStringDefault)("tattoos.4f7e2ad7312a04a322ff820dea5f3b78"), "mpairraces_overlays", "MP_Airraces_Tattoo_001_M", "MP_Airraces_Tattoo_001_F", "ZONE_TORSO", 10300, 197], [(0, _index.langStringDefault)("tattoos.642f717b455849234f737107fdbf3e7c"), "mpairraces_overlays", "MP_Airraces_Tattoo_002_M", "MP_Airraces_Tattoo_002_F", "ZONE_TORSO", 12000, 198], [(0, _index.langStringDefault)("tattoos.3ec863573d833612c5dce41bccf73708"), "mpairraces_overlays", "MP_Airraces_Tattoo_004_M", "MP_Airraces_Tattoo_004_F", "ZONE_TORSO", 17500, 199], [(0, _index.langStringDefault)("tattoos.5ee9651cea495dd002b1cf7cf12af02a"), "mpairraces_overlays", "MP_Airraces_Tattoo_005_M", "MP_Airraces_Tattoo_005_F", "ZONE_TORSO", 15200, 200], [(0, _index.langStringDefault)("tattoos.b11eee98a14c9353ccf6fd83be928ffb"), "mpairraces_overlays", "MP_Airraces_Tattoo_006_M", "MP_Airraces_Tattoo_006_F", "ZONE_TORSO", 16600, 201], [(0, _index.langStringDefault)("tattoos.ec0b62cdd1218118a40b81fa5b686c4a"), "mpbeach_overlays", "", "MP_Bea_F_Back_001", "ZONE_TORSO", 16600, 202], [(0, _index.langStringDefault)("tattoos.bed0e82841b6021b8f7853030fe63c64"), "mpbeach_overlays", "", "MP_Bea_F_Chest_000", "ZONE_TORSO", 13800, 203], [(0, _index.langStringDefault)("tattoos.7c44296bceda9d8847c4bc0696254b74"), "mpluxe_overlays", "MP_LUXE_TAT_003_M", "MP_LUXE_TAT_003_F", "ZONE_TORSO", 15500, 204], [(0, _index.langStringDefault)("tattoos.affe974342180e3007ecc27de4ad6f33"), "mpluxe_overlays", "MP_LUXE_TAT_006_M", "MP_LUXE_TAT_006_F", "ZONE_TORSO", 16800, 205], [(0, _index.langStringDefault)("tattoos.fd06d3b7e5da171ec30d9db95c84c6f3"), "mpluxe_overlays", "MP_LUXE_TAT_007_M", "MP_LUXE_TAT_007_F", "ZONE_TORSO", 25500, 206], [(0, _index.langStringDefault)("tattoos.a84b8c6a8bb98d78220b4bd7fd1bc49d"), "mpluxe_overlays", "MP_LUXE_TAT_008_M", "MP_LUXE_TAT_008_F", "ZONE_TORSO", 13600, 207], [(0, _index.langStringDefault)("tattoos.962404dfff608d452625b9056d8543a8"), "mpluxe_overlays", "MP_LUXE_TAT_014_M", "MP_LUXE_TAT_014_F", "ZONE_TORSO", 12200, 208], [(0, _index.langStringDefault)("tattoos.2bf74693e3559a347457c5f7f710d94e"), "mpluxe_overlays", "MP_LUXE_TAT_015_M", "MP_LUXE_TAT_015_F", "ZONE_TORSO", 12600, 209], [(0, _index.langStringDefault)("tattoos.9ad82dce1a38727f4e55eb54e6799250"), "mpluxe2_overlays", "MP_LUXE_TAT_002_M", "MP_LUXE_TAT_002_F", "ZONE_TORSO", 13500, 210], [(0, _index.langStringDefault)("tattoos.106f1134fb7908d2634bb54ee8fe07b0"), "mpluxe2_overlays", "MP_LUXE_TAT_012_M", "MP_LUXE_TAT_012_F", "ZONE_TORSO", 17300, 211], [(0, _index.langStringDefault)("tattoos.3545977c9a906ccd9bce8585e59e0cbd"), "mpluxe2_overlays", "MP_LUXE_TAT_022_M", "MP_LUXE_TAT_022_F", "ZONE_TORSO", 15200, 212], [(0, _index.langStringDefault)("tattoos.29c3d1883f37c04dfd9392b257a608dc"), "mpluxe2_overlays", "MP_LUXE_TAT_025_M", "MP_LUXE_TAT_025_F", "ZONE_TORSO", 13700, 213], [(0, _index.langStringDefault)("tattoos.d4c86975ab55fbb1faecea175e7a9183"), "mpluxe2_overlays", "MP_LUXE_TAT_027_M", "MP_LUXE_TAT_027_F", "ZONE_TORSO", 15000, 214], [(0, _index.langStringDefault)("tattoos.3ac1119438ebab71f0bfecd0bac41125"), "mpluxe2_overlays", "MP_LUXE_TAT_029_M", "MP_LUXE_TAT_029_F", "ZONE_TORSO", 20000, 215], [(0, _index.langStringDefault)("tattoos.64ca850d79c84554eddfd344b61ba314"), "mpstunt_overlays", "MP_MP_Stunt_tat_011_M", "MP_MP_Stunt_tat_011_F", "ZONE_TORSO", 17500, 216], [(0, _index.langStringDefault)("tattoos.3f75474bdcb500314871ced57ba6775e"), "mpstunt_overlays", "MP_MP_Stunt_tat_012_M", "MP_MP_Stunt_tat_012_F", "ZONE_TORSO", 13400, 217], [(0, _index.langStringDefault)("tattoos.ee847c53174785a211372f1b6781cad4"), "mpstunt_overlays", "MP_MP_Stunt_tat_014_M", "MP_MP_Stunt_tat_014_F", "ZONE_TORSO", 12500, 218], [(0, _index.langStringDefault)("tattoos.1b12ea03b06e1467960806aec89eacaf"), "mpstunt_overlays", "MP_MP_Stunt_tat_018_M", "MP_MP_Stunt_tat_018_F", "ZONE_TORSO", 18700, 219], [(0, _index.langStringDefault)("tattoos.511a4d26cb634ea573b4459cadd23bda"), "mpstunt_overlays", "MP_MP_Stunt_tat_019_M", "MP_MP_Stunt_tat_019_F", "ZONE_TORSO", 12000, 220], [(0, _index.langStringDefault)("tattoos.36b6d43319d3378fd37af66c4b5c73da"), "mpstunt_overlays", "MP_MP_Stunt_tat_024_M", "MP_MP_Stunt_tat_024_F", "ZONE_TORSO", 17000, 221], [(0, _index.langStringDefault)("tattoos.db618cd80d91328af880fb9e170af056"), "mpstunt_overlays", "MP_MP_Stunt_tat_026_M", "MP_MP_Stunt_tat_026_F", "ZONE_TORSO", 15600, 222], [(0, _index.langStringDefault)("tattoos.b27b0aed1ddaae9f883bddefc9bf4a61"), "mpstunt_overlays", "MP_MP_Stunt_tat_027_M", "MP_MP_Stunt_tat_027_F", "ZONE_TORSO", 15307, 223], [(0, _index.langStringDefault)("tattoos.3dbb2586b26aef72eaaf0d7d8393f885"), "mpstunt_overlays", "MP_MP_Stunt_tat_030_M", "MP_MP_Stunt_tat_030_F", "ZONE_TORSO", 10000, 225], [(0, _index.langStringDefault)("tattoos.8675115faa869f41b356c219db5f85c1"), "mpstunt_overlays", "MP_MP_Stunt_tat_033_M", "MP_MP_Stunt_tat_033_F", "ZONE_TORSO", 16600, 226], [(0, _index.langStringDefault)("tattoos.536ec885e41d8dbbf9d1ec6fe91e5d3f"), "mpstunt_overlays", "MP_MP_Stunt_tat_034_M", "MP_MP_Stunt_tat_034_F", "ZONE_TORSO", 18100, 227], [(0, _index.langStringDefault)("tattoos.8bb34a103691d4c1b1fdc217cd19dbe4"), "mpstunt_overlays", "MP_MP_Stunt_tat_037_M", "MP_MP_Stunt_tat_037_F", "ZONE_TORSO", 13400, 228], [(0, _index.langStringDefault)("tattoos.81b3eef359ef6ff96bbe1bcd17e1119a"), "mpstunt_overlays", "MP_MP_Stunt_tat_040_M", "MP_MP_Stunt_tat_040_F", "ZONE_TORSO", 13100, 229], [(0, _index.langStringDefault)("tattoos.ce73c7e7789a10c617c945b0fa747471"), "mpstunt_overlays", "MP_MP_Stunt_tat_041_M", "MP_MP_Stunt_tat_041_F", "ZONE_TORSO", 15600, 230], [(0, _index.langStringDefault)("tattoos.25251b2d7b25c5e717928009036d5dfc"), "mpstunt_overlays", "MP_MP_Stunt_tat_044_M", "MP_MP_Stunt_tat_044_F", "ZONE_TORSO", 19400, 231], [(0, _index.langStringDefault)("tattoos.2b5139309bfe82054178dc3b669cd29f"), "mpstunt_overlays", "MP_MP_Stunt_tat_046_M", "MP_MP_Stunt_tat_046_F", "ZONE_TORSO", 14500, 232], [(0, _index.langStringDefault)("tattoos.8a9ad856a978b555fb53f16a61ae5de7"), "multiplayer_overlays", "FM_Tat_Award_M_003", "FM_Tat_Award_F_003", "ZONE_TORSO", 13500, 234], [(0, _index.langStringDefault)("tattoos.8258609d5c5dc5e9c9b50c323dc6b075"), "multiplayer_overlays", "FM_Tat_Award_M_004", "FM_Tat_Award_F_004", "ZONE_TORSO", 15500, 235], [(0, _index.langStringDefault)("tattoos.e25440521a71c6f9810e3a56d9a8e712"), "multiplayer_overlays", "FM_Tat_Award_M_005", "FM_Tat_Award_F_005", "ZONE_TORSO", 14600, 236], [(0, _index.langStringDefault)("tattoos.d769076cfd2703b82414e444c11090b4"), "multiplayer_overlays", "FM_Tat_Award_M_008", "FM_Tat_Award_F_008", "ZONE_TORSO", 14100, 237], [(0, _index.langStringDefault)("tattoos.b0492672cbf15d06eb95fa677f05cd5b"), "multiplayer_overlays", "FM_Tat_Award_M_011", "FM_Tat_Award_F_011", "ZONE_TORSO", 14500, 238], [(0, _index.langStringDefault)("tattoos.2b62692cc91263c9b0de9855b0bec469"), "multiplayer_overlays", "FM_Tat_Award_M_012", "FM_Tat_Award_F_012", "ZONE_TORSO", 14000, 239], [(0, _index.langStringDefault)("tattoos.2b14cc2b30b987cd3f745e83fb6f206c"), "multiplayer_overlays", "FM_Tat_Award_M_013", "FM_Tat_Award_F_013", "ZONE_TORSO", 13200, 240], [(0, _index.langStringDefault)("tattoos.d97d88355d4a01cd57830a2f0cf251d8"), "multiplayer_overlays", "FM_Tat_Award_M_014", "FM_Tat_Award_F_014", "ZONE_TORSO", 14000, 241], [(0, _index.langStringDefault)("tattoos.6be72e69bd4c3ff43866cf6e6ce10df4"), "multiplayer_overlays", "FM_Tat_Award_M_016", "FM_Tat_Award_F_016", "ZONE_TORSO", 13500, 242], [(0, _index.langStringDefault)("tattoos.f5bafef57b48c7d1bb1676b8212e1613"), "multiplayer_overlays", "FM_Tat_Award_M_017", "FM_Tat_Award_F_017", "ZONE_TORSO", 17900, 243], [(0, _index.langStringDefault)("tattoos.75707c5551f76e9f7f5bc696b1db7e66"), "multiplayer_overlays", "FM_Tat_Award_M_018", "FM_Tat_Award_F_018", "ZONE_TORSO", 16500, 244], [(0, _index.langStringDefault)("tattoos.97191ab0a3180e151de939dedaed1d57"), "multiplayer_overlays", "FM_Tat_Award_M_019", "FM_Tat_Award_F_019", "ZONE_TORSO", 19000, 245], [(0, _index.langStringDefault)("tattoos.965ea70b507d8ce04ff2c7a9ea2985d4"), "multiplayer_overlays", "FM_Tat_M_004", "FM_Tat_F_004", "ZONE_TORSO", 15700, 246], [(0, _index.langStringDefault)("tattoos.b8c274ac737e2719a48258f4494e5ad4"), "multiplayer_overlays", "FM_Tat_M_009", "FM_Tat_F_009", "ZONE_TORSO", 17400, 247], [(0, _index.langStringDefault)("tattoos.9ad59b8cd6699034c23ea92bcd714cf2"), "multiplayer_overlays", "FM_Tat_M_010", "FM_Tat_F_010", "ZONE_TORSO", 13900, 248], [(0, _index.langStringDefault)("tattoos.5fe691ff13732d6396d77077fa62b847"), "multiplayer_overlays", "FM_Tat_M_011", "FM_Tat_F_011", "ZONE_TORSO", 15200, 249], [(0, _index.langStringDefault)("tattoos.1788a934e741992646f49bea73e52b39"), "multiplayer_overlays", "FM_Tat_M_012", "FM_Tat_F_012", "ZONE_TORSO", 20000, 250], [(0, _index.langStringDefault)("tattoos.a731ee1902d2833b7b6e3c9d91f40345"), "multiplayer_overlays", "FM_Tat_M_013", "FM_Tat_F_013", "ZONE_TORSO", 14800, 251], [(0, _index.langStringDefault)("tattoos.8096a35a34fac12095304af7b9ffaaa4"), "multiplayer_overlays", "FM_Tat_M_016", "FM_Tat_F_016", "ZONE_TORSO", 17400, 252], [(0, _index.langStringDefault)("tattoos.1e2862c8c90dc3e46475070ea485133a"), "multiplayer_overlays", "FM_Tat_M_019", "FM_Tat_F_019", "ZONE_TORSO", 19000, 253], [(0, _index.langStringDefault)("tattoos.5f525a48d58e5ac32489a44255533744"), "multiplayer_overlays", "FM_Tat_M_020", "FM_Tat_F_020", "ZONE_TORSO", 15100, 254], [(0, _index.langStringDefault)("tattoos.19631c5d242fba09eba69bcce7e9defc"), "multiplayer_overlays", "FM_Tat_M_024", "FM_Tat_F_024", "ZONE_TORSO", 15000, 255], [(0, _index.langStringDefault)("tattoos.b27d95d4492b228e9bafc85b1faae2aa"), "multiplayer_overlays", "FM_Tat_M_025", "FM_Tat_F_025", "ZONE_TORSO", 14900, 256], [(0, _index.langStringDefault)("tattoos.06c8243e6e0cc2bc39a540448cc4a03d"), "multiplayer_overlays", "FM_Tat_M_029", "FM_Tat_F_029", "ZONE_TORSO", 15000, 257], [(0, _index.langStringDefault)("tattoos.298c435e6bcce0d24b4c624ae6290c32"), "multiplayer_overlays", "FM_Tat_M_030", "FM_Tat_F_030", "ZONE_TORSO", 14600, 258], [(0, _index.langStringDefault)("tattoos.268893dd8d33199fc6f93b9b75d0fedd"), "multiplayer_overlays", "FM_Tat_M_034", "FM_Tat_F_034", "ZONE_TORSO", 14400, 259], [(0, _index.langStringDefault)("tattoos.41e4c45558694f6438e1ffbebe1571ff"), "multiplayer_overlays", "FM_Tat_M_035", "FM_Tat_F_035", "ZONE_TORSO", 17500, 260], [(0, _index.langStringDefault)("tattoos.0fb9bbd66d6d69298064db3ffaab6938"), "multiplayer_overlays", "FM_Tat_M_036", "FM_Tat_F_036", "ZONE_TORSO", 15600, 261], [(0, _index.langStringDefault)("tattoos.b7f451f597bead1f266fa093651946bb"), "multiplayer_overlays", "FM_Tat_M_044", "FM_Tat_F_044", "ZONE_TORSO", 14200, 262], [(0, _index.langStringDefault)("tattoos.347ea6350b7f3a868d729696add5a74a"), "multiplayer_overlays", "FM_Tat_M_045", "FM_Tat_F_045", "ZONE_TORSO", 17300, 263], ["568", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_003_M", "mp_gta5rptattoo_tat_003_F", "ZONE_TORSO", 500, 568], ["569", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_004_M", "mp_gta5rptattoo_tat_004_F", "ZONE_TORSO", 500, 569], ["570", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_005_M", "mp_gta5rptattoo_tat_005_F", "ZONE_TORSO", 500, 570], ["571", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_006_M", "mp_gta5rptattoo_tat_006_F", "ZONE_TORSO", 500, 571], ["572", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_007_M", "mp_gta5rptattoo_tat_007_F", "ZONE_TORSO", 500, 572], ["573", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_008_M", "mp_gta5rptattoo_tat_008_F", "ZONE_TORSO", 500, 573], ["574", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_009_M", "mp_gta5rptattoo_tat_009_F", "ZONE_TORSO", 500, 574], ["576", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_011_M", "mp_gta5rptattoo_tat_011_F", "ZONE_TORSO", 500, 576], ["577", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_012_M", "mp_gta5rptattoo_tat_012_F", "ZONE_TORSO", 500, 577], ["578", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_013_M", "mp_gta5rptattoo_tat_013_F", "ZONE_TORSO", 500, 578], ["579", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_014_M", "mp_gta5rptattoo_tat_014_F", "ZONE_TORSO", 500, 579], ["580", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_017_M", "mp_gta5rptattoo_tat_017_F", "ZONE_TORSO", 500, 580], ["581", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_030_M", "mp_gta5rptattoo_tat_030_F", "ZONE_TORSO", 500, 581], ["582", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_031_M", "mp_gta5rptattoo_tat_031_F", "ZONE_TORSO", 500, 582], ["583", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_032_M", "mp_gta5rptattoo_tat_032_F", "ZONE_TORSO", 500, 583], ["584", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_034_M", "mp_gta5rptattoo_tat_034_F", "ZONE_TORSO", 500, 584], ["601", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_087_M", "mp_gta5rptattoo_tat_087_F", "ZONE_TORSO", 500, 601], ["602", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_088_M", "mp_gta5rptattoo_tat_088_F", "ZONE_TORSO", 500, 602], ["603", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_089_M", "mp_gta5rptattoo_tat_089_F", "ZONE_TORSO", 500, 603], ["604", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_090_M", "mp_gta5rptattoo_tat_090_F", "ZONE_TORSO", 500, 604], ["605", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_091_M", "mp_gta5rptattoo_tat_091_F", "ZONE_TORSO", 500, 605], ["606", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_092_M", "mp_gta5rptattoo_tat_092_F", "ZONE_TORSO", 500, 606], ["607", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_093_M", "mp_gta5rptattoo_tat_093_F", "ZONE_TORSO", 500, 607], ["608", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_094_M", "mp_gta5rptattoo_tat_094_F", "ZONE_TORSO", 500, 608], ["609", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_095_M", "mp_gta5rptattoo_tat_095_F", "ZONE_TORSO", 500, 609], ["610", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_096_M", "mp_gta5rptattoo_tat_096_F", "ZONE_TORSO", 500, 610], ["611", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_097_M", "mp_gta5rptattoo_tat_097_F", "ZONE_TORSO", 500, 611], ["612", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_098_M", "mp_gta5rptattoo_tat_098_F", "ZONE_TORSO", 500, 612], ["613", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_099_M", "mp_gta5rptattoo_tat_099_F", "ZONE_TORSO", 500, 613], ["614", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_100_M", "mp_gta5rptattoo_tat_100_F", "ZONE_TORSO", 500, 614], ["615", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_101_M", "mp_gta5rptattoo_tat_101_F", "ZONE_TORSO", 500, 615], ["616", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_102_M", "mp_gta5rptattoo_tat_102_F", "ZONE_TORSO", 500, 616], ["617", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_103_M", "mp_gta5rptattoo_tat_103_F", "ZONE_TORSO", 500, 617], ["618", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_104_M", "mp_gta5rptattoo_tat_104_F", "ZONE_TORSO", 500, 618], ["619", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_105_M", "mp_gta5rptattoo_tat_105_F", "ZONE_TORSO", 500, 619], ["620", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_107_M", "mp_gta5rptattoo_tat_107_F", "ZONE_TORSO", 500, 620], ["621", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_143_M", "mp_gta5rptattoo_tat_143_F", "ZONE_TORSO", 500, 621], ["622", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_144_M", "mp_gta5rptattoo_tat_144_F", "ZONE_TORSO", 500, 622], ["623", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_145_M", "mp_gta5rptattoo_tat_145_F", "ZONE_TORSO", 500, 623], ["624", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_146_M", "mp_gta5rptattoo_tat_146_F", "ZONE_TORSO", 500, 624], ["625", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_147_M", "mp_gta5rptattoo_tat_147_F", "ZONE_TORSO", 500, 625], ["626", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_148_M", "mp_gta5rptattoo_tat_148_F", "ZONE_TORSO", 500, 626], ["627", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_149_M", "mp_gta5rptattoo_tat_149_F", "ZONE_TORSO", 500, 627], ["628", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_150_M", "mp_gta5rptattoo_tat_150_F", "ZONE_TORSO", 500, 628], ["629", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_151_M", "mp_gta5rptattoo_tat_151_F", "ZONE_TORSO", 500, 629], ["630", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_152_M", "mp_gta5rptattoo_tat_152_F", "ZONE_TORSO", 500, 630], ["631", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_153_M", "mp_gta5rptattoo_tat_153_F", "ZONE_TORSO", 500, 631], ["632", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_154_M", "mp_gta5rptattoo_tat_154_F", "ZONE_TORSO", 500, 632], ["633", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_155_M", "mp_gta5rptattoo_tat_155_F", "ZONE_TORSO", 500, 633], ["634", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_156_M", "mp_gta5rptattoo_tat_156_F", "ZONE_TORSO", 500, 634], ["635", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_157_M", "mp_gta5rptattoo_tat_157_F", "ZONE_TORSO", 500, 635], ["636", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_158_M", "mp_gta5rptattoo_tat_158_F", "ZONE_TORSO", 500, 636], ["637", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_159_M", "mp_gta5rptattoo_tat_159_F", "ZONE_TORSO", 500, 637], ["638", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_160_M", "mp_gta5rptattoo_tat_160_F", "ZONE_TORSO", 500, 638], ["639", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_161_M", "mp_gta5rptattoo_tat_161_F", "ZONE_TORSO", 500, 639], ["585", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_047_M", "", "ZONE_TORSO", 500, 585], ["586", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_048_M", "", "ZONE_TORSO", 500, 586], ["587", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_049_M", "", "ZONE_TORSO", 500, 587], ["588", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_050_M", "", "ZONE_TORSO", 500, 588], ["589", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_051_M", "", "ZONE_TORSO", 500, 589], ["590", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_052_M", "", "ZONE_TORSO", 500, 590], ["591", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_053_M", "", "ZONE_TORSO", 500, 591], ["592", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_054_M", "", "ZONE_TORSO", 500, 592], ["593", "gta5rptattoo_overlays", "", "mp_gta5rptattoo_tat_071_F", "ZONE_TORSO", 500, 593], ["594", "gta5rptattoo_overlays", "", "mp_gta5rptattoo_tat_072_F", "ZONE_TORSO", 500, 594], ["595", "gta5rptattoo_overlays", "", "mp_gta5rptattoo_tat_073_F", "ZONE_TORSO", 500, 595], ["596", "gta5rptattoo_overlays", "", "mp_gta5rptattoo_tat_074_F", "ZONE_TORSO", 500, 596], ["597", "gta5rptattoo_overlays", "", "mp_gta5rptattoo_tat_075_F", "ZONE_TORSO", 500, 597], ["598", "gta5rptattoo_overlays", "", "mp_gta5rptattoo_tat_076_F", "ZONE_TORSO", 500, 598], ["599", "gta5rptattoo_overlays", "", "mp_gta5rptattoo_tat_077_F", "ZONE_TORSO", 500, 599], ["600", "gta5rptattoo_overlays", "", "mp_gta5rptattoo_tat_078_F", "ZONE_TORSO", 500, 600], [(0, _index.langStringDefault)("tattoos.5dfd109f7b45292728a5b086e1721d1d"), "singleplayer_overlays", "tp_033", "", "ZONE_LEFT_ARM", 13500, 264], [(0, _index.langStringDefault)("tattoos.b1e016b9a1179d7fd3e341cc750cdce7"), "mpbeach_overlays", "", "MP_Bea_F_LArm_000", "ZONE_LEFT_ARM", 14200, 265], [(0, _index.langStringDefault)("tattoos.9d17dd965dc756475d3bafd3dd3cb08c"), "overlays_onyx", "onyx_tattoo_07_m", "onyx_tattoo_07_f", "ZONE_LEFT_ARM", 200000, 3001], [(0, _index.langStringDefault)("tattoos.a06a9382cd2640439d8368daf8b6b01f"), "mpbeach_overlays", "", "MP_Bea_F_LArm_001", "ZONE_LEFT_ARM", 13500, 266], [(0, _index.langStringDefault)("tattoos.d7831196c600e2663dd3650cca4c2895"), "mpbeach_overlays", "MP_Bea_M_LArm_000", "", "ZONE_LEFT_ARM", 11500, 267], [(0, _index.langStringDefault)("tattoos.8d14fb307ae53151e58c804e4586f7dd"), "mpbeach_overlays", "MP_Bea_M_LArm_001", "", "ZONE_LEFT_ARM", 10900, 268], [(0, _index.langStringDefault)("tattoos.6e72cd34b3150a5e5247a97c5fd5ffb3"), "mpbusiness_overlays", "MP_Buis_M_LeftArm_000", "", "ZONE_LEFT_ARM", 14000, 269], [(0, _index.langStringDefault)("tattoos.43c1525eaf56344429c963bb0aef9168"), "mpbusiness_overlays", "MP_Buis_M_LeftArm_001", "", "ZONE_LEFT_ARM", 12500, 270], [(0, _index.langStringDefault)("tattoos.675c4c7c9b9e9eeee44695c6a8ac0532"), "mpbusiness_overlays", "", "MP_Buis_F_LArm_000", "ZONE_LEFT_ARM", 13500, 271], [(0, _index.langStringDefault)("tattoos.512d714ae1e787258e1550148a34277d"), "mphipster_overlays", "FM_Hip_M_Tat_003", "FM_Hip_F_Tat_003", "ZONE_LEFT_ARM", 12900, 272], [(0, _index.langStringDefault)("tattoos.e1babafc38666fd494cecaf9d902456f"), "mphipster_overlays", "FM_Hip_M_Tat_007", "FM_Hip_F_Tat_007", "ZONE_LEFT_ARM", 13200, 273], [(0, _index.langStringDefault)("tattoos.3d7e931037cfe10e6ba3d4acc75e55bd"), "mphipster_overlays", "FM_Hip_M_Tat_015", "FM_Hip_F_Tat_015", "ZONE_LEFT_ARM", 12700, 274], [(0, _index.langStringDefault)("tattoos.0f75d199c467c73706c13d85e2675ebd"), "mphipster_overlays", "FM_Hip_M_Tat_016", "FM_Hip_F_Tat_016", "ZONE_LEFT_ARM", 15500, 275], [(0, _index.langStringDefault)("tattoos.e596e1f9215c92b2015550d57448fd85"), "mphipster_overlays", "FM_Hip_M_Tat_026", "FM_Hip_F_Tat_026", "ZONE_LEFT_ARM", 13900, 276], [(0, _index.langStringDefault)("tattoos.49a2f10c6f247bf12e17fe7425ef2103"), "mphipster_overlays", "FM_Hip_M_Tat_027", "FM_Hip_F_Tat_027", "ZONE_LEFT_ARM", 12900, 277], [(0, _index.langStringDefault)("tattoos.c4fdc4cfca5d602a24927ed10d452348"), "mphipster_overlays", "FM_Hip_M_Tat_028", "FM_Hip_F_Tat_028", "ZONE_LEFT_ARM", 13700, 278], [(0, _index.langStringDefault)("tattoos.dd05c97f746c7714911acf05615e749b"), "mphipster_overlays", "FM_Hip_M_Tat_034", "FM_Hip_F_Tat_034", "ZONE_LEFT_ARM", 12800, 279], [(0, _index.langStringDefault)("tattoos.b9ccf47e10f06f27b405c5ad7bb28c00"), "mphipster_overlays", "FM_Hip_M_Tat_037", "FM_Hip_F_Tat_037", "ZONE_LEFT_ARM", 16800, 280], [(0, _index.langStringDefault)("tattoos.89bed82ae0e5d5d57902097c0b93b0e9"), "mphipster_overlays", "FM_Hip_M_Tat_039", "FM_Hip_F_Tat_039", "ZONE_LEFT_ARM", 15800, 281], [(0, _index.langStringDefault)("tattoos.8c870c768946e99be362252018053c6b"), "mphipster_overlays", "FM_Hip_M_Tat_043", "FM_Hip_F_Tat_043", "ZONE_LEFT_ARM", 12600, 282], [(0, _index.langStringDefault)("tattoos.37e9d58dd383738b1a95e0f66ce2d524"), "mphipster_overlays", "FM_Hip_M_Tat_048", "FM_Hip_F_Tat_048", "ZONE_LEFT_ARM", 13900, 283], [(0, _index.langStringDefault)("tattoos.41939b7b6dc1887d1bd91e7df59abeb7"), "mpbiker_overlays", "MP_MP_Biker_Tat_012_M", "MP_MP_Biker_Tat_012_F", "ZONE_LEFT_ARM", 12400, 284], [(0, _index.langStringDefault)("tattoos.c6eb38f6aa4328e4fbadba8025e32675"), "mpbiker_overlays", "MP_MP_Biker_Tat_016_M", "MP_MP_Biker_Tat_016_F", "ZONE_LEFT_ARM", 13100, 285], [(0, _index.langStringDefault)("tattoos.18b79aab99ecda65ddd081a6bfd5baeb"), "mpbiker_overlays", "MP_MP_Biker_Tat_020_M", "MP_MP_Biker_Tat_020_F", "ZONE_LEFT_ARM", 12900, 286], [(0, _index.langStringDefault)("tattoos.109b51631526e241adf31a015c467f72"), "mpbiker_overlays", "MP_MP_Biker_Tat_024_M", "MP_MP_Biker_Tat_024_F", "ZONE_LEFT_ARM", 15200, 287], [(0, _index.langStringDefault)("tattoos.6cd731d543e05ab391965e1683c880bf"), "mpbiker_overlays", "MP_MP_Biker_Tat_025_M", "MP_MP_Biker_Tat_025_F", "ZONE_LEFT_ARM", 15400, 288], [(0, _index.langStringDefault)("tattoos.3b6c25fb1af3fd4bfa59e553d884902b"), "mpbiker_overlays", "MP_MP_Biker_Tat_035_M", "MP_MP_Biker_Tat_035_F", "ZONE_LEFT_ARM", 11100, 289], [(0, _index.langStringDefault)("tattoos.4dcfe778a1759ae936d4ca063f287946"), "mpbiker_overlays", "MP_MP_Biker_Tat_045_M", "MP_MP_Biker_Tat_045_F", "ZONE_LEFT_ARM", 11800, 290], [(0, _index.langStringDefault)("tattoos.c14398f155bb4a0824647c3d23c73cda"), "mpbiker_overlays", "MP_MP_Biker_Tat_053_M", "MP_MP_Biker_Tat_053_F", "ZONE_LEFT_ARM", 12300, 291], [(0, _index.langStringDefault)("tattoos.771510df40c5de32d5757ff203fc65e1"), "mpbiker_overlays", "MP_MP_Biker_Tat_055_M", "MP_MP_Biker_Tat_055_F", "ZONE_LEFT_ARM", 16700, 292], [(0, _index.langStringDefault)("tattoos.5afc2804311368bdc2b08e684be86de2"), "mpchristmas2_overlays", "MP_Xmas2_M_Tat_000", "MP_Xmas2_F_Tat_000", "ZONE_LEFT_ARM", 15200, 293], [(0, _index.langStringDefault)("tattoos.892be960dc0f399eb1387a4ea792062c"), "mpchristmas2_overlays", "MP_Xmas2_M_Tat_010", "MP_Xmas2_F_Tat_010", "ZONE_LEFT_ARM", 13800, 294], [(0, _index.langStringDefault)("tattoos.34870acc2c8b3b0a16bcb24f57a02c1b"), "mpchristmas2_overlays", "MP_Xmas2_M_Tat_012", "MP_Xmas2_F_Tat_012", "ZONE_LEFT_ARM", 13800, 295], [(0, _index.langStringDefault)("tattoos.89216e0061399b757b8c989931b1fb91"), "mpchristmas2_overlays", "MP_Xmas2_M_Tat_020", "MP_Xmas2_F_Tat_020", "ZONE_LEFT_ARM", 12400, 296], [(0, _index.langStringDefault)("tattoos.bfff176c385f8b136ac13a97b20c4ac2"), "mpchristmas2_overlays", "MP_Xmas2_M_Tat_021", "MP_Xmas2_F_Tat_021", "ZONE_LEFT_ARM", 12500, 297], [(0, _index.langStringDefault)("tattoos.d586bf13b31d1e419d24f7175dbd1564"), "mpchristmas2017_overlays", "MP_Christmas2017_Tattoo_001_M", "MP_Christmas2017_Tattoo_001_F", "ZONE_LEFT_ARM", 12900, 298], [(0, _index.langStringDefault)("tattoos.2b69d1efe240213eae727b9e7960afb6"), "mpchristmas2017_overlays", "MP_Christmas2017_Tattoo_004_M", "MP_Christmas2017_Tattoo_004_F", "ZONE_LEFT_ARM", 13300, 299], [(0, _index.langStringDefault)("tattoos.0fe061a267d3210769c6a9d9bc2923a3"), "mpchristmas2017_overlays", "MP_Christmas2017_Tattoo_007_M", "MP_Christmas2017_Tattoo_007_F", "ZONE_LEFT_ARM", 14100, 300], [(0, _index.langStringDefault)("tattoos.29b759c01ad7026477183b653aafb3da"), "mpchristmas2017_overlays", "MP_Christmas2017_Tattoo_013_M", "MP_Christmas2017_Tattoo_013_F", "ZONE_LEFT_ARM", 19300, 301], [(0, _index.langStringDefault)("tattoos.f2e710e84c0189432265fca9540d8c74"), "mpchristmas2017_overlays", "MP_Christmas2017_Tattoo_025_M", "MP_Christmas2017_Tattoo_025_F", "ZONE_LEFT_ARM", 15100, 302], [(0, _index.langStringDefault)("tattoos.216165078e0288c828d6c5ae144824cb"), "mpchristmas2017_overlays", "MP_Christmas2017_Tattoo_029_M", "MP_Christmas2017_Tattoo_029_F", "ZONE_LEFT_ARM", 13600, 303], [(0, _index.langStringDefault)("tattoos.a3140329a1f8387729290a86d5f5d853"), "mpgunrunning_overlays", "MP_Gunrunning_Tattoo_004_M", "MP_Gunrunning_Tattoo_004_F", "ZONE_LEFT_ARM", 14400, 304], [(0, _index.langStringDefault)("tattoos.7f6003d909db9e222316c908ca34aeca"), "mpgunrunning_overlays", "MP_Gunrunning_Tattoo_008_M", "MP_Gunrunning_Tattoo_008_F", "ZONE_LEFT_ARM", 17900, 305], [(0, _index.langStringDefault)("tattoos.778b0b25d7cc17b94547ce27469938bc"), "mpgunrunning_overlays", "MP_Gunrunning_Tattoo_015_M", "MP_Gunrunning_Tattoo_015_F", "ZONE_LEFT_ARM", 14100, 306], [(0, _index.langStringDefault)("tattoos.070b178011581b68795fe773563353bd"), "mpgunrunning_overlays", "MP_Gunrunning_Tattoo_016_M", "MP_Gunrunning_Tattoo_016_F", "ZONE_LEFT_ARM", 15100, 307], [(0, _index.langStringDefault)("tattoos.a212fd238aefa1e6e1bd06826ac6e1a1"), "mpgunrunning_overlays", "MP_Gunrunning_Tattoo_025_M", "MP_Gunrunning_Tattoo_025_F", "ZONE_LEFT_ARM", 14400, 308], [(0, _index.langStringDefault)("tattoos.5bf7b0cf28d841ef7c193aa99953bf3c"), "mpgunrunning_overlays", "MP_Gunrunning_Tattoo_027_M", "MP_Gunrunning_Tattoo_027_F", "ZONE_LEFT_ARM", 19700, 309], [(0, _index.langStringDefault)("tattoos.2aabf7b8cff21f0c49ffac988afd2b08"), "mpheist3_overlays", "mpHeist3_Tat_040_M", "mpHeist3_Tat_040_F", "ZONE_LEFT_ARM", 14900, 310], [(0, _index.langStringDefault)("tattoos.6cdf47dfd297518134ca5a87287a575e"), "mpheist3_overlays", "mpHeist3_Tat_041_M", "mpHeist3_Tat_041_F", "ZONE_LEFT_ARM", 13500, 311], [(0, _index.langStringDefault)("tattoos.cd6a47073203c2792e0fc7c044a32b0b"), "mpimportexport_overlays", "MP_MP_ImportExport_Tat_004_M", "MP_MP_ImportExport_Tat_004_F", "ZONE_LEFT_ARM", 14500, 312], [(0, _index.langStringDefault)("tattoos.aead0c16b2396be289165c1a6ae7d3b5"), "mpimportexport_overlays", "MP_MP_ImportExport_Tat_008_M", "MP_MP_ImportExport_Tat_008_F", "ZONE_LEFT_ARM", 25600, 313], [(0, _index.langStringDefault)("tattoos.945baf4701f603addc7e6451b5d39966"), "mplowrider_overlays", "MP_LR_Tat_005_M", "MP_LR_Tat_005_F", "ZONE_LEFT_ARM", 14600, 314], [(0, _index.langStringDefault)("tattoos.d4ec6a05c61eaec2f660863a214f8ad1"), "mplowrider_overlays", "MP_LR_Tat_027_M", "MP_LR_Tat_027_F", "ZONE_LEFT_ARM", 15600, 315], [(0, _index.langStringDefault)("tattoos.8fb232cfe1f5b8f945b6444831dec092"), "mplowrider_overlays", "MP_LR_Tat_033_M", "MP_LR_Tat_033_F", "ZONE_LEFT_ARM", 16900, 316], [(0, _index.langStringDefault)("tattoos.4ea1f1d2f153a3ddfd6453ec57c4b23c"), "mplowrider2_overlays", "MP_LR_Tat_006_M", "MP_LR_Tat_006_F", "ZONE_LEFT_ARM", 17800, 317], [(0, _index.langStringDefault)("tattoos.591d6f7562b2f8816f8595a64e75eaec"), "mplowrider2_overlays", "MP_LR_Tat_018_M", "MP_LR_Tat_018_F", "ZONE_LEFT_ARM", 12000, 318], [(0, _index.langStringDefault)("tattoos.9c7fc6c734a8fa856fca8930e7191b29"), "mplowrider2_overlays", "MP_LR_Tat_022_M", "MP_LR_Tat_022_F", "ZONE_LEFT_ARM", 12300, 319], [(0, _index.langStringDefault)("tattoos.8fbfaa6ba652a3853b364836bcad1343"), "mpsmuggler_overlays", "MP_Smuggler_Tattoo_004_M", "MP_Smuggler_Tattoo_004_F", "ZONE_LEFT_ARM", 13900, 320], [(0, _index.langStringDefault)("tattoos.6bc0318e0467e3a27ff4f7e525ae3f3a"), "mpsmuggler_overlays", "MP_Smuggler_Tattoo_008_M", "MP_Smuggler_Tattoo_008_F", "ZONE_LEFT_ARM", 12500, 321], [(0, _index.langStringDefault)("tattoos.17763803d4c9872d6786fd4cbd16593a"), "mpsmuggler_overlays", "MP_Smuggler_Tattoo_014_M", "MP_Smuggler_Tattoo_014_F", "ZONE_LEFT_ARM", 12400, 322], [(0, _index.langStringDefault)("tattoos.27f6343aa75436c48c2ba9b4be504c9c"), "mpstunt_overlays", "MP_MP_Stunt_tat_049_M", "MP_MP_Stunt_tat_049_F", "ZONE_LEFT_ARM", 12500, 323], [(0, _index.langStringDefault)("tattoos.7db928a58ff54814b5fa6e5182acc76b"), "mpvinewood_overlays", "MP_Vinewood_Tat_002_M", "MP_Vinewood_Tat_002_F", "ZONE_LEFT_ARM", 16400, 324], [(0, _index.langStringDefault)("tattoos.b4db91c1d0163a4bf4317d2ead6b1c9d"), "mpvinewood_overlays", "MP_Vinewood_Tat_005_M", "MP_Vinewood_Tat_005_F", "ZONE_LEFT_ARM", 13400, 325], [(0, _index.langStringDefault)("tattoos.3ff684375f409b7549f7b703f2e67c7a"), "mpvinewood_overlays", "MP_Vinewood_Tat_014_M", "MP_Vinewood_Tat_014_F", "ZONE_LEFT_ARM", 13700, 326], [(0, _index.langStringDefault)("tattoos.560480fccfeb78108cab56c3911437a6"), "mpvinewood_overlays", "MP_Vinewood_Tat_019_M", "MP_Vinewood_Tat_019_F", "ZONE_LEFT_ARM", 13200, 327], [(0, _index.langStringDefault)("tattoos.b62782d8e774a26bc419759df24f3914"), "mpvinewood_overlays", "MP_Vinewood_Tat_026_M", "MP_Vinewood_Tat_026_F", "ZONE_LEFT_ARM", 14400, 328], [(0, _index.langStringDefault)("tattoos.09ebfe9467d3fed213d73457dee8e2b3"), "mpairraces_overlays", "MP_Airraces_Tattoo_003_M", "MP_Airraces_Tattoo_003_F", "ZONE_LEFT_ARM", 13500, 329], [(0, _index.langStringDefault)("tattoos.747cb75690c8417b9fe63d37063a20bc"), "mpluxe_overlays", "MP_LUXE_TAT_009_M", "MP_LUXE_TAT_009_F", "ZONE_LEFT_ARM", 13300, 330], [(0, _index.langStringDefault)("tattoos.43c4dc23ca270f73800304d59be4275f"), "mpluxe_overlays", "MP_LUXE_TAT_020_M", "MP_LUXE_TAT_020_F", "ZONE_LEFT_ARM", 14300, 331], [(0, _index.langStringDefault)("tattoos.25a9b3ef117d820f1c40b624357c5df6"), "mpluxe_overlays", "MP_LUXE_TAT_021_M", "MP_LUXE_TAT_021_F", "ZONE_LEFT_ARM", 13300, 332], [(0, _index.langStringDefault)("tattoos.7e185c4cfc0798dc056229a6713de927"), "mpluxe2_overlays", "MP_LUXE_TAT_005_M", "MP_LUXE_TAT_005_F", "ZONE_LEFT_ARM", 16500, 333], [(0, _index.langStringDefault)("tattoos.dd14080df0a86e641560d4ec2a254dcc"), "mpluxe2_overlays", "MP_LUXE_TAT_016_M", "MP_LUXE_TAT_016_F", "ZONE_LEFT_ARM", 12400, 334], [(0, _index.langStringDefault)("tattoos.21d282b2507f726cca2a1fb502afc2a6"), "mpluxe2_overlays", "MP_LUXE_TAT_018_M", "MP_LUXE_TAT_018_F", "ZONE_LEFT_ARM", 13900, 335], [(0, _index.langStringDefault)("tattoos.e361d0fa4a7b574f5cb70ff5b33451cb"), "mpluxe2_overlays", "MP_LUXE_TAT_028_M", "MP_LUXE_TAT_028_F", "ZONE_LEFT_ARM", 16000, 336], [(0, _index.langStringDefault)("tattoos.5b7947be192819d11e94de26e50638ed"), "mpstunt_overlays", "MP_MP_Stunt_tat_001_M", "MP_MP_Stunt_tat_001_F", "ZONE_LEFT_ARM", 12500, 337], [(0, _index.langStringDefault)("tattoos.1dd40ec5f8adaad5ad0b224ec0534765"), "mpstunt_overlays", "MP_MP_Stunt_tat_002_M", "MP_MP_Stunt_tat_002_F", "ZONE_LEFT_ARM", 11700, 338], [(0, _index.langStringDefault)("tattoos.c0854c34c4d51818e1893ec064fb52cc"), "mpstunt_overlays", "MP_MP_Stunt_tat_008_M", "MP_MP_Stunt_tat_008_F", "ZONE_LEFT_ARM", 16700, 339], [(0, _index.langStringDefault)("tattoos.41bd91923952a70a421f3a8055955d7f"), "mpstunt_overlays", "MP_MP_Stunt_tat_022_M", "MP_MP_Stunt_tat_022_F", "ZONE_LEFT_ARM", 12500, 340], [(0, _index.langStringDefault)("tattoos.ee4e73ca0c8d011c1bb548e29e34ba50"), "mpstunt_overlays", "MP_MP_Stunt_tat_023_M", "MP_MP_Stunt_tat_023_F", "ZONE_LEFT_ARM", 13800, 341], [(0, _index.langStringDefault)("tattoos.9e22d2b1e808fca4a0c5a46141e7d1d6"), "mpstunt_overlays", "MP_MP_Stunt_tat_035_M", "MP_MP_Stunt_tat_035_F", "ZONE_LEFT_ARM", 13500, 342], [(0, _index.langStringDefault)("tattoos.c279293a17f9cb560e414397dffb4801"), "mpstunt_overlays", "MP_MP_Stunt_tat_039_M", "MP_MP_Stunt_tat_039_F", "ZONE_LEFT_ARM", 14900, 343], [(0, _index.langStringDefault)("tattoos.386ecf43b9c0360d17818f50f2e6ed08"), "mpstunt_overlays", "MP_MP_Stunt_tat_043_M", "MP_MP_Stunt_tat_043_F", "ZONE_LEFT_ARM", 11200, 344], [(0, _index.langStringDefault)("tattoos.8c257b8755620967fab6a500009af105"), "multiplayer_overlays", "FM_Tat_Award_M_001", "FM_Tat_Award_F_001", "ZONE_LEFT_ARM", 14800, 345], [(0, _index.langStringDefault)("tattoos.9c449de056316301f8c7df31b237bb21"), "multiplayer_overlays", "FM_Tat_Award_M_007", "FM_Tat_Award_F_007", "ZONE_LEFT_ARM", 14900, 346], [(0, _index.langStringDefault)("tattoos.90338b40e220e33ffdd8a2cc74526e83"), "multiplayer_overlays", "FM_Tat_Award_M_015", "FM_Tat_Award_F_015", "ZONE_LEFT_ARM", 13400, 347], [(0, _index.langStringDefault)("tattoos.ee28e37c20efd4e52b68581553d872c4"), "multiplayer_overlays", "FM_Tat_M_005", "FM_Tat_F_005", "ZONE_LEFT_ARM", 12500, 348], [(0, _index.langStringDefault)("tattoos.5851db67b24fdf5e05c33678ddc3183b"), "multiplayer_overlays", "FM_Tat_M_006", "FM_Tat_F_006", "ZONE_LEFT_ARM", 12600, 349], [(0, _index.langStringDefault)("tattoos.6cda5c131522ac9575b579d242acc3fc"), "multiplayer_overlays", "FM_Tat_M_015", "FM_Tat_F_015", "ZONE_LEFT_ARM", 13100, 350], [(0, _index.langStringDefault)("tattoos.b05dba63e9c2bacd981e4566861b63b2"), "multiplayer_overlays", "FM_Tat_M_031", "FM_Tat_F_031", "ZONE_LEFT_ARM", 16900, 351], [(0, _index.langStringDefault)("tattoos.30ec3a3658c985bc9f221317c8616450"), "multiplayer_overlays", "FM_Tat_M_041", "FM_Tat_F_041", "ZONE_LEFT_ARM", 15700, 352], ["640", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_000_M", "mp_gta5rptattoo_tat_000_F", "ZONE_LEFT_ARM", 500, 640], ["641", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_001_M", "mp_gta5rptattoo_tat_001_F", "ZONE_LEFT_ARM", 500, 641], ["642", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_019_M", "mp_gta5rptattoo_tat_019_F", "ZONE_LEFT_ARM", 500, 642], ["643", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_026_M", "mp_gta5rptattoo_tat_026_F", "ZONE_LEFT_ARM", 500, 643], ["644", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_027_M", "mp_gta5rptattoo_tat_027_F", "ZONE_LEFT_ARM", 500, 644], ["645", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_028_M", "mp_gta5rptattoo_tat_028_F", "ZONE_LEFT_ARM", 500, 645], ["646", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_033_M", "mp_gta5rptattoo_tat_033_F", "ZONE_LEFT_ARM", 500, 646], ["647", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_039_M", "mp_gta5rptattoo_tat_039_F", "ZONE_LEFT_ARM", 500, 647], ["654", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_121_M", "mp_gta5rptattoo_tat_121_F", "ZONE_LEFT_ARM", 500, 654], ["655", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_122_M", "mp_gta5rptattoo_tat_122_F", "ZONE_LEFT_ARM", 500, 655], ["656", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_123_M", "mp_gta5rptattoo_tat_123_F", "ZONE_LEFT_ARM", 500, 656], ["657", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_124_M", "mp_gta5rptattoo_tat_124_F", "ZONE_LEFT_ARM", 500, 657], ["653", "gta5rptattoo_overlays", "", "mp_gta5rptattoo_tat_066_F", "ZONE_LEFT_ARM", 500, 653], [(0, _index.langStringDefault)("tattoos.02f6fd4e392140eae1875b4ec40fb561"), "mpbeach_overlays", "", "MP_Bea_F_RLeg_000", "ZONE_RIGHT_LEG", 12800, 353], [(0, _index.langStringDefault)("tattoos.1bc3e26cab7c2ed892f96da988e8cf43"), "mpbeach_overlays", "MP_Bea_M_Rleg_000", "", "ZONE_RIGHT_LEG", 12600, 354], [(0, _index.langStringDefault)("tattoos.b49e29ba318ae7c291d2190b3c882602"), "mpbusiness_overlays", "", "MP_Buis_F_RLeg_000", "ZONE_RIGHT_LEG", 12500, 355], [(0, _index.langStringDefault)("tattoos.b92c8b34ee89fd8add9d476320bae117"), "mphipster_overlays", "FM_Hip_M_Tat_038", "FM_Hip_F_Tat_038", "ZONE_RIGHT_LEG", 14000, 356], [(0, _index.langStringDefault)("tattoos.edee4422795fbb59072e6fe65ff14cd0"), "mphipster_overlays", "FM_Hip_M_Tat_042", "FM_Hip_F_Tat_042", "ZONE_RIGHT_LEG", 14500, 357], [(0, _index.langStringDefault)("tattoos.ed5713e6c0670a8988ce80b9460dcc87"), "mpbiker_overlays", "MP_MP_Biker_Tat_004_M", "MP_MP_Biker_Tat_004_F", "ZONE_RIGHT_LEG", 12800, 358], [(0, _index.langStringDefault)("tattoos.dde5899c2dd80fd99e99edd12ef9d9c2"), "mpbiker_overlays", "MP_MP_Biker_Tat_022_M", "MP_MP_Biker_Tat_022_F", "ZONE_RIGHT_LEG", 13900, 359], [(0, _index.langStringDefault)("tattoos.fe13b8a6c8fee145fd546415570bfebd"), "mpbiker_overlays", "MP_MP_Biker_Tat_028_M", "MP_MP_Biker_Tat_028_F", "ZONE_RIGHT_LEG", 14500, 360], [(0, _index.langStringDefault)("tattoos.7060be57bb3cc092e78267a7513a1d43"), "mpbiker_overlays", "MP_MP_Biker_Tat_040_M", "MP_MP_Biker_Tat_040_F", "ZONE_RIGHT_LEG", 14100, 361], [(0, _index.langStringDefault)("tattoos.732cd6a25868a98f114c09fd1bb53233"), "mpbiker_overlays", "MP_MP_Biker_Tat_048_M", "MP_MP_Biker_Tat_048_F", "ZONE_RIGHT_LEG", 13900, 362], [(0, _index.langStringDefault)("tattoos.73622b8e11d21067a34243f619d14567"), "mpchristmas2_overlays", "MP_Xmas2_M_Tat_014", "MP_Xmas2_F_Tat_014", "ZONE_RIGHT_LEG", 13400, 363], [(0, _index.langStringDefault)("tattoos.ffdd3ec1ae26840fa32b4fcfc7ad2f13"), "mpgunrunning_overlays", "MP_Gunrunning_Tattoo_006_M", "MP_Gunrunning_Tattoo_006_F", "ZONE_RIGHT_LEG", 14600, 364], [(0, _index.langStringDefault)("tattoos.ef77c521ad7b31a3082f35488057edbe"), "mpgunrunning_overlays", "MP_Gunrunning_Tattoo_026_M", "MP_Gunrunning_Tattoo_026_F", "ZONE_RIGHT_LEG", 13800, 365], [(0, _index.langStringDefault)("tattoos.7f113fcffc79990aab0abc0ee75fec8b"), "mpgunrunning_overlays", "MP_Gunrunning_Tattoo_030_M", "MP_Gunrunning_Tattoo_030_F", "ZONE_RIGHT_LEG", 14400, 366], [(0, _index.langStringDefault)("tattoos.30d1dc39401ece1b03620eda18d62e80"), "mpheist3_overlays", "mpHeist3_Tat_031_M", "mpHeist3_Tat_031_F", "ZONE_RIGHT_LEG", 13500, 367], [(0, _index.langStringDefault)("tattoos.5215d09f57b5cc51b94b4df4d0830bc5"), "mplowrider_overlays", "MP_LR_Tat_017_M", "MP_LR_Tat_017_F", "ZONE_RIGHT_LEG", 13400, 368], [(0, _index.langStringDefault)("tattoos.ce55ce16ce33bd45a9cf91a3082b6bac"), "mplowrider_overlays", "MP_LR_Tat_023_M", "MP_LR_Tat_023_F", "ZONE_RIGHT_LEG", 13600, 369], [(0, _index.langStringDefault)("tattoos.7c03a163c0e4513a7de99070ffa8a790"), "mplowrider2_overlays", "MP_LR_Tat_030_M", "MP_LR_Tat_030_F", "ZONE_RIGHT_LEG", 12800, 370], [(0, _index.langStringDefault)("tattoos.b2020a842a80a4fcf75d22cf40251241"), "mpsmuggler_overlays", "MP_Smuggler_Tattoo_020_M", "MP_Smuggler_Tattoo_020_F", "ZONE_RIGHT_LEG", 13600, 371], [(0, _index.langStringDefault)("tattoos.44f7e656285af2a8ad9622b48574cb75"), "mpvinewood_overlays", "MP_Vinewood_Tat_020_M", "MP_Vinewood_Tat_020_F", "ZONE_RIGHT_LEG", 13200, 372], [(0, _index.langStringDefault)("tattoos.ea14edfd705afd06262150d7884c6aac"), "mpluxe_overlays", "MP_LUXE_TAT_001_M", "MP_LUXE_TAT_001_F", "ZONE_RIGHT_LEG", 12600, 373], [(0, _index.langStringDefault)("tattoos.c6891d00f266aa1eae619cb5ac7312a6"), "mpluxe2_overlays", "MP_LUXE_TAT_023_M", "MP_LUXE_TAT_023_F", "ZONE_RIGHT_LEG", 14300, 374], [(0, _index.langStringDefault)("tattoos.dba8a375dabff0d8f4986aff7bb34184"), "mpstunt_overlays", "MP_MP_Stunt_tat_005_M", "MP_MP_Stunt_tat_005_F", "ZONE_RIGHT_LEG", 13400, 375], [(0, _index.langStringDefault)("tattoos.b64339c215f39ec8f0acd2a9903d0e05"), "mpstunt_overlays", "MP_MP_Stunt_tat_015_M", "MP_MP_Stunt_tat_015_F", "ZONE_RIGHT_LEG", 15700, 376], [(0, _index.langStringDefault)("tattoos.c3d9a0a646f994fbdfbe2d2cf4d99ebb"), "mpstunt_overlays", "MP_MP_Stunt_tat_020_M", "MP_MP_Stunt_tat_020_F", "ZONE_RIGHT_LEG", 13900, 377], [(0, _index.langStringDefault)("tattoos.0fdff2162be0cd4dab15310fa13824dc"), "mpstunt_overlays", "MP_MP_Stunt_tat_025_M", "MP_MP_Stunt_tat_025_F", "ZONE_RIGHT_LEG", 13700, 378], [(0, _index.langStringDefault)("tattoos.e2c82b96c53f9d63493c969a26a1c79c"), "mpstunt_overlays", "MP_MP_Stunt_tat_032_M", "MP_MP_Stunt_tat_032_F", "ZONE_RIGHT_LEG", 12400, 379], [(0, _index.langStringDefault)("tattoos.c968110f48ff6df3df38c25cd505b46e"), "mpstunt_overlays", "MP_MP_Stunt_tat_045_M", "MP_MP_Stunt_tat_045_F", "ZONE_RIGHT_LEG", 13800, 380], [(0, _index.langStringDefault)("tattoos.9e5081b44ba55c4571db6cf292ec624a"), "mpstunt_overlays", "MP_MP_Stunt_tat_047_M", "MP_MP_Stunt_tat_047_F", "ZONE_RIGHT_LEG", 12600, 381], [(0, _index.langStringDefault)("tattoos.34bec6d47b41e66d9267db9ebe7973af"), "multiplayer_overlays", "FM_Tat_Award_M_006", "FM_Tat_Award_F_006", "ZONE_RIGHT_LEG", 14000, 382], [(0, _index.langStringDefault)("tattoos.2ebecbd8cf0d28c2949c46a38c31c5ed"), "multiplayer_overlays", "FM_Tat_M_007", "FM_Tat_F_007", "ZONE_RIGHT_LEG", 13600, 383], [(0, _index.langStringDefault)("tattoos.28b486d6235ac7fb1bac8c12885bc6a2"), "multiplayer_overlays", "FM_Tat_M_017", "FM_Tat_F_017", "ZONE_RIGHT_LEG", 17200, 384], [(0, _index.langStringDefault)("tattoos.34baae0b6f09e45fb0b43854a24d1289"), "multiplayer_overlays", "FM_Tat_M_022", "FM_Tat_F_022", "ZONE_RIGHT_LEG", 16600, 385], [(0, _index.langStringDefault)("tattoos.742e048b7c587afc846d5c61f86c1740"), "multiplayer_overlays", "FM_Tat_M_039", "FM_Tat_F_039", "ZONE_RIGHT_LEG", 15900, 386], [(0, _index.langStringDefault)("tattoos.14930f8284e02ed9d7ebca712e46599e"), "multiplayer_overlays", "FM_Tat_M_040", "FM_Tat_F_040", "ZONE_RIGHT_LEG", 13470, 387], [(0, _index.langStringDefault)("tattoos.720cfd54187cdba62b4f04b1333f4f5b"), "multiplayer_overlays", "FM_Tat_M_042", "FM_Tat_F_042", "ZONE_RIGHT_LEG", 12900, 388], [(0, _index.langStringDefault)("tattoos.0e2e67ad907dea8021a39bc391411fdc"), "multiplayer_overlays", "FM_Tat_M_043", "FM_Tat_F_043", "ZONE_RIGHT_LEG", 13800, 389], ["730", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_141_M", "mp_gta5rptattoo_tat_141_M", "ZONE_RIGHT_LEG", 500, 730], ["732", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_162_M", "mp_gta5rptattoo_tat_162_F", "ZONE_RIGHT_LEG", 500, 732], ["733", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_163_M", "mp_gta5rptattoo_tat_163_F", "ZONE_RIGHT_LEG", 500, 733], ["734", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_164_M", "mp_gta5rptattoo_tat_164_F", "ZONE_RIGHT_LEG", 500, 734], ["735", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_165_M", "mp_gta5rptattoo_tat_165_F", "ZONE_RIGHT_LEG", 500, 735], ["736", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_166_M", "mp_gta5rptattoo_tat_166_F", "ZONE_RIGHT_LEG", 500, 736], ["737", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_167_M", "mp_gta5rptattoo_tat_167_F", "ZONE_RIGHT_LEG", 500, 737], ["738", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_168_M", "mp_gta5rptattoo_tat_168_F", "ZONE_RIGHT_LEG", 500, 738], ["739", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_169_M", "mp_gta5rptattoo_tat_169_F", "ZONE_RIGHT_LEG", 500, 739], ["721", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_059_M", "", "ZONE_RIGHT_LEG", 500, 721], ["722", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_060_M", "", "ZONE_RIGHT_LEG", 500, 722], ["723", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_061_M", "", "ZONE_RIGHT_LEG", 500, 723], ["724", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_062_M", "", "ZONE_RIGHT_LEG", 500, 724], ["725", "gta5rptattoo_overlays", "", "mp_gta5rptattoo_tat_083_F", "ZONE_RIGHT_LEG", 500, 725], ["726", "gta5rptattoo_overlays", "", "mp_gta5rptattoo_tat_084_F", "ZONE_RIGHT_LEG", 500, 726], ["727", "gta5rptattoo_overlays", "", "mp_gta5rptattoo_tat_085_F", "ZONE_RIGHT_LEG", 500, 727], ["728", "gta5rptattoo_overlays", "", "mp_gta5rptattoo_tat_086_F", "ZONE_RIGHT_LEG", 500, 728], [(0, _index.langStringDefault)("tattoos.fb914ad505b135f1effcb85804e7cea8"), "overlays_onyx", "onyx_tattoo_06_m", "onyx_tattoo_06_f", "ZONE_RIGHT_ARM", 200000, 3002], [(0, _index.langStringDefault)("tattoos.1bf305939739f19fbd2bad4ebb0a9caa"), "mpbeach_overlays", "", "MP_Bea_F_RArm_001", "ZONE_RIGHT_ARM", 12100, 390], [(0, _index.langStringDefault)("tattoos.604f5f81047e0f000758bb45259f898f"), "mpbeach_overlays", "MP_Bea_M_RArm_000", "", "ZONE_RIGHT_ARM", 13400, 391], [(0, _index.langStringDefault)("tattoos.457d85bbbe752cafe99fc50ff9d3e362"), "mpbeach_overlays", "MP_Bea_M_RArm_001", "", "ZONE_RIGHT_ARM", 12900, 392], [(0, _index.langStringDefault)("tattoos.853008210ba061ff36808bb4ceca07c5"), "mpbusiness_overlays", "MP_Buis_M_RightArm_000", "", "ZONE_RIGHT_ARM", 13800, 393], [(0, _index.langStringDefault)("tattoos.5b094c3d2cb74f00ca583c919d130749"), "mpbusiness_overlays", "MP_Buis_M_RightArm_001", "", "ZONE_RIGHT_ARM", 12500, 394], [(0, _index.langStringDefault)("tattoos.8ba7bb800dcc706555c0ba6a947acb1b"), "mpbusiness_overlays", "", "MP_Buis_F_RArm_000", "ZONE_RIGHT_ARM", 13400, 395], [(0, _index.langStringDefault)("tattoos.64ba9123f70f847dd82ae630a4b9b2a5"), "mphipster_overlays", "FM_Hip_M_Tat_001", "FM_Hip_F_Tat_001", "ZONE_RIGHT_ARM", 12800, 396], [(0, _index.langStringDefault)("tattoos.fad1aa6c4941fa3a65fba704fa1e6401"), "mphipster_overlays", "FM_Hip_M_Tat_004", "FM_Hip_F_Tat_004", "ZONE_RIGHT_ARM", 13800, 397], [(0, _index.langStringDefault)("tattoos.679d08f4c56bf9b6e874f09135c18c59"), "mphipster_overlays", "FM_Hip_M_Tat_008", "FM_Hip_F_Tat_008", "ZONE_RIGHT_ARM", 13400, 398], [(0, _index.langStringDefault)("tattoos.bb365b057ceb581faffa84686dd4ed35"), "mphipster_overlays", "FM_Hip_M_Tat_010", "FM_Hip_F_Tat_010", "ZONE_RIGHT_ARM", 14900, 399], [(0, _index.langStringDefault)("tattoos.f20508e3ac83c6ec5e97ee5e0d34a106"), "mphipster_overlays", "FM_Hip_M_Tat_014", "FM_Hip_F_Tat_014", "ZONE_RIGHT_ARM", 15600, 400], [(0, _index.langStringDefault)("tattoos.ce82d473a3d40d9221b43696a1e368cf"), "mphipster_overlays", "FM_Hip_M_Tat_017", "FM_Hip_F_Tat_017", "ZONE_RIGHT_ARM", 16800, 401], [(0, _index.langStringDefault)("tattoos.83530b779adb8ae4deccdba720371ad2"), "mphipster_overlays", "FM_Hip_M_Tat_018", "FM_Hip_F_Tat_018", "ZONE_RIGHT_ARM", 12400, 402], [(0, _index.langStringDefault)("tattoos.1594454e78e539de1042ad39f95640df"), "mphipster_overlays", "FM_Hip_M_Tat_020", "FM_Hip_F_Tat_020", "ZONE_RIGHT_ARM", 13800, 403], [(0, _index.langStringDefault)("tattoos.ce21e86f5ad6a2f4096dda7f6cb4ac30"), "mphipster_overlays", "FM_Hip_M_Tat_022", "FM_Hip_F_Tat_022", "ZONE_RIGHT_ARM", 15000, 404], [(0, _index.langStringDefault)("tattoos.7621b1b136c65ed34e7d304400c9c772"), "mphipster_overlays", "FM_Hip_M_Tat_023", "FM_Hip_F_Tat_023", "ZONE_RIGHT_ARM", 14700, 405], [(0, _index.langStringDefault)("tattoos.59b807a405a89cdac9670868df0e9f10"), "mphipster_overlays", "FM_Hip_M_Tat_036", "FM_Hip_F_Tat_036", "ZONE_RIGHT_ARM", 14900, 406], [(0, _index.langStringDefault)("tattoos.eeb72ca9079322d373e8916d0626967f"), "mphipster_overlays", "FM_Hip_M_Tat_044", "FM_Hip_F_Tat_044", "ZONE_RIGHT_ARM", 14300, 407], [(0, _index.langStringDefault)("tattoos.dc5fd1366257d9f4b194df5682413ba9"), "mphipster_overlays", "FM_Hip_M_Tat_045", "FM_Hip_F_Tat_045", "ZONE_RIGHT_ARM", 13800, 408], [(0, _index.langStringDefault)("tattoos.c99f005e819aae2e7bc203509a60a46f"), "mpbiker_overlays", "MP_MP_Biker_Tat_007_M", "MP_MP_Biker_Tat_007_F", "ZONE_RIGHT_ARM", 13900, 409], [(0, _index.langStringDefault)("tattoos.5578662d1b8742348a2f88f51cc0535c"), "mpbiker_overlays", "MP_MP_Biker_Tat_014_M", "MP_MP_Biker_Tat_014_F", "ZONE_RIGHT_ARM", 12300, 410], [(0, _index.langStringDefault)("tattoos.c325a71faf41ab5116bdd330428a7c75"), "mpbiker_overlays", "MP_MP_Biker_Tat_033_M", "MP_MP_Biker_Tat_033_F", "ZONE_RIGHT_ARM", 12500, 411], [(0, _index.langStringDefault)("tattoos.e116c46fb36f834da99e4e86e72c7738"), "mpbiker_overlays", "MP_MP_Biker_Tat_042_M", "MP_MP_Biker_Tat_042_F", "ZONE_RIGHT_ARM", 13900, 412], [(0, _index.langStringDefault)("tattoos.4d85f35561d5326bda2e9ff87589efad"), "mpbiker_overlays", "MP_MP_Biker_Tat_046_M", "MP_MP_Biker_Tat_046_F", "ZONE_RIGHT_ARM", 14600, 413], [(0, _index.langStringDefault)("tattoos.fb9caa1985a09e30f98426cce849b402"), "mpbiker_overlays", "MP_MP_Biker_Tat_047_M", "MP_MP_Biker_Tat_047_F", "ZONE_RIGHT_ARM", 13600, 414], [(0, _index.langStringDefault)("tattoos.0304454e82e886a0d797a7fe5c0c6316"), "mpbiker_overlays", "MP_MP_Biker_Tat_049_M", "MP_MP_Biker_Tat_049_F", "ZONE_RIGHT_ARM", 16100, 415], [(0, _index.langStringDefault)("tattoos.2b1050ecec09e362393f5a9abbc5d6f1"), "mpbiker_overlays", "MP_MP_Biker_Tat_054_M", "MP_MP_Biker_Tat_054_F", "ZONE_RIGHT_ARM", 13300, 416], [(0, _index.langStringDefault)("tattoos.7895030d52dd635fb9aa0ec08be23ab4"), "mpchristmas2_overlays", "MP_Xmas2_M_Tat_003", "MP_Xmas2_F_Tat_003", "ZONE_RIGHT_ARM", 14000, 417], [(0, _index.langStringDefault)("tattoos.e5d7118e95fdf70bb432ba38fb9295eb"), "mpchristmas2_overlays", "MP_Xmas2_M_Tat_004", "MP_Xmas2_F_Tat_004", "ZONE_RIGHT_ARM", 13500, 418], [(0, _index.langStringDefault)("tattoos.16c4f249306684549d9c9df60dd00675"), "mpchristmas2_overlays", "MP_Xmas2_M_Tat_008", "MP_Xmas2_F_Tat_008", 16200, 419], [(0, _index.langStringDefault)("tattoos.da911b3605fe47d00006177489290569"), "mpchristmas2_overlays", "MP_Xmas2_M_Tat_022", "MP_Xmas2_F_Tat_022", "ZONE_RIGHT_ARM", 11100, 420], [(0, _index.langStringDefault)("tattoos.e21137f617ead6b469430e4651d48c45"), "mpchristmas2_overlays", "MP_Xmas2_M_Tat_023", "MP_Xmas2_F_Tat_023", "ZONE_RIGHT_ARM", 13500, 421], [(0, _index.langStringDefault)("tattoos.74e3b77715285f114ef9c0c17ed6b94d"), "mpchristmas2_overlays", "MP_Xmas2_M_Tat_026", "MP_Xmas2_F_Tat_026", "ZONE_RIGHT_ARM", 12200, 422], [(0, _index.langStringDefault)("tattoos.12227e6246cb3653f20fdcb67d02217a"), "mpchristmas2_overlays", "MP_Xmas2_M_Tat_027", "MP_Xmas2_F_Tat_027", "ZONE_RIGHT_ARM", 14900, 423], [(0, _index.langStringDefault)("tattoos.f086e27fd6832dbfc39c71a3f16c8781"), "mpchristmas2017_overlays", "MP_Christmas2017_Tattoo_006_M", "MP_Christmas2017_Tattoo_006_F", "ZONE_RIGHT_ARM", 12000, 424], [(0, _index.langStringDefault)("tattoos.420fd903590c1b3c8aa919127713885f"), "mpchristmas2017_overlays", "MP_Christmas2017_Tattoo_012_M", "MP_Christmas2017_Tattoo_012_F", "ZONE_RIGHT_ARM", 13200, 425], [(0, _index.langStringDefault)("tattoos.eb36b6ef53ec8a09429174a6e6f92d3c"), "mpchristmas2017_overlays", "MP_Christmas2017_Tattoo_014_M", "MP_Christmas2017_Tattoo_014_F", "ZONE_RIGHT_ARM", 12900, 426], [(0, _index.langStringDefault)("tattoos.62805dfe181be6a83f840f8ff53dad51"), "mpchristmas2017_overlays", "MP_Christmas2017_Tattoo_017_M", "MP_Christmas2017_Tattoo_017_F", "ZONE_RIGHT_ARM", 14600, 427], [(0, _index.langStringDefault)("tattoos.7e51cb68c722bdf84aa48805ee211f21"), "mpchristmas2017_overlays", "MP_Christmas2017_Tattoo_018_M", "MP_Christmas2017_Tattoo_018_F", "ZONE_RIGHT_ARM", 13400, 428], [(0, _index.langStringDefault)("tattoos.68c9c7c7ec3353f342cb2187645cf246"), "mpchristmas2017_overlays", "MP_Christmas2017_Tattoo_023_M", "MP_Christmas2017_Tattoo_023_F", "ZONE_RIGHT_ARM", 15100, 429], [(0, _index.langStringDefault)("tattoos.a3281f1c02f8e7aa3da2e10443965f46"), "mpchristmas2017_overlays", "MP_Christmas2017_Tattoo_028_M", "MP_Christmas2017_Tattoo_028_F", "ZONE_RIGHT_ARM", 13600, 430], [(0, _index.langStringDefault)("tattoos.f982ac86360241d2cf617939873d4fff"), "mpgunrunning_overlays", "MP_Gunrunning_Tattoo_002_M", "MP_Gunrunning_Tattoo_002_F", "ZONE_RIGHT_ARM", 13100, 431], [(0, _index.langStringDefault)("tattoos.d6a09f5c1edc3f79f2027155dcbf1c67"), "mpgunrunning_overlays", "MP_Gunrunning_Tattoo_021_M", "MP_Gunrunning_Tattoo_021_F", "ZONE_RIGHT_ARM", 13600, 432], [(0, _index.langStringDefault)("tattoos.57cfedd0ca0effbf863a2ef6275f693a"), "mpgunrunning_overlays", "MP_Gunrunning_Tattoo_024_M", "MP_Gunrunning_Tattoo_024_F", "ZONE_RIGHT_ARM", 13100, 433], [(0, _index.langStringDefault)("tattoos.46d0958dc2e686158df11992beccf775"), "mpheist3_overlays", "mpHeist3_Tat_034_M", "mpHeist3_Tat_034_F", "ZONE_RIGHT_ARM", 13400, 434], [(0, _index.langStringDefault)("tattoos.145c8c3374e842927e747d8944eec770"), "mpimportexport_overlays", "MP_MP_ImportExport_Tat_003_M", "MP_MP_ImportExport_Tat_003_F", "ZONE_RIGHT_ARM", 14200, 435], [(0, _index.langStringDefault)("tattoos.f06e617b251410f60be923af5395101f"), "mpimportexport_overlays", "MP_MP_ImportExport_Tat_005_M", "MP_MP_ImportExport_Tat_005_F", "ZONE_RIGHT_ARM", 13800, 436], [(0, _index.langStringDefault)("tattoos.51bfb3c504602503d8bf10737fd02c86"), "mpimportexport_overlays", "MP_MP_ImportExport_Tat_006_M", "MP_MP_ImportExport_Tat_006_F", "ZONE_RIGHT_ARM", 15300, 437], [(0, _index.langStringDefault)("tattoos.7eabe2d2956cb72b69e7bef7676aea35"), "mpimportexport_overlays", "MP_MP_ImportExport_Tat_007_M", "MP_MP_ImportExport_Tat_007_F", "ZONE_RIGHT_ARM", 13200, 438], [(0, _index.langStringDefault)("tattoos.e5e34c7b58b7ab43e409d615ea9e20f4"), "mplowrider_overlays", "MP_LR_Tat_015_M", "MP_LR_Tat_015_F", "ZONE_RIGHT_ARM", 13700, 439], [(0, _index.langStringDefault)("tattoos.7547d12f251e9a48d0d4ed1db332cf5b"), "mplowrider2_overlays", "MP_LR_Tat_003_M", "MP_LR_Tat_003_F", "ZONE_RIGHT_ARM", 17800, 440], [(0, _index.langStringDefault)("tattoos.c421d23f3bdf38d0854143882c2aa065"), "mplowrider2_overlays", "MP_LR_Tat_028_M", "MP_LR_Tat_028_F", "ZONE_RIGHT_ARM", 13400, 441], [(0, _index.langStringDefault)("tattoos.abccc7a6a04a4731ac0e4bd08f1f9165"), "mplowrider2_overlays", "MP_LR_Tat_035_M", "MP_LR_Tat_035_F", "ZONE_RIGHT_ARM", 17200, 442], [(0, _index.langStringDefault)("tattoos.998ea4d9216a39fd09eb4d17fa40ae1b"), "mpsmuggler_overlays", "MP_Smuggler_Tattoo_001_M", "MP_Smuggler_Tattoo_001_F", "ZONE_RIGHT_ARM", 14100, 443], [(0, _index.langStringDefault)("tattoos.521aeb2c336de3b5f940f2db718a70dc"), "mpsmuggler_overlays", "MP_Smuggler_Tattoo_005_M", "MP_Smuggler_Tattoo_005_F", "ZONE_RIGHT_ARM", 12600, 444], [(0, _index.langStringDefault)("tattoos.c7ae126119a765e4b22e549db99e77e3"), "mpsmuggler_overlays", "MP_Smuggler_Tattoo_023_M", "MP_Smuggler_Tattoo_023_F", "ZONE_RIGHT_ARM", 13800, 445], [(0, _index.langStringDefault)("tattoos.8434abb2198edf66745bfe4a5bce99f2"), "mpvinewood_overlays", "MP_Vinewood_Tat_004_M", "MP_Vinewood_Tat_004_F", "ZONE_RIGHT_ARM", 14002, 446], [(0, _index.langStringDefault)("tattoos.662a43a8f273d5daee16af7a13c047b0"), "mpvinewood_overlays", "MP_Vinewood_Tat_018_M", "MP_Vinewood_Tat_018_F", "ZONE_RIGHT_ARM", 13500, 447], [(0, _index.langStringDefault)("tattoos.47fa243bd4f15165b234dd741ff12a1c"), "mpvinewood_overlays", "MP_Vinewood_Tat_025_M", "MP_Vinewood_Tat_025_F", "ZONE_RIGHT_ARM", 13400, 448], [(0, _index.langStringDefault)("tattoos.0e979ce6542ade25483e16a5e95cdec8"), "mpvinewood_overlays", "MP_Vinewood_Tat_028_M", "MP_Vinewood_Tat_028_F", "ZONE_RIGHT_ARM", 14600, 449], [(0, _index.langStringDefault)("tattoos.d8aaa7295b90ed9bc957f734f8b4aa9d"), "mpluxe_overlays", "MP_LUXE_TAT_004_M", "MP_LUXE_TAT_004_F", "ZONE_RIGHT_ARM", 15300, 450], [(0, _index.langStringDefault)("tattoos.50842fdbdfd159d4bfce9529cafbdc63"), "mpluxe_overlays", "MP_LUXE_TAT_013_M", "MP_LUXE_TAT_013_F", "ZONE_RIGHT_ARM", 14200, 451], [(0, _index.langStringDefault)("tattoos.5a61fae59f46ebfc94f976b9937c168d"), "mpluxe_overlays", "MP_LUXE_TAT_019_M", "MP_LUXE_TAT_019_F", "ZONE_RIGHT_ARM", 13600, 452], [(0, _index.langStringDefault)("tattoos.d2c1536451143fe7263bbbdbfb8a9e54"), "mpluxe2_overlays", "MP_LUXE_TAT_010_M", "MP_LUXE_TAT_010_F", "ZONE_RIGHT_ARM", 13400, 453], [(0, _index.langStringDefault)("tattoos.56bf2f247057319b943326adcce3a6d0"), "mpluxe2_overlays", "MP_LUXE_TAT_017_M", "MP_LUXE_TAT_017_F", "ZONE_RIGHT_ARM", 13800, 454], [(0, _index.langStringDefault)("tattoos.0dc1d55e278e4f6a1a8ba53242606a67"), "mpluxe2_overlays", "MP_LUXE_TAT_026_M", "MP_LUXE_TAT_026_F", "ZONE_RIGHT_ARM", 14900, 455], [(0, _index.langStringDefault)("tattoos.da51c3cfa37ebcaf3b5b8dbf4a0dc944"), "mpluxe2_overlays", "MP_LUXE_TAT_030_M", "MP_LUXE_TAT_030_F", "ZONE_RIGHT_ARM", 16800, 456], [(0, _index.langStringDefault)("tattoos.2aeb424f544f49352143f81c529fe796"), "mpstunt_overlays", "MP_MP_Stunt_tat_003_M", "MP_MP_Stunt_tat_003_F", "ZONE_RIGHT_ARM", 16400, 457], [(0, _index.langStringDefault)("tattoos.903def3f85dbad61f0050df875bfc90b"), "mpstunt_overlays", "MP_MP_Stunt_tat_009_M", "MP_MP_Stunt_tat_009_F", "ZONE_RIGHT_ARM", 13500, 458], [(0, _index.langStringDefault)("tattoos.e2a731e840c205314172d63e09802b1a"), "mpstunt_overlays", "MP_MP_Stunt_tat_010_M", "MP_MP_Stunt_tat_010_F", "ZONE_RIGHT_ARM", 13500, 459], [(0, _index.langStringDefault)("tattoos.3210bfe54aa5576b8f1a79cb482f9918"), "mpstunt_overlays", "MP_MP_Stunt_tat_016_M", "MP_MP_Stunt_tat_016_F", "ZONE_RIGHT_ARM", 14500, 460], [(0, _index.langStringDefault)("tattoos.8170483b2f48dd0392272d9e2bf83ed0"), "mpstunt_overlays", "MP_MP_Stunt_tat_036_M", "MP_MP_Stunt_tat_036_F", "ZONE_RIGHT_ARM", 13500, 461], [(0, _index.langStringDefault)("tattoos.962c03ec02888c5ff50d4f29cf5d65bb"), "mpstunt_overlays", "MP_MP_Stunt_tat_038_M", "MP_MP_Stunt_tat_038_F", "ZONE_RIGHT_ARM", 16100, 462], [(0, _index.langStringDefault)("tattoos.29542709b6daa527476425ed4c7d91b9"), "multiplayer_overlays", "FM_Tat_Award_M_002", "FM_Tat_Award_F_002", "ZONE_RIGHT_ARM", 14900, 463], [(0, _index.langStringDefault)("tattoos.31b00ca4f395d1cdd777e540ab61f79f"), "multiplayer_overlays", "FM_Tat_Award_M_010", "FM_Tat_Award_F_010", "ZONE_RIGHT_ARM", 15600, 464], [(0, _index.langStringDefault)("tattoos.cfb191cd3faa949b03911ad3e1835b2b"), "multiplayer_overlays", "FM_Tat_M_000", "FM_Tat_F_000", "ZONE_RIGHT_ARM", 14500, 465], [(0, _index.langStringDefault)("tattoos.6f60d5f29ac766021da88c4e2ef85933"), "multiplayer_overlays", "FM_Tat_M_001", "FM_Tat_F_001", "ZONE_RIGHT_ARM", 13560, 466], [(0, _index.langStringDefault)("tattoos.75c3ddadf0f9131b3624c1c687ff5250"), "multiplayer_overlays", "FM_Tat_M_003", "FM_Tat_F_003", "ZONE_RIGHT_ARM", 13400, 467], [(0, _index.langStringDefault)("tattoos.e2ec3f7ba41aaa87e738298a91fcaad7"), "multiplayer_overlays", "FM_Tat_M_014", "FM_Tat_F_014", "ZONE_RIGHT_ARM", 15800, 468], [(0, _index.langStringDefault)("tattoos.4ed7c37a3ae1d1cdebf1b43a66f98077"), "multiplayer_overlays", "FM_Tat_M_018", "FM_Tat_F_018", "ZONE_RIGHT_ARM", 14200, 469], [(0, _index.langStringDefault)("tattoos.e82692319f9922daec511f2aa95b3a15"), "multiplayer_overlays", "FM_Tat_M_027", "FM_Tat_F_027", "ZONE_RIGHT_ARM", 13500, 470], [(0, _index.langStringDefault)("tattoos.f6251f15868a8c6925022339f0443033"), "multiplayer_overlays", "FM_Tat_M_028", "FM_Tat_F_028", "ZONE_RIGHT_ARM", 13200, 471], [(0, _index.langStringDefault)("tattoos.fec0437fd5083cc85c33dbb06e64ea9f"), "multiplayer_overlays", "FM_Tat_M_038", "FM_Tat_F_038", "ZONE_RIGHT_ARM", 17800, 472], [(0, _index.langStringDefault)("tattoos.2160af252098917c1569e820aa5552d1"), "multiplayer_overlays", "FM_Tat_M_047", "FM_Tat_F_047", "ZONE_RIGHT_ARM", 18600, 473], ["661", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_018_M", "mp_gta5rptattoo_tat_018_F", "ZONE_RIGHT_ARM", 500, 661], ["662", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_010_M", "mp_gta5rptattoo_tat_010_F", "ZONE_RIGHT_ARM", 500, 662], ["663", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_002_M", "mp_gta5rptattoo_tat_002_F", "ZONE_RIGHT_ARM", 500, 663], ["665", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_015_M", "mp_gta5rptattoo_tat_015_F", "ZONE_RIGHT_ARM", 500, 665], ["666", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_016_M", "mp_gta5rptattoo_tat_016_F", "ZONE_RIGHT_ARM", 500, 666], ["667", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_021_M", "mp_gta5rptattoo_tat_021_F", "ZONE_RIGHT_ARM", 500, 667], ["668", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_022_M", "mp_gta5rptattoo_tat_022_F", "ZONE_RIGHT_ARM", 500, 668], ["669", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_024_M", "mp_gta5rptattoo_tat_024_F", "ZONE_RIGHT_ARM", 500, 669], ["670", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_025_M", "mp_gta5rptattoo_tat_025_F", "ZONE_RIGHT_ARM", 500, 670], ["671", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_029_M", "mp_gta5rptattoo_tat_029_F", "ZONE_RIGHT_ARM", 500, 671], ["681", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_129_M", "mp_gta5rptattoo_tat_129_F", "ZONE_RIGHT_ARM", 500, 681], ["682", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_130_M", "mp_gta5rptattoo_tat_130_F", "ZONE_RIGHT_ARM", 500, 682], ["683", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_131_M", "mp_gta5rptattoo_tat_131_F", "ZONE_RIGHT_ARM", 500, 683], ["684", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_132_M", "mp_gta5rptattoo_tat_132_F", "ZONE_RIGHT_ARM", 500, 684], ["685", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_133_M", "mp_gta5rptattoo_tat_133_F", "ZONE_RIGHT_ARM", 500, 685], ["686", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_134_M", "mp_gta5rptattoo_tat_134_F", "ZONE_RIGHT_ARM", 500, 686], ["687", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_135_M", "mp_gta5rptattoo_tat_135_F", "ZONE_RIGHT_ARM", 500, 687], ["672", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_043_M", "", "ZONE_RIGHT_ARM", 500, 672], ["673", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_044_M", "", "ZONE_RIGHT_ARM", 500, 673], ["674", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_045_M", "", "ZONE_RIGHT_ARM", 500, 674], ["675", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_046_M", "", "ZONE_RIGHT_ARM", 500, 675], ["676", "gta5rptattoo_overlays", "", "mp_gta5rptattoo_tat_063_F", "ZONE_RIGHT_ARM", 500, 676], ["677", "gta5rptattoo_overlays", "", "mp_gta5rptattoo_tat_067_F", "ZONE_RIGHT_ARM", 500, 677], ["678", "gta5rptattoo_overlays", "", "mp_gta5rptattoo_tat_068_F", "ZONE_RIGHT_ARM", 500, 678], ["679", "gta5rptattoo_overlays", "", "mp_gta5rptattoo_tat_069_F", "ZONE_RIGHT_ARM", 500, 679], ["680", "gta5rptattoo_overlays", "", "mp_gta5rptattoo_tat_070_F", "ZONE_RIGHT_ARM", 500, 680], [(0, _index.langStringDefault)("tattoos.aae6ebf3e7043a273cfd58b1e68c76f8"), "mpbeach_overlays", "", "MP_Bea_F_Neck_000", "ZONE_HEAD", 13400, 474], [(0, _index.langStringDefault)("tattoos.f7d6bc407d29e70a72cb2837ed3e6b81"), "mpbeach_overlays", "MP_Bea_M_Head_000", "", "ZONE_HEAD", 12500, 475], [(0, _index.langStringDefault)("tattoos.715aea3b15e39e62aed0604339716112"), "mpbeach_overlays", "MP_Bea_M_Head_001", "", "ZONE_HEAD", 12400, 476], [(0, _index.langStringDefault)("tattoos.81b20e177969f628863d94795fc4ec0a"), "mpbeach_overlays", "MP_Bea_M_Head_002", "", "ZONE_HEAD", 12400, 477], [(0, _index.langStringDefault)("tattoos.25cecd0838ad70d70800043e71d634e0"), "mpbeach_overlays", "MP_Bea_M_Neck_000", "", "ZONE_HEAD", 12400, 478], [(0, _index.langStringDefault)("tattoos.88a9750740bb306933b36a0e2af3bc68"), "mpbeach_overlays", "MP_Bea_M_Neck_001", "", "ZONE_HEAD", 13400, 479], [(0, _index.langStringDefault)("tattoos.cb7ab8785216530d2c5a183d0f9e8ac9"), "mpbusiness_overlays", "MP_Buis_M_Neck_000", "", "ZONE_HEAD", 11200, 480], [(0, _index.langStringDefault)("tattoos.ba766971b902cdab5f2405d619afd57e"), "mpbusiness_overlays", "MP_Buis_M_Neck_001", "", "ZONE_HEAD", 12600, 481], [(0, _index.langStringDefault)("tattoos.55d6451c7825dc01b4c871574fd3b721"), "mpbusiness_overlays", "MP_Buis_M_Neck_002", "", "ZONE_HEAD", 11400, 482], [(0, _index.langStringDefault)("tattoos.f719af4a84d47ed055531219d5b48bdc"), "mpbusiness_overlays", "MP_Buis_M_Neck_003", "", "ZONE_HEAD", 12500, 483], [(0, _index.langStringDefault)("tattoos.05cda419e85a139a252bdd880813468c"), "mpbusiness_overlays", "", "MP_Buis_F_Neck_000", "ZONE_HEAD", 12800, 484], [(0, _index.langStringDefault)("tattoos.89b5740ff4728fa140d29eb0434f20bf"), "mpbusiness_overlays", "", "MP_Buis_F_Neck_001", "ZONE_HEAD", 14600, 485], [(0, _index.langStringDefault)("tattoos.bca33b71ec1ae31bbba8f5825cbe69e0"), "mphipster_overlays", "FM_Hip_M_Tat_005", "FM_Hip_F_Tat_005", "ZONE_HEAD", 14700, 486], [(0, _index.langStringDefault)("tattoos.15f023d25ee912372f6d1d0ca71ad3d8"), "mphipster_overlays", "FM_Hip_M_Tat_021", "FM_Hip_F_Tat_021", "ZONE_HEAD", 12400, 487], [(0, _index.langStringDefault)("tattoos.e1ddeb3246b26e46bd6d47bd4f4d7ab0"), "mpbiker_overlays", "MP_MP_Biker_Tat_009_M", "MP_MP_Biker_Tat_009_F", "ZONE_HEAD", 13300, 488], [(0, _index.langStringDefault)("tattoos.7b0a4a5faa5ef4f0ca246f3949db7991"), "mpbiker_overlays", "MP_MP_Biker_Tat_038_M", "MP_MP_Biker_Tat_038_F", "ZONE_HEAD", 13300, 489], [(0, _index.langStringDefault)("tattoos.b03dec8094bbe714216c824996eba624"), "mpbiker_overlays", "MP_MP_Biker_Tat_051_M", "MP_MP_Biker_Tat_051_F", "ZONE_HEAD", 12600, 490], [(0, _index.langStringDefault)("tattoos.a32616a37dc5cd04370c1a418ad47d0b"), "mpchristmas2_overlays", "MP_Xmas2_M_Tat_007", "MP_Xmas2_F_Tat_007", "ZONE_HEAD", 13600, 491], [(0, _index.langStringDefault)("tattoos.ee6f31cb64babf38f3b4e337b6b67f55"), "mpchristmas2_overlays", "MP_Xmas2_M_Tat_024", "MP_Xmas2_F_Tat_024", "ZONE_HEAD", 13500, 492], [(0, _index.langStringDefault)("tattoos.fe37cdfc65dd7aeb60c67eb9fa49fb61"), "mpchristmas2_overlays", "MP_Xmas2_M_Tat_025", "MP_Xmas2_F_Tat_025", "ZONE_HEAD", 13400, 493], [(0, _index.langStringDefault)("tattoos.955cb829601c5134f25d69e31a079fee"), "mpchristmas2_overlays", "MP_Xmas2_M_Tat_029", "MP_Xmas2_F_Tat_029", "ZONE_HEAD", 13900, 494], [(0, _index.langStringDefault)("tattoos.8d88ee1a71e6fde29590e7d600bd361b"), "mpgunrunning_overlays", "MP_Gunrunning_Tattoo_003_M", "MP_Gunrunning_Tattoo_003_F", "ZONE_HEAD", 14700, 495], [(0, _index.langStringDefault)("tattoos.71e0af81f3844ca17fa95455a53082a7"), "mpheist3_overlays", "mpHeist3_Tat_000_M", "mpHeist3_Tat_000_F", "ZONE_HEAD", 12900, 496], [(0, _index.langStringDefault)("tattoos.3c8bb96f77de5f86a32c73edf72d26d4"), "mpheist3_overlays", "mpHeist3_Tat_001_M", "mpHeist3_Tat_001_F", "ZONE_HEAD", 14500, 497], [(0, _index.langStringDefault)("tattoos.58ccdbe95c5038daef9b9a1b2531d861"), "mpheist3_overlays", "mpHeist3_Tat_002_M", "mpHeist3_Tat_002_F", "ZONE_HEAD", 13300, 498], [(0, _index.langStringDefault)("tattoos.5cf2d24a92f5211a0c86c5139c077056"), "mpheist3_overlays", "mpHeist3_Tat_003_M", "mpHeist3_Tat_003_F", "ZONE_HEAD", 12400, 499], [(0, _index.langStringDefault)("tattoos.f254c13f8ef3947e3a7d8a418b997e23"), "mpheist3_overlays", "mpHeist3_Tat_004_M", "mpHeist3_Tat_004_F", "ZONE_HEAD", 12400, 500], [(0, _index.langStringDefault)("tattoos.663ea1b72a829c2b06ec3f03ff8b4f0a"), "mpheist3_overlays", "mpHeist3_Tat_005_M", "mpHeist3_Tat_005_F", "ZONE_HEAD", 13400, 501], [(0, _index.langStringDefault)("tattoos.b73f5f1b7335c714e6d83db3009beb9f"), "mpheist3_overlays", "mpHeist3_Tat_006_M", "mpHeist3_Tat_006_F", "ZONE_HEAD", 15900, 502], [(0, _index.langStringDefault)("tattoos.cc62fb590d6a8c1eff0131cff3d50c6f"), "mpheist3_overlays", "mpHeist3_Tat_007_M", "mpHeist3_Tat_007_F", "ZONE_HEAD", 16100, 503], [(0, _index.langStringDefault)("tattoos.8a123bbfe7e03a2154bab559e1b03f34"), "mpheist3_overlays", "mpHeist3_Tat_008_M", "mpHeist3_Tat_008_F", "ZONE_HEAD", 13300, 504], [(0, _index.langStringDefault)("tattoos.d160c36a2ab22d6cd27367647131a381"), "mpheist3_overlays", "mpHeist3_Tat_009_M", "mpHeist3_Tat_009_F", "ZONE_HEAD", 13300, 505], [(0, _index.langStringDefault)("tattoos.790c9818f4452776b5d70cc37a2a8d32"), "mpheist3_overlays", "mpHeist3_Tat_010_M", "mpHeist3_Tat_010_F", "ZONE_HEAD", 13100, 506], [(0, _index.langStringDefault)("tattoos.50a54325cab011a5b5f38042c39e11e8"), "mpheist3_overlays", "mpHeist3_Tat_011_M", "mpHeist3_Tat_011_F", "ZONE_HEAD", 12500, 507], [(0, _index.langStringDefault)("tattoos.460d01320a00003adbc0d28a17b8d8be"), "mpheist3_overlays", "mpHeist3_Tat_012_M", "mpHeist3_Tat_012_F", "ZONE_HEAD", 13200, 508], [(0, _index.langStringDefault)("tattoos.63989fadb9018040bb099c7d333192ff"), "mpheist3_overlays", "mpHeist3_Tat_013_M", "mpHeist3_Tat_013_F", "ZONE_HEAD", 13400, 509], [(0, _index.langStringDefault)("tattoos.f70c923f745e80a2decd04259ad43f81"), "mpheist3_overlays", "mpHeist3_Tat_014_M", "mpHeist3_Tat_014_F", "ZONE_HEAD", 13200, 510], [(0, _index.langStringDefault)("tattoos.36798c9fce88fc63ada796bfe9be7fcf"), "mpheist3_overlays", "mpHeist3_Tat_015_M", "mpHeist3_Tat_015_F", "ZONE_HEAD", 14600, 511], [(0, _index.langStringDefault)("tattoos.fbfffc88ec07693cb97e47dfdff02247"), "mpheist3_overlays", "mpHeist3_Tat_016_M", "mpHeist3_Tat_016_F", "ZONE_HEAD", 16200, 512], [(0, _index.langStringDefault)("tattoos.cd15892c1245adecd7941247bc296e6a"), "mpheist3_overlays", "mpHeist3_Tat_017_M", "mpHeist3_Tat_017_F", "ZONE_HEAD", 15900, 513], [(0, _index.langStringDefault)("tattoos.66ce6ea12258a337252802f41633d4d3"), "mpheist3_overlays", "mpHeist3_Tat_018_M", "mpHeist3_Tat_018_F", "ZONE_HEAD", 12900, 514], [(0, _index.langStringDefault)("tattoos.c37a1bca7631c7f095e55c0c5d9f898c"), "mpheist3_overlays", "mpHeist3_Tat_019_M", "mpHeist3_Tat_019_F", "ZONE_HEAD", 14600, 515], [(0, _index.langStringDefault)("tattoos.ab37c56ba104aec0f67eb4dafe766942"), "mpheist3_overlays", "mpHeist3_Tat_020_M", "mpHeist3_Tat_020_F", "ZONE_HEAD", 13300, 516], [(0, _index.langStringDefault)("tattoos.7f2070164287828c72810d2aa9c3d158"), "mpheist3_overlays", "mpHeist3_Tat_021_M", "mpHeist3_Tat_021_F", "ZONE_HEAD", 14300, 517], [(0, _index.langStringDefault)("tattoos.4f4c1ec1292b75be382c9aee66122d75"), "mpheist3_overlays", "mpHeist3_Tat_022_M", "mpHeist3_Tat_022_F", "ZONE_HEAD", 12500, 518], [(0, _index.langStringDefault)("tattoos.055bf4a56b8dcd9bdffc373da5984c20"), "mpsmuggler_overlays", "MP_Smuggler_Tattoo_011_M", "MP_Smuggler_Tattoo_011_F", "ZONE_HEAD", 13500, 519], [(0, _index.langStringDefault)("tattoos.23bd710240800e55571f619abcc9eaef"), "mpsmuggler_overlays", "MP_Smuggler_Tattoo_012_M", "MP_Smuggler_Tattoo_012_F", "ZONE_HEAD", 14000, 520], [(0, _index.langStringDefault)("tattoos.66f06549b8b7b65296a1f7afc7efaf07"), "mpstunt_overlays", "MP_MP_Stunt_Tat_000_M", "MP_MP_Stunt_Tat_000_F", "ZONE_HEAD", 12900, 521], [(0, _index.langStringDefault)("tattoos.3d3e89c69082b3c5c8279bcbe756b019"), "mpstunt_overlays", "MP_MP_Stunt_tat_004_M", "MP_MP_Stunt_tat_004_F", "ZONE_HEAD", 15900, 522], [(0, _index.langStringDefault)("tattoos.552d9750463f6fbb566febb7cd24240a"), "mpstunt_overlays", "MP_MP_Stunt_tat_006_M", "MP_MP_Stunt_tat_006_F", "ZONE_HEAD", 13800, 523], [(0, _index.langStringDefault)("tattoos.79c598531570a9a9a1b73a30ea29ee25"), "mpstunt_overlays", "MP_MP_Stunt_tat_017_M", "MP_MP_Stunt_tat_017_F", "ZONE_HEAD", 13500, 524], [(0, _index.langStringDefault)("tattoos.2aa52eee5132368ff517154983a8f8d3"), "mpstunt_overlays", "MP_MP_Stunt_tat_042_M", "MP_MP_Stunt_tat_042_F", "ZONE_HEAD", 14100, 525], [(0, _index.langStringDefault)("tattoos.b665f64df5434a681b016e45822417b8"), "multiplayer_overlays", "FM_Tat_Award_M_000", "FM_Tat_Award_F_000", "ZONE_HEAD", 13900, 526], ["688", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_108_M", "mp_gta5rptattoo_tat_108_F", "ZONE_HEAD", 500, 688], ["689", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_109_M", "mp_gta5rptattoo_tat_109_F", "ZONE_HEAD", 500, 689], ["690", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_110_M", "mp_gta5rptattoo_tat_110_F", "ZONE_HEAD", 500, 690], ["691", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_111_M", "mp_gta5rptattoo_tat_111_F", "ZONE_HEAD", 500, 691], ["692", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_112_M", "mp_gta5rptattoo_tat_112_F", "ZONE_HEAD", 500, 692], ["693", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_113_M", "mp_gta5rptattoo_tat_113_F", "ZONE_HEAD", 500, 693], ["694", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_114_M", "mp_gta5rptattoo_tat_114_F", "ZONE_HEAD", 500, 694], ["695", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_115_M", "mp_gta5rptattoo_tat_115_F", "ZONE_HEAD", 500, 695], ["696", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_116_M", "mp_gta5rptattoo_tat_116_F", "ZONE_HEAD", 500, 696], ["697", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_117_M", "mp_gta5rptattoo_tat_117_F", "ZONE_HEAD", 500, 697], ["698", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_118_M", "mp_gta5rptattoo_tat_118_F", "ZONE_HEAD", 500, 698], ["699", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_119_M", "mp_gta5rptattoo_tat_119_F", "ZONE_HEAD", 500, 699], [(0, _index.langStringDefault)("tattoos.d6a28ae40d5fd83948bf3ca8fcbe2628"), "mpstunt_overlays", "MP_MP_Stunt_tat_021_M", "MP_MP_Stunt_tat_021_F", "ZONE_LEFT_LEG", 14300, 556], [(0, _index.langStringDefault)("tattoos.01bb7cf44df2947434debfb4b0e9e71f"), "mpstunt_overlays", "MP_MP_Stunt_tat_028_M", "MP_MP_Stunt_tat_028_F", "ZONE_LEFT_LEG", 12400, 557], [(0, _index.langStringDefault)("tattoos.660ef2b595b4b83f0ca53cfb219b9d64"), "mpstunt_overlays", "MP_MP_Stunt_tat_031_M", "MP_MP_Stunt_tat_031_F", "ZONE_LEFT_LEG", 13500, 558], [(0, _index.langStringDefault)("tattoos.2f74acba7ca9c58bcec6a8066637e282"), "multiplayer_overlays", "FM_Tat_Award_M_009", "FM_Tat_Award_F_009", "ZONE_LEFT_LEG", 13400, 559], [(0, _index.langStringDefault)("tattoos.8598bc317c390f38d5ebaf50783547e4"), "multiplayer_overlays", "FM_Tat_M_002", "FM_Tat_F_002", "ZONE_LEFT_LEG", 13600, 560], [(0, _index.langStringDefault)("tattoos.b51b47a25f5a8f50123fcf23796d5cf2"), "multiplayer_overlays", "FM_Tat_M_008", "FM_Tat_F_008", "ZONE_LEFT_LEG", 13000, 561], [(0, _index.langStringDefault)("tattoos.8f822f0363703d2dead6cf0f8577c5cb"), "multiplayer_overlays", "FM_Tat_M_023", "FM_Tat_F_023", "ZONE_LEFT_LEG", 13500, 562], [(0, _index.langStringDefault)("tattoos.ce89ab46616d41f41aa02e70c660dfdd"), "multiplayer_overlays", "FM_Tat_M_026", "FM_Tat_F_026", "ZONE_LEFT_LEG", 14500, 563], [(0, _index.langStringDefault)("tattoos.9e37c4c7628c4a65220a4af8eb8f5e89"), "multiplayer_overlays", "FM_Tat_M_032", "FM_Tat_F_032", "ZONE_LEFT_LEG", 16100, 564], [(0, _index.langStringDefault)("tattoos.24aa472117945e29132ae64d01b91c7a"), "multiplayer_overlays", "FM_Tat_M_033", "FM_Tat_F_033", "ZONE_LEFT_LEG", 13600, 565], [(0, _index.langStringDefault)("tattoos.c7a13bc634b0cfd60356970d7ad8f857"), "multiplayer_overlays", "FM_Tat_M_037", "FM_Tat_F_037", "ZONE_LEFT_LEG", 13160, 566], ["700", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_023_M", "mp_gta5rptattoo_tat_023_F", "ZONE_LEFT_LEG", 500, 700], ["710", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_137_M", "mp_gta5rptattoo_tat_137_F", "ZONE_LEFT_LEG", 500, 710], ["713", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_170_M", "mp_gta5rptattoo_tat_170_F", "ZONE_LEFT_LEG", 500, 713], ["714", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_171_M", "mp_gta5rptattoo_tat_171_F", "ZONE_LEFT_LEG", 500, 714], ["715", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_172_M", "mp_gta5rptattoo_tat_172_F", "ZONE_LEFT_LEG", 500, 715], ["716", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_173_M", "mp_gta5rptattoo_tat_173_F", "ZONE_LEFT_LEG", 500, 716], ["717", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_174_M", "mp_gta5rptattoo_tat_174_F", "ZONE_LEFT_LEG", 500, 717], ["718", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_175_M", "mp_gta5rptattoo_tat_175_F", "ZONE_LEFT_LEG", 500, 718], ["719", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_176_M", "mp_gta5rptattoo_tat_176_F", "ZONE_LEFT_LEG", 500, 719], ["720", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_177_M", "mp_gta5rptattoo_tat_177_F", "ZONE_LEFT_LEG", 500, 720], ["701", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_055_M", "", "ZONE_LEFT_LEG", 500, 701], ["702", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_056_M", "", "ZONE_LEFT_LEG", 500, 702], ["703", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_057_M", "", "ZONE_LEFT_LEG", 500, 703], ["704", "gta5rptattoo_overlays", "mp_gta5rptattoo_tat_058_M", "", "ZONE_LEFT_LEG", 500, 704], ["705", "gta5rptattoo_overlays", "", "mp_gta5rptattoo_tat_079_F", "ZONE_LEFT_LEG", 500, 705], ["706", "gta5rptattoo_overlays", "", "mp_gta5rptattoo_tat_080_F", "ZONE_LEFT_LEG", 500, 706], ["707", "gta5rptattoo_overlays", "", "mp_gta5rptattoo_tat_081_F", "ZONE_LEFT_LEG", 500, 707], ["708", "gta5rptattoo_overlays", "", "mp_gta5rptattoo_tat_082_F", "ZONE_LEFT_LEG", 500, 708]]
 };
-},{"./lang/index":"Y5Ch"}],"EG54":[function(require,module,exports) {
+},{"./lang/index":"../shared/lang/index.ts"}],"modules/tattoo.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -233658,7 +233658,7 @@ const exitTattoo = () => {
   mp.game.cam.renderScriptCams(false, true, 500, true, true);
 };
 exports.exitTattoo = exitTattoo;
-},{"./user":"ggMw","./custom.event":"py8h","./gui":"bk91","./controls":"yuOK","../../shared/tattoos":"l6KF"}],"FstL":[function(require,module,exports) {
+},{"./user":"modules/user.ts","./custom.event":"modules/custom.event.ts","./gui":"modules/gui.ts","./controls":"modules/controls.ts","../../shared/tattoos":"../shared/tattoos.ts"}],"modules/businesses/barber.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -233760,7 +233760,7 @@ const closeBarber = () => {
   }
 };
 exports.closeBarber = closeBarber;
-},{"../custom.event":"py8h","../gui":"bk91","../system":"pi2J","../controls":"yuOK","../user":"ggMw"}],"p5oy":[function(require,module,exports) {
+},{"../custom.event":"modules/custom.event.ts","../gui":"modules/gui.ts","../system":"modules/system.ts","../controls":"modules/controls.ts","../user":"modules/user.ts"}],"../shared/lsc.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -234844,7 +234844,7 @@ const handlingConfigs = exports.handlingConfigs = [{
   step: 0.1
 }];
 const CHIP_TUNING_COST = exports.CHIP_TUNING_COST = 200000;
-},{"./lang/index":"Y5Ch"}],"ogyk":[function(require,module,exports) {
+},{"./lang/index":"../shared/lang/index.ts"}],"../shared/drift.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -234872,7 +234872,7 @@ const is_drift_model = model => {
   return DRIFT_PARAMS.includes(model);
 };
 exports.is_drift_model = is_drift_model;
-},{}],"vjs0":[function(require,module,exports) {
+},{}],"modules/businesses/lsc.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -235309,7 +235309,7 @@ _custom.CustomEvent.registerServer("business:lsc:open", (shopId, vehicleCost, st
   lscPosition = player.position;
   lscOpen(vehicleCost, startTuning, businessItems);
 });
-},{"../lang":"k0IF","../system":"pi2J","../custom.event":"py8h","../../../shared/lsc":"p5oy","../gui":"bk91","../../../shared/drift":"ogyk"}],"bk91":[function(require,module,exports) {
+},{"../lang":"modules/lang.ts","../system":"modules/system.ts","../custom.event":"modules/custom.event.ts","../../../shared/lsc":"../shared/lsc.ts","../gui":"modules/gui.ts","../../../shared/drift":"../shared/drift.ts"}],"modules/gui.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -235343,7 +235343,7 @@ mp.events.add("render", () => {
 setInterval(() => {
   if (!_user.user.login) return;
   if (!mp.players.local) return;
-  mp.game.gxt.set("PM_PAUSE_HDR", `<font color="${_system.system.randomArrayElement(pauseMenuColorArray)}">Astro ${_user.user.name} [${_user.user.id}] ~r~|~w~ Online: ${mp.players.length}`);
+  mp.game.gxt.set("PM_PAUSE_HDR", `<font color="${_system.system.randomArrayElement(pauseMenuColorArray)}">GG RP ${_user.user.name} [${_user.user.id}] ~r~|~w~ Online: ${mp.players.length}`);
   _custom.CustomEvent.triggerCef("hud:zone", escape(gui.zone.getCurrentZone()), escape(gui.zone.getCurrentStreet()));
 }, 2000);
 _custom.CustomEvent.registerServer("stopcef", () => {
@@ -235807,7 +235807,7 @@ setInterval(() => {
     lastPhonePos = newPos;
   }
 }, 1000);
-},{"./lang":"k0IF","./custom.event":"py8h","../../shared/gui":"AMC0","./user":"ggMw","./system":"pi2J","./world":"j6No","./businesses/autosalon":"eXav","./cloth":"Sp7p","./controls":"yuOK","./tattoo":"EG54","./businesses/barber":"FstL","./businesses/lsc":"vjs0","./menu":"Aiz7","./houses/furniturePlace":"opsa"}],"h8FB":[function(require,module,exports) {
+},{"./lang":"modules/lang.ts","./custom.event":"modules/custom.event.ts","../../shared/gui":"../shared/gui.ts","./user":"modules/user.ts","./system":"modules/system.ts","./world":"modules/world.ts","./businesses/autosalon":"modules/businesses/autosalon.ts","./cloth":"modules/cloth.ts","./controls":"modules/controls.ts","./tattoo":"modules/tattoo.ts","./businesses/barber":"modules/businesses/barber.ts","./businesses/lsc":"modules/businesses/lsc.ts","./menu":"modules/menu.ts","./houses/furniturePlace":"modules/houses/furniturePlace/index.ts"}],"modules/camera.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -235889,7 +235889,7 @@ mp.events.add("render", () => {
     mp.game.cam.setGameplayCamRelativeHeading(mp.game.cam.getGameplayCamRelativeHeading() - 1.5);
   }
 });
-},{"./system":"pi2J","./user":"ggMw","./gui":"bk91","./controls":"yuOK","./protection":"Qh13"}],"TaDG":[function(require,module,exports) {
+},{"./system":"modules/system.ts","./user":"modules/user.ts","./gui":"modules/gui.ts","./controls":"modules/controls.ts","./protection":"modules/protection.ts"}],"../shared/character.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -235939,7 +235939,7 @@ const defaultCharacterData = exports.defaultCharacterData = {
   NAILS: -1,
   FACE_SPECIFICATIONS: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
 };
-},{}],"p1MO":[function(require,module,exports) {
+},{}],"../shared/alert.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -235947,7 +235947,7 @@ Object.defineProperty(exports, "__esModule", {
 });
 exports.DEFAULT_ALERT_TIME = void 0;
 const DEFAULT_ALERT_TIME = exports.DEFAULT_ALERT_TIME = 6000;
-},{}],"yoce":[function(require,module,exports) {
+},{}],"../shared/permissions.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -236196,7 +236196,7 @@ const permissions = exports.permissions = {
     admin_level: 6
   }
 };
-},{}],"K6Qz":[function(require,module,exports) {
+},{}],"../shared/minigame.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -236225,7 +236225,7 @@ var MINIGAME_TYPE;
   MINIGAME_TYPE[MINIGAME_TYPE["JAILCOOKING"] = 18] = "JAILCOOKING";
   MINIGAME_TYPE[MINIGAME_TYPE["JAILTOILET"] = 19] = "JAILTOILET";
 })(MINIGAME_TYPE || (exports.MINIGAME_TYPE = MINIGAME_TYPE = {}));
-},{}],"u758":[function(require,module,exports) {
+},{}],"../shared/taxi.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -236526,7 +236526,7 @@ const TAXI_CONF = exports.TAXI_CONF = {
   }
 };
 const BANNED_TAXI_MODELS = exports.BANNED_TAXI_MODELS = ["bmx", "cruiser", "fixter", "scorcher", "tribike", "tribike2", "tribike3", "akuma", "avarus", "bagger", "bati", "bati2", "bf400", "carbonrs", "chimera", "cliffhanger", "daemon", "daemon2", "defiler", "deathbike", "deathbike2", "diablous", "diablous2", "double", "enduro", "esskey", "faggio", "faggio2", "faggio3", "fcr", "fcr2", "gargoyle", "hakuchou", "hakuchou2", "hexer", "innovation", "lectro", "manchez", "nemesis", "nightblade", "pcj", "ratbike", "ruffian", "rrocket", "sanchez", "sanchez2", "sanctus", "shotaro", "sovereign", "stryder", "thrust", "vader", "vindicator", "vortex", "wolfsbane", "zombiea", "zombieb", "manchez2", "buzzard2", "havok", "supervolito", "supervolito2", "swift", "swift2", "volatus", "seasparrow2", "seasparrow3"];
-},{}],"Bxla":[function(require,module,exports) {
+},{}],"../shared/order.system.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -236552,7 +236552,7 @@ const ORDER_CAR_HEADING = exports.ORDER_CAR_HEADING = 180;
 const ORDER_MENU_POS = exports.ORDER_MENU_POS = [new mp.Vector3(1195.21, -3253.72, 6.20), new mp.Vector3(-246.06, 6065.54, 31.34)];
 const ORDER_LOAD_COORDS = exports.ORDER_LOAD_COORDS = [new mp.Vector3(1217.74, -3225.26, 4.94), new mp.Vector3(1233.74, -3225.46, 4.95), new mp.Vector3(1235.03, -3210.71, 4.95), new mp.Vector3(1220.09, -3210.71, 4.95), new mp.Vector3(1175.54, -3267.07, 4.99), new mp.Vector3(1174.90, -3292.37, 5.00), new mp.Vector3(1190.43, -3336.23, 4.92), new mp.Vector3(1205.11, -3336.10, 4.92), new mp.Vector3(1218.20, -3335.78, 4.93), new mp.Vector3(1233.69, -3335.67, 4.94), new mp.Vector3(1248.56, -3295.31, 4.99), new mp.Vector3(1249.61, -3269.77, 4.96), new mp.Vector3(-261.30, 6062.83, 30.66), new mp.Vector3(-267.05, 6067.65, 30.56), new mp.Vector3(-299.55, 6037.59, 30.56)];
 const ORDER_CAR_MODELS = exports.ORDER_CAR_MODELS = [["burrito2", 500, 0], ["paradise", 500, 0], ["pony", 500, 0], ["pony2", 500, 0], ["speedo", 500, 0], ["speedo4", 500, 0], ["youga", 500, 0], ["gburrito", 500, 0], ["burrito", 500, 0], ["mule", 1000, 1], ["mule2", 1000, 1], ["mule3", 1000, 1], ["benson", 1500, 2], ["pounder", 1500, 2], ["pounder2", 1500, 2]];
-},{}],"Nsuu":[function(require,module,exports) {
+},{}],"../shared/level.permissions.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -236569,7 +236569,7 @@ var LEVEL_PERMISSIONS;
   LEVEL_PERMISSIONS[LEVEL_PERMISSIONS["ROOM"] = 2] = "ROOM";
   LEVEL_PERMISSIONS[LEVEL_PERMISSIONS["CASINO_DEALER"] = 4] = "CASINO_DEALER";
 })(LEVEL_PERMISSIONS || (exports.LEVEL_PERMISSIONS = LEVEL_PERMISSIONS = {}));
-},{}],"rOsx":[function(require,module,exports) {
+},{}],"../shared/gr6.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -236591,7 +236591,7 @@ const GR6_GPS_TASK_NAME = exports.GR6_GPS_TASK_NAME = (0, _index.langStringDefau
 const GR6_POINTS_GRAB = exports.GR6_POINTS_GRAB = [new mp.Vector3(326.25, -1078.31, 28.58), new mp.Vector3(296.29, -731.47, 28.45), new mp.Vector3(91.63, -230.97, 53.76), new mp.Vector3(-114.03, 6473.62, 30.73), new mp.Vector3(255.09, 228.25, 105.39), new mp.Vector3(-331.13, 6086.02, 30.55), new mp.Vector3(1692.75, 3762.08, 33.81), new mp.Vector3(-1118.46, 2700.72, 17.65), new mp.Vector3(-3173.42, 1089.53, 19.94), new mp.Vector3(-1303.90, -395.73, 35.80), new mp.Vector3(253.83, -51.80, 69.04), new mp.Vector3(-661.36, -933.29, 20.93), new mp.Vector3(809.35, -2159.44, 28.72), new mp.Vector3(841.13, -1035.74, 27.29), new mp.Vector3(-65.63, 78.01, 70.72), new mp.Vector3(-29.32, -1103.51, 25.52), new mp.Vector3(-33.67, -1676.80, 28.59), new mp.Vector3(1226.14, -481.74, 65.55), new mp.Vector3(135.02, -1708.12, 28.39), new mp.Vector3(-278.04, 6229.89, 30.80), new mp.Vector3(1931.12, 3728.82, 31.94), new mp.Vector3(-631.04, -229.45, 37.16), new mp.Vector3(1160.10, -316.82, 68.31), new mp.Vector3(30.73, -1339.59, 28.60), new mp.Vector3(-45.14, -1750.54, 28.52), new mp.Vector3(-709.57, -907.05, 18.32), new mp.Vector3(1126.86, -980.88, 44.52), new mp.Vector3(378.08, 332.99, 102.67), new mp.Vector3(-1479.31, -374.84, 38.26), new mp.Vector3(-1828.95, 799.04, 137.28), new mp.Vector3(-3047.36, 585.78, 7.01), new mp.Vector3(-2959.49, 387.76, 13.14), new mp.Vector3(1734.76, 6420.41, 34.14), new mp.Vector3(1707.59, 4920.11, 41.16), new mp.Vector3(2673.15, 3286.39, 54.34), new mp.Vector3(1959.54, 3748.49, 31.44), new mp.Vector3(1168.72, 2717.83, 36.26), new mp.Vector3(1395.30, 3613.04, 34.08), new mp.Vector3(546.33, 2663.22, 41.26), new mp.Vector3(2549.65, 384.87, 107.72), new mp.Vector3(-1220.37, -915.71, 10.43), new mp.Vector3(1129.16, -474.23, 65.82), new mp.Vector3(-660.32, -861.38, 23.59), new mp.Vector3(-79.77, 6415.37, 30.74), new mp.Vector3(1203.65, -1382.27, 34.33), new mp.Vector3(167.73, -1708.47, 28.39), new mp.Vector3(294.35, -1250.80, 28.44), new mp.Vector3(-356.39, -1486.54, 29.26), new mp.Vector3(-545.38, -1227.19, 17.55), new mp.Vector3(818.14, -1040.61, 25.85), new mp.Vector3(-2066.11, -311.90, 12.32), new mp.Vector3(-1432.64, -252.47, 45.46), new mp.Vector3(660.55, 263.63, 101.77), new mp.Vector3(1189.58, 2651.03, 36.94), new mp.Vector3(263.46, 2591.71, 44.05), new mp.Vector3(-2554.33, 2300.45, 32.32), new mp.Vector3(175.09, 6643.11, 30.67), new mp.Vector3(59.41, 2795.61, 56.98), new mp.Vector3(1764.02, 3320.12, 40.50), new mp.Vector3(6.20, 6508.42, 30.98), new mp.Vector3(1702.15, 4829.54, 41.08), new mp.Vector3(1194.37, 2722.88, 37.72), new mp.Vector3(614.54, 2785.05, 42.58), new mp.Vector3(-1108.23, 2723.39, 17.90), new mp.Vector3(-3169.42, 1033.55, 19.93), new mp.Vector3(-1444.63, -257.74, 45.31), new mp.Vector3(-1180.60, -752.09, 18.64), new mp.Vector3(-833.50, -1071.28, 10.75), new mp.Vector3(-700.02, -146.60, 36.95), new mp.Vector3(-167.75, -300.96, 38.83), new mp.Vector3(121.46, -241.28, 52.46), new mp.Vector3(429.44, -808.03, 28.59), new mp.Vector3(66.77, -1398.79, 28.46), new mp.Vector3(99.45, 6621.01, 31.54), new mp.Vector3(-1140.49, -2006.37, 12.28), new mp.Vector3(-197.43, -1317.54, 30.19), new mp.Vector3(726.82, -1066.64, 27.41), new mp.Vector3(-344.81, -123.44, 38.11), new mp.Vector3(1187.34, 2637.11, 37.50), new mp.Vector3(-305.55, 6197.32, 30.59), new mp.Vector3(1867.09, 3760.30, 32.11), new mp.Vector3(-3175.01, 1075.18, 19.93), new mp.Vector3(321.71, 185.17, 102.69), new mp.Vector3(1327.47, -1654.10, 51.38), new mp.Vector3(-1149.66, -1427.97, 4.05), new mp.Vector3(68.56, 126.15, 78.29), new mp.Vector3(84.42, 190.20, 104.36), new mp.Vector3(310.11, 202.43, 103.45), new mp.Vector3(-1327.23, -189.77, 46.99), new mp.Vector3(-1585.97, -837.65, 9.05), new mp.Vector3(-1668.30, -995.27, 7.26), new mp.Vector3(-830.69, -1256.17, 5.68), new mp.Vector3(-242.54, -1995.41, 24.88)];
 const GR6_DRESS_CONFIG_MAN = exports.GR6_DRESS_CONFIG_MAN = [[3, 48, 0], [8, 152, 0], [11, 95, 0], [4, 47, 0], [6, 25, 0]];
 const GR6_DRESS_CONFIG_WOMAN = exports.GR6_DRESS_CONFIG_WOMAN = [[3, 54, 0], [8, 188, 0], [11, 352, 4], [4, 49, 0], [6, 25, 0]];
-},{"./lang/index":"Y5Ch","./level.permissions":"Nsuu"}],"MxUb":[function(require,module,exports) {
+},{"./lang/index":"../shared/lang/index.ts","./level.permissions":"../shared/level.permissions.ts"}],"../shared/jobs.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -237713,7 +237713,7 @@ const getLevelByExp = exp => {
   return 0;
 };
 exports.getLevelByExp = getLevelByExp;
-},{"./lang/index":"Y5Ch","./minigame":"K6Qz","./taxi":"u758","./order.system":"Bxla","./gr6":"rOsx","./level.permissions":"Nsuu","./construction":"dSZZ"}],"un2p":[function(require,module,exports) {
+},{"./lang/index":"../shared/lang/index.ts","./minigame":"../shared/minigame.ts","./taxi":"../shared/taxi.ts","./order.system":"../shared/order.system.ts","./gr6":"../shared/gr6.ts","./level.permissions":"../shared/level.permissions.ts","./construction":"../shared/construction.ts"}],"modules/jobs.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -237834,7 +237834,7 @@ const generateTask = () => {
     onenter: true
   });
 };
-},{"./lang":"k0IF","./custom.event":"py8h","../../shared/jobs":"MxUb","./system":"pi2J","./checkpoints":"XCJl","./user":"ggMw","./minigame":"KnNo","./gui":"bk91"}],"CTZz":[function(require,module,exports) {
+},{"./lang":"modules/lang.ts","./custom.event":"modules/custom.event.ts","../../shared/jobs":"../shared/jobs.ts","./system":"modules/system.ts","./checkpoints":"modules/checkpoints.ts","./user":"modules/user.ts","./minigame":"modules/minigame.ts","./gui":"modules/gui.ts"}],"modules/dispatch.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -237875,7 +237875,7 @@ _custom.CustomEvent.register("ten0", () => {
   }, 5000);
   _custom.CustomEvent.triggerServer("dispatch:tencode", 0, false);
 });
-},{"./custom.event":"py8h","./user":"ggMw"}],"axP1":[function(require,module,exports) {
+},{"./custom.event":"modules/custom.event.ts","./user":"modules/user.ts"}],"../shared/survival.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -237912,7 +237912,7 @@ const HP_FOOD_RATE = exports.HP_FOOD_RATE = 0.3;
 const HP_TOTAL_FOOD_WATER_RATE = exports.HP_TOTAL_FOOD_WATER_RATE = 0.5;
 const HEAL_ZONE_POS = exports.HEAL_ZONE_POS = [new mp.Vector3(319.20, -574.70, 85.93), new mp.Vector3(-252.00, 6333.96, 31.43), new mp.Vector3(1830.50, 3681.80, 33.27)];
 const hospitalPos = exports.hospitalPos = [[new mp.Vector3(305.40, -576.51, 86.93), new mp.Vector3(306.91, -576.80, 86.93), new mp.Vector3(307.70, -577.85, 86.93), new mp.Vector3(310.27, -566.34, 86.93), new mp.Vector3(310.54, -567.98, 86.93), new mp.Vector3(315.44, -564.11, 86.93), new mp.Vector3(316.07, -565.90, 86.93), new mp.Vector3(325.98, -569.17, 86.93), new mp.Vector3(324.55, -569.65, 86.93), new mp.Vector3(328.22, -574.52, 86.93), new mp.Vector3(326.94, -575.18, 86.93)], [new mp.Vector3(-260.47, 6328.38, 32.43), new mp.Vector3(-260.24, 6326.88, 32.43), new mp.Vector3(-258.29, 6327.75, 32.43), new mp.Vector3(-258.65, 6326.10, 32.43), new mp.Vector3(-257.22, 6325.83, 32.43)], [new mp.Vector3(1836.36, 3688.59, 34.27), new mp.Vector3(1837.63, 3686.82, 34.27), new mp.Vector3(1835.66, 3686.62, 34.27), new mp.Vector3(1833.42, 3692.35, 34.27), new mp.Vector3(1833.83, 3690.65, 34.27)]];
-},{}],"o9ld":[function(require,module,exports) {
+},{}],"../shared/ill.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -237963,7 +237963,7 @@ const getIllConfig = ill => {
   return illData.find(q => q.id === ill);
 };
 exports.getIllConfig = getIllConfig;
-},{"./lang/index":"Y5Ch"}],"fusL":[function(require,module,exports) {
+},{"./lang/index":"../shared/lang/index.ts"}],"../shared/markers.settings.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -238008,7 +238008,7 @@ const MARKERS_SETTINGS = exports.MARKERS_SETTINGS = {
     color: [100, 100, 100, 0]
   }
 };
-},{}],"tmym":[function(require,module,exports) {
+},{}],"../shared/family.cargobattle.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -238181,7 +238181,7 @@ const CARGOBATTLE_OBJECTS = exports.CARGOBATTLE_OBJECTS = [{
   "ry": 6.953901767730713,
   "rz": 0.3037002682685852
 }];
-},{}],"JQ82":[function(require,module,exports) {
+},{}],"modules/family.cargobattle.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -238396,7 +238396,7 @@ class CargoBattle {
     }, this.speed);
   }
 }
-},{"./lang":"k0IF","./custom.event":"py8h","./system":"pi2J","../../shared/family.cargobattle":"tmym","./bars/classes/TextTimerBar":"CjKg","./user":"ggMw"}],"nroP":[function(require,module,exports) {
+},{"./lang":"modules/lang.ts","./custom.event":"modules/custom.event.ts","./system":"modules/system.ts","../../shared/family.cargobattle":"../shared/family.cargobattle.ts","./bars/classes/TextTimerBar":"modules/bars/classes/TextTimerBar.ts","./user":"modules/user.ts"}],"modules/survival.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -238774,7 +238774,7 @@ setInterval(() => {
   _custom.CustomEvent.triggerServer("survival:updateHealth", health);
   hp = health;
 }, 100);
-},{"./lang":"k0IF","./custom.event":"py8h","./user":"ggMw","./system":"pi2J","../../shared/arrays":"vBRx","./checkpoints":"XCJl","./jobs":"un2p","./bars/classes/TextTimerBar":"CjKg","./accept":"RT6N","./dispatch":"CTZz","../../shared/survival":"axP1","../../shared/economy":"nzl1","../../shared/ill":"o9ld","./menu":"Aiz7","../../shared/markers.settings":"fusL","./protection":"Qh13","./family.cargobattle":"JQ82","./gui":"bk91","../../shared/vip":"ngv5","./cameraManager":"mcyQ"}],"lYa9":[function(require,module,exports) {
+},{"./lang":"modules/lang.ts","./custom.event":"modules/custom.event.ts","./user":"modules/user.ts","./system":"modules/system.ts","../../shared/arrays":"../shared/arrays.ts","./checkpoints":"modules/checkpoints.ts","./jobs":"modules/jobs.ts","./bars/classes/TextTimerBar":"modules/bars/classes/TextTimerBar.ts","./accept":"modules/accept.ts","./dispatch":"modules/dispatch.ts","../../shared/survival":"../shared/survival.ts","../../shared/economy":"../shared/economy.ts","../../shared/ill":"../shared/ill.ts","./menu":"modules/menu.ts","../../shared/markers.settings":"../shared/markers.settings.ts","./protection":"modules/protection.ts","./family.cargobattle":"modules/family.cargobattle.ts","./gui":"modules/gui.ts","../../shared/vip":"../shared/vip.ts","./cameraManager":"modules/cameraManager.ts"}],"../shared/masks.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -238782,7 +238782,7 @@ Object.defineProperty(exports, "__esModule", {
 });
 exports.nonHiddenMasksIds = void 0;
 const nonHiddenMasksIds = exports.nonHiddenMasksIds = [0, 27, 73, 109, 114, 120, 121, 122];
-},{}],"AGmA":[function(require,module,exports) {
+},{}],"modules/businesses/lsc.chip.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -238964,7 +238964,7 @@ setInterval(() => {
   lastX = cursorPos[0];
   lastY = cursorPos[1];
 }, 10);
-},{"../../../shared/lsc":"p5oy","../custom.event":"py8h","../gui":"bk91","../system":"pi2J"}],"azP4":[function(require,module,exports) {
+},{"../../../shared/lsc":"../shared/lsc.ts","../custom.event":"modules/custom.event.ts","../gui":"modules/gui.ts","../system":"modules/system.ts"}],"modules/drift.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -239134,7 +239134,7 @@ setInterval(() => {
   }
   driftData.draw();
 }, 100);
-},{"./lang":"k0IF","./custom.event":"py8h","../../shared/drift":"ogyk","./user":"ggMw","./system":"pi2J","./businesses/lsc.chip":"AGmA"}],"ZnXR":[function(require,module,exports) {
+},{"./lang":"modules/lang.ts","./custom.event":"modules/custom.event.ts","../../shared/drift":"../shared/drift.ts","./user":"modules/user.ts","./system":"modules/system.ts","./businesses/lsc.chip":"modules/businesses/lsc.chip.ts"}],"modules/fractions/index.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -239257,7 +239257,7 @@ const fractionCfg = exports.fractionCfg = {
 setTimeout(() => {
   _custom.CustomEvent.triggerServer("client:fractions-config:init");
 }, 1500);
-},{"../custom.event":"py8h","../gui":"bk91"}],"FjA8":[function(require,module,exports) {
+},{"../custom.event":"modules/custom.event.ts","../gui":"modules/gui.ts"}],"../shared/barbershop.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -239621,7 +239621,7 @@ const nailsConfig = exports.nailsConfig = [{
   Drawable: 215,
   Texture: 9
 }];
-},{"./lang/index":"Y5Ch"}],"ggMw":[function(require,module,exports) {
+},{"./lang/index":"../shared/lang/index.ts"}],"modules/user.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -240869,7 +240869,7 @@ _custom.CustomEvent.registerServer("user:putIntoVehicle", async (vehid, seat) =>
     _nowPutIntoVehicle4 = nowPutIntoVehicle--, exports.nowPutIntoVehicle = nowPutIntoVehicle, _nowPutIntoVehicle4;
   }, 1000);
 });
-},{"./lang":"k0IF","./system":"pi2J","./camera":"h8FB","../../shared/character":"TaDG","./custom.event":"py8h","../../shared/alert":"p1MO","../../shared/permissions":"yoce","./survival":"nroP","./anim":"stJJ","./gui":"bk91","./controls":"yuOK","../../shared/masks":"lYa9","../../shared/anticheat":"e4XL","../../shared/vip":"ngv5","./admin":"s4Xg","../../shared/survival":"axP1","./drift":"azP4","./casino/roulette":"YFCp","./casino/dice":"UScX","./casino/slots":"scHn","../../shared/casino/main":"FJpA","./fractions":"ZnXR","../../shared/barbershop":"FjA8"}],"X7UN":[function(require,module,exports) {
+},{"./lang":"modules/lang.ts","./system":"modules/system.ts","./camera":"modules/camera.ts","../../shared/character":"../shared/character.ts","./custom.event":"modules/custom.event.ts","../../shared/alert":"../shared/alert.ts","../../shared/permissions":"../shared/permissions.ts","./survival":"modules/survival.ts","./anim":"modules/anim.ts","./gui":"modules/gui.ts","./controls":"modules/controls.ts","../../shared/masks":"../shared/masks.ts","../../shared/anticheat":"../shared/anticheat.ts","../../shared/vip":"../shared/vip.ts","./admin":"modules/admin.ts","../../shared/survival":"../shared/survival.ts","./drift":"modules/drift.ts","./casino/roulette":"modules/casino/roulette.ts","./casino/dice":"modules/casino/dice.ts","./casino/slots":"modules/casino/slots.ts","../../shared/casino/main":"../shared/casino/main.ts","./fractions":"modules/fractions/index.ts","../../shared/barbershop":"../shared/barbershop.ts"}],"modules/character.creator.ts":[function(require,module,exports) {
 "use strict";
 
 var _system = require("./system");
@@ -241048,7 +241048,7 @@ mp.events.add({
     }
   }
 });
-},{"./system":"pi2J","./user":"ggMw","./gui":"bk91","./custom.event":"py8h","../../shared/character":"TaDG","./controls":"yuOK","./protection":"Qh13","../../shared/barbershop":"FjA8"}],"IzQA":[function(require,module,exports) {
+},{"./system":"modules/system.ts","./user":"modules/user.ts","./gui":"modules/gui.ts","./custom.event":"modules/custom.event.ts","../../shared/character":"../shared/character.ts","./controls":"modules/controls.ts","./protection":"modules/protection.ts","../../shared/barbershop":"../shared/barbershop.ts"}],"../shared/wedding.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -241059,7 +241059,7 @@ var _index = require("./lang/index");
 const WEDDING_POS = exports.WEDDING_POS = [new mp.Vector3(-327.25, 2798.52, 59.18), new mp.Vector3(-1669.60, -291.65, 51.62)];
 const WEDDING_NAME = exports.WEDDING_NAME = (0, _index.langStringDefault)("wedding.f130959c77c3d2ed4798a552584f9442");
 const WEEDING_PAY = exports.WEEDING_PAY = 7000;
-},{"./lang/index":"Y5Ch"}],"HJlI":[function(require,module,exports) {
+},{"./lang/index":"../shared/lang/index.ts"}],"../shared/houses.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -241096,7 +241096,7 @@ const HousesTeleportsList = exports.HousesTeleportsList = [{
   insideH: 350,
   rooms: [[-792.27, 339.63, 45.56, 90], [-795.48, 339.52, 45.56, 265], [-792.47, 347.13, 45.56, 84], [-795.66, 347.00, 45.56, 271], [-800.60, 350.70, 45.56, 280], [-799.09, 351.87, 45.56, 180], [-794.16, 352.16, 45.56, 179], [-789.26, 352.21, 45.56, 175], [-787.46, 351.12, 45.56, 84]]
 }];
-},{"./lang/index":"Y5Ch"}],"CM8x":[function(require,module,exports) {
+},{"./lang/index":"../shared/lang/index.ts"}],"../shared/mining.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -241369,7 +241369,7 @@ const calculateMiningFarmData = data => {
   return res;
 };
 exports.calculateMiningFarmData = calculateMiningFarmData;
-},{}],"Kug6":[function(require,module,exports) {
+},{}],"../shared/blips.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -241867,7 +241867,7 @@ const BLIPS_DATA = exports.BLIPS_DATA = [{
   position: new mp.Vector3(-1160.78, -1733.07, 3.11),
   name: (0, _index.langStringDefault)("blips.723618c19ec14a895f4e09dec5c797b8")
 }];
-},{"./lang/index":"Y5Ch","./business":"ZFkC","./wedding":"IzQA","./houses":"HJlI","./construction":"dSZZ","./drift":"ogyk","./mining":"CM8x"}],"vw4c":[function(require,module,exports) {
+},{"./lang/index":"../shared/lang/index.ts","./business":"../shared/business.ts","./wedding":"../shared/wedding.ts","./houses":"../shared/houses.ts","./construction":"../shared/construction.ts","./drift":"../shared/drift.ts","./mining":"../shared/mining.ts"}],"modules/blips.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -241909,7 +241909,7 @@ function destroyRouteBlip(name) {
     routeBlips.delete(name);
   }
 }
-},{"./lang":"k0IF","../../shared/blips":"Kug6","./system":"pi2J","./custom.event":"py8h"}],"pSwe":[function(require,module,exports) {
+},{"./lang":"modules/lang.ts","../../shared/blips":"../shared/blips.ts","./system":"modules/system.ts","./custom.event":"modules/custom.event.ts"}],"modules/businesses/order.zone.ts":[function(require,module,exports) {
 "use strict";
 
 var _lang = require("../lang");
@@ -241937,7 +241937,7 @@ _order.ORDER_MENU_POS.map(item => {
     type: "front"
   });
 });
-},{"../lang":"k0IF","../system":"pi2J","../../../shared/order.system":"Bxla","../scaleform.mp":"p2OF"}],"oVg3":[function(require,module,exports) {
+},{"../lang":"modules/lang.ts","../system":"modules/system.ts","../../../shared/order.system":"../shared/order.system.ts","../scaleform.mp":"modules/scaleform.mp.ts"}],"modules/businesses/fuel.ts":[function(require,module,exports) {
 "use strict";
 
 var _custom = require("../custom.event");
@@ -241949,7 +241949,7 @@ _custom.CustomEvent.registerServer("fuel:open", function () {
   }
   _custom.CustomEvent.triggerCef("fuel:open", ...args);
 });
-},{"../custom.event":"py8h","../gui":"bk91"}],"EGzc":[function(require,module,exports) {
+},{"../custom.event":"modules/custom.event.ts","../gui":"modules/gui.ts"}],"modules/businesses/shop.ts":[function(require,module,exports) {
 "use strict";
 
 var _custom = require("../custom.event");
@@ -242002,7 +242002,7 @@ mp.events.add("render", () => {
   }
   _controls.disableControlGroup.baseKeyDisable();
 });
-},{"../custom.event":"py8h","../gui":"bk91","../../../shared/inventory":"vpPR","../controls":"yuOK"}],"nphQ":[function(require,module,exports) {
+},{"../custom.event":"modules/custom.event.ts","../gui":"modules/gui.ts","../../../shared/inventory":"../shared/inventory.ts","../controls":"modules/controls.ts"}],"modules/businesses/index.ts":[function(require,module,exports) {
 "use strict";
 
 require("./lsc");
@@ -242012,7 +242012,7 @@ require("./fuel");
 require("./barber");
 require("./lsc.chip");
 require("./shop");
-},{"./lsc":"vjs0","./autosalon":"eXav","./order.zone":"pSwe","./fuel":"oVg3","./barber":"FstL","./lsc.chip":"AGmA","./shop":"EGzc"}],"DSux":[function(require,module,exports) {
+},{"./lsc":"modules/businesses/lsc.ts","./autosalon":"modules/businesses/autosalon.ts","./order.zone":"modules/businesses/order.zone.ts","./fuel":"modules/businesses/fuel.ts","./barber":"modules/businesses/barber.ts","./lsc.chip":"modules/businesses/lsc.chip.ts","./shop":"modules/businesses/shop.ts"}],"../shared/hotkeys.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -242207,7 +242207,7 @@ const hotkeysAllowed = exports.hotkeysAllowed = {
   120: "F9",
   121: "F10"
 };
-},{"./lang/index":"Y5Ch"}],"OtV2":[function(require,module,exports) {
+},{"./lang/index":"../shared/lang/index.ts"}],"modules/hotkeys.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -242306,7 +242306,7 @@ const checkHotkey = (task, unpress) => {
   if (_user.user.dead) return false;
   return true;
 };
-},{"./lang":"k0IF","../../shared/hotkeys":"DSux","./custom.event":"py8h","./gui":"bk91","./user":"ggMw","./controls":"yuOK"}],"ciLG":[function(require,module,exports) {
+},{"./lang":"modules/lang.ts","../../shared/hotkeys":"../shared/hotkeys.ts","./custom.event":"modules/custom.event.ts","./gui":"modules/gui.ts","./user":"modules/user.ts","./controls":"modules/controls.ts"}],"modules/mainmenu.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -242363,7 +242363,7 @@ const getAlertSetting = key => {
   return !!mp.storage.data.alertsEnable[key];
 };
 exports.getAlertSetting = getAlertSetting;
-},{"./custom.event":"py8h","./gui":"bk91","./survival":"nroP","./user":"ggMw","./hotkeys":"OtV2","./fractions":"ZnXR"}],"o6VP":[function(require,module,exports) {
+},{"./custom.event":"modules/custom.event.ts","./gui":"modules/gui.ts","./survival":"modules/survival.ts","./user":"modules/user.ts","./hotkeys":"modules/hotkeys.ts","./fractions":"modules/fractions/index.ts"}],"../shared/megaphone.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -242444,7 +242444,7 @@ const POLICE_MEGAPHONE_PROPS = exports.POLICE_MEGAPHONE_PROPS = [{
   dist: 60,
   multiple: 6
 }];
-},{}],"WpQ0":[function(require,module,exports) {
+},{}],"modules/voice.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -242848,7 +242848,7 @@ mp.events.add({
   }
 });
 let radioSpeakers = [];
-},{"./lang":"k0IF","./user":"ggMw","./custom.event":"py8h","./system":"pi2J","./gui":"bk91","./anim":"stJJ","../../shared/megaphone":"o6VP"}],"x9dN":[function(require,module,exports) {
+},{"./lang":"modules/lang.ts","./user":"modules/user.ts","./custom.event":"modules/custom.event.ts","./system":"modules/system.ts","./gui":"modules/gui.ts","./anim":"modules/anim.ts","../../shared/megaphone":"../shared/megaphone.ts"}],"../shared/vendor.mashines.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -242892,7 +242892,7 @@ const VENDOR_MACHINES = exports.VENDOR_MACHINES = [{
     z: 1.05
   }
 }];
-},{}],"fYDh":[function(require,module,exports) {
+},{}],"../shared/atm.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -242950,7 +242950,7 @@ const ATM_BUTTONS = exports.ATM_BUTTONS = [{
   icon: "command",
   name: (0, _index.langStringDefault)("atm.7ebc53df469e42436c6b935be63285f4")
 }];
-},{"./lang/index":"Y5Ch"}],"b3O8":[function(require,module,exports) {
+},{"./lang/index":"../shared/lang/index.ts"}],"../shared/cash.machines.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -242965,7 +242965,7 @@ const CASH_GRAB_BIZ_DIST = exports.CASH_GRAB_BIZ_DIST = 10;
 const CASH_MACHINE_GRAB_SECOND = exports.CASH_MACHINE_GRAB_SECOND = 5 * 60;
 const CASH_GRAB_MIN_ONLINE = exports.CASH_GRAB_MIN_ONLINE = 5;
 const CASH_SUM_REVARD = exports.CASH_SUM_REVARD = [75000, 125000];
-},{}],"g7OS":[function(require,module,exports) {
+},{}],"../shared/doors.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -245913,7 +245913,7 @@ const DOORS_LIST = exports.DOORS_LIST = [{
   },
   defaultOpened: true
 }];
-},{}],"H2nx":[function(require,module,exports) {
+},{}],"modules/doors.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -246005,7 +246005,7 @@ const clickDoor = async id => {
     setDoorStatus(id, !getDoorStatus(id));
   });
 };
-},{"../../shared/doors":"g7OS","./custom.event":"py8h","./gui":"bk91","./system":"pi2J","./user":"ggMw"}],"H3J5":[function(require,module,exports) {
+},{"../../shared/doors":"../shared/doors.ts","./custom.event":"modules/custom.event.ts","./gui":"modules/gui.ts","./system":"modules/system.ts","./user":"modules/user.ts"}],"../shared/hooks.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -246042,7 +246042,7 @@ function unregisterHookHandler(name, handler) {
     handlers.splice(idx, 1);
   }
 }
-},{}],"m19G":[function(require,module,exports) {
+},{}],"modules/interact.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -246343,7 +246343,7 @@ setInterval(() => {
   }
   _user.user.showHelp(null);
 }, 500);
-},{"./lang":"k0IF","./gui":"bk91","./user":"ggMw","./system":"pi2J","../../shared/vendor.mashines":"x9dN","./custom.event":"py8h","../../shared/inventory":"vpPR","../../shared/atm":"fYDh","../../shared/cash.machines":"b3O8","./doors":"H2nx","../../shared/hotkeys":"DSux","./checkpoints":"XCJl","./anim":"stJJ","./casino/dice":"UScX","./casino/roulette":"YFCp","./casino/slots":"scHn","./raycast":"ghdA","../../shared/hooks":"H3J5"}],"Wwxz":[function(require,module,exports) {
+},{"./lang":"modules/lang.ts","./gui":"modules/gui.ts","./user":"modules/user.ts","./system":"modules/system.ts","../../shared/vendor.mashines":"../shared/vendor.mashines.ts","./custom.event":"modules/custom.event.ts","../../shared/inventory":"../shared/inventory.ts","../../shared/atm":"../shared/atm.ts","../../shared/cash.machines":"../shared/cash.machines.ts","./doors":"modules/doors.ts","../../shared/hotkeys":"../shared/hotkeys.ts","./checkpoints":"modules/checkpoints.ts","./anim":"modules/anim.ts","./casino/dice":"modules/casino/dice.ts","./casino/roulette":"modules/casino/roulette.ts","./casino/slots":"modules/casino/slots.ts","./raycast":"modules/raycast.ts","../../shared/hooks":"../shared/hooks.ts"}],"modules/navigation.ts":[function(require,module,exports) {
 "use strict";
 
 var _user = require("./user");
@@ -246351,7 +246351,7 @@ mp.events.add("gps:set", function (x, y, z, chatNotify) {
   let alert = arguments.length > 4 && arguments[4] !== undefined ? arguments[4] : true;
   _user.user.setWaypoint(x, y, z, alert, chatNotify);
 });
-},{"./user":"ggMw"}],"sBsW":[function(require,module,exports) {
+},{"./user":"modules/user.ts"}],"../shared/jail.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -246372,7 +246372,7 @@ const ADV_JAIL_FREE_COST_MIN_MORE_TIME = exports.ADV_JAIL_FREE_COST_MIN_MORE_TIM
 const ADV_MONEY_PERCENT_TO_USER = exports.ADV_MONEY_PERCENT_TO_USER = 20;
 const TRY_RUN_ADD_TIME = exports.TRY_RUN_ADD_TIME = 5;
 const JAIL_ADMIN_MAX_MIN = exports.JAIL_ADMIN_MAX_MIN = 500;
-},{}],"arTi":[function(require,module,exports) {
+},{}],"modules/jail.ts":[function(require,module,exports) {
 "use strict";
 
 var _lang = require("./lang");
@@ -246440,7 +246440,7 @@ setInterval(() => {
     if (currentJailTime % 60 === 0) _custom.CustomEvent.triggerServer("jail:sync", currentJailTime, currentJailAdmin);
   }
 }, 1000);
-},{"./lang":"k0IF","./custom.event":"py8h","./system":"pi2J","./user":"ggMw","../../shared/jail":"sBsW","./bars/classes/TextTimerBar":"CjKg"}],"bi8R":[function(require,module,exports) {
+},{"./lang":"modules/lang.ts","./custom.event":"modules/custom.event.ts","./system":"modules/system.ts","./user":"modules/user.ts","../../shared/jail":"../shared/jail.ts","./bars/classes/TextTimerBar":"modules/bars/classes/TextTimerBar.ts"}],"../shared/interactions.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -246485,7 +246485,7 @@ class InteractionItem {
   }
 }
 exports.InteractionItem = InteractionItem;
-},{}],"i0E8":[function(require,module,exports) {
+},{}],"modules/interactions.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -246526,7 +246526,7 @@ mp.events.add("interractionMenu:select", (id, index) => {
   _gui.gui.setGui(null);
   m.handle(index);
 });
-},{"../../shared/interactions":"bi8R","./custom.event":"py8h","./gui":"bk91"}],"eVha":[function(require,module,exports) {
+},{"../../shared/interactions":"../shared/interactions.ts","./custom.event":"modules/custom.event.ts","./gui":"modules/gui.ts"}],"modules/chest.ts":[function(require,module,exports) {
 "use strict";
 
 var _custom = require("./custom.event");
@@ -246535,7 +246535,7 @@ _custom.CustomEvent.registerServer("chest:open", (id, name, items) => {
   _gui.gui.setGui("chest");
   _custom.CustomEvent.triggerCef("chest:open", id, name, items);
 });
-},{"./custom.event":"py8h","./gui":"bk91"}],"Ri0V":[function(require,module,exports) {
+},{"./custom.event":"modules/custom.event.ts","./gui":"modules/gui.ts"}],"../shared/inrerriors.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -248959,7 +248959,7 @@ const getInteriorsGarage = () => {
   return interriors.filter(q => q.type === "garage");
 };
 exports.getInteriorsGarage = getInteriorsGarage;
-},{"./lang/index":"Y5Ch"}],"baXL":[function(require,module,exports) {
+},{"./lang/index":"../shared/lang/index.ts"}],"modules/house.ts":[function(require,module,exports) {
 "use strict";
 
 var _lang = require("./lang");
@@ -249070,7 +249070,7 @@ _houses.HousesTeleportsList.map((item, index) => {
     });
   }
 });
-},{"./lang":"k0IF","../../shared/inrerriors":"Ri0V","./inventory":"E5lg","./checkpoints":"XCJl","./menu":"Aiz7","./user":"ggMw","../../shared/inventory":"vpPR","../../shared/houses":"HJlI","./custom.event":"py8h","./system":"pi2J"}],"Aej0":[function(require,module,exports) {
+},{"./lang":"modules/lang.ts","../../shared/inrerriors":"../shared/inrerriors.ts","./inventory":"modules/inventory.ts","./checkpoints":"modules/checkpoints.ts","./menu":"modules/menu.ts","./user":"modules/user.ts","../../shared/inventory":"../shared/inventory.ts","../../shared/houses":"../shared/houses.ts","./custom.event":"modules/custom.event.ts","./system":"modules/system.ts"}],"modules/vehicle.grab.ts":[function(require,module,exports) {
 "use strict";
 
 var _custom = require("./custom.event");
@@ -249091,7 +249091,7 @@ _custom.CustomEvent.registerServer("vehicleGrab:deleteBlip", () => {
     blip = null;
   }
 });
-},{"./custom.event":"py8h"}],"smwu":[function(require,module,exports) {
+},{"./custom.event":"modules/custom.event.ts"}],"../shared/vehicle.registration.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -249105,7 +249105,7 @@ const VEHICLE_REGISTRATION_POS = exports.VEHICLE_REGISTRATION_POS = [{
   y: -1285.73,
   z: 4.10
 }];
-},{"./lang/index":"Y5Ch"}],"rrVP":[function(require,module,exports) {
+},{"./lang/index":"../shared/lang/index.ts"}],"modules/vehicle.registration.ts":[function(require,module,exports) {
 "use strict";
 
 var _lang = require("./lang");
@@ -249126,7 +249126,7 @@ _checkpoints.colshapes.new(_vehicle.VEHICLE_REGISTRATION_POS.map(item => new mp.
   type: 27,
   radius: 5
 });
-},{"./lang":"k0IF","../../shared/vehicle.registration":"smwu","./checkpoints":"XCJl","./user":"ggMw","./gui":"bk91"}],"xe6u":[function(require,module,exports) {
+},{"./lang":"modules/lang.ts","../../shared/vehicle.registration":"../shared/vehicle.registration.ts","./checkpoints":"modules/checkpoints.ts","./user":"modules/user.ts","./gui":"modules/gui.ts"}],"modules/bars/classes/CheckpointTimerBar.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -249215,7 +249215,7 @@ CheckpointTimerBar.state = {
   failed: 2
 };
 ;
-},{"../util":"YLDX","../coordsAndSizes":"Sqs5","./TimerBarBase":"MPzd","..":"ORIu"}],"SVhP":[function(require,module,exports) {
+},{"../util":"modules/bars/util.ts","../coordsAndSizes":"modules/bars/coordsAndSizes.ts","./TimerBarBase":"modules/bars/classes/TimerBarBase.ts","..":"modules/bars/index.ts"}],"modules/license.ts":[function(require,module,exports) {
 "use strict";
 
 var _lang = require("./lang");
@@ -249409,7 +249409,7 @@ mp.events.add("playerWeaponShot", targetPosition => {
   if (mp.blips.exists(objectsShoot[index][1])) objectsShoot[index][1].destroy();
   objectsShoot.splice(index, 1);
 });
-},{"./lang":"k0IF","./custom.event":"py8h","../../shared/licence":"c0dc","./system":"pi2J","./user":"ggMw","./bars/classes/TextTimerBar":"CjKg","./bars/classes/CheckpointTimerBar":"xe6u"}],"ds7w":[function(require,module,exports) {
+},{"./lang":"modules/lang.ts","./custom.event":"modules/custom.event.ts","../../shared/licence":"../shared/licence.ts","./system":"modules/system.ts","./user":"modules/user.ts","./bars/classes/TextTimerBar":"modules/bars/classes/TextTimerBar.ts","./bars/classes/CheckpointTimerBar":"modules/bars/classes/CheckpointTimerBar.ts"}],"modules/peds.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -249490,7 +249490,7 @@ const isPedMy = ped => {
   return ((_ped$controller = ped.controller) === null || _ped$controller === void 0 ? void 0 : _ped$controller.remoteId) === mp.players.local.remoteId;
 };
 exports.isPedMy = isPedMy;
-},{"./system":"pi2J"}],"L1Tx":[function(require,module,exports) {
+},{"./system":"modules/system.ts"}],"modules/terminal.ts":[function(require,module,exports) {
 "use strict";
 
 var _lang = require("./lang");
@@ -249543,7 +249543,7 @@ mp.events.add("terminal:bruteforce:validterminal:done", handle => {
     (0, _doors2.setDoorStatus)(index, false, true);
   });
 });
-},{"./lang":"k0IF","./custom.event":"py8h","./system":"pi2J","../../shared/doors":"g7OS","./doors":"H2nx"}],"tuMh":[function(require,module,exports) {
+},{"./lang":"modules/lang.ts","./custom.event":"modules/custom.event.ts","./system":"modules/system.ts","../../shared/doors":"../shared/doors.ts","./doors":"modules/doors.ts"}],"../shared/grab.zone.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -250121,7 +250121,7 @@ const GRAB_POS_LIST = exports.GRAB_POS_LIST = [{
     amount: 20
   }]
 }];
-},{"./minigame":"K6Qz"}],"oAOB":[function(require,module,exports) {
+},{"./minigame":"../shared/minigame.ts"}],"modules/grab.zone.ts":[function(require,module,exports) {
 "use strict";
 
 var _lang = require("./lang");
@@ -250265,7 +250265,7 @@ const sync = () => {
 setInterval(() => {
   sync();
 }, 2000);
-},{"./lang":"k0IF","./custom.event":"py8h","./user":"ggMw","./system":"pi2J","../../shared/grab.zone":"tuMh","./hudBar":"WSqW","./minigame":"KnNo"}],"ZIDx":[function(require,module,exports) {
+},{"./lang":"modules/lang.ts","./custom.event":"modules/custom.event.ts","./user":"modules/user.ts","./system":"modules/system.ts","../../shared/grab.zone":"../shared/grab.zone.ts","./hudBar":"modules/hudBar.ts","./minigame":"modules/minigame.ts"}],"../shared/wantedViewZones.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -250309,7 +250309,7 @@ const wantedViewZones = exports.wantedViewZones = [[{
   x: 2060.85,
   y: 3751.83
 }]];
-},{}],"fUei":[function(require,module,exports) {
+},{}],"modules/gpsTrack.ts":[function(require,module,exports) {
 "use strict";
 
 var _user = require("./user");
@@ -250443,7 +250443,7 @@ _custom.CustomEvent.registerServer("gps:blips", list => {
     }]);
   });
 });
-},{"./user":"ggMw","./system":"pi2J","./custom.event":"py8h","../../shared/system":"SNxO","../../shared/wantedViewZones":"ZIDx"}],"XmeB":[function(require,module,exports) {
+},{"./user":"modules/user.ts","./system":"modules/system.ts","./custom.event":"modules/custom.event.ts","../../shared/system":"../shared/system.ts","../../shared/wantedViewZones":"../shared/wantedViewZones.ts"}],"../shared/race.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -250466,7 +250466,7 @@ const RACE_TYPE_ARR_NAME = exports.RACE_TYPE_ARR_NAME = ["Sprint", "Ring"];
 const CHANCE_WIN_EXTRA_BONUS = exports.CHANCE_WIN_EXTRA_BONUS = 5;
 const CHANCE_WIN_EXTRA_BONUS_FIRST = exports.CHANCE_WIN_EXTRA_BONUS_FIRST = true;
 const CHANCE_WIN_MULTIPLER = exports.CHANCE_WIN_MULTIPLER = 10;
-},{}],"MPk7":[function(require,module,exports) {
+},{}],"modules/discord.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -250511,7 +250511,7 @@ setInterval(() => {
   if (!mp.players.local) return;
   discord.update();
 }, 1000);
-},{"./lang":"k0IF","./user":"ggMw","./survival":"nroP","./casino/roulette":"YFCp","./casino/dice":"UScX"}],"oS9n":[function(require,module,exports) {
+},{"./lang":"modules/lang.ts","./user":"modules/user.ts","./survival":"modules/survival.ts","./casino/roulette":"modules/casino/roulette.ts","./casino/dice":"modules/casino/dice.ts"}],"modules/race.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -250839,7 +250839,7 @@ const drivePoints = function (vehicleid, checkpoints) {
   });
 };
 exports.drivePoints = drivePoints;
-},{"./lang":"k0IF","./custom.event":"py8h","./system":"pi2J","../../shared/race":"XmeB","./user":"ggMw","./bars/classes/TextTimerBar":"CjKg","./bars/classes/CheckpointTimerBar":"xe6u","./discord":"MPk7"}],"If03":[function(require,module,exports) {
+},{"./lang":"modules/lang.ts","./custom.event":"modules/custom.event.ts","./system":"modules/system.ts","../../shared/race":"../shared/race.ts","./user":"modules/user.ts","./bars/classes/TextTimerBar":"modules/bars/classes/TextTimerBar.ts","./bars/classes/CheckpointTimerBar":"modules/bars/classes/CheckpointTimerBar.ts","./discord":"modules/discord.ts"}],"../shared/fish.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -251742,7 +251742,7 @@ const FISH_PULLING_KEYS = exports.FISH_PULLING_KEYS = [[{
   keyCode: 88,
   keyName: "X"
 }]];
-},{"./lang/index":"Y5Ch"}],"DueU":[function(require,module,exports) {
+},{"./lang/index":"../shared/lang/index.ts"}],"modules/fish.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -251864,7 +251864,7 @@ setInterval(() => {
     }
   });
 }, 500);
-},{"./lang":"k0IF","../../shared/fish":"If03","./system":"pi2J","./anim":"stJJ","./custom.event":"py8h","./user":"ggMw","./attach":"sXtZ"}],"OnFn":[function(require,module,exports) {
+},{"./lang":"modules/lang.ts","../../shared/fish":"../shared/fish.ts","./system":"modules/system.ts","./anim":"modules/anim.ts","./custom.event":"modules/custom.event.ts","./user":"modules/user.ts","./attach":"modules/attach.ts"}],"modules/gr6.ts":[function(require,module,exports) {
 "use strict";
 
 var _lang = require("./lang");
@@ -251901,7 +251901,7 @@ _custom.CustomEvent.registerServer("gr6:tasks", async pos => {
     _user.user.addWaypointHistory(item.x, item.y, item.z, `${name} #${item.id}`);
   });
 });
-},{"./lang":"k0IF","./custom.event":"py8h","./user":"ggMw","./system":"pi2J","../../shared/gr6":"rOsx"}],"dHF7":[function(require,module,exports) {
+},{"./lang":"modules/lang.ts","./custom.event":"modules/custom.event.ts","./user":"modules/user.ts","./system":"modules/system.ts","../../shared/gr6":"../shared/gr6.ts"}],"../shared/teleport.system.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -252339,7 +252339,7 @@ const TELEPORT_CONFIG = exports.TELEPORT_CONFIG = [{
   }],
   onenter: true
 }];
-},{"./lang/index":"Y5Ch","./casino/main":"FJpA"}],"UgKs":[function(require,module,exports) {
+},{"./lang/index":"../shared/lang/index.ts","./casino/main":"../shared/casino/main.ts"}],"modules/teleport.system.ts":[function(require,module,exports) {
 "use strict";
 
 var _lang = require("./lang");
@@ -252393,7 +252393,7 @@ _teleport.TELEPORT_CONFIG.map((item, confid) => {
     });
   });
 });
-},{"./lang":"k0IF","../../shared/teleport.system":"dHF7","./checkpoints":"XCJl","./custom.event":"py8h","./menu":"Aiz7","./system":"pi2J","./user":"ggMw","./anim":"stJJ"}],"wR5I":[function(require,module,exports) {
+},{"./lang":"modules/lang.ts","../../shared/teleport.system":"../shared/teleport.system.ts","./checkpoints":"modules/checkpoints.ts","./custom.event":"modules/custom.event.ts","./menu":"modules/menu.ts","./system":"modules/system.ts","./user":"modules/user.ts","./anim":"modules/anim.ts"}],"../shared/afk.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -252401,7 +252401,7 @@ Object.defineProperty(exports, "__esModule", {
 });
 exports.BASE_AFK_TIME = void 0;
 const BASE_AFK_TIME = exports.BASE_AFK_TIME = 10;
-},{}],"X2Af":[function(require,module,exports) {
+},{}],"modules/afk.ts":[function(require,module,exports) {
 "use strict";
 
 var _system = require("./system");
@@ -252498,7 +252498,7 @@ setInterval(() => {
   if (!_user.user.login) return;
   lastKeyPressed = [];
 }, 60000);
-},{"./system":"pi2J","./user":"ggMw","../../shared/afk":"wR5I"}],"GXij":[function(require,module,exports) {
+},{"./system":"modules/system.ts","./user":"modules/user.ts","../../shared/afk":"../shared/afk.ts"}],"modules/rappel.ts":[function(require,module,exports) {
 "use strict";
 
 var _lang = require("./lang");
@@ -252555,7 +252555,7 @@ setInterval(() => {
     timePressKey = 0;
   }
 }, 1500);
-},{"./lang":"k0IF","./user":"ggMw"}],"JiGH":[function(require,module,exports) {
+},{"./lang":"modules/lang.ts","./user":"modules/user.ts"}],"modules/fps.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -252593,7 +252593,7 @@ setInterval(() => {
   let average = Math.floor(sum / fpsList.length);
   fpsList = [];
 }, 10 * 60000);
-},{}],"rVaP":[function(require,module,exports) {
+},{}],"../shared/static.npc.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -253259,7 +253259,7 @@ const STATIC_NPC_DATA = exports.STATIC_NPC_DATA = [{
   model: "s_m_m_doctor_01",
   anim: ["", "base"]
 }];
-},{"./lang/index":"Y5Ch"}],"CWsZ":[function(require,module,exports) {
+},{"./lang/index":"../shared/lang/index.ts"}],"modules/npc.dialog.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -253452,7 +253452,7 @@ _static.STATIC_NPC_DATA.map(npc => {
     };
   }
 });
-},{"../../shared/static.npc":"rVaP","./checkpoints":"XCJl","./custom.event":"py8h","./gui":"bk91","./quests":"W1Bu","./scaleform.mp":"p2OF","./system":"pi2J","./anim":"stJJ"}],"W1Bu":[function(require,module,exports) {
+},{"../../shared/static.npc":"../shared/static.npc.ts","./checkpoints":"modules/checkpoints.ts","./custom.event":"modules/custom.event.ts","./gui":"modules/gui.ts","./quests":"modules/quests.ts","./scaleform.mp":"modules/scaleform.mp.ts","./system":"modules/system.ts","./anim":"modules/anim.ts"}],"modules/quests.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -253585,7 +253585,7 @@ const quests = exports.quests = {
     return _quests.QUEST_BOT_DATA.find(q => q.id === id);
   }
 };
-},{"../../shared/quests":"N668","./checkpoints":"XCJl","./custom.event":"py8h","./npc.dialog":"CWsZ","./scaleform.mp":"p2OF","./system":"pi2J","./mainmenu":"ciLG"}],"zYqN":[function(require,module,exports) {
+},{"../../shared/quests":"../shared/quests.ts","./checkpoints":"modules/checkpoints.ts","./custom.event":"modules/custom.event.ts","./npc.dialog":"modules/npc.dialog.ts","./scaleform.mp":"modules/scaleform.mp.ts","./system":"modules/system.ts","./mainmenu":"modules/mainmenu.ts"}],"modules/signature.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -253615,7 +253615,7 @@ mp.events.add("signature:save", (ids, status) => {
   signaturePromises.get(ids)(status);
   signaturePromises.delete(ids);
 });
-},{"./lang":"k0IF","./custom.event":"py8h","./gui":"bk91"}],"SF2W":[function(require,module,exports) {
+},{"./lang":"modules/lang.ts","./custom.event":"modules/custom.event.ts","./gui":"modules/gui.ts"}],"modules/ginteract.ts":[function(require,module,exports) {
 "use strict";
 
 var _lang = require("./lang");
@@ -253654,7 +253654,7 @@ _custom.CustomEvent.register("gpress", () => {
     return (0, _interact.gameObjectClick)(closest[0].handle);
   }
 });
-},{"./lang":"k0IF","./custom.event":"py8h","./interact":"m19G","./doors":"H2nx","./system":"pi2J","./user":"ggMw","../../shared/hooks":"H3J5"}],"G0I7":[function(require,module,exports) {
+},{"./lang":"modules/lang.ts","./custom.event":"modules/custom.event.ts","./interact":"modules/interact.ts","./doors":"modules/doors.ts","./system":"modules/system.ts","./user":"modules/user.ts","../../shared/hooks":"../shared/hooks.ts"}],"modules/taxi.ts":[function(require,module,exports) {
 "use strict";
 
 var _lang = require("./lang");
@@ -253744,7 +253744,7 @@ _custom.CustomEvent.registerServer("taxi:random", index => {
     radius: 5
   });
 });
-},{"./lang":"k0IF","./custom.event":"py8h","./user":"ggMw","./system":"pi2J","../../shared/taxi":"u758","./checkpoints":"XCJl","./dispatch":"CTZz"}],"VuTb":[function(require,module,exports) {
+},{"./lang":"modules/lang.ts","./custom.event":"modules/custom.event.ts","./user":"modules/user.ts","./system":"modules/system.ts","../../shared/taxi":"../shared/taxi.ts","./checkpoints":"modules/checkpoints.ts","./dispatch":"modules/dispatch.ts"}],"../shared/npc.customer.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -254181,7 +254181,7 @@ const NPC_CUSTOMERS_LIST = exports.NPC_CUSTOMERS_LIST = [{
   allowSellFromVehicle: true,
   background: "pirate"
 }];
-},{"./lang/index":"Y5Ch"}],"Ij8u":[function(require,module,exports) {
+},{"./lang/index":"../shared/lang/index.ts"}],"modules/npc.customer.ts":[function(require,module,exports) {
 "use strict";
 
 var _npc = require("../../shared/npc.customer");
@@ -254201,7 +254201,7 @@ _npc.NPC_CUSTOMERS_LIST.map((item, itemid) => {
 _custom.CustomEvent.registerServer("npc:customer:open", (data, background) => {
   _gui.gui.setGuiWithEvent("buyers", "buyes:setData", data, background);
 });
-},{"../../shared/npc.customer":"VuTb","./custom.event":"py8h","./npc.dialog":"CWsZ","./system":"pi2J","./gui":"bk91"}],"U680":[function(require,module,exports) {
+},{"../../shared/npc.customer":"../shared/npc.customer.ts","./custom.event":"modules/custom.event.ts","./npc.dialog":"modules/npc.dialog.ts","./system":"modules/system.ts","./gui":"modules/gui.ts"}],"../shared/documents.pos.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -254471,7 +254471,7 @@ const DOCUMENT_GIVE_POSITIONS = exports.DOCUMENT_GIVE_POSITIONS = [{
   fraction: 16,
   rank: 7
 }];
-},{"./lang/index":"Y5Ch"}],"hsxS":[function(require,module,exports) {
+},{"./lang/index":"../shared/lang/index.ts"}],"modules/documents.pos.ts":[function(require,module,exports) {
 "use strict";
 
 var _lang = require("./lang");
@@ -254541,7 +254541,7 @@ _documents2.DOCUMENT_GIVE_POSITIONS.map((item, id) => {
     color: _markers.MARKERS_SETTINGS.DOCUMENT_GIVE.color
   });
 });
-},{"./lang":"k0IF","../../shared/documents":"EDxI","../../shared/documents.pos":"U680","../../shared/licence":"c0dc","./checkpoints":"XCJl","./custom.event":"py8h","./menu":"Aiz7","./system":"pi2J","./user":"ggMw","../../shared/markers.settings":"fusL","../../shared/inventory":"vpPR"}],"BFTN":[function(require,module,exports) {
+},{"./lang":"modules/lang.ts","../../shared/documents":"../shared/documents.ts","../../shared/documents.pos":"../shared/documents.pos.ts","../../shared/licence":"../shared/licence.ts","./checkpoints":"modules/checkpoints.ts","./custom.event":"modules/custom.event.ts","./menu":"modules/menu.ts","./system":"modules/system.ts","./user":"modules/user.ts","../../shared/markers.settings":"../shared/markers.settings.ts","../../shared/inventory":"../shared/inventory.ts"}],"../shared/mafia.clean.wanted.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -254567,7 +254567,7 @@ const MAFIA_CLEAN_WANTED_CONFIG = exports.MAFIA_CLEAN_WANTED_CONFIG = [{
   heading: 286,
   costPerStar: 5000
 }];
-},{}],"ywkW":[function(require,module,exports) {
+},{}],"modules/mafia.clean.wanted.ts":[function(require,module,exports) {
 "use strict";
 
 var _lang = require("./lang");
@@ -254614,7 +254614,7 @@ _mafiaClean.MAFIA_CLEAN_WANTED_CONFIG.map((item, itemid) => {
     }
   });
 });
-},{"./lang":"k0IF","./npc.dialog":"CWsZ","../../shared/mafia.clean.wanted":"BFTN","./menu":"Aiz7","./user":"ggMw","./system":"pi2J","./custom.event":"py8h"}],"He5v":[function(require,module,exports) {
+},{"./lang":"modules/lang.ts","./npc.dialog":"modules/npc.dialog.ts","../../shared/mafia.clean.wanted":"../shared/mafia.clean.wanted.ts","./menu":"modules/menu.ts","./user":"modules/user.ts","./system":"modules/system.ts","./custom.event":"modules/custom.event.ts"}],"modules/vehicle.sell.ts":[function(require,module,exports) {
 "use strict";
 
 var _custom = require("./custom.event");
@@ -254646,7 +254646,7 @@ _custom.CustomEvent.registerServer("vehicle:sell:menu", (data, tuning) => {
     pos: data.pos
   });
 });
-},{"./custom.event":"py8h","./gui":"bk91","./businesses/lsc":"vjs0"}],"dnPV":[function(require,module,exports) {
+},{"./custom.event":"modules/custom.event.ts","./gui":"modules/gui.ts","./businesses/lsc":"modules/businesses/lsc.ts"}],"modules/fingerpoint.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -254808,7 +254808,7 @@ function getPlayerByRemoteId(remoteId) {
   }
   return pla;
 }
-},{"./lang":"k0IF","./user":"ggMw","./voice":"WpQ0","./gui":"bk91"}],"ziAL":[function(require,module,exports) {
+},{"./lang":"modules/lang.ts","./user":"modules/user.ts","./voice":"modules/voice.ts","./gui":"modules/gui.ts"}],"modules/island.ts":[function(require,module,exports) {
 "use strict";
 
 var _lang = require("./lang");
@@ -254866,7 +254866,7 @@ class HeistIslandMP {
   }
 }
 const update = new HeistIslandMP();
-},{"./lang":"k0IF"}],"y0tC":[function(require,module,exports) {
+},{"./lang":"modules/lang.ts"}],"modules/boxgame.ts":[function(require,module,exports) {
 "use strict";
 
 var _lang = require("./lang");
@@ -254909,7 +254909,7 @@ let takeBag = () => {
   localColshape = null;
   isAlreadyPlacingBag = false;
 };
-},{"./lang":"k0IF","./custom.event":"py8h","./checkpoints":"XCJl","./anim":"stJJ"}],"PCni":[function(require,module,exports) {
+},{"./lang":"modules/lang.ts","./custom.event":"modules/custom.event.ts","./checkpoints":"modules/checkpoints.ts","./anim":"modules/anim.ts"}],"../shared/deathmatch.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -254917,7 +254917,7 @@ Object.defineProperty(exports, "__esModule", {
 });
 exports.DEATHMATCH_COLOR = void 0;
 const DEATHMATCH_COLOR = exports.DEATHMATCH_COLOR = [179, 0, 0, 0.5];
-},{}],"d354":[function(require,module,exports) {
+},{}],"modules/deathmatch.ts":[function(require,module,exports) {
 "use strict";
 
 var _lang = require("./lang");
@@ -255053,7 +255053,7 @@ mp.events.add("render", () => {
     _controls.disableControlGroup.saveZone();
   }
 });
-},{"./lang":"k0IF","./custom.event":"py8h","../../shared/deathmatch":"PCni","./system":"pi2J","./user":"ggMw","./controls":"yuOK","./hudBar":"WSqW"}],"cDXP":[function(require,module,exports) {
+},{"./lang":"modules/lang.ts","./custom.event":"modules/custom.event.ts","../../shared/deathmatch":"../shared/deathmatch.ts","./system":"modules/system.ts","./user":"modules/user.ts","./controls":"modules/controls.ts","./hudBar":"modules/hudBar.ts"}],"modules/gangwar.ts":[function(require,module,exports) {
 "use strict";
 
 var _lang = require("./lang");
@@ -255230,7 +255230,7 @@ setInterval(() => {
     });
   }
 }, 1000);
-},{"./lang":"k0IF","../../shared/gangwar":"cBiX","./user":"ggMw","./custom.event":"py8h","./fractions":"ZnXR","./system":"pi2J"}],"yCG7":[function(require,module,exports) {
+},{"./lang":"modules/lang.ts","../../shared/gangwar":"../shared/gangwar.ts","./user":"modules/user.ts","./custom.event":"modules/custom.event.ts","./fractions":"modules/fractions/index.ts","./system":"modules/system.ts"}],"modules/wintask.ts":[function(require,module,exports) {
 "use strict";
 
 var _custom = require("./custom.event");
@@ -255239,7 +255239,7 @@ _custom.CustomEvent.registerServer("wintask:create", (taskName, item) => {
   _gui.gui.setGui("wintask");
   _custom.CustomEvent.triggerCef("wintask:show", taskName, item);
 });
-},{"./custom.event":"py8h","./gui":"bk91"}],"Mg1f":[function(require,module,exports) {
+},{"./custom.event":"modules/custom.event.ts","./gui":"modules/gui.ts"}],"../shared/family.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -255849,7 +255849,7 @@ const getFamilyUpgradeLevelPrice = (id, level, priceType) => {
   return fu ? Math.floor(Math.pow(fu.multiple, level - 1) * fu.price[priceType]) : 0;
 };
 exports.getFamilyUpgradeLevelPrice = getFamilyUpgradeLevelPrice;
-},{"./lang/index":"Y5Ch","./system":"SNxO"}],"GI3U":[function(require,module,exports) {
+},{"./lang/index":"../shared/lang/index.ts","./system":"../shared/system.ts"}],"modules/family.ts":[function(require,module,exports) {
 "use strict";
 
 var _lang = require("./lang");
@@ -255910,7 +255910,7 @@ _family2.FamilyTasksLoading.map(questSettings => {
     _system.system.createBlipNearest(618, 29, new mp.Vector3(coords.x, coords.y, coords.z), (0, _lang.LangString)("family.9f879abcaa7996a71915a04ef7344823"), 100, 0);
   });
 });
-},{"./lang":"k0IF","./attach":"sXtZ","./custom.event":"py8h","./gui":"bk91","./system":"pi2J","./family.cargobattle":"JQ82","../../shared/family":"Mg1f"}],"agqi":[function(require,module,exports) {
+},{"./lang":"modules/lang.ts","./attach":"modules/attach.ts","./custom.event":"modules/custom.event.ts","./gui":"modules/gui.ts","./system":"modules/system.ts","./family.cargobattle":"modules/family.cargobattle.ts","../../shared/family":"../shared/family.ts"}],"../shared/vote.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -255918,7 +255918,7 @@ Object.defineProperty(exports, "__esModule", {
 });
 exports.VOTE_POS = void 0;
 const VOTE_POS = exports.VOTE_POS = [new mp.Vector3(-517.66, -203.83, 37.43), new mp.Vector3(-522.41, -196.12, 37.43), new mp.Vector3(-514.19, -191.49, 37.43), new mp.Vector3(-509.51, -199.01, 37.43), new mp.Vector3(-507.16, -202.81, 37.43)];
-},{}],"cgSZ":[function(require,module,exports) {
+},{}],"modules/vote.ts":[function(require,module,exports) {
 "use strict";
 
 var _lang = require("./lang");
@@ -255926,7 +255926,7 @@ var _system = require("./system");
 var _vote = require("../../shared/vote");
 const pos = _system.system.middlePoint3d(..._vote.VOTE_POS);
 _system.system.createBlipInterrior(367, 1, new mp.Vector3(pos.x, pos.y, pos.z), (0, _lang.LangString)("vote.f50d4246ddce6fdb095d67d8dc6121b1"));
-},{"./lang":"k0IF","./system":"pi2J","../../shared/vote":"agqi"}],"zoAG":[function(require,module,exports) {
+},{"./lang":"modules/lang.ts","./system":"modules/system.ts","../../shared/vote":"../shared/vote.ts"}],"../shared/shooting.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -256624,7 +256624,7 @@ const SHOOTING_RANGES = exports.SHOOTING_RANGES = [{
     }
   }]
 }];
-},{"./lang/index":"Y5Ch"}],"OVYI":[function(require,module,exports) {
+},{"./lang/index":"../shared/lang/index.ts"}],"modules/shooting.ts":[function(require,module,exports) {
 "use strict";
 
 var _lang = require("./lang");
@@ -256720,7 +256720,7 @@ mp.events.add("playerDeath", () => {
   if (!inShooting) return;
   _custom.CustomEvent.triggerServer("shooting:dead");
 });
-},{"./lang":"k0IF","./custom.event":"py8h","../../shared/shooting":"zoAG","./system":"pi2J","./bars/classes/TextTimerBar":"CjKg","./checkpoints":"XCJl","./user":"ggMw"}],"R94t":[function(require,module,exports) {
+},{"./lang":"modules/lang.ts","./custom.event":"modules/custom.event.ts","../../shared/shooting":"../shared/shooting.ts","./system":"modules/system.ts","./bars/classes/TextTimerBar":"modules/bars/classes/TextTimerBar.ts","./checkpoints":"modules/checkpoints.ts","./user":"modules/user.ts"}],"modules/police.radar.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -256839,7 +256839,7 @@ _custom.CustomEvent.register("radarEnable", () => {
   PoliceRadar.shown = !PoliceRadar.shown;
   _custom.CustomEvent.triggerCef("radar:show", PoliceRadar.shown);
 });
-},{"./gui":"bk91","./custom.event":"py8h"}],"mXQQ":[function(require,module,exports) {
+},{"./gui":"modules/gui.ts","./custom.event":"modules/custom.event.ts"}],"../shared/farm.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -258259,7 +258259,7 @@ const FARMING_POSITIONS = exports.FARMING_POSITIONS = [{
     z: -0.56
   }]
 }];
-},{"./lang/index":"Y5Ch"}],"buab":[function(require,module,exports) {
+},{"./lang/index":"../shared/lang/index.ts"}],"modules/farm.ts":[function(require,module,exports) {
 "use strict";
 
 var _farm = require("../../shared/farm");
@@ -258272,7 +258272,7 @@ _farm.FARMING_POSITIONS.map((item, id) => {
     });
   }
 });
-},{"../../shared/farm":"mXQQ","./system":"pi2J"}],"UOh7":[function(require,module,exports) {
+},{"../../shared/farm":"../shared/farm.ts","./system":"modules/system.ts"}],"modules/task.ts":[function(require,module,exports) {
 "use strict";
 
 var _lang = require("./lang");
@@ -258288,7 +258288,7 @@ _custom.CustomEvent.registerServer("task:getDrugPoints", data => {
     blips.set(item[0], _system.system.createBlip(140, 1, new mp.Vector3(item[1], item[2], item[3]), (0, _lang.LangString)("task.b5d39a1328f18cda7da9b8129663b2ab"), 0, false));
   });
 });
-},{"./lang":"k0IF","./custom.event":"py8h","./system":"pi2J"}],"rKmk":[function(require,module,exports) {
+},{"./lang":"modules/lang.ts","./custom.event":"modules/custom.event.ts","./system":"modules/system.ts"}],"../shared/npc.seller.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -258332,7 +258332,7 @@ const NPC_SELLERS_LIST = exports.NPC_SELLERS_LIST = [{
     color: 52
   }
 }];
-},{}],"rRcs":[function(require,module,exports) {
+},{}],"modules/npc.seller.ts":[function(require,module,exports) {
 "use strict";
 
 var _system = require("./system");
@@ -258343,7 +258343,7 @@ _npc.NPC_SELLERS_LIST.map((item, itemid) => {
     dimension: item.dimension
   });
 });
-},{"./system":"pi2J","../../shared/npc.seller":"rKmk"}],"vfW2":[function(require,module,exports) {
+},{"./system":"modules/system.ts","../../shared/npc.seller":"../shared/npc.seller.ts"}],"../shared/crafting.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -258716,7 +258716,7 @@ const CRAFTING_TABLES = exports.CRAFTING_TABLES = [{
   blipcolor: 47,
   fractions: [23, 24, 25]
 }];
-},{"./lang/index":"Y5Ch","./inventory":"vpPR"}],"tmgr":[function(require,module,exports) {
+},{"./lang/index":"../shared/lang/index.ts","./inventory":"../shared/inventory.ts"}],"modules/crafting.ts":[function(require,module,exports) {
 "use strict";
 
 var _crafting = require("../../shared/crafting");
@@ -258732,7 +258732,7 @@ _crafting.CRAFTING_TABLES.map((table, tableid) => {
     }, 1000);
   }
 });
-},{"../../shared/crafting":"vfW2","./system":"pi2J"}],"RnBA":[function(require,module,exports) {
+},{"../../shared/crafting":"../shared/crafting.ts","./system":"modules/system.ts"}],"modules/casino/fixAnimations.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -258777,7 +258777,7 @@ const disableCasinoCollision = (target, status) => {
   if (dice && dice.handle) target.setNoCollision(dice.handle, !status);
 };
 exports.disableCasinoCollision = disableCasinoCollision;
-},{"../../../shared/casino/main":"FJpA","./roulette":"YFCp","./slots":"scHn","./dice":"UScX","../user":"ggMw"}],"OgJD":[function(require,module,exports) {
+},{"../../../shared/casino/main":"../shared/casino/main.ts","./roulette":"modules/casino/roulette.ts","./slots":"modules/casino/slots.ts","./dice":"modules/casino/dice.ts","../user":"modules/user.ts"}],"modules/casino/walls.ts":[function(require,module,exports) {
 "use strict";
 
 var _system = require("../system");
@@ -258839,7 +258839,7 @@ let enableInt = setInterval(() => {
   enableScreens();
   clearInterval(enableInt);
 }, 1000);
-},{"../system":"pi2J","../user":"ggMw","../../../shared/casino/main":"FJpA"}],"zOB6":[function(require,module,exports) {
+},{"../system":"modules/system.ts","../user":"modules/user.ts","../../../shared/casino/main":"../shared/casino/main.ts"}],"../shared/casino/wheel.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -258854,7 +258854,7 @@ const WHEEL_ANIM_DICT_MALE = exports.WHEEL_ANIM_DICT_MALE = "ANIM_CASINO_A@AMB@C
 const WHEEL_ANIM_DICT_FEMALE = exports.WHEEL_ANIM_DICT_FEMALE = "ANIM_CASINO_A@AMB@CASINO@GAMES@LUCKY7WHEEL@FEMALE";
 const WHEEL_INTERACTION_POSITION = exports.WHEEL_INTERACTION_POSITION = new mp.Vector3(1110.8710, 228.8737, -49.6358);
 const CASINO_DIMENSION = exports.CASINO_DIMENSION = _main.CASINO_MAIN_DIMENSION;
-},{"./main":"FJpA"}],"SHej":[function(require,module,exports) {
+},{"./main":"../shared/casino/main.ts"}],"modules/casino/wheel/wheel.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -258885,7 +258885,7 @@ class Wheel {
   }
 }
 exports.Wheel = Wheel;
-},{"../../../../shared/casino/wheel":"zOB6"}],"jsm5":[function(require,module,exports) {
+},{"../../../../shared/casino/wheel":"../shared/casino/wheel.ts"}],"modules/casino/wheel/index.ts":[function(require,module,exports) {
 "use strict";
 
 var _wheel = require("./wheel");
@@ -258989,7 +258989,7 @@ class LuckyWheel {
   }
 }
 new LuckyWheel();
-},{"./wheel":"SHej","../../custom.event":"py8h","../../user":"ggMw","../../../../shared/casino/wheel":"zOB6"}],"ydwT":[function(require,module,exports) {
+},{"./wheel":"modules/casino/wheel/wheel.ts","../../custom.event":"modules/custom.event.ts","../../user":"modules/user.ts","../../../../shared/casino/wheel":"../shared/casino/wheel.ts"}],"modules/casino/index.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -259050,7 +259050,7 @@ setInterval(() => {
     inCasinoCef = q;
   }
 }, 1000);
-},{"../lang":"k0IF","../npc.dialog":"CWsZ","../../../shared/casino/main":"FJpA","../system":"pi2J","../gui":"bk91","./roulette":"YFCp","./slots":"scHn","./dice":"UScX","./fixAnimations":"RnBA","./walls":"OgJD","./wheel":"jsm5","../user":"ggMw","../custom.event":"py8h","../../../shared/casino/dice":"EbPE"}],"ZVj5":[function(require,module,exports) {
+},{"../lang":"modules/lang.ts","../npc.dialog":"modules/npc.dialog.ts","../../../shared/casino/main":"../shared/casino/main.ts","../system":"modules/system.ts","../gui":"modules/gui.ts","./roulette":"modules/casino/roulette.ts","./slots":"modules/casino/slots.ts","./dice":"modules/casino/dice.ts","./fixAnimations":"modules/casino/fixAnimations.ts","./walls":"modules/casino/walls.ts","./wheel":"modules/casino/wheel/index.ts","../user":"modules/user.ts","../custom.event":"modules/custom.event.ts","../../../shared/casino/dice":"../shared/casino/dice.ts"}],"modules/gpsMarkSync.ts":[function(require,module,exports) {
 "use strict";
 
 var _lang = require("./lang");
@@ -259065,7 +259065,7 @@ mp.events.add("playerCreateWaypoint", position => {
     _custom.CustomEvent.triggerServer("gpsMarkSyncRequest", position);
   });
 });
-},{"./lang":"k0IF","./accept":"RT6N","./custom.event":"py8h","./user":"ggMw"}],"TuAn":[function(require,module,exports) {
+},{"./lang":"modules/lang.ts","./accept":"modules/accept.ts","./custom.event":"modules/custom.event.ts","./user":"modules/user.ts"}],"modules/job.dress.ts":[function(require,module,exports) {
 "use strict";
 
 var _lang = require("./lang");
@@ -259177,7 +259177,7 @@ _custom.CustomEvent.registerServer("jobdress:edit", (id, index, data, name) => {
   };
   q();
 });
-},{"./lang":"k0IF","./custom.event":"py8h","./menu":"Aiz7","./cloth":"Sp7p","./user":"ggMw","./system":"pi2J"}],"m5tX":[function(require,module,exports) {
+},{"./lang":"modules/lang.ts","./custom.event":"modules/custom.event.ts","./menu":"modules/menu.ts","./cloth":"modules/cloth.ts","./user":"modules/user.ts","./system":"modules/system.ts"}],"modules/helicam.ts":[function(require,module,exports) {
 "use strict";
 
 var _lang = require("./lang");
@@ -259369,7 +259369,7 @@ const RotAnglesToVec = rot => {
   let num = Math.abs(Math.cos(x));
   return new mp.Vector3(-Math.sin(z) * num, Math.cos(z) * num, Math.sin(x));
 };
-},{"./lang":"k0IF","./system":"pi2J","./cameraManager":"mcyQ","./gui":"bk91","./user":"ggMw","./fractions":"ZnXR"}],"VwFo":[function(require,module,exports) {
+},{"./lang":"modules/lang.ts","./system":"modules/system.ts","./cameraManager":"modules/cameraManager.ts","./gui":"modules/gui.ts","./user":"modules/user.ts","./fractions":"modules/fractions/index.ts"}],"modules/lods.ts":[function(require,module,exports) {
 mp.events.add("setLod:vehs", val => {
   mp.storage.data.lodDistVehs = val;
   reload();
@@ -259392,7 +259392,7 @@ const reload = () => {
 mp.events.add("entityStreamIn", async target => {
   if (["player", "vehicle"].includes(target.type)) tick(target);
 });
-},{}],"auEu":[function(require,module,exports) {
+},{}],"../shared/hunting.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -260631,7 +260631,7 @@ const HUNTING_BLIP = exports.HUNTING_BLIP = {
 };
 const HUNTING_IN_ZONE_SAME_TIME = exports.HUNTING_IN_ZONE_SAME_TIME = 20;
 const HUNTING_RESPAWN_MINUTE = exports.HUNTING_RESPAWN_MINUTE = 5;
-},{"./lang/index":"Y5Ch"}],"wMFx":[function(require,module,exports) {
+},{"./lang/index":"../shared/lang/index.ts"}],"modules/hunting.ts":[function(require,module,exports) {
 "use strict";
 
 var _lang = require("./lang");
@@ -260693,7 +260693,7 @@ const verify = ped => {
   if (!(0, _peds.isPedMy)(ped)) return;
   mp.game.invoke("0xBB9CE077274F6A1B", ped.handle, true, true);
 };
-},{"./lang":"k0IF","../../shared/hunting":"auEu","./system":"pi2J","./peds":"ds7w","./user":"ggMw","./custom.event":"py8h","../../shared/hooks":"H3J5","./interact":"m19G"}],"yXa0":[function(require,module,exports) {
+},{"./lang":"modules/lang.ts","../../shared/hunting":"../shared/hunting.ts","./system":"modules/system.ts","./peds":"modules/peds.ts","./user":"modules/user.ts","./custom.event":"modules/custom.event.ts","../../shared/hooks":"../shared/hooks.ts","./interact":"modules/interact.ts"}],"../shared/musicPlayer.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -260705,7 +260705,7 @@ const MUSIC_PLAYER_MAX_VOLUME_DEFAULT = exports.MUSIC_PLAYER_MAX_VOLUME_DEFAULT 
 const MUSIC_NEW_DOWNLOAD_MIN_BLOCK = exports.MUSIC_NEW_DOWNLOAD_MIN_BLOCK = 2;
 const MUSIC_PLACE_DISTANCE_BETWEEN = exports.MUSIC_PLACE_DISTANCE_BETWEEN = 20;
 const MUSIC_NEW_DOWNLOAD_ONE_TIME = exports.MUSIC_NEW_DOWNLOAD_ONE_TIME = 4;
-},{}],"jMsm":[function(require,module,exports) {
+},{}],"modules/musicPlayer.ts":[function(require,module,exports) {
 "use strict";
 
 var _custom = require("./custom.event");
@@ -260791,7 +260791,7 @@ function getEntity(remoteId, entityType) {
       return null;
   }
 }
-},{"./custom.event":"py8h","./sound":"knjE","../../shared/musicPlayer":"yXa0","./system":"pi2J"}],"hpux":[function(require,module,exports) {
+},{"./custom.event":"modules/custom.event.ts","./sound":"modules/sound.ts","../../shared/musicPlayer":"../shared/musicPlayer.ts","./system":"modules/system.ts"}],"../shared/damageController.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -261065,7 +261065,7 @@ const DAMAGE_CONTROLLER_CONFIGS = exports.DAMAGE_CONTROLLER_CONFIGS = [{
   damageMultipler: 2,
   maxDamage: 1
 }];
-},{}],"WwQs":[function(require,module,exports) {
+},{}],"modules/hitMarker.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -261151,7 +261151,7 @@ _custom.CustomEvent.registerServer("hitmarker:add", (position, damage) => {
 _custom.CustomEvent.registerServer("hitmarker:kill", pos => {
   hitmarker.add(0, pos, true);
 });
-},{"./custom.event":"py8h"}],"RJXt":[function(require,module,exports) {
+},{"./custom.event":"modules/custom.event.ts"}],"modules/damageController.ts":[function(require,module,exports) {
 "use strict";
 
 var _user = require("./user");
@@ -261211,7 +261211,7 @@ mp.events.add("incomingDamage", (sourceEntity, sourcePlayer, targetEntity, weapo
     lastAnticheatReportTime = _system.system.timestamp;
   }
 });
-},{"./user":"ggMw","../../shared/damageController":"hpux","./custom.event":"py8h","./system":"pi2J","./savezone":"ehdN","./hitMarker":"WwQs"}],"OkNF":[function(require,module,exports) {
+},{"./user":"modules/user.ts","../../shared/damageController":"../shared/damageController.ts","./custom.event":"modules/custom.event.ts","./system":"modules/system.ts","./savezone":"modules/savezone.ts","./hitMarker":"modules/hitMarker.ts"}],"modules/mining.ts":[function(require,module,exports) {
 "use strict";
 
 var _inventory = require("../../shared/inventory");
@@ -261288,7 +261288,7 @@ const renderMiningProps = (id, int, cards, powers) => {
   });
   attachedMiningProps.set(id, objects);
 };
-},{"../../shared/inventory":"vpPR","../../shared/mining":"CM8x","./user":"ggMw","./custom.event":"py8h","../../shared/inrerriors":"Ri0V"}],"X3nK":[function(require,module,exports) {
+},{"../../shared/inventory":"../shared/inventory.ts","../../shared/mining":"../shared/mining.ts","./user":"modules/user.ts","./custom.event":"modules/custom.event.ts","../../shared/inrerriors":"../shared/inrerriors.ts"}],"modules/family.bizwar.ts":[function(require,module,exports) {
 "use strict";
 
 var _lang = require("./lang");
@@ -261349,7 +261349,7 @@ class BizWarBattle {
     }
   }
 }
-},{"./lang":"k0IF","./custom.event":"py8h","./bars/classes/TextTimerBar":"CjKg","./system":"pi2J"}],"lJER":[function(require,module,exports) {
+},{"./lang":"modules/lang.ts","./custom.event":"modules/custom.event.ts","./bars/classes/TextTimerBar":"modules/bars/classes/TextTimerBar.ts","./system":"modules/system.ts"}],"modules/jobs/firefighter/job.ts":[function(require,module,exports) {
 "use strict";
 
 var _lang = require("../../lang");
@@ -261369,13 +261369,13 @@ _custom.CustomEvent.registerServer("firefighter:setBlip", position => {
   });
   mp.game.ui.setNewWaypoint(position.x, position.y);
 });
-},{"../../lang":"k0IF","../../custom.event":"py8h"}],"J6uc":[function(require,module,exports) {
+},{"../../lang":"modules/lang.ts","../../custom.event":"modules/custom.event.ts"}],"modules/jobs/firefighter/index.ts":[function(require,module,exports) {
 "use strict";
 
 require("./firespots");
 require("./extinguishing");
 require("./job");
-},{"./firespots":"eKKM","./extinguishing":"ae5U","./job":"lJER"}],"YFhv":[function(require,module,exports) {
+},{"./firespots":"modules/jobs/firefighter/firespots.ts","./extinguishing":"modules/jobs/firefighter/extinguishing.ts","./job":"modules/jobs/firefighter/job.ts"}],"../shared/jobs/electrician/config.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -262388,7 +262388,7 @@ const VEHICLE_SPAWN_BLIP = exports.VEHICLE_SPAWN_BLIP = {
   color: 83,
   name: (0, _index.langStringDefault)("jobs.electrician.config.cc6ee8e6dec150f145cfcd13d877f346")
 };
-},{"../../lang/index":"Y5Ch"}],"YTsH":[function(require,module,exports) {
+},{"../../lang/index":"../shared/lang/index.ts"}],"modules/jobs/electrician/job.ts":[function(require,module,exports) {
 "use strict";
 
 var _lang = require("../../lang");
@@ -262541,11 +262541,11 @@ mp.events.add("electrician:finish", () => {
   };
   _custom.CustomEvent.triggerServer("electrician:finishWork");
 });
-},{"../../lang":"k0IF","../../custom.event":"py8h","../../../../shared/jobs/electrician/config":"YFhv","../../checkpoints":"XCJl","../../gui":"bk91","../../user":"ggMw"}],"Gl3h":[function(require,module,exports) {
+},{"../../lang":"modules/lang.ts","../../custom.event":"modules/custom.event.ts","../../../../shared/jobs/electrician/config":"../shared/jobs/electrician/config.ts","../../checkpoints":"modules/checkpoints.ts","../../gui":"modules/gui.ts","../../user":"modules/user.ts"}],"modules/jobs/electrician/index.ts":[function(require,module,exports) {
 "use strict";
 
 require("./job");
-},{"./job":"YTsH"}],"jJZ4":[function(require,module,exports) {
+},{"./job":"modules/jobs/electrician/job.ts"}],"../shared/jobs/busman/config.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -263359,7 +263359,7 @@ const BUS_STOPS = exports.BUS_STOPS = [{
   }]
 }];
 const BUS_WAYS = exports.BUS_WAYS = [[BUS_STOPS[20], BUS_STOPS[21], BUS_STOPS[22], BUS_STOPS[23], BUS_STOPS[24], BUS_STOPS[25], BUS_STOPS[26], BUS_STOPS[27], BUS_STOPS[28], BUS_STOPS[29], BUS_STOPS[30], BUS_STOPS[31], BUS_STOPS[32]], [BUS_STOPS[33], BUS_STOPS[34], BUS_STOPS[35], BUS_STOPS[36], BUS_STOPS[37], BUS_STOPS[38], BUS_STOPS[39], BUS_STOPS[40], BUS_STOPS[41], BUS_STOPS[42], BUS_STOPS[43], BUS_STOPS[44]], [BUS_STOPS[45], BUS_STOPS[46], BUS_STOPS[47], BUS_STOPS[48], BUS_STOPS[49], BUS_STOPS[50], BUS_STOPS[51], BUS_STOPS[52], BUS_STOPS[53], BUS_STOPS[54]], [BUS_STOPS[55], BUS_STOPS[56], BUS_STOPS[57], BUS_STOPS[58], BUS_STOPS[59], BUS_STOPS[60], BUS_STOPS[61], BUS_STOPS[62], BUS_STOPS[63], BUS_STOPS[64], BUS_STOPS[65]], [BUS_STOPS[66], BUS_STOPS[67], BUS_STOPS[68], BUS_STOPS[69], BUS_STOPS[70], BUS_STOPS[71], BUS_STOPS[72], BUS_STOPS[73], BUS_STOPS[74], BUS_STOPS[60], BUS_STOPS[61], BUS_STOPS[62], BUS_STOPS[63], BUS_STOPS[64], BUS_STOPS[65]]];
-},{"../../lang/index":"Y5Ch"}],"RSdx":[function(require,module,exports) {
+},{"../../lang/index":"../shared/lang/index.ts"}],"modules/jobs/busman/index.ts":[function(require,module,exports) {
 "use strict";
 
 var _lang = require("../../lang");
@@ -263597,7 +263597,7 @@ mp.events.add("busman:finishWork", () => {
   };
   _custom.CustomEvent.triggerServer("busman:finishWork", state.vehicleID);
 });
-},{"../../lang":"k0IF","../../custom.event":"py8h","../../../../shared/jobs/busman/config":"jJZ4","../../gui":"bk91","../../user":"ggMw","../../system":"pi2J"}],"T1ix":[function(require,module,exports) {
+},{"../../lang":"modules/lang.ts","../../custom.event":"modules/custom.event.ts","../../../../shared/jobs/busman/config":"../shared/jobs/busman/config.ts","../../gui":"modules/gui.ts","../../user":"modules/user.ts","../../system":"modules/system.ts"}],"../shared/jobs/sanitation/dump.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -263605,7 +263605,7 @@ Object.defineProperty(exports, "__esModule", {
 });
 exports.DUMP_POSITION = void 0;
 const DUMP_POSITION = exports.DUMP_POSITION = new mp.Vector3(2411.57, 3051.61, 48.15);
-},{}],"LI2O":[function(require,module,exports) {
+},{}],"modules/jobs/sanitation/sort.ts":[function(require,module,exports) {
 "use strict";
 
 var _lang = require("../../lang");
@@ -263631,7 +263631,7 @@ _custom.CustomEvent.registerServer("sanitation:sort:removeInteraction", () => {
   if (interaction) interaction.destroy();
   interaction = null;
 });
-},{"../../lang":"k0IF","../../checkpoints":"XCJl","../../custom.event":"py8h","../../gui":"bk91","../../blips":"vw4c"}],"snCR":[function(require,module,exports) {
+},{"../../lang":"modules/lang.ts","../../checkpoints":"modules/checkpoints.ts","../../custom.event":"modules/custom.event.ts","../../gui":"modules/gui.ts","../../blips":"modules/blips.ts"}],"modules/jobs/sanitation/index.ts":[function(require,module,exports) {
 "use strict";
 
 var _lang = require("../../lang");
@@ -263730,14 +263730,14 @@ mp.events.add("sanitation:collectGarbage:finish", (step, id) => {
   mp.events.callRemote("sanitation:completeStep", step, id === 0);
   _gui.gui.setGui(null);
 });
-},{"../../lang":"k0IF","../../custom.event":"py8h","../../checkpoints":"XCJl","../../../../shared/jobs/sanitation/dump":"T1ix","./sort":"LI2O","../../user":"ggMw","../../gui":"bk91","../../attach":"sXtZ"}],"CrOp":[function(require,module,exports) {
+},{"../../lang":"modules/lang.ts","../../custom.event":"modules/custom.event.ts","../../checkpoints":"modules/checkpoints.ts","../../../../shared/jobs/sanitation/dump":"../shared/jobs/sanitation/dump.ts","./sort":"modules/jobs/sanitation/sort.ts","../../user":"modules/user.ts","../../gui":"modules/gui.ts","../../attach":"modules/attach.ts"}],"modules/jobs/index.ts":[function(require,module,exports) {
 "use strict";
 
 require("./firefighter");
 require("./electrician");
 require("./busman");
 require("./sanitation");
-},{"./firefighter":"J6uc","./electrician":"Gl3h","./busman":"RSdx","./sanitation":"snCR"}],"QDY6":[function(require,module,exports) {
+},{"./firefighter":"modules/jobs/firefighter/index.ts","./electrician":"modules/jobs/electrician/index.ts","./busman":"modules/jobs/busman/index.ts","./sanitation":"modules/jobs/sanitation/index.ts"}],"modules/menus/jobSessions.ts":[function(require,module,exports) {
 "use strict";
 
 var _custom = require("../custom.event");
@@ -263752,11 +263752,11 @@ mp.events.add("gui:menuClosed", menu => {
     _custom.CustomEvent.triggerServer("sessions:closeMenu");
   }
 });
-},{"../custom.event":"py8h","../gui":"bk91"}],"P1zH":[function(require,module,exports) {
+},{"../custom.event":"modules/custom.event.ts","../gui":"modules/gui.ts"}],"modules/menus/index.ts":[function(require,module,exports) {
 "use strict";
 
 require("./jobSessions");
-},{"./jobSessions":"QDY6"}],"G2BF":[function(require,module,exports) {
+},{"./jobSessions":"modules/menus/jobSessions.ts"}],"modules/families/jobs/houses-cracker/index.ts":[function(require,module,exports) {
 "use strict";
 
 var _lang = require("../../../lang");
@@ -263858,11 +263858,11 @@ function destroyCrackPoint() {
   }
   crackBlip = null;
 }
-},{"../../../lang":"k0IF","../../../custom.event":"py8h","../../../gui":"bk91","../../../checkpoints":"XCJl","../../../../../shared/inrerriors":"Ri0V","../../../user":"ggMw"}],"idFe":[function(require,module,exports) {
+},{"../../../lang":"modules/lang.ts","../../../custom.event":"modules/custom.event.ts","../../../gui":"modules/gui.ts","../../../checkpoints":"modules/checkpoints.ts","../../../../../shared/inrerriors":"../shared/inrerriors.ts","../../../user":"modules/user.ts"}],"modules/families/jobs/index.ts":[function(require,module,exports) {
 "use strict";
 
 require("./houses-cracker");
-},{"./houses-cracker":"G2BF"}],"Fgtn":[function(require,module,exports) {
+},{"./houses-cracker":"modules/families/jobs/houses-cracker/index.ts"}],"modules/families/familyBlipTracker.ts":[function(require,module,exports) {
 "use strict";
 
 var _custom = require("../custom.event");
@@ -263953,12 +263953,12 @@ mp.events.add("renderFamilyPlayerBlips", toggle => {
   _custom.CustomEvent.triggerCef("enableRenderFamilyPlayerBlips", toggle);
   if (toggle) familyBlipTracker.startTracking();else familyBlipTracker.stopTracking();
 });
-},{"../custom.event":"py8h"}],"JP2y":[function(require,module,exports) {
+},{"../custom.event":"modules/custom.event.ts"}],"modules/families/index.ts":[function(require,module,exports) {
 "use strict";
 
 require("./jobs");
 require("./familyBlipTracker");
-},{"./jobs":"idFe","./familyBlipTracker":"Fgtn"}],"O6kt":[function(require,module,exports) {
+},{"./jobs":"modules/families/jobs/index.ts","./familyBlipTracker":"modules/families/familyBlipTracker.ts"}],"../shared/market/config.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -263982,7 +263982,7 @@ function getMarketRentCompensation(rentTimeLeftS) {
   const rentTickLeft = Math.floor(rentTimeLeftS / 60 / RENT_TICK_MINUTES);
   return rentTickLeft * RENT_COMMON_TENT_COST;
 }
-},{}],"c25B":[function(require,module,exports) {
+},{}],"modules/market/index.ts":[function(require,module,exports) {
 "use strict";
 
 var _lang = require("../lang");
@@ -264019,7 +264019,7 @@ mp.events.add("gui:menuClosed", closedGui => {
   }
   _custom.CustomEvent.triggerServer("market:closed");
 });
-},{"../lang":"k0IF","../custom.event":"py8h","../../../shared/system":"SNxO","../../../shared/market/config":"O6kt","../user":"ggMw"}],"VMHP":[function(require,module,exports) {
+},{"../lang":"modules/lang.ts","../custom.event":"modules/custom.event.ts","../../../shared/system":"../shared/system.ts","../../../shared/market/config":"../shared/market/config.ts","../user":"modules/user.ts"}],"../shared/farm/config.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -265917,7 +265917,7 @@ const FEED_LIST = exports.FEED_LIST = [{
   animal: FarmAnimal.Cow,
   power: 25
 }];
-},{"../lang/index":"Y5Ch"}],"jhkh":[function(require,module,exports) {
+},{"../lang/index":"../shared/lang/index.ts"}],"modules/farm/IFarmActivity.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -265936,7 +265936,7 @@ class FarmActivityBase {
   }
 }
 exports.FarmActivityBase = FarmActivityBase;
-},{}],"MgyL":[function(require,module,exports) {
+},{}],"modules/farm/field.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -265991,7 +265991,7 @@ class FieldFarmActivity extends _IFarmActivity.FarmActivityBase {
   }
 }
 exports.FieldFarmActivity = FieldFarmActivity;
-},{"../lang":"k0IF","../checkpoints":"XCJl","../custom.event":"py8h","./IFarmActivity":"jhkh","../../../shared/farm/config":"VMHP"}],"oe3F":[function(require,module,exports) {
+},{"../lang":"modules/lang.ts","../checkpoints":"modules/checkpoints.ts","../custom.event":"modules/custom.event.ts","./IFarmActivity":"modules/farm/IFarmActivity.ts","../../../shared/farm/config":"../shared/farm/config.ts"}],"modules/farm/greenhouse.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -266051,7 +266051,7 @@ class GreenhouseFarmActivity extends _IFarmActivity.FarmActivityBase {
   }
 }
 exports.GreenhouseFarmActivity = GreenhouseFarmActivity;
-},{"../lang":"k0IF","../checkpoints":"XCJl","../custom.event":"py8h","./IFarmActivity":"jhkh","../../../shared/farm/config":"VMHP"}],"B3CB":[function(require,module,exports) {
+},{"../lang":"modules/lang.ts","../checkpoints":"modules/checkpoints.ts","../custom.event":"modules/custom.event.ts","./IFarmActivity":"modules/farm/IFarmActivity.ts","../../../shared/farm/config":"../shared/farm/config.ts"}],"modules/farm/animal.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -266084,7 +266084,7 @@ class AnimalFarmActivity extends _IFarmActivity.FarmActivityBase {
   onWorkStarted(points) {}
 }
 exports.AnimalFarmActivity = AnimalFarmActivity;
-},{"../lang":"k0IF","./IFarmActivity":"jhkh","../custom.event":"py8h","../checkpoints":"XCJl"}],"Mftc":[function(require,module,exports) {
+},{"../lang":"modules/lang.ts","./IFarmActivity":"modules/farm/IFarmActivity.ts","../custom.event":"modules/custom.event.ts","../checkpoints":"modules/checkpoints.ts"}],"modules/farm/farmController.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -266136,7 +266136,7 @@ class FarmController {
 }
 exports.FarmController = FarmController;
 new FarmController().init();
-},{"../lang":"k0IF","../custom.event":"py8h","../user":"ggMw","../../../shared/farm/config":"VMHP","./field":"MgyL","./greenhouse":"oe3F","./animal":"B3CB"}],"r8Xy":[function(require,module,exports) {
+},{"../lang":"modules/lang.ts","../custom.event":"modules/custom.event.ts","../user":"modules/user.ts","../../../shared/farm/config":"../shared/farm/config.ts","./field":"modules/farm/field.ts","./greenhouse":"modules/farm/greenhouse.ts","./animal":"modules/farm/animal.ts"}],"modules/blackout.ts":[function(require,module,exports) {
 "use strict";
 
 var _custom = require("./custom.event");
@@ -266176,7 +266176,7 @@ _custom.CustomEvent.registerServer("blackout:set", state => {
     mp.game.graphics.setLightsState(i, state);
   }
 });
-},{"./custom.event":"py8h"}],"BLRb":[function(require,module,exports) {
+},{"./custom.event":"modules/custom.event.ts"}],"modules/advancedNpc/npc.ts":[function(require,module,exports) {
 "use strict";
 
 var _hooks = require("../../../shared/hooks");
@@ -266227,7 +266227,7 @@ mp.events.add("render", () => {
     }
   }
 });
-},{"../../../shared/hooks":"H3J5","../interact":"m19G","../custom.event":"py8h","../../../shared/system":"SNxO"}],"qBnp":[function(require,module,exports) {
+},{"../../../shared/hooks":"../shared/hooks.ts","../interact":"modules/interact.ts","../custom.event":"modules/custom.event.ts","../../../shared/system":"../shared/system.ts"}],"modules/advancedNpc/dialogs.ts":[function(require,module,exports) {
 "use strict";
 
 var _custom = require("../custom.event");
@@ -266254,12 +266254,12 @@ function getDialogNpcPed(dialogNpc) {
 _custom.CustomEvent.registerServer("dialogs:close", () => {
   _gui.gui.setGui(null);
 });
-},{"../custom.event":"py8h","../gui":"bk91"}],"M82h":[function(require,module,exports) {
+},{"../custom.event":"modules/custom.event.ts","../gui":"modules/gui.ts"}],"modules/advancedNpc/index.ts":[function(require,module,exports) {
 "use strict";
 
 require("./npc");
 require("./dialogs");
-},{"./npc":"BLRb","./dialogs":"qBnp"}],"qBEb":[function(require,module,exports) {
+},{"./npc":"modules/advancedNpc/npc.ts","./dialogs":"modules/advancedNpc/dialogs.ts"}],"../shared/advancedQuests/config.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -266274,7 +266274,7 @@ const COLLECT_CHECKPOINT_DESTROY_EVENT = exports.COLLECT_CHECKPOINT_DESTROY_EVEN
 const COLLECT_CHECKPOINT_COLLECTED_EVENT = exports.COLLECT_CHECKPOINT_COLLECTED_EVENT = "quests:collectCheckpoint:collected";
 const ENTER_VEHICLE_STEP_MARK_VEHICLE = exports.ENTER_VEHICLE_STEP_MARK_VEHICLE = "quests:enterVehicleStepQuest:markVehicle";
 const ENTER_VEHICLE_STEP_DESTROY_MARKER = exports.ENTER_VEHICLE_STEP_DESTROY_MARKER = "quests:enterVehicleStepQuest:destroy";
-},{}],"CwtS":[function(require,module,exports) {
+},{}],"modules/advancedQuests/questSteps/findObjectQuestStep.ts":[function(require,module,exports) {
 "use strict";
 
 var _lang = require("../../lang");
@@ -266315,7 +266315,7 @@ _custom.CustomEvent.registerServer(_config.FIND_OBJECT_QUEST_STEP_DESTROY_EVENT,
   }
   questItems = [];
 });
-},{"../../lang":"k0IF","../../custom.event":"py8h","../../../../shared/advancedQuests/config":"qBEb","../../checkpoints":"XCJl"}],"aZWf":[function(require,module,exports) {
+},{"../../lang":"modules/lang.ts","../../custom.event":"modules/custom.event.ts","../../../../shared/advancedQuests/config":"../shared/advancedQuests/config.ts","../../checkpoints":"modules/checkpoints.ts"}],"modules/advancedQuests/questSteps/collectCheckpointQuestStep.ts":[function(require,module,exports) {
 "use strict";
 
 var _custom = require("../../custom.event");
@@ -266342,7 +266342,7 @@ function destroyCheckpoint() {
   }
   checkpoint = null;
 }
-},{"../../custom.event":"py8h","../../../../shared/advancedQuests/config":"qBEb","../../checkpoints":"XCJl"}],"XyaJ":[function(require,module,exports) {
+},{"../../custom.event":"modules/custom.event.ts","../../../../shared/advancedQuests/config":"../shared/advancedQuests/config.ts","../../checkpoints":"modules/checkpoints.ts"}],"modules/advancedQuests/questSteps/enterVehicleQuestStep.ts":[function(require,module,exports) {
 "use strict";
 
 var _custom = require("../../custom.event");
@@ -266373,17 +266373,17 @@ _custom.CustomEvent.registerServer(_config.ENTER_VEHICLE_STEP_DESTROY_MARKER, ()
   markedVehicleRemoteId = null;
   markedVehicle = null;
 });
-},{"../../custom.event":"py8h","../../../../shared/advancedQuests/config":"qBEb"}],"gkBA":[function(require,module,exports) {
+},{"../../custom.event":"modules/custom.event.ts","../../../../shared/advancedQuests/config":"../shared/advancedQuests/config.ts"}],"modules/advancedQuests/questSteps/index.ts":[function(require,module,exports) {
 "use strict";
 
 require("./findObjectQuestStep");
 require("./collectCheckpointQuestStep");
 require("./enterVehicleQuestStep");
-},{"./findObjectQuestStep":"CwtS","./collectCheckpointQuestStep":"aZWf","./enterVehicleQuestStep":"XyaJ"}],"Y8OG":[function(require,module,exports) {
+},{"./findObjectQuestStep":"modules/advancedQuests/questSteps/findObjectQuestStep.ts","./collectCheckpointQuestStep":"modules/advancedQuests/questSteps/collectCheckpointQuestStep.ts","./enterVehicleQuestStep":"modules/advancedQuests/questSteps/enterVehicleQuestStep.ts"}],"modules/advancedQuests/index.ts":[function(require,module,exports) {
 "use strict";
 
 require("./questSteps");
-},{"./questSteps":"gkBA"}],"QZWk":[function(require,module,exports) {
+},{"./questSteps":"modules/advancedQuests/questSteps/index.ts"}],"../shared/events/halloween.config.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -266479,7 +266479,7 @@ const HALLOWEEN_PORTALS_QUEST_BAG_REWARD_ITEM_ID = exports.HALLOWEEN_PORTALS_QUE
 const HALLOWEEN_ZOMBIES_DAMAGE = exports.HALLOWEEN_ZOMBIES_DAMAGE = 30;
 const HALLOWEEN_PLAYER_TO_ZOMBIES_DAMAGE = exports.HALLOWEEN_PLAYER_TO_ZOMBIES_DAMAGE = 20;
 const HALLOWEEN_ZOMBIES_EVENT_GROUP_LENGTH = exports.HALLOWEEN_ZOMBIES_EVENT_GROUP_LENGTH = 5;
-},{"../lang/index":"Y5Ch"}],"aUAa":[function(require,module,exports) {
+},{"../lang/index":"../shared/lang/index.ts"}],"modules/objects.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -266508,7 +266508,7 @@ function onyxCreateObject(model, position, handler, options) {
   });
   return object;
 }
-},{"./interact":"m19G"}],"uWgG":[function(require,module,exports) {
+},{"./interact":"modules/interact.ts"}],"modules/events/halloween/quests/ghosts/ghost.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -266583,7 +266583,7 @@ mp.events.add("render", () => {
     ghost.handleRender();
   }
 });
-},{"../../../../objects":"aUAa"}],"KZ9N":[function(require,module,exports) {
+},{"../../../../objects":"modules/objects.ts"}],"modules/events/halloween/quests/common.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -266612,7 +266612,7 @@ async function disableHalloweenWeather(transitionTimeS) {
   mp.game.time.pauseClock(false);
   await _world.weather.smoothTimeTransition(QUEST_TIME_HOUR, 0, _world.weather.realHour, false);
 }
-},{"../../../world":"j6No"}],"Kh8J":[function(require,module,exports) {
+},{"../../../world":"modules/world.ts"}],"modules/events/halloween/quests/ghosts/ghosts.quest.ts":[function(require,module,exports) {
 "use strict";
 
 var _custom = require("../../../../custom.event");
@@ -266749,7 +266749,7 @@ function playRailgunFx(position) {
     ptfxHandle = null;
   }, 50);
 }
-},{"../../../../custom.event":"py8h","../../../../../../shared/events/halloween.config":"QZWk","../../../../../../shared/system":"SNxO","./ghost":"uWgG","../../../../raycast":"ghdA","../../../../fps":"JiGH","../../../../user":"ggMw","../common":"KZ9N"}],"mD5O":[function(require,module,exports) {
+},{"../../../../custom.event":"modules/custom.event.ts","../../../../../../shared/events/halloween.config":"../shared/events/halloween.config.ts","../../../../../../shared/system":"../shared/system.ts","./ghost":"modules/events/halloween/quests/ghosts/ghost.ts","../../../../raycast":"modules/raycast.ts","../../../../fps":"modules/fps.ts","../../../../user":"modules/user.ts","../common":"modules/events/halloween/quests/common.ts"}],"modules/events/halloween/quests/zombies/zombiesController.ts":[function(require,module,exports) {
 "use strict";
 
 var _peds = require("../../../../peds");
@@ -266884,7 +266884,7 @@ mp.events.add("entityControllerChange", (ped, controller) => {
 mp.events.add("entityStreamIn", ped => {
   startPedControlling(ped);
 });
-},{"../../../../peds":"ds7w","../../../../custom.event":"py8h","../../../../../../shared/system":"SNxO","./zombiesDemolition":"CYX4"}],"CYX4":[function(require,module,exports) {
+},{"../../../../peds":"modules/peds.ts","../../../../custom.event":"modules/custom.event.ts","../../../../../../shared/system":"../shared/system.ts","./zombiesDemolition":"modules/events/halloween/quests/zombies/zombiesDemolition.ts"}],"modules/events/halloween/quests/zombies/zombiesDemolition.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -266933,12 +266933,12 @@ _custom.CustomEvent.registerServer("halloween:applyDamageByZombie", () => {
     }
   } catch (e) {}
 });
-},{"./zombiesController":"mD5O","../../../../custom.event":"py8h","../../../../../../shared/events/halloween.config":"QZWk","../common":"KZ9N"}],"xqVl":[function(require,module,exports) {
+},{"./zombiesController":"modules/events/halloween/quests/zombies/zombiesController.ts","../../../../custom.event":"modules/custom.event.ts","../../../../../../shared/events/halloween.config":"../shared/events/halloween.config.ts","../common":"modules/events/halloween/quests/common.ts"}],"modules/events/halloween/index.ts":[function(require,module,exports) {
 "use strict";
 
 require("./quests/ghosts/ghosts.quest");
 require("./quests/zombies/zombiesDemolition");
-},{"./quests/ghosts/ghosts.quest":"Kh8J","./quests/zombies/zombiesDemolition":"CYX4"}],"MzZK":[function(require,module,exports) {
+},{"./quests/ghosts/ghosts.quest":"modules/events/halloween/quests/ghosts/ghosts.quest.ts","./quests/zombies/zombiesDemolition":"modules/events/halloween/quests/zombies/zombiesDemolition.ts"}],"../shared/events/newYear/snowballs.config.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -266954,7 +266954,7 @@ const SNOWBALL_ANIMATION = exports.SNOWBALL_ANIMATION = {
   name: "pickup_snowball",
   durationSec: 2000
 };
-},{}],"lhDV":[function(require,module,exports) {
+},{}],"modules/events/newYear/snowballs/index.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -267002,7 +267002,7 @@ class Snowballs {
   }
 }
 exports.Snowballs = Snowballs;
-},{"../../../lang":"k0IF","../../../custom.event":"py8h","../../../user":"ggMw","../../../../../shared/events/newYear/snowballs.config":"MzZK"}],"tE0d":[function(require,module,exports) {
+},{"../../../lang":"modules/lang.ts","../../../custom.event":"modules/custom.event.ts","../../../user":"modules/user.ts","../../../../../shared/events/newYear/snowballs.config":"../shared/events/newYear/snowballs.config.ts"}],"../shared/events/newYear/main.config.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -267021,7 +267021,7 @@ const NEW_YEAR_EVENT_BLIP_OPTIONS = exports.NEW_YEAR_EVENT_BLIP_OPTIONS = {
   name: (0, _index.langStringDefault)("events.newYear.main.config.50742392e27467dc19a0da859252d1cb"),
   shortRange: true
 };
-},{"../../lang/index":"Y5Ch"}],"sE8r":[function(require,module,exports) {
+},{"../../lang/index":"../shared/lang/index.ts"}],"../shared/events/newYear/quests.config.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -267189,7 +267189,7 @@ const NEW_YEAR_FIFTH_QUEST_FIRST_LINE_REWARD_LOLLIPOPS = exports.NEW_YEAR_FIFTH_
 const NEW_YEAR_FIFTH_QUEST_SECOND_LINE_REWARD_LOLLIPOPS = exports.NEW_YEAR_FIFTH_QUEST_SECOND_LINE_REWARD_LOLLIPOPS = 1500;
 const NEW_YEAR_SIXTH_QUEST_REWARD_LOLLIPOPS = exports.NEW_YEAR_SIXTH_QUEST_REWARD_LOLLIPOPS = 2500;
 const NEW_YEAR_SIXTH_QUEST_REWARD_ITEM_ID = exports.NEW_YEAR_SIXTH_QUEST_REWARD_ITEM_ID = 888;
-},{"../../lang/index":"Y5Ch"}],"zua9":[function(require,module,exports) {
+},{"../../lang/index":"../shared/lang/index.ts"}],"modules/events/newYear/index.ts":[function(require,module,exports) {
 "use strict";
 
 var _snowballs = require("./snowballs");
@@ -267234,12 +267234,12 @@ if (_main.EVENT_IS_ACTIVE) {
     }
   });
 }
-},{"./snowballs":"lhDV","../../../../shared/events/newYear/main.config":"tE0d","../../../../shared/events/newYear/quests.config":"sE8r"}],"RqhX":[function(require,module,exports) {
+},{"./snowballs":"modules/events/newYear/snowballs/index.ts","../../../../shared/events/newYear/main.config":"../shared/events/newYear/main.config.ts","../../../../shared/events/newYear/quests.config":"../shared/events/newYear/quests.config.ts"}],"modules/events/index.ts":[function(require,module,exports) {
 "use strict";
 
 require("./halloween");
 require("./newYear");
-},{"./halloween":"xqVl","./newYear":"zua9"}],"feKp":[function(require,module,exports) {
+},{"./halloween":"modules/events/halloween/index.ts","./newYear":"modules/events/newYear/index.ts"}],"modules/crosshair.ts":[function(require,module,exports) {
 "use strict";
 
 var _custom = require("./custom.event");
@@ -267282,14 +267282,14 @@ mp.events.add("setLogin", () => {
   _custom.CustomEvent.triggerCef("crosshair:rerender");
   _custom.CustomEvent.triggerCef("crosshair:disable");
 });
-},{"./custom.event":"py8h","./gui":"bk91"}],"Nv2L":[function(require,module,exports) {
+},{"./custom.event":"modules/custom.event.ts","./gui":"modules/gui.ts"}],"modules/specFxes.ts":[function(require,module,exports) {
 "use strict";
 
 var _custom = require("./custom.event");
 _custom.CustomEvent.registerServer("fxes:addExplosion", (position, type, damage, isAudible, isInvisible, cameraShake) => {
   mp.game.fire.addExplosion(position.x, position.y, position.z, type, damage, isAudible, isInvisible, cameraShake);
 });
-},{"./custom.event":"py8h"}],"SLn7":[function(require,module,exports) {
+},{"./custom.event":"modules/custom.event.ts"}],"../shared/autopilot/index.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -267307,7 +267307,7 @@ const NATIVES = exports.NATIVES = {
 const AUTOPILOT_SPEED = exports.AUTOPILOT_SPEED = 55;
 const AUTOPILOT_DRIVING_MODE = exports.AUTOPILOT_DRIVING_MODE = 2883621;
 const AUTOPILOT_ITEM_ID = exports.AUTOPILOT_ITEM_ID = 8001;
-},{}],"IYHr":[function(require,module,exports) {
+},{}],"modules/autopilot/index.ts":[function(require,module,exports) {
 "use strict";
 
 var _lang = require("../lang");
@@ -267396,7 +267396,7 @@ class Autopilot {
   }
 }
 new Autopilot();
-},{"../lang":"k0IF","../custom.event":"py8h","../../../shared/autopilot":"SLn7","../user":"ggMw"}],"CAVh":[function(require,module,exports) {
+},{"../lang":"modules/lang.ts","../custom.event":"modules/custom.event.ts","../../../shared/autopilot":"../shared/autopilot/index.ts","../user":"modules/user.ts"}],"../shared/diving/work.config.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -267419,7 +267419,7 @@ const DivingMaps = exports.DivingMaps = [{
   slices: [6513, 6514, 6515, 6516, 6517, 6518]
 }];
 const REWARDS = exports.REWARDS = [6519, 6520, 6521, 6522, 6523, 6524, 6525];
-},{}],"j7V0":[function(require,module,exports) {
+},{}],"modules/diving/diveManager.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -267603,7 +267603,7 @@ class DiveManager {
   }
 }
 exports.DiveManager = DiveManager;
-},{"../lang":"k0IF","../../../shared/diving/work.config":"CAVh","../checkpoints":"XCJl","../custom.event":"py8h","../user":"ggMw","../blips":"vw4c","../gui":"bk91","../system":"pi2J"}],"IR2Y":[function(require,module,exports) {
+},{"../lang":"modules/lang.ts","../../../shared/diving/work.config":"../shared/diving/work.config.ts","../checkpoints":"modules/checkpoints.ts","../custom.event":"modules/custom.event.ts","../user":"modules/user.ts","../blips":"modules/blips.ts","../gui":"modules/gui.ts","../system":"modules/system.ts"}],"../shared/diving/chests.config.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -267778,7 +267778,7 @@ const MAP_CHESTS = exports.MAP_CHESTS = [{
     rotation: new mp.Vector3(0, 0, 0)
   }
 }];
-},{}],"oBIF":[function(require,module,exports) {
+},{}],"modules/diving/diving.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -267867,12 +267867,12 @@ class Diving {
   }
 }
 exports.Diving = Diving;
-},{"../lang":"k0IF","../custom.event":"py8h","../gui":"bk91","./diveManager":"j7V0","../../../shared/diving/chests.config":"IR2Y","../user":"ggMw","../checkpoints":"XCJl","../../../shared/diving/work.config":"CAVh","../system":"pi2J"}],"fKzZ":[function(require,module,exports) {
+},{"../lang":"modules/lang.ts","../custom.event":"modules/custom.event.ts","../gui":"modules/gui.ts","./diveManager":"modules/diving/diveManager.ts","../../../shared/diving/chests.config":"../shared/diving/chests.config.ts","../user":"modules/user.ts","../checkpoints":"modules/checkpoints.ts","../../../shared/diving/work.config":"../shared/diving/work.config.ts","../system":"modules/system.ts"}],"modules/diving/index.ts":[function(require,module,exports) {
 "use strict";
 
 var _diving = require("./diving");
 new _diving.Diving();
-},{"./diving":"oBIF"}],"EseC":[function(require,module,exports) {
+},{"./diving":"modules/diving/diving.ts"}],"../shared/snowWar/main.config.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -267909,7 +267909,7 @@ const SNOW_WAR_DRESS_CONFIG_MALE_GREEN = exports.SNOW_WAR_DRESS_CONFIG_MALE_GREE
 const SNOW_WAR_DRESS_CONFIG_FEMALE_GREEN = exports.SNOW_WAR_DRESS_CONFIG_FEMALE_GREEN = [[8, 2, 0], [11, 253, 6], [1, 31, 0], [4, 60, 4], [6, 17, 0]];
 const SNOW_WAR_DRESS_CONFIG_MALE_RED = exports.SNOW_WAR_DRESS_CONFIG_MALE_RED = [[8, 15, 0], [11, 245, 9], [1, 77, 0], [4, 58, 6], [6, 6, 0]];
 const SNOW_WAR_DRESS_CONFIG_FEMALE_RED = exports.SNOW_WAR_DRESS_CONFIG_FEMALE_RED = [[8, 2, 0], [11, 253, 9], [1, 77, 0], [6, 46, 3], [4, 60, 6]];
-},{"../lang/index":"Y5Ch"}],"XHYY":[function(require,module,exports) {
+},{"../lang/index":"../shared/lang/index.ts"}],"modules/snowWar/monitor.ts":[function(require,module,exports) {
 "use strict";
 
 var _lang = require("../lang");
@@ -267973,11 +267973,11 @@ mp.events.add("render", () => {
     }
   });
 });
-},{"../lang":"k0IF","../custom.event":"py8h","../../../shared/snowWar/main.config":"EseC","../system":"pi2J"}],"SZmx":[function(require,module,exports) {
+},{"../lang":"modules/lang.ts","../custom.event":"modules/custom.event.ts","../../../shared/snowWar/main.config":"../shared/snowWar/main.config.ts","../system":"modules/system.ts"}],"modules/snowWar/index.ts":[function(require,module,exports) {
 "use strict";
 
 require("./monitor");
-},{"./monitor":"XHYY"}],"CgIy":[function(require,module,exports) {
+},{"./monitor":"modules/snowWar/monitor.ts"}],"../shared/pets/index.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -268012,7 +268012,7 @@ const petsConfig = exports.petsConfig = [{
   itemId: 15006,
   modelHash: "a_c_retriever"
 }];
-},{}],"jrDx":[function(require,module,exports) {
+},{}],"modules/pets/states/sit.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -268067,7 +268067,7 @@ class PetSitState {
   }
 }
 exports.PetSitState = PetSitState;
-},{"../../lang":"k0IF"}],"nVSh":[function(require,module,exports) {
+},{"../../lang":"modules/lang.ts"}],"modules/pets/states/follow.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -268086,7 +268086,7 @@ class PetFollowState {
   }
 }
 exports.PetFollowState = PetFollowState;
-},{}],"EUJI":[function(require,module,exports) {
+},{}],"modules/pets/states/stand.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -268105,7 +268105,7 @@ class PetStandState {
   }
 }
 exports.PetStandState = PetStandState;
-},{}],"j8SD":[function(require,module,exports) {
+},{}],"modules/pets/pet.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -268221,7 +268221,7 @@ class Pet {
   }
 }
 exports.Pet = Pet;
-},{"../../../shared/pets":"CgIy","./states/sit":"jrDx","./states/follow":"nVSh","./states/stand":"EUJI","../custom.event":"py8h"}],"WzW6":[function(require,module,exports) {
+},{"../../../shared/pets":"../shared/pets/index.ts","./states/sit":"modules/pets/states/sit.ts","./states/follow":"modules/pets/states/follow.ts","./states/stand":"modules/pets/states/stand.ts","../custom.event":"modules/custom.event.ts"}],"modules/pets/index.ts":[function(require,module,exports) {
 "use strict";
 
 var _lang = require("../lang");
@@ -268350,7 +268350,7 @@ setInterval(() => {
   }
   lastDim = mp.players.local.dimension;
 }, 1000);
-},{"../lang":"k0IF","./pet":"j8SD","../../../shared/pets":"CgIy","../custom.event":"py8h","../user":"ggMw","../menu":"Aiz7","../system":"pi2J","../gui":"bk91"}],"tIom":[function(require,module,exports) {
+},{"../lang":"modules/lang.ts","./pet":"modules/pets/pet.ts","../../../shared/pets":"../shared/pets/index.ts","../custom.event":"modules/custom.event.ts","../user":"modules/user.ts","../menu":"modules/menu.ts","../system":"modules/system.ts","../gui":"modules/gui.ts"}],"modules/battlePass/index.ts":[function(require,module,exports) {
 "use strict";
 
 var _custom = require("../custom.event");
@@ -268362,7 +268362,7 @@ _custom.CustomEvent.register("battlePass", () => {
     _custom.CustomEvent.triggerServer("battlePass:openInterface");
   }
 });
-},{"../custom.event":"py8h","../gui":"bk91"}],"dAcl":[function(require,module,exports) {
+},{"../custom.event":"modules/custom.event.ts","../gui":"modules/gui.ts"}],"../shared/houses/furniture/shop.config.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -268378,7 +268378,7 @@ const FURNITURE_SHOP_OBJECT_POSITION = exports.FURNITURE_SHOP_OBJECT_POSITION = 
 const FURNITURE_SHOP_OBJECT_HEADING = exports.FURNITURE_SHOP_OBJECT_HEADING = -118;
 const FURNITURE_SHOP_VIEW_DIMENSION = exports.FURNITURE_SHOP_VIEW_DIMENSION = 88088;
 const FURNITURE_SHOP_OBJECT_ROTATION = exports.FURNITURE_SHOP_OBJECT_ROTATION = new mp.Vector3(0, 0, 0);
-},{}],"kCco":[function(require,module,exports) {
+},{}],"modules/houses/furnitureShop/index.ts":[function(require,module,exports) {
 "use strict";
 
 var _custom = require("../../custom.event");
@@ -268481,7 +268481,7 @@ class FurnitureShop {
   }
 }
 new FurnitureShop();
-},{"../../custom.event":"py8h","../../gui":"bk91","../../../../shared/houses/furniture/shop.config":"dAcl","../../../../shared/houses/furniture/furniture.config":"sFZG","../../protection":"Qh13","../../user":"ggMw","../../controls":"yuOK","../../camera":"h8FB"}],"RFpa":[function(require,module,exports) {
+},{"../../custom.event":"modules/custom.event.ts","../../gui":"modules/gui.ts","../../../../shared/houses/furniture/shop.config":"../shared/houses/furniture/shop.config.ts","../../../../shared/houses/furniture/furniture.config":"../shared/houses/furniture/furniture.config.ts","../../protection":"modules/protection.ts","../../user":"modules/user.ts","../../controls":"modules/controls.ts","../../camera":"modules/camera.ts"}],"modules/houses/menu/index.ts":[function(require,module,exports) {
 "use strict";
 
 var _lang = require("../../lang");
@@ -268502,14 +268502,14 @@ class HomeMenu {
   }
 }
 new HomeMenu();
-},{"../../lang":"k0IF","../../custom.event":"py8h","../furniture":"lp8x","../../user":"ggMw","../../gui":"bk91"}],"J1du":[function(require,module,exports) {
+},{"../../lang":"modules/lang.ts","../../custom.event":"modules/custom.event.ts","../furniture":"modules/houses/furniture/index.ts","../../user":"modules/user.ts","../../gui":"modules/gui.ts"}],"modules/houses/index.ts":[function(require,module,exports) {
 "use strict";
 
 require("./furniture");
 require("./furnitureShop");
 require("./menu");
 require("./furniturePlace");
-},{"./furniture":"lp8x","./furnitureShop":"kCco","./menu":"RFpa","./furniturePlace":"opsa"}],"mOW9":[function(require,module,exports) {
+},{"./furniture":"modules/houses/furniture/index.ts","./furnitureShop":"modules/houses/furnitureShop/index.ts","./menu":"modules/houses/menu/index.ts","./furniturePlace":"modules/houses/furniturePlace/index.ts"}],"modules/duckWalk/index.ts":[function(require,module,exports) {
 "use strict";
 
 var _custom = require("../custom.event");
@@ -268517,7 +268517,7 @@ _custom.CustomEvent.register("duckWalk", () => ButtonHandler());
 const ButtonHandler = () => {
   _custom.CustomEvent.triggerServer("duckWalk:toggle");
 };
-},{"../custom.event":"py8h"}],"ZSz4":[function(require,module,exports) {
+},{"../custom.event":"modules/custom.event.ts"}],"modules/islandBattle/index.ts":[function(require,module,exports) {
 "use strict";
 
 var _lang = require("../lang");
@@ -268546,7 +268546,7 @@ _custom.CustomEvent.registerServer("islandBattle:pointStart", (id, pos, time) =>
     mp.events.callRemote(`islandBattle:interactResult:${id}`, status);
   });
 });
-},{"../lang":"k0IF","../custom.event":"py8h","../user":"ggMw","../anim":"stJJ","../system":"pi2J"}],"uhw2":[function(require,module,exports) {
+},{"../lang":"modules/lang.ts","../custom.event":"modules/custom.event.ts","../user":"modules/user.ts","../anim":"modules/anim.ts","../system":"modules/system.ts"}],"../shared/smoking/effect.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -268560,7 +268560,7 @@ const SMOKE_EFFECT_SCALE = exports.SMOKE_EFFECT_SCALE = 10;
 const SMOKE_EFFECT_TIME_MS = exports.SMOKE_EFFECT_TIME_MS = 7000;
 const SMOKE_VAPE_ANIM_DICT = exports.SMOKE_VAPE_ANIM_DICT = "mp_player_intdrink";
 const SMOKE_VAPE_ANIM_NAME = exports.SMOKE_VAPE_ANIM_NAME = "loop_bottle";
-},{}],"wxoF":[function(require,module,exports) {
+},{}],"modules/smoking/index.ts":[function(require,module,exports) {
 "use strict";
 
 var _lang = require("../lang");
@@ -268683,7 +268683,7 @@ class Smoking {
   }
 }
 new Smoking();
-},{"../lang":"k0IF","../custom.event":"py8h","../anim":"stJJ","../system":"pi2J","../../../shared/smoking/effect":"uhw2","../attach":"sXtZ"}],"eq3E":[function(require,module,exports) {
+},{"../lang":"modules/lang.ts","../custom.event":"modules/custom.event.ts","../anim":"modules/anim.ts","../system":"modules/system.ts","../../../shared/smoking/effect":"../shared/smoking/effect.ts","../attach":"modules/attach.ts"}],"../shared/prison/config.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -268709,7 +268709,7 @@ const PRISON_KITCHEN_EAT = exports.PRISON_KITCHEN_EAT = new mp.Vector3(1629.69, 
 const PRISON_KITCHEN_DRINK = exports.PRISON_KITCHEN_DRINK = new mp.Vector3(1633.54, 2467.83, 44.97);
 const PRISON_KITCHEN_EATING = exports.PRISON_KITCHEN_EATING = 5;
 const PRISON_TASKS_CD = exports.PRISON_TASKS_CD = 300;
-},{}],"Xv6A":[function(require,module,exports) {
+},{}],"modules/prison/hospital.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -268742,7 +268742,7 @@ const interval = setInterval(() => {
     exports.hospitalTime = hospitalTime = hospitalTime - 1;
   }
 }, 1000);
-},{"../lang":"k0IF","../../../shared/prison/config":"eq3E","../custom.event":"py8h","../user":"ggMw"}],"dnLj":[function(require,module,exports) {
+},{"../lang":"modules/lang.ts","../../../shared/prison/config":"../shared/prison/config.ts","../custom.event":"modules/custom.event.ts","../user":"modules/user.ts"}],"../shared/prison/tasks.config.ts":[function(require,module,exports) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", {
@@ -268767,7 +268767,7 @@ const HAMMER_POSITIONS = exports.HAMMER_POSITIONS = [new mp.Vector3(1757.10, 248
 const WASHING_POSITIONS = exports.WASHING_POSITIONS = [new mp.Vector3(1746.68, 2463.89, 44.96), new mp.Vector3(1745.54, 2465.77, 44.96), new mp.Vector3(1744.53, 2467.70, 44.96), new mp.Vector3(1743.49, 2469.58, 44.96), new mp.Vector3(1742.41, 2471.47, 44.96), new mp.Vector3(1741.40, 2473.38, 44.96), new mp.Vector3(1740.36, 2475.22, 44.96), new mp.Vector3(1738.93, 2476.98, 44.96)];
 const COOKING_POSITIONS = exports.COOKING_POSITIONS = [new mp.Vector3(1632.38, 2459.46, 44.97), new mp.Vector3(1639.16, 2467.42, 44.97), new mp.Vector3(1638.35, 2468.70, 44.97)];
 const TOILET_POSITIONS = exports.TOILET_POSITIONS = [new mp.Vector3(1590.11, 2489.50, 48.99), new mp.Vector3(1592.60, 2492.39, 48.99), new mp.Vector3(1595.16, 2495.45, 48.99), new mp.Vector3(1597.53, 2498.38, 48.99), new mp.Vector3(1599.91, 2501.27, 48.99)];
-},{"../lang/index":"Y5Ch","../minigame":"K6Qz"}],"PDkN":[function(require,module,exports) {
+},{"../lang/index":"../shared/lang/index.ts","../minigame":"../shared/minigame.ts"}],"modules/prison/tasks.ts":[function(require,module,exports) {
 "use strict";
 
 var _lang = require("../lang");
@@ -268849,7 +268849,7 @@ _checkpoints.colshapes.new(_tasks.TOILET_POSITIONS, (0, _lang.LangString)("tasks
 }, {
   color: [0, 0, 0, 0]
 });
-},{"../lang":"k0IF","../custom.event":"py8h","../../../shared/prison/tasks.config":"dnLj","../system":"pi2J","../user":"ggMw","../checkpoints":"XCJl","../../../shared/minigame":"K6Qz","../minigame":"KnNo","../blips":"vw4c"}],"x7xl":[function(require,module,exports) {
+},{"../lang":"modules/lang.ts","../custom.event":"modules/custom.event.ts","../../../shared/prison/tasks.config":"../shared/prison/tasks.config.ts","../system":"modules/system.ts","../user":"modules/user.ts","../checkpoints":"modules/checkpoints.ts","../../../shared/minigame":"../shared/minigame.ts","../minigame":"modules/minigame.ts","../blips":"modules/blips.ts"}],"modules/prison/index.ts":[function(require,module,exports) {
 "use strict";
 
 var _lang = require("../lang");
@@ -268906,7 +268906,7 @@ setInterval(() => {
   }
   if (prisonData.time % 60 === 0) _custom.CustomEvent.triggerServer("prison:sync:time", prisonData.time);
 }, 1000);
-},{"../lang":"k0IF","../custom.event":"py8h","../bars/classes/TextTimerBar":"CjKg","../system":"pi2J","../../../shared/prison/config":"eq3E","./hospital":"Xv6A","./tasks":"PDkN"}],"cEEo":[function(require,module,exports) {
+},{"../lang":"modules/lang.ts","../custom.event":"modules/custom.event.ts","../bars/classes/TextTimerBar":"modules/bars/classes/TextTimerBar.ts","../system":"modules/system.ts","../../../shared/prison/config":"../shared/prison/config.ts","./hospital":"modules/prison/hospital.ts","./tasks":"modules/prison/tasks.ts"}],"modules/supplyWar/index.ts":[function(require,module,exports) {
 "use strict";
 
 var _lang = require("../lang");
@@ -268937,7 +268937,7 @@ setInterval(() => {
     veh = null;
   }
 }, 1000);
-},{"../lang":"k0IF","../custom.event":"py8h","../user":"ggMw","../bars/classes/TextTimerBar":"CjKg"}],"Zifh":[function(require,module,exports) {
+},{"../lang":"modules/lang.ts","../custom.event":"modules/custom.event.ts","../user":"modules/user.ts","../bars/classes/TextTimerBar":"modules/bars/classes/TextTimerBar.ts"}],"modules/memorialStatue.ts":[function(require,module,exports) {
 "use strict";
 
 var _character = require("../../shared/character");
@@ -269000,7 +269000,7 @@ const spawnFordPed = async () => {
   ped.taskPlayAnim("switch@franklin@lamar_tagging_wall", "lamar_tagging_wall_loop_franklin", 1.0, 1, -1, 2, 0, false, false, false);
   mp.game.invoke("0xFFC24B988B938B38", ped.handle, "pose_aiming_1", 0);
 };
-},{"../../shared/character":"TaDG"}],"omRF":[function(require,module,exports) {
+},{"../../shared/character":"../shared/character.ts"}],"modules/index.ts":[function(require,module,exports) {
 "use strict";
 
 require("./user");
@@ -269116,7 +269116,7 @@ require("./hitMarker");
 require("./supplyWar");
 require("./memorialStatue");
 require("./cameraLoadingScreen");
-},{"./user":"ggMw","./controls":"yuOK","./menu":"Aiz7","./admin":"s4Xg","./survival":"nroP","./gui":"bk91","./world":"j6No","./character.creator":"X7UN","./inventory":"E5lg","./checkpoints":"XCJl","./blips":"vw4c","./businesses":"nphQ","./cloth":"Sp7p","./tattoo":"EG54","./mainmenu":"ciLG","./hotkeys":"OtV2","./vehicles":"J8pg","./voice":"WpQ0","./anim":"stJJ","./interact":"m19G","./navigation":"Wwxz","./scaleform.mp":"p2OF","./jobs":"un2p","./jail":"arTi","./interactions":"i0E8","./chest":"eVha","./house":"baXL","./dynamicBlip":"TK9Y","./vehicle.grab":"Aej0","./vehicle.registration":"rrVP","./license":"SVhP","./attach":"sXtZ","./doors":"H2nx","./peds":"ds7w","./terminal":"L1Tx","./grab.zone":"oAOB","./gpsTrack":"fUei","./race":"oS9n","./fish":"DueU","./gr6":"OnFn","./teleport.system":"UgKs","./dance":"gNQw","./bars":"ORIu","./afk":"X2Af","./rappel":"GXij","./fps":"JiGH","./discord":"MPk7","./quests":"W1Bu","./npc.dialog":"CWsZ","./signature":"zYqN","./ginteract":"SF2W","./accept":"RT6N","./savezone":"ehdN","./taxi":"G0I7","./npc.customer":"Ij8u","./documents.pos":"hsxS","./mafia.clean.wanted":"ywkW","./dispatch":"CTZz","./vehicle.sell":"He5v","./fingerpoint":"dnPV","./island":"ziAL","./boxgame":"y0tC","./deathmatch":"d354","./gangwar":"cDXP","./wintask":"yCG7","./family":"GI3U","./vote":"cgSZ","./protection":"Qh13","./construction":"Q1Tk","./shooting":"OVYI","./sync":"nW4K","./police.radar":"R94t","./farm":"buab","./task":"UOh7","./npc.seller":"rRcs","./crafting":"tmgr","./casino/index":"ydwT","./gpsMarkSync":"ZVj5","./job.dress":"TuAn","./helicam":"m5tX","./lods":"VwFo","./hunting":"wMFx","./musicPlayer":"jMsm","./damageController":"RJXt","./mining":"OkNF","./family.bizwar":"X3nK","./jobs/index":"CrOp","./menus":"P1zH","./families":"JP2y","./market":"c25B","./farm/farmController":"Mftc","./blackout":"r8Xy","./advancedNpc":"M82h","./advancedQuests":"Y8OG","./events":"RqhX","./crosshair":"feKp","./specFxes":"Nv2L","./carry":"QJy9","./autopilot":"IYHr","./diving":"fKzZ","./snowWar":"SZmx","./pets":"WzW6","./battlePass":"tIom","./houses":"J1du","./duckWalk":"mOW9","./islandBattle":"ZSz4","./smoking":"wxoF","./fractions":"ZnXR","./prison":"x7xl","./hitMarker":"WwQs","./supplyWar":"cEEo","./memorialStatue":"Zifh","./cameraLoadingScreen":"ODwk"}],"QCba":[function(require,module,exports) {
+},{"./user":"modules/user.ts","./controls":"modules/controls.ts","./menu":"modules/menu.ts","./admin":"modules/admin.ts","./survival":"modules/survival.ts","./gui":"modules/gui.ts","./world":"modules/world.ts","./character.creator":"modules/character.creator.ts","./inventory":"modules/inventory.ts","./checkpoints":"modules/checkpoints.ts","./blips":"modules/blips.ts","./businesses":"modules/businesses/index.ts","./cloth":"modules/cloth.ts","./tattoo":"modules/tattoo.ts","./mainmenu":"modules/mainmenu.ts","./hotkeys":"modules/hotkeys.ts","./vehicles":"modules/vehicles.ts","./voice":"modules/voice.ts","./anim":"modules/anim.ts","./interact":"modules/interact.ts","./navigation":"modules/navigation.ts","./scaleform.mp":"modules/scaleform.mp.ts","./jobs":"modules/jobs.ts","./jail":"modules/jail.ts","./interactions":"modules/interactions.ts","./chest":"modules/chest.ts","./house":"modules/house.ts","./dynamicBlip":"modules/dynamicBlip.ts","./vehicle.grab":"modules/vehicle.grab.ts","./vehicle.registration":"modules/vehicle.registration.ts","./license":"modules/license.ts","./attach":"modules/attach.ts","./doors":"modules/doors.ts","./peds":"modules/peds.ts","./terminal":"modules/terminal.ts","./grab.zone":"modules/grab.zone.ts","./gpsTrack":"modules/gpsTrack.ts","./race":"modules/race.ts","./fish":"modules/fish.ts","./gr6":"modules/gr6.ts","./teleport.system":"modules/teleport.system.ts","./dance":"modules/dance.ts","./bars":"modules/bars/index.ts","./afk":"modules/afk.ts","./rappel":"modules/rappel.ts","./fps":"modules/fps.ts","./discord":"modules/discord.ts","./quests":"modules/quests.ts","./npc.dialog":"modules/npc.dialog.ts","./signature":"modules/signature.ts","./ginteract":"modules/ginteract.ts","./accept":"modules/accept.ts","./savezone":"modules/savezone.ts","./taxi":"modules/taxi.ts","./npc.customer":"modules/npc.customer.ts","./documents.pos":"modules/documents.pos.ts","./mafia.clean.wanted":"modules/mafia.clean.wanted.ts","./dispatch":"modules/dispatch.ts","./vehicle.sell":"modules/vehicle.sell.ts","./fingerpoint":"modules/fingerpoint.ts","./island":"modules/island.ts","./boxgame":"modules/boxgame.ts","./deathmatch":"modules/deathmatch.ts","./gangwar":"modules/gangwar.ts","./wintask":"modules/wintask.ts","./family":"modules/family.ts","./vote":"modules/vote.ts","./protection":"modules/protection.ts","./construction":"modules/construction.ts","./shooting":"modules/shooting.ts","./sync":"modules/sync.ts","./police.radar":"modules/police.radar.ts","./farm":"modules/farm.ts","./task":"modules/task.ts","./npc.seller":"modules/npc.seller.ts","./crafting":"modules/crafting.ts","./casino/index":"modules/casino/index.ts","./gpsMarkSync":"modules/gpsMarkSync.ts","./job.dress":"modules/job.dress.ts","./helicam":"modules/helicam.ts","./lods":"modules/lods.ts","./hunting":"modules/hunting.ts","./musicPlayer":"modules/musicPlayer.ts","./damageController":"modules/damageController.ts","./mining":"modules/mining.ts","./family.bizwar":"modules/family.bizwar.ts","./jobs/index":"modules/jobs/index.ts","./menus":"modules/menus/index.ts","./families":"modules/families/index.ts","./market":"modules/market/index.ts","./farm/farmController":"modules/farm/farmController.ts","./blackout":"modules/blackout.ts","./advancedNpc":"modules/advancedNpc/index.ts","./advancedQuests":"modules/advancedQuests/index.ts","./events":"modules/events/index.ts","./crosshair":"modules/crosshair.ts","./specFxes":"modules/specFxes.ts","./carry":"modules/carry.ts","./autopilot":"modules/autopilot/index.ts","./diving":"modules/diving/index.ts","./snowWar":"modules/snowWar/index.ts","./pets":"modules/pets/index.ts","./battlePass":"modules/battlePass/index.ts","./houses":"modules/houses/index.ts","./duckWalk":"modules/duckWalk/index.ts","./islandBattle":"modules/islandBattle/index.ts","./smoking":"modules/smoking/index.ts","./fractions":"modules/fractions/index.ts","./prison":"modules/prison/index.ts","./hitMarker":"modules/hitMarker.ts","./supplyWar":"modules/supplyWar/index.ts","./memorialStatue":"modules/memorialStatue.ts","./cameraLoadingScreen":"modules/cameraLoadingScreen.ts"}],"index.ts":[function(require,module,exports) {
 "use strict";
 
 var _alertsSettings = require("../shared/alertsSettings");
@@ -269131,5 +269131,5 @@ for (let key in _alertsSettings.ALERTS_SETTINGS) {
 setInterval(() => {
   mp.storage.flush();
 }, 60000);
-},{"../shared/alertsSettings":"mVNW","./extensions":"DPuw","./modules/":"omRF"}]},{},["QCba"], null)
+},{"../shared/alertsSettings":"../shared/alertsSettings.ts","./extensions":"extensions/index.ts","./modules/":"modules/index.ts"}]},{},["index.ts"], null)
 //# sourceMappingURL=/index.js.map

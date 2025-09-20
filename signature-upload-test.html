@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signature Upload Test</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #1a1a1a;
+            color: white;
+            margin: 20px;
+        }
+        .test-container {
+            background-color: #2c2c2c;
+            padding: 20px;
+            border-radius: 8px;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        .form-group {
+            margin-bottom: 15px;
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+            color: #4CAF50;
+        }
+        input, select {
+            width: 100%;
+            padding: 8px;
+            border: 1px solid #555;
+            background-color: #333;
+            color: white;
+            border-radius: 4px;
+        }
+        button {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #45a049;
+        }
+        .result {
+            margin-top: 20px;
+            padding: 10px;
+            border-radius: 4px;
+        }
+        .success {
+            background-color: #4CAF50;
+        }
+        .error {
+            background-color: #f44336;
+        }
+    </style>
+</head>
+<body>
+    <div class="test-container">
+        <h1>🖊️ Signature Upload Test</h1>
+        
+        <form id="signatureForm">
+            <div class="form-group">
+                <label for="document">Document Name:</label>
+                <input type="text" id="document" name="document" value="passport" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="lang">Language:</label>
+                <select id="lang" name="lang">
+                    <option value="en">English</option>
+                    <option value="ru">Russian</option>
+                    <option value="de">German</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label for="id">Player ID:</label>
+                <input type="text" id="id" name="id" value="12345" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="code">Signature Code:</label>
+                <input type="text" id="code" name="code" value="test_signature" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="photo">Signature File (PNG/JPG):</label>
+                <input type="file" id="photo" name="photo" accept="image/*" required>
+            </div>
+            
+            <button type="submit">Upload Signature</button>
+        </form>
+        
+        <div id="result"></div>
+        
+        <div style="margin-top: 30px;">
+            <h3>Expected URL Format:</h3>
+            <p id="expectedUrl">http://localhost:3001/files/signatures/en/passport.png</p>
+        </div>
+    </div>
+
+    <script>
+        const form = document.getElementById('signatureForm');
+        const result = document.getElementById('result');
+        const expectedUrl = document.getElementById('expectedUrl');
+        
+        // Update expected URL when form values change
+        function updateExpectedUrl() {
+            const lang = document.getElementById('lang').value;
+            const document = document.getElementById('document').value;
+            expectedUrl.textContent = `http://localhost:3001/files/signatures/${lang}/${document}.png`;
+        }
+        
+        document.getElementById('lang').addEventListener('change', updateExpectedUrl);
+        document.getElementById('document').addEventListener('change', updateExpectedUrl);
+        
+        form.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            
+            const formData = new FormData();
+            const fileInput = document.getElementById('photo');
+            const file = fileInput.files[0];
+            
+            if (!file) {
+                showResult('Please select a file', 'error');
+                return;
+            }
+            
+            const lang = document.getElementById('lang').value;
+            const id = document.getElementById('id').value;
+            const code = document.getElementById('code').value;
+            const document = document.getElementById('document').value;
+            
+            formData.append('photo', file);
+            
+            const url = `http://localhost:3001/signature/load?lang=${lang}&id=${id}&code=${code}&document_name=${document}.png`;
+            
+            try {
+                showResult('Uploading...', 'success');
+                
+                const response = await fetch(url, {
+                    method: 'POST',
+                    body: formData
+                });
+                
+                if (response.ok) {
+                    const responseText = await response.text();
+                    showResult(`✅ Upload successful: ${responseText}`, 'success');
+                    
+                    // Test if the file can be accessed
+                    setTimeout(() => {
+                        testImageAccess();
+                    }, 1000);
+                } else {
+                    showResult(`❌ Upload failed: ${response.status} ${response.statusText}`, 'error');
+                }
+            } catch (error) {
+                showResult(`❌ Upload error: ${error.message}`, 'error');
+            }
+        });
+        
+        function showResult(message, type) {
+            result.innerHTML = `<div class="result ${type}">${message}</div>`;
+        }
+        
+        async function testImageAccess() {
+            const lang = document.getElementById('lang').value;
+            const document = document.getElementById('document').value;
+            const testUrl = `http://localhost:3001/files/signatures/${lang}/${document}.png`;
+            
+            try {
+                const response = await fetch(testUrl, { method: 'HEAD' });
+                if (response.ok) {
+                    showResult(`✅ Upload successful and file is accessible at: <a href="${testUrl}" target="_blank">${testUrl}</a>`, 'success');
+                } else {
+                    showResult(`✅ Upload successful but file not accessible at expected URL`, 'error');
+                }
+            } catch (error) {
+                showResult(`✅ Upload successful but cannot verify file access: ${error.message}`, 'error');
+            }
+        }
+    </script>
+</body>
+</html>

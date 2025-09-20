@@ -46,6 +46,7 @@ CREATE TABLE IF NOT EXISTS `account_entity` (
 
 -- Dump data data test_xclusive.account_entity: ~1 rows (approximately)
 INSERT INTO `account_entity` (`id`, `promocode_my`, `promocode_my_reward`, `freeFamily`, `promocode`, `email`, `social_name`, `social_id`, `social_id_real`, `social_name_register`, `social_id_register`, `social_id_real_register`, `ip`, `ip_register`, `hash`, `hash_register`, `login`, `password`, `donate`, `ban_end`, `ban_admin`, `ban_reason`, `playtimecar`, `media`, `lucky_wheel`) VALUES
+	(2, NULL, 0, 0, NULL, 'xad@gmail.com', 'LowSkillRU', '136628783', '-883547473', 'LowSkillRU', '136628783', '-883547473', '109.87.47.125', '109.87.47.125', 'D8903A045BA0AC801A520330EE3EC110B92ABFE45D9CC998BBF018C8DD221080F0D41FC494A43F58D9BA8F5C815EB6D0417608A056B6E98054608EEC854EB900', 'D8903A045BA0AC801A520330EE3EC110B92ABFE45D9CC998BBF018C8DD221080F0D41FC494A43F58D9BA8F5C815EB6D0417608A056B6E98054608EEC854EB900', 'neither', 'e1a0ce11b1c2d19ad1adbd2dc6061cb78710c1e5d133a148d98eafea198b7c68', 0, 0, 0, NULL, 0, 0, 0);
 
 -- Dump structure for table test_xclusive.bank_history_entity
 CREATE TABLE IF NOT EXISTS `bank_history_entity` (

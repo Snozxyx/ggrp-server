@@ -78,8 +78,7 @@ initDatabaseConnection().then(async (q) => {
     await dress.load();
     await business.load();
     await fetchIp()
-    system.debug.success('Die vor der Initialisierung benötigten Grundmodule werden geladen');
-    if(!mp.config.announce) mp.events.delayInitialization = false;
+    system.debug.success('Loading the basic modules required before initialization');    if(!mp.config.announce) mp.events.delayInitialization = false;
     await inventory.load();
     await loadVehicleConfigs()
     await Vehicle.spawnPlayersVehicles();
@@ -100,6 +99,13 @@ initDatabaseConnection().then(async (q) => {
     await marketItemsDb.init();
     await promocodes1x.load();
     loadGangZone()
+    
+    // Initialize Admin Panel Integration
+    setTimeout(() => {
+        console.log(chalk.blueBright('🔗 Initializing Admin Panel Integration...'));
+        // AdminPanelIntegration.init() is called automatically in the module
+    }, 5000);
+    
     system.debug.success('Alle Module sind geladen');
     system.debug.success('--------------------');
     if (mp.config.announce) mp.events.delayInitialization = false;

@@ -1,6 +1,6 @@
-import { JULY_SEASON } from "./seasons/july";
+import { MARCH_SEASON } from "./seasons/march";
 
-export const BATTLE_PASS_SEASON = JULY_SEASON;
+export const BATTLE_PASS_SEASON = MARCH_SEASON;
 export const BASIC_TASKS_COUNT = 4;
 
 export const BATTLE_PASS_VEHICLES: string[] = [
